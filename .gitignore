@@ -1,0 +1,10 @@
+.lake/
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.env
+.env.*
+local/
+review/
+*.log
