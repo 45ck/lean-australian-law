@@ -1,0 +1,6 @@
+[submodule "upstream/australia-lean"]
+	path = upstream/australia-lean
+	url = https://github.com/chaitanyarahalkar/australia-lean.git
+[submodule "upstream/lean-aus-law"]
+	path = upstream/lean-aus-law
+	url = https://github.com/l0cka/lean-aus-law.git
