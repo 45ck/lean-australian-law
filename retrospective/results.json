@@ -1,0 +1,51 @@
+{
+  "answers": "2bf9c756fa2b6624ed3b2f7c89312b5e58ce09f3dbb76414a292350c97c988dd",
+  "axioms": {
+    "Coal.before_assent": [
+      "propext"
+    ],
+    "Coal.concurrent_possible": [
+      "propext"
+    ],
+    "Coal.earlier_section": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Coal.later_section": [
+      "propext"
+    ],
+    "Coal.no_cure_for_other_defect": [
+      "propext"
+    ],
+    "Coal.no_presumed_state_power": [
+      "propext"
+    ],
+    "Coal.unsupported_power": [
+      "propext"
+    ]
+  },
+  "lean": "3918bcfc41cabb769a562e5bc16471925e14c158f048bb4ba5ac26e6a24f0e0c",
+  "rows": 4544,
+  "sources": {
+    "32526:1184": {
+      "chars": 122,
+      "edition": "nsw_legislation:2023-12-15/act-2001-107",
+      "sha256": "a8071a981460b37b87bd937fda6211e273782169feb2d82f589af7137e41efc8"
+    },
+    "32526:77281": {
+      "chars": 898,
+      "edition": "nsw_legislation:2023-12-15/act-2001-107",
+      "sha256": "f76752a54e78783796ff43eead3d9387d2d20683e9deb0a1527b4b8c9fba874f"
+    },
+    "3325:954": {
+      "chars": 3739,
+      "edition": "federal_register_of_legislation:C2004A00957",
+      "sha256": "8be222f14316d2a06b550fef97881e0312c7659832b9779928c87beec462d662"
+    },
+    "765:862": {
+      "chars": 1668,
+      "edition": "federal_register_of_legislation:C2004A00800",
+      "sha256": "a894295965c0d2823f05bae8cb65a855746c0b4fe57e59a2d8bcd72c2dcc8244"
+    }
+  }
+}

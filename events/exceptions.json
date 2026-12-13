@@ -1,0 +1,58 @@
+{
+  "headings": {
+    "C2010C00218": [
+      2008,
+      92,
+      "First Home Saver Accounts (Further Provisions) Amendment Act 2008"
+    ],
+    "C2012C00753": [
+      2011,
+      3,
+      "Law and Justice Legislation Amendment (Identity Crimes and Other Measures) Act 2011"
+    ],
+    "C2012C00839": [
+      2012,
+      24,
+      "Crimes Legislation Amendment (Powers and Offences) Act 2012"
+    ],
+    "C2015C00338": [
+      2012,
+      14,
+      "Minerals Resource Rent Tax (Consequential Amendments and Transitional Provisions) Act 2012"
+    ],
+    "C2019C00093": [
+      2012,
+      162,
+      "Superannuation Legislation Amendment (MySuper Core Provisions) Act 2012"
+    ]
+  },
+  "matched": {
+    "C2010C00218": "C2008A00092",
+    "C2012C00753": "C2011A00003",
+    "C2012C00839": "C2012A00024",
+    "C2015C00338": "C2012A00014",
+    "C2019C00093": "C2012A00162"
+  },
+  "rejected": {
+    "from_day": "2026-11-01",
+    "id": "F2026L00773",
+    "status": "Repealed"
+  },
+  "sources": {
+    "auditissue": {
+      "query": "130b8ee809d560d11a5cd302c4be652fe0251ee5b5637258a1ce47fdbdf55433",
+      "response": "ec125742f15f98a51f606a242aa3f95b06acd86833efff466d73e561dcdcbe30",
+      "when": "2026-12-13T23:50:47+00:00"
+    },
+    "auditversions": {
+      "query": "e1ae0304d667d70a37ef03874a577574152a6937d94bc3a95d309f3ad1d2500b",
+      "response": "88a861c292097c09b1e44907d0b0b1f18033da81700ec199140fa78398085cd9",
+      "when": "2026-12-13T23:50:52+00:00"
+    },
+    "identity_sorted": {
+      "query": "59d96de9d085f0ee70220285eaf2d89594a8c611741f0d88d330f048fc67e632",
+      "response": "c9184bdc9b05808a7c9c53a113f7a61c0a638f1faf26f940e26d799ba99295c7",
+      "when": "2026-12-13T23:52:32+00:00"
+    }
+  }
+}

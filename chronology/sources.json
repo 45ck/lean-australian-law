@@ -1,0 +1,66 @@
+{
+  "2024-392": {
+    "sha256": "b16c325ef72fcec10d1548818541fe11e9fec593d39e397b7516c952a13f3f77",
+    "url": "https://gazette.nsw.gov.au/gazette/2024/10/2024-10_392-gazette.pdf"
+  },
+  "2024-421": {
+    "sha256": "6e6bfefc6836a81705406c4a1020a5ac27c09ac7117ef4399be101073419f99e",
+    "url": "https://gazette.nsw.gov.au/gazette/2024/10/2024-10_421-gazette.pdf"
+  },
+  "2024-493": {
+    "sha256": "cb488d2c17e2116f9c6dc0d352d4902e88c17efae20484dac40b6ace7054f24a",
+    "url": "https://gazette.nsw.gov.au/gazette/2024/12/2024-12_493-gazette.pdf"
+  },
+  "2025-163": {
+    "sha256": "9ffdf3211ceb1cafbecee00068154f4841ce0847fd1b27be8d2e76639c9e901f",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/4/2025-4_163-gazette.pdf"
+  },
+  "2025-180": {
+    "sha256": "b6266e64ff9a076e25ecf28040d079082fe63f23b011bed7d0ef540d7aabaac0",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/5/2025-5_180-gazette.pdf"
+  },
+  "2025-246": {
+    "sha256": "e26c3cbe9ba2ab79afc3b675bea3174f9901d619112f29842e6a3f849f1b806a",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/6/2025-6_246-gazette.pdf"
+  },
+  "2025-259": {
+    "sha256": "8264c9f1318ba5e3124bb6bc4c076488ddb03ce784e88d13b0f7248787491075",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/6/2025-6_259-gazette.pdf"
+  },
+  "2025-305": {
+    "sha256": "d63f807ad42c00872c64d6e3dab2631061d932c435985b5c56e5339c65e821bf",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/7/2025-7_305-gazette.pdf"
+  },
+  "2025-351": {
+    "sha256": "c0849bdec3a3ca17050cb86ae60a4aaf03686874be06cf8bdda6986268f43447",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/8/2025-8_351-gazette.pdf"
+  },
+  "2025-8": {
+    "sha256": "29a245ce3f9858f6f25ec8c887196536f9ca9b609f44847d4827249635f98130",
+    "url": "https://gazette.nsw.gov.au/gazette/2025/1/2025-1_8-gazette.pdf"
+  },
+  "2026-11": {
+    "sha256": "cc48cb0cf3f6d6416c859cf30c27b5f12f669c19b2cb2c2597cdfbddd7fd6f01",
+    "url": "https://gazette.nsw.gov.au/gazette/2026/1/2026-1_11-gazette.pdf"
+  },
+  "2026-229": {
+    "sha256": "995733bdb86d2241c075297b8c84f0b23bd873c52e849f28674cc12954366599",
+    "url": "https://gazette.nsw.gov.au/gazette/2026/6/2026-6_229-gazette.pdf"
+  },
+  "2026-433": {
+    "sha256": "a824168afb6f789332c1e860e95845e889b39a47097c67d486502eccdeabffb3",
+    "url": "https://gazette.nsw.gov.au/gazette/2026/10/2026-10_433-gazette.pdf"
+  },
+  "2026-448": {
+    "sha256": "f5325865601a0c10bd82dc816741cd7f66d835e93698e30d2b009a0f33fab17f",
+    "url": "https://gazette.nsw.gov.au/gazette/2026/10/2026-10_448-gazette.pdf"
+  },
+  "jan": {
+    "sha256": "a525f7ccfa7d051c42791aa8f52e8cc80adc5917d35843eec69e2e52bcd36ea3",
+    "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Rules_2015_-_30_January_2026.pdf"
+  },
+  "jul": {
+    "sha256": "f03f1b4240c3657ab58bcb73a73909658eb13019d5f7ec16026fcd071ccd9ff4",
+    "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Rules_2015_-_1_July_2025.pdf"
+  }
+}

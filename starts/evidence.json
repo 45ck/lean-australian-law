@@ -1,0 +1,62 @@
+{
+  "archive": {
+    "rows": 66703,
+    "sha256": "0543184c4e66bd2826ba63d45269876cc49346129398b1c64c82972e0109725a"
+  },
+  "axioms": {
+    "LexAustralis.Start.complete_evidence": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.conflicting": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.default_appointment": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.default_invalid": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.express_late": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.missing_publication": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.missing_relative": [],
+    "LexAustralis.Start.no_global_appointment": [],
+    "LexAustralis.Start.nsw_incomplete": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.ordinary_act": [],
+    "LexAustralis.Start.publication_bound": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.silence_is_not_evidence": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Start.wrong_edition": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "catalogue_sha256": "4feb6078d3f8d43b2a076e0b439a220f720c52d5f08cd6739eb7582819dbb2c3",
+  "defaults": {
+    "rows": 756,
+    "sha256": "8ccb3788d72f54f1533d5edcf8a1291166b4d99bf0905a24a42f6182b7700e5d"
+  },
+  "express": {
+    "rows": 105,
+    "sha256": "043d8aebc65b18c87bbb2792fd3c5e21d067b8d4d2528510f2e6c7a1c01eeb89"
+  },
+  "program_sha256": "5f83374bb8bfbabeb671dd84fa525e7d235122a2ecf3055d25739a6cc3328e8a"
+}

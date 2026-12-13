@@ -1,0 +1,525 @@
+{
+  "documents": 44,
+  "fees": {
+    "extra_notice": {
+      "day": "2025-07-25",
+      "id": "NSWGG-2025-305-1",
+      "pages": [
+        2,
+        3
+      ],
+      "sha256": "7f019c38b43f439e73bfdbf218197c085a738540c360ee870335b5562aa920af"
+    },
+    "october_2026": {
+      "after": "23fe4584e1bb3b28d2e398eada7f60b97cb23c0182d918e314be614c3cd9910c",
+      "before": "12fcd27d63c49cf459b214e9a98b83ef75f81ed2d89d888c455471ebe51bbf70",
+      "edits": [
+        [
+          "f875c52486c0c1bd9407f5077b033fa2435cd7144382262877318f2311b9a533",
+          "$473",
+          "$475"
+        ],
+        [
+          "c9c5eb04983b5b58b31122088504af0bb55343a1aff1ce681199199ce687ad50",
+          "$1,403",
+          "$1,405"
+        ]
+      ],
+      "remaining_amounts": 31,
+      "removed": [
+        "d1bf27974309f1ca0b78054829fc29e194d974dada3ecae314e29e62c421cb1a",
+        "$118"
+      ]
+    },
+    "series": {
+      "2025-07-01": {
+        "edits": [
+          {
+            "expected": [],
+            "expected_at": 3,
+            "seen": [
+              "$110"
+            ],
+            "seen_at": 3
+          },
+          {
+            "expected": [
+              "$360/260"
+            ],
+            "expected_at": 12,
+            "seen": [
+              "$350/260"
+            ],
+            "seen_at": 13
+          }
+        ],
+        "observed": 30,
+        "predicted": 29
+      },
+      "2026-01-30": {
+        "edits": [
+          {
+            "expected": [],
+            "expected_at": 3,
+            "seen": [
+              "$110"
+            ],
+            "seen_at": 3
+          },
+          {
+            "expected": [
+              "$1230"
+            ],
+            "expected_at": 9,
+            "seen": [
+              "$1089"
+            ],
+            "seen_at": 10
+          },
+          {
+            "expected": [
+              "$360/260"
+            ],
+            "expected_at": 12,
+            "seen": [
+              "$350/260"
+            ],
+            "seen_at": 13
+          }
+        ],
+        "observed": 31,
+        "predicted": 30
+      },
+      "2026-06-30": {
+        "edits": [],
+        "observed": 31,
+        "predicted": 31
+      }
+    }
+  },
+  "paired_notices": {
+    "1": {
+      "notice": "NSWGG-2025-351-14",
+      "pages": [
+        44
+      ],
+      "published": "2025-08-29",
+      "text_sha256": "29e4942394c02ebdbc17b3148777ecc408128ae802ff2bddd03144eb45a16c81"
+    },
+    "2": {
+      "notice": "NSWGG-2025-351-15",
+      "pages": [
+        45,
+        46
+      ],
+      "published": "2025-08-29",
+      "text_sha256": "4dc9fb66455103ffab50a8fdc11aaff4c36f58c36b8b7c980e467013b24df3ad"
+    },
+    "3": {
+      "notice": "NSWGG-2025-351-16",
+      "pages": [
+        47,
+        48
+      ],
+      "published": "2025-08-29",
+      "text_sha256": "828968c16b6ddf5cdca3ba19016b4c06d0797f74c5be372c08e6deb0b4aa4a1d"
+    },
+    "4": {
+      "notice": "NSWGG-2026-11-2",
+      "pages": [
+        4,
+        5
+      ],
+      "published": "2026-01-16",
+      "text_sha256": "29e25075577fedad09c7cb5596166faccd62a48e720b6ea46bdb0aecee1ba6c6"
+    },
+    "5": {
+      "notice": "NSWGG-2026-229-2",
+      "pages": [
+        3
+      ],
+      "published": "2026-06-12",
+      "text_sha256": "44ed3aa169302d1ddc5a7102c7d2544791ffc7236a84ef81e4023f1ee2955379"
+    },
+    "6": {
+      "notice": "NSWGG-2026-11-3",
+      "pages": [
+        6,
+        7
+      ],
+      "published": "2026-01-16",
+      "text_sha256": "760819a8282322e7a3a63194a441054a02be349a9ae31bfb702b932f9eb8a537"
+    },
+    "7": {
+      "notice": "NSWGG-2026-11-4",
+      "pages": [
+        8,
+        9
+      ],
+      "published": "2026-01-16",
+      "text_sha256": "0236eb7b60036a142803d16e489d9730861da2b4c4294a2a1793197f95ca412e"
+    },
+    "8": {
+      "notice": "NSWGG-2026-229-3",
+      "pages": [
+        4
+      ],
+      "published": "2026-06-12",
+      "text_sha256": "28a51f2089fc334a4d5f25af6ba62e04bc10dba225ba7c8d90a79b99fbe6a12b"
+    },
+    "9": {
+      "notice": "NSWGG-2026-11-5",
+      "pages": [
+        10
+      ],
+      "published": "2026-01-16",
+      "text_sha256": "c0a8fb92d3ed25bd45e1e2a6cc77c54a7ecdb81183706491d26aa4185f25e29e"
+    },
+    "10": {
+      "notice": "NSWGG-2026-229-11",
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "published": "2026-06-12",
+      "text_sha256": "4ccd11be90451bf194d90d334181bad33786f6667ad16d7f546b159c9938bb6f"
+    },
+    "11": {
+      "notice": "NSWGG-2026-433-7",
+      "pages": [
+        13,
+        14,
+        15
+      ],
+      "published": "2026-10-16",
+      "text_sha256": "da527e6842a536f36f4566e746a1c5a925756c49a66fd93116b5d96ad5fb5927"
+    },
+    "12": {
+      "notice": "NSWGG-2026-448-1",
+      "pages": [
+        2
+      ],
+      "published": "2026-10-30",
+      "text_sha256": "ac255565ced4e6503cde69ef622761e031c2ee54bc7142942a3c7097d2c96f54"
+    },
+    "27": {
+      "notice": "NSWGG-2024-392-2",
+      "pages": [
+        3
+      ],
+      "published": "2024-10-04",
+      "text_sha256": "9004c3e41b10181ceb4d0f0c005bb374231a8bb727f76ac6d252595355b0d887"
+    },
+    "28": {
+      "notice": "NSWGG-2024-421-9",
+      "pages": [
+        10
+      ],
+      "published": "2024-10-25",
+      "text_sha256": "64afd24396d85d6f7498268f82ba2f6593e4f4143b7ae687bc4a311d2dba4e3d"
+    },
+    "29": {
+      "notice": "NSWGG-2024-493-10",
+      "pages": [
+        23,
+        24,
+        25,
+        26
+      ],
+      "published": "2024-12-13",
+      "text_sha256": "d0cb49bcb1ece817e25cf1c45c32f1ca19b1e14d18f2fa465ff31454420f0218"
+    },
+    "30": {
+      "notice": "NSWGG-2025-8-13",
+      "pages": [
+        26
+      ],
+      "published": "2025-01-10",
+      "text_sha256": "b8e422b5ce082d1f1d3c97bc60d7e954afb4be9684b8942e01849b60b83c650b"
+    },
+    "32": {
+      "notice": "NSWGG-2025-163-1",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "published": "2025-04-24",
+      "text_sha256": "f9d41e6070e1abea0cbd65fbc393c8cd2603c476cada37734ca9198c1f0006b8"
+    },
+    "33": {
+      "notice": "NSWGG-2025-180-1",
+      "pages": [
+        2,
+        3
+      ],
+      "published": "2025-05-09",
+      "text_sha256": "8468d0751e2652b7c6bf2a077e6d193e9dd0137e0e37df17605ed7ef94781ff2"
+    },
+    "34": {
+      "notice": "NSWGG-2025-259-3",
+      "pages": [
+        4
+      ],
+      "published": "2025-06-27",
+      "text_sha256": "b49d812e67240c61cc78585a5286869affcfe1251587a90ab93d3366d6af6c00"
+    },
+    "35": {
+      "notice": "NSWGG-2025-246-7",
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "published": "2025-06-20",
+      "text_sha256": "8816b8f53b0063a3beac5a863047bb45e45b76101803bcae730e2e5c5c082ff7"
+    },
+    "36": {
+      "notice": "NSWGG-2025-259-1",
+      "pages": [
+        2
+      ],
+      "published": "2025-06-27",
+      "text_sha256": "4b7617e44ce2b2dde13e4951b263addab89d81b990c9ec2274c376c4d25c6cbf"
+    },
+    "37": {
+      "notice": "NSWGG-2025-259-2",
+      "pages": [
+        3
+      ],
+      "published": "2025-06-27",
+      "text_sha256": "2243d9418c9bc46714240a3579745ed12e3b374145eb893cdbae9716e88a5a4d"
+    }
+  },
+  "rule67": {
+    "body_equal_after_label_removal": true,
+    "compiled": "c100dff8fc547758b0ddfdaff9678558746191f1daff2c05bfed2ee134236099",
+    "gazetted": "62393787c77e5d9ddb88c0ac53c5ba75b894a759c4b7ebe9e4d83887e5ad2cd3",
+    "label": 4
+  },
+  "snapshot_counts": {
+    "2015-07-17": {
+      "base": 101
+    },
+    "2024-08-08": {
+      "added": 1,
+      "match": 89,
+      "review": 12
+    },
+    "2025-07-01": {
+      "added": 1,
+      "match": 82,
+      "review": 18,
+      "spacing": 2
+    },
+    "2026-01-30": {
+      "match": 95,
+      "review": 8
+    },
+    "2026-06-30": {
+      "match": 102,
+      "review": 1
+    }
+  },
+  "trial_counts": {
+    "final_point": 1,
+    "match": 24,
+    "review": 5,
+    "spacing": 1
+  },
+  "trials": {
+    "2024-08-08": {
+      "23A": [
+        4,
+        "match",
+        "f9e0ee576c1b2aec01237a40ee2904bbc2dceeb1ba0fb8d890e47bbf6d11dbaa",
+        "f9e0ee576c1b2aec01237a40ee2904bbc2dceeb1ba0fb8d890e47bbf6d11dbaa"
+      ],
+      "59": [
+        10,
+        "match",
+        "8b4022ad7d3a2769c492039c6c18adb3aea22680be939bca374d80c4a14b98f9",
+        "8b4022ad7d3a2769c492039c6c18adb3aea22680be939bca374d80c4a14b98f9"
+      ],
+      "60": [
+        11,
+        "match",
+        "d233bafcc844f37cf1b82c5e2548608f0e585c43d8f0f1a4849e7122cfdc03bf",
+        "d233bafcc844f37cf1b82c5e2548608f0e585c43d8f0f1a4849e7122cfdc03bf"
+      ],
+      "61": [
+        11,
+        "match",
+        "9f0271880d9b93db2744fe8c084ada70ef495e1d93f793d8b9ea792655749e82",
+        "9f0271880d9b93db2744fe8c084ada70ef495e1d93f793d8b9ea792655749e82"
+      ],
+      "66A": [
+        12,
+        "match",
+        "c7b44d04473c9e512bf0fcfaece5c8967a0c08c23bde993f08dcb34058c4387e",
+        "c7b44d04473c9e512bf0fcfaece5c8967a0c08c23bde993f08dcb34058c4387e"
+      ],
+      "67": [
+        12,
+        "match",
+        "2c7a465cf60968734b5b62a35c955bb6813bceabd42538aac1100ee73fd52c89",
+        "2c7a465cf60968734b5b62a35c955bb6813bceabd42538aac1100ee73fd52c89"
+      ]
+    },
+    "2025-07-01": {
+      "110–112": [
+        19,
+        "match",
+        "f135fc25fdb669a4e83daef94178e711dd7f84a163fdc9003c32116e80c44dc6",
+        "f135fc25fdb669a4e83daef94178e711dd7f84a163fdc9003c32116e80c44dc6"
+      ],
+      "113A": [
+        20,
+        "review",
+        "4d5b12970cac378b91ad8c4e99d4f777dd572112270e688a9f18e9f8f93b2423",
+        "89201d4e9daf63d8f7cac94ef2708ddc9b1480541f31325be41002c49dd95254"
+      ],
+      "23": [
+        5,
+        "review",
+        "8bb5ec697f08bd529ad032963533525c6b5a93d84ad450352ca4450d65a8a1fc",
+        "d7a90212ce18359da517b42035340ce72337ca8a4d2e3c184045d264c052282f"
+      ],
+      "23B": [
+        5,
+        "match",
+        "6221ea958869187cd5180b52ec30309073429646a957af6ceda51793f490c789",
+        "6221ea958869187cd5180b52ec30309073429646a957af6ceda51793f490c789"
+      ],
+      "29": [
+        7,
+        "review",
+        "4fb17f6499e11178a35341846795ea864fc2137b00f6e6f81b5b17e537852b38",
+        "9ba3cc8ff5295bf40e6ccd79ce6c1084953e3028266526c9ad766ecc28034175"
+      ],
+      "4": [
+        1,
+        "match",
+        "fa67bc456eebfb2137b80ec578aec5f41570364feb727d2d651bec565fe676fe",
+        "fa67bc456eebfb2137b80ec578aec5f41570364feb727d2d651bec565fe676fe"
+      ],
+      "53": [
+        10,
+        "match",
+        "dd02c6d243f1ad5b7d746b79a2b3d67d985c502303b2d0242cf923b1e8b2c65c",
+        "dd02c6d243f1ad5b7d746b79a2b3d67d985c502303b2d0242cf923b1e8b2c65c"
+      ],
+      "60": [
+        12,
+        "match",
+        "fa329be7e10a2da5125766fd6a2467214b9d0e6634714a3e288f4a4a4dfab0f9",
+        "fa329be7e10a2da5125766fd6a2467214b9d0e6634714a3e288f4a4a4dfab0f9"
+      ],
+      "67": [
+        13,
+        "final_point",
+        "ec9c3d48e1ca2b434a2ff7741de8173cde6e643804ce2fb7ade141690917f873",
+        "e5787668b9b0df461533ad9013be9125bffa6e0f9bd4428089e2833e906e28b8"
+      ],
+      "7": [
+        3,
+        "match",
+        "405ad062c62c07064ad8d7f3525af5f1a5d32cc8b384cdb752b02bc18a0109a8",
+        "405ad062c62c07064ad8d7f3525af5f1a5d32cc8b384cdb752b02bc18a0109a8"
+      ],
+      "71": [
+        13,
+        "match",
+        "140cbb9fa15c331f0e38736d67127ff3a781d0f7d6fbaeddcb1d65510ab4be6f",
+        "140cbb9fa15c331f0e38736d67127ff3a781d0f7d6fbaeddcb1d65510ab4be6f"
+      ],
+      "8": [
+        3,
+        "review",
+        "0afe619e29fb7d2d4b5034f0d24d91e2b2f209b820a9663aed7188e4167e07c8",
+        "006432b7b01ff52796bd38d7a104fe104adc3147fd51ed61c5db0aa6450c6637"
+      ],
+      "80": [
+        14,
+        "match",
+        "3f6d642c44b08faa34e2b7dd229660754a9c1ab219f9f6bf042c55036631ba32",
+        "3f6d642c44b08faa34e2b7dd229660754a9c1ab219f9f6bf042c55036631ba32"
+      ],
+      "89": [
+        17,
+        "match",
+        "5fcab3ea33fc0116bc3ec32b9e267d00dcd0c8c07474e1c4cd5eeceb634a9c47",
+        "5fcab3ea33fc0116bc3ec32b9e267d00dcd0c8c07474e1c4cd5eeceb634a9c47"
+      ],
+      "9": [
+        3,
+        "match",
+        "a4bce97f0dac50ce45c09bdff325102d707a31b816e88e97decd1407d3b58add",
+        "a4bce97f0dac50ce45c09bdff325102d707a31b816e88e97decd1407d3b58add"
+      ],
+      "90": [
+        17,
+        "match",
+        "43d0b2a6f4a86d8de800079c7c1d7a0a20f5f00798320e3eacc9c25d88f01712",
+        "43d0b2a6f4a86d8de800079c7c1d7a0a20f5f00798320e3eacc9c25d88f01712"
+      ],
+      "97": [
+        17,
+        "spacing",
+        "e58d0afba4bdc0d58bd801921ff76d3f72bc40a4fe50594ebb6fa25102782fb0",
+        "cffaacc81e98035b0b66a209ee8ae4b3348f9f2ba3f4b25be28e43ae48eec1d6"
+      ],
+      "98": [
+        19,
+        "match",
+        "617c24639194571014a72f19ede0bea6f2aab842c0df8aa17d10bb94743e813d",
+        "617c24639194571014a72f19ede0bea6f2aab842c0df8aa17d10bb94743e813d"
+      ]
+    },
+    "2026-01-30": {
+      "116": [
+        21,
+        "match",
+        "0bae74ea07ee389704520d153dfb91067cb1c4875670a441b91e0c6f4d0d1500",
+        "0bae74ea07ee389704520d153dfb91067cb1c4875670a441b91e0c6f4d0d1500"
+      ],
+      "22": [
+        5,
+        "match",
+        "b95805a27bc4cc8c9f18537420ddb290d82b71503fd8595283dcb753d9344fc6",
+        "b95805a27bc4cc8c9f18537420ddb290d82b71503fd8595283dcb753d9344fc6"
+      ],
+      "23": [
+        5,
+        "match",
+        "604538524a1964167e431305265ac1cfcff923180f8d79f65fcb67f657358713",
+        "604538524a1964167e431305265ac1cfcff923180f8d79f65fcb67f657358713"
+      ],
+      "27A": [
+        6,
+        "match",
+        "b22b3f953c104b47d55d1b3b54be4cef5c80e3a37df6ca660bc53262bdf3c50f",
+        "b22b3f953c104b47d55d1b3b54be4cef5c80e3a37df6ca660bc53262bdf3c50f"
+      ],
+      "4": [
+        1,
+        "match",
+        "0918fb4bb7d681881a591c6a3d8d419674b73b2da3060a9c8cba886934f17274",
+        "0918fb4bb7d681881a591c6a3d8d419674b73b2da3060a9c8cba886934f17274"
+      ],
+      "67": [
+        13,
+        "review",
+        "62393787c77e5d9ddb88c0ac53c5ba75b894a759c4b7ebe9e4d83887e5ad2cd3",
+        "c100dff8fc547758b0ddfdaff9678558746191f1daff2c05bfed2ee134236099"
+      ],
+      "97": [
+        18,
+        "match",
+        "0ea2c1db27800f1ed0292f2ad5a4064d9677853d09dc856efa651bb8d7556a59",
+        "0ea2c1db27800f1ed0292f2ad5a4064d9677853d09dc856efa651bb8d7556a59"
+      ]
+    }
+  }
+}

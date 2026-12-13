@@ -1,0 +1,42 @@
+{
+  "archive_sha256": "5d5bd5a4efa5cd6b790da2b0d9d0ba44ca045d86d24bd85bbc1ac7dfa978a5e9",
+  "edition": "nsw_legislation:2024-12-13/act-2010-042",
+  "former42_sha256": "251548d8088c7cf4e1e9862643c03bf83abfcd1529442183a82c4a8940f3d0b9",
+  "units": {
+    "Sch2.32": {
+      "end": 302413,
+      "sha256": "593f06e410694549a84643e494e54fe8d17cbaa644c377146946dfa05721a401",
+      "start": 302313
+    },
+    "Sch2.33": {
+      "end": 302616,
+      "sha256": "f5cb0e9e3d1e85c296739a002192be74b66ac4e09c1fce640a9a87e6b608982c",
+      "start": 302416
+    },
+    "Sch2.34": {
+      "end": 303337,
+      "sha256": "2079dad4198fffaa8902eb6f59d449ecea96a1980761cb1ac385655470c66b01",
+      "start": 302619
+    },
+    "Sch2.35": {
+      "end": 303763,
+      "sha256": "cc41498b47ab55c32a2557d78c76376af3cc03ea4fa0bf86ec8feb6075394da2",
+      "start": 303340
+    },
+    "Sch2.36": {
+      "end": 304339,
+      "sha256": "2bcdd7f84a9d51c16576db5acfa0c6356144e5fab0839b2ee586699a013ae4e3",
+      "start": 303766
+    },
+    "s41(1A)": {
+      "end": 43232,
+      "sha256": "2b3e7b713ed4f049ee25fa387f1ac69ec764c4d3125d38fda5e37c6344873866",
+      "start": 42993
+    },
+    "s41(2)": {
+      "end": 43953,
+      "sha256": "5c1bd0e1de5149c7873bffa6100ccd54b78494154e2bf2f1459594a3b4087f7d",
+      "start": 43256
+    }
+  }
+}

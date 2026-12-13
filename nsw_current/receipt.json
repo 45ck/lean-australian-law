@@ -1,0 +1,77 @@
+{
+  "constitution": {
+    "bill": "17361",
+    "key": "act-1991-070",
+    "listing": "1992-05-18",
+    "printed": "1991-12-17",
+    "sha256": "9004866a51369bcdb3bbb4dde251ce239f88a04f086fe95ac99790a6cc5240ee",
+    "source": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Fhistoricbills%2Ffiles%2F17361%2FVarious%20Versions%201.pdf#page=37"
+  },
+  "ledgers": {
+    "bills0.tsv": "db099f358b593fffb7f35b3b3ef838c9cadecb28b6c035b584e6899fa42bb607",
+    "bills1.tsv": "5ea1ced7d9c8ca0809a7550ee3a322d046538cdc08b19cbf0b302ed92638507a",
+    "bills2.tsv": "86dbcf8bcff275e8d74690a0f2355c5b286d80b55229b3161b512d1052c7f6d5",
+    "bills3.tsv": "99fa6851869fea036650e4b8ae9d7495c7b88bb3d383e0127c8e8d11965577fe",
+    "bills4.tsv": "a443eb5d1e6db977294bbc20c0325f9d67e94af7ed245d30fb16666ddb5c6f7b",
+    "bills5.tsv": "15cd6337b1f043ebb58768fee6f3c6626e828ae0b63a106ee915cec206d9ba99",
+    "bills6.tsv": "20bb044d506a22ce8c33d2ccfec99c982a72f48039bc08653adb479c7b893b50"
+  },
+  "pages": {
+    "1": "8da7b2cd147db448424e09c16f63c118e3cf12be78f238d6448d11dd50b61b95",
+    "10001": "d00c038186b2f725cd8d0cb4ae563eadbc80f3b1029b562d0117d007bacf4732",
+    "1001": "a86a7903bf0b690ebde5b04689d4e980725ada71f859d72f6f8aa154d444c223",
+    "10501": "4dd5a56fe5ef1ec7a47ca9c614aed99dc8d2d44e6341513abef836865dad99f8",
+    "11001": "668e9ad75e378d3503dd6389607c39850dfd54df5d56c66940861e51c34d4205",
+    "11501": "93475d27e8ea064a224c8ea9f2bc63febacbaae18544ce600314c9fafd97a59c",
+    "12001": "40f97fea0ca14fcea2df66bb7a1959341f1f011601b39e6536af51a4e1733c90",
+    "1501": "e55c44b8a3bf3d76800a5fb3073db1fffa8b59e7154de7d29001186b4b88ed24",
+    "2001": "7dc8ac14b30d7ec2a21402fb1482a04feae37f19f35dc4a3c63c0d0d13638ccf",
+    "2501": "3c9754053c5dd22643ad8ea1b8c62878ac4cf275ed20d742cc49488661b28a80",
+    "3001": "8ad40071ab5363e40cae7bc244cc2c724df40cd6af5a4fe5959a8d9e65e9416d",
+    "3501": "8f7a5c5877b9f0c34e016e6b1bd5d502c1d33e149029328b4353ab6c78ec8b80",
+    "4001": "2aa9270e43bfc69d337888c6e4acaed506c51fb3ea1fed62bdef75421347040d",
+    "4501": "e003f8313ae0d7eeec4400aa6b67cf37712dd12b6c6240c692007b692e86d6ee",
+    "5001": "d782177a58ea9d458d54eaf330c557c9490dcbc6784da7814ee909efa11d8b4b",
+    "501": "413e92d57fbeb685539da817cff2613bb93acde26a1eddb177d73235416d6ded",
+    "5501": "260703d2c2045e4f66efeed264cc8096886a5c249f95a3eeb910b69be977bf37",
+    "6001": "1d852b4fc36acb675cd3ab2b379871d061bb235b3947731fd4411210fdc1b761",
+    "6501": "8e67a7400b5ce414f35e24d09fa60393535636c389e9dc0d807b293f4e168ec8",
+    "7001": "0227a496dac63abf1c1daa76a90522cf6208099e9895cce76f4925f6bbca2a38",
+    "7501": "48466d018a86001942e2658a46537e76f67adfba0532fafb29a72831b5cc727c",
+    "8001": "dad7346fcbf678070fd6504da595462e45c6640c1babfa2083572d8a15779cad",
+    "8501": "7cbbaf2bfadb1ba119d5787ba737d385de5147bad61af82af08236c8bdcb0c71",
+    "9001": "b0fa88f1cbee504ab517994873f5b3f5a5fb6c0680715443e1f817faced3eb29",
+    "9501": "2558fce0c4a86e6498b3b3aaaed9fdbe3019b674526a460979b30320615015e7"
+  },
+  "private": {
+    "bill": "17897",
+    "key": "act-1992-tti",
+    "listing": "1993-12-08",
+    "printed": "1992-12-08",
+    "sha256": "f351a8900b1fc76838cc75ab95592ae7ae09a9557d696439a6a4cefde27e66c2",
+    "source": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Fhistoricbills%2Ffiles%2F17897%2FVarious%20Versions%202.pdf#page=3"
+  },
+  "report": {
+    "bill_types": {
+      "G": 11658,
+      "P": 617
+    },
+    "dated_archive": 666,
+    "dated_discovery_union": 9130,
+    "dated_menu": 721,
+    "discovery_union": 12821,
+    "distinct_number_pairs": 10762,
+    "new_dated_ids": 5878,
+    "new_unique_pairs": 9569,
+    "no_day": 4445,
+    "no_number": 1421,
+    "prior_union": 3252,
+    "recent_agreements": 258,
+    "records": 12275,
+    "repeated_pairs": 92,
+    "sourced_assents": 6821,
+    "unique_pairs": 10670,
+    "year_differences": 79
+  },
+  "titles_sha256": "9dc89a1df576881f916f7d3e43ee4fd06658fce66ae4564fd51e4221e8a4e521"
+}

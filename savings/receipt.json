@@ -1,0 +1,39 @@
+{
+  "axioms": {
+    "Tenancies.boundary": [
+      "propext"
+    ],
+    "Tenancies.consent_gap": [],
+    "Tenancies.different_clocks": [],
+    "Tenancies.distinct_scopes": [
+      "propext"
+    ],
+    "Tenancies.no_backfill": [
+      "propext"
+    ],
+    "Tenancies.no_merger": [
+      "propext"
+    ],
+    "Tenancies.old_short": [
+      "propext"
+    ],
+    "Tenancies.same_day": [
+      "propext"
+    ],
+    "Tenancies.total_schedule": [],
+    "Tenancies.unknown_contract": [
+      "propext"
+    ]
+  },
+  "outputs": 10160,
+  "passages_sha256": "7f7dbef9abb49fd2299574cb4320d6b692ed5616ec7bcb589b86718936b45631",
+  "rows": {
+    "item": 26,
+    "merge": 729,
+    "notice": 720,
+    "rent": 8640,
+    "terms": 45
+  },
+  "sha256": "b3c40189dd59968e6233b3686f55a1d3fc819608f5033854958ed78f0af273e7",
+  "source_sha256": "643deddf87bf84979442043289f41405ebdaccc266566ed9fff19805e34873d4"
+}

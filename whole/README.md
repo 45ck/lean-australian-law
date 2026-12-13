@@ -35,7 +35,15 @@ python3 -m whole.library local/books --emit local/Volumes
 lake env python3 -m whole.compile local/Volumes local/objects --jobs 1
 ```
 
-The first command generated [245 modules](modules.json) locally. The local manifest pairs each version with its declaration. The second command is an optional, much more expensive build of importable object files. A sample built. A two-worker run exceeded memory and the full object build was stopped. The kernel run checked all definitions directly from the archive. It did not exercise parsing every generated source literal. The module generator escapes control characters and checks every extracted body against the index.
+Both steps completed for all [245 modules](modules.json) on 14 December 2026. Use one worker to reduce memory pressure. After compilation, run the import check with the same directories.
+
+```sh
+lake env python3 -m whole.objects local/books local/Volumes local/objects
+```
+
+For a full rebuild, run `make rebuild-objects` from the repository root. The [importer](../ObjectCheck.lean) opens the generated objects, verifies the module of origin, reads all 34,359 definitions and reconstructs the framed archive. The [reader](objects.py) checks the manifest, every source hash, the recorded edition order and declaration addresses. The reconstructed [digest](objects.json) and byte length must match the packed input. The object fingerprints stay with the local build.
+
+The successful full compilation took 449.9 seconds in the original workspace. Earlier parallel compilation had exceeded memory. Imports with batches of 40 and 28 reproduced all 952,865,372 bytes. A later 20-module replay was interrupted. The new default starts with eight modules and splits a group after a SIGKILL, discarding all partial bytes from that attempt. It propagates other failures and stops if a single module cannot be read. An eight-module replay split one interrupted batch and reproduced the full digest. Time and memory vary by machine.
 
 ## Locate possible amendment and timing provisions
 

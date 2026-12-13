@@ -1,0 +1,2075 @@
+{
+  "external": {
+    "sl-2011-0489": [
+      [
+        "https://legislation.nsw.gov.au/file/2011-489.pdf",
+        "2020-07-01"
+      ]
+    ],
+    "sl-2011-0490": [
+      [
+        "https://legislation.nsw.gov.au/file/2011-490.pdf",
+        "2012-01-06"
+      ]
+    ],
+    "sl-2011-0573": [
+      [
+        "https://legislation.nsw.gov.au/file/2011-573.pdf",
+        "2020-07-01"
+      ]
+    ],
+    "sl-2012-0022": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-22-20230825.pdf",
+        "2023-08-25"
+      ]
+    ],
+    "sl-2012-0023": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-23.pdf",
+        "2020-07-01"
+      ]
+    ],
+    "sl-2012-0210": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-210.pdf",
+        "2020-07-01"
+      ]
+    ],
+    "sl-2012-0355": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-355.pdf",
+        "2022-07-29"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2012-355%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2012-0458": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-458.pdf",
+        "2022-12-23"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2012-458%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2012-0488": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-488-20230714.pdf",
+        "2023-07-14"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2012-488%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2012-0489": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-489.pdf",
+        "2022-12-23"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2012-489-20230825.pdf",
+        "2023-08-25"
+      ]
+    ],
+    "sl-2012-0490": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-490.pdf",
+        "2022-11-18"
+      ],
+      [
+        "https://www.legislation.nsw.gov.au/file/2012-490%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2012-0492": [
+      [
+        "https://legislation.nsw.gov.au/file/2012-492.pdf",
+        "2020-07-01"
+      ],
+      [
+        "https://www.legislation.nsw.gov.au/file/2012-492%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2012-0493": [
+      [
+        "https://www.legislation.nsw.gov.au/file/2012-493%2020241115.pdf",
+        "2024-11-15"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2012-493%2020241115.pdf",
+        "2024-11-15"
+      ]
+    ],
+    "sl-2015-0629": [
+      [
+        "https://legislation.nsw.gov.au/file/2015-629.pdf",
+        "2022-07-29"
+      ]
+    ],
+    "sl-2015-0630": [
+      [
+        "https://legislation.nsw.gov.au/file/2015-630.pdf",
+        "2022-07-29"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2015-630%2020250620.pdf",
+        "2025-06-20"
+      ]
+    ],
+    "sl-2015-0631": [
+      [
+        "https://legislation.nsw.gov.au/file/2015-631.pdf",
+        "2018-06-27"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2015-631%2020241115.pdf",
+        "2024-11-15"
+      ]
+    ],
+    "sl-2016-0366": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-366.pdf",
+        "2022-12-23"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-366%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0367": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-367.pdf",
+        "2022-12-23"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-367%2020231124.pdf",
+        "2023-11-24"
+      ]
+    ],
+    "sl-2016-0375": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-375%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0376": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-376.pdf",
+        "2018-06-27"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-376%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0378": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-378.pdf",
+        "2017-01-06"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-378%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0379": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-379.pdf",
+        "2017-01-06"
+      ]
+    ],
+    "sl-2016-0380": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-380%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0381": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-381-20230701.pdf",
+        "2023-07-01"
+      ]
+    ],
+    "sl-2016-0383": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-383.pdf",
+        "2017-01-06"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-383%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0384": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-384%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2016-0385": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-385%2020251128.pdf",
+        "2025-11-28"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-385-20230701.pdf",
+        "2023-07-01"
+      ]
+    ],
+    "sl-2016-0386": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-386%2020241004.pdf",
+        "2024-10-04"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-386-20230701.pdf",
+        "2023-07-01"
+      ]
+    ],
+    "sl-2016-0509": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-509.pdf",
+        "2023-01-27"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2016-509%2020251212.pdf",
+        "2025-12-12"
+      ]
+    ],
+    "sl-2016-0601": [
+      [
+        "https://legislation.nsw.gov.au/file/2016-601%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2017-0328": [
+      [
+        "https://legislation.nsw.gov.au/file/2017-328.pdf",
+        "2018-01-14"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2017-328%2020240621.pdf",
+        "2024-06-21"
+      ]
+    ],
+    "sl-2019-0234": [
+      [
+        "https://legislation.nsw.gov.au/file/2019-234%2020240621.pdf",
+        "2024-06-21"
+      ]
+    ],
+    "sl-2019-0313": [
+      [
+        "https://legislation.nsw.gov.au/file/2019-313%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2019-0314": [
+      [
+        "https://legislation.nsw.gov.au/file/2019-314.pdf",
+        "2020-12-11"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2019-314%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0342": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-342%2020251128.pdf",
+        "2025-11-28"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2020-342%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0343": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-343%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0344": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-344.pdf",
+        "2022-09-02"
+      ]
+    ],
+    "sl-2020-0345": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-345%20%2020251128.pdf",
+        "2025-11-28"
+      ]
+    ],
+    "sl-2020-0346": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-346%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0347": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-347%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0348": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-348.pdf",
+        "2022-05-20"
+      ]
+    ],
+    "sl-2020-0349": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-349%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0350": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-350%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0351": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-351%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2020-0353": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-353%2020251128.pdf",
+        "2025-11-28"
+      ]
+    ],
+    "sl-2020-0354": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-354%2020251003.pdf",
+        "2025-10-03"
+      ]
+    ],
+    "sl-2020-0539": [
+      [
+        "https://legislation.nsw.gov.au/file/2020-539.pdf",
+        "2022-12-23"
+      ],
+      [
+        "https://legislation.nsw.gov.au/file/2020-539%2020240621.pdf",
+        "2024-06-21"
+      ]
+    ],
+    "sl-2022-0356": [
+      [
+        "https://legislation.nsw.gov.au/file/2022-356%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2022-0357": [
+      [
+        "https://legislation.nsw.gov.au/file/2022-357%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ],
+    "sl-2022-0358": [
+      [
+        "https://legislation.nsw.gov.au/file/2022-358%2020241004.pdf",
+        "2024-10-04"
+      ]
+    ]
+  },
+  "observations": {
+    "act-1993-031": {
+      "anchors": [
+        [
+          57,
+          "1a666ddab4a10106ed9c8eb3a72e7c0f306487f52e77fe8477f37ae52d917984"
+        ],
+        [
+          17704,
+          "a5d12f98dadbe490589ae47b92797160788c3758259232121aafec0fd72d4b1c"
+        ],
+        [
+          36468,
+          "894759edf930a1b8f97340cd47d69708b6636130f3b61d6a53bc5bf69a27dfb4"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/act-1993-31",
+      "rules": []
+    },
+    "act-2014-038": {
+      "anchors": [
+        [
+          20,
+          "d2a050d5aafeb0028ee2e76efe1f37ed3173cbf688085f3fa025a07262013878"
+        ],
+        [
+          4431,
+          "4265c77ae5fe38b407a9ebdb8526d6a6d93936a9748a10e3dbb8e9c38ffc7ce7"
+        ],
+        [
+          8496,
+          "9afbd753eacd20bf88cc9d192f7cc5bc0b65b362eebaad846c9b167f23156678"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/act-2014-38",
+      "rules": [
+        [
+          "Schedule 2",
+          "assent",
+          "2014-06-24",
+          1010,
+          55
+        ]
+      ]
+    },
+    "act-2018-036": {
+      "rules": [
+        [
+          "Act",
+          "assent",
+          "2018-06-27",
+          605,
+          53
+        ]
+      ]
+    },
+    "epi-1993-0320": {
+      "anchors": [
+        [
+          114,
+          "e8c2908ba7ac2b26e046d3f6f48e5fa90cde2f7d6e15d99dd26697e4b3f4666e"
+        ],
+        [
+          3988,
+          "fd302c52326b5de8fb012f7d33d510a5e912ef69aabe5a0f85815de3e0fa8973"
+        ],
+        [
+          7970,
+          "18b88eda3155ca38fa11d733b9514bc6365091587824508f68ef7e749a228953"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/epi-1993-320",
+      "rules": []
+    },
+    "epi-2018-0764": {
+      "anchors": [
+        [
+          0,
+          "dd8e146902c4f99bd098860dd29726b21aa8d1e65456037c89be366db75b9bb9"
+        ],
+        [
+          1043,
+          "df8605f65316587c1ecce29890f170701650ea94f5e027759d8c92c2867ab1fd"
+        ],
+        [
+          2214,
+          "99f309b8248e7ba2c2b504df65f12e724ba9047cbd0f1fbc661ef73cde8b90de"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/epi-2018-764",
+      "rules": [
+        [
+          "Policy",
+          "stated",
+          "2019-02-28",
+          714,
+          105
+        ]
+      ]
+    },
+    "sl-1998-0369": {
+      "anchors": [
+        [
+          77,
+          "255b7f3a420e97f1420add7d60827682caefde31a10ad89a4de3bb028dd99309"
+        ],
+        [
+          2470,
+          "c75fac07c3e46e5e227431afce8ef68124d207bbae7218ecf73813a4c7e8a9f4"
+        ],
+        [
+          5065,
+          "0177cea036ce66ab82fcb104391d3f924ad3c041dd496c8cff3cc10da0e811fc"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-1998-369",
+      "rules": []
+    },
+    "sl-2001-0229": {
+      "rules": []
+    },
+    "sl-2001-0338": {
+      "anchors": [
+        [
+          0,
+          "0b81a5fe91b7908a460f22d9e2411ce95923ea2c7c863dd1e3ecfd13aa4d1168"
+        ],
+        [
+          20036,
+          "05b10f686c49f9cc49c8af566de9082c4ba9a4f7d75f79aa0190a8c2667c0f2f"
+        ],
+        [
+          41232,
+          "69ad667e87e57b97e726f5f8f8407efd4b6c8ffc81975b256e8fcae0108e9c19"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2001-338",
+      "rules": []
+    },
+    "sl-2011-0489": {
+      "ocr": {
+        "date": "2011-10-01",
+        "url": "https://legislation.nsw.gov.au/file/2011-489.pdf"
+      },
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2011-10-01",
+          5656,
+          38
+        ]
+      ]
+    },
+    "sl-2011-0490": {
+      "ocr": {
+        "date": "2011-10-01",
+        "url": "https://legislation.nsw.gov.au/file/2011-490.pdf"
+      },
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2011-10-01",
+          5131,
+          38
+        ]
+      ]
+    },
+    "sl-2011-0573": {
+      "anchors": [
+        [
+          0,
+          "1ad51dee04577d1cd6a4b543e17301b34da9578bc59d428099bf48081284cd26"
+        ],
+        [
+          43495,
+          "f32b3dbd223dd0ec8350dc2bde849bd595d30ff9d71ded24b33021ba358df4a9"
+        ],
+        [
+          90449,
+          "2b31bbbb4dd5c5af8aa58e4f0e48859e2759bad735d14100b816486f3921b8c9"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2011-573",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2011-11-14",
+          5109,
+          40
+        ]
+      ]
+    },
+    "sl-2012-0022": {
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-01-30",
+          4713,
+          39
+        ]
+      ]
+    },
+    "sl-2012-0023": {
+      "anchors": [
+        [
+          0,
+          "2e04da72ccfa8bf5a397a8ed693891d25d08d9a3697918651d0458f7f4387373"
+        ],
+        [
+          60377,
+          "f2f94eaff43a685df1daa76eec2daf97ca8df7da3a38779dec0bba2628e4ada5"
+        ],
+        [
+          131580,
+          "e651104b5c772bfb4b6c9d3d9750105d2d1004974dbdf95592a3bdba7d49b352"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2012-23",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-01-30",
+          4503,
+          39
+        ]
+      ]
+    },
+    "sl-2012-0210": {
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-06-01",
+          5302,
+          35
+        ]
+      ]
+    },
+    "sl-2012-0355": {
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-08-03",
+          5311,
+          37
+        ]
+      ]
+    },
+    "sl-2012-0458": {
+      "anchors": [
+        [
+          0,
+          "651d2a28ab61a40108a2607bfb9c756887b2816d02491e64293fd9f02005389b"
+        ],
+        [
+          83257,
+          "e960dc30087aa07116fe95741665e216637b64b310b4888cfaa510c91e810087"
+        ],
+        [
+          153632,
+          "0cfc0eeabcee255e502b8582efa5d719092e43b775c055fe8ecef90e8cb15a51"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2012-458",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-09-14",
+          5002,
+          41
+        ]
+      ]
+    },
+    "sl-2012-0488": {
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-10-04",
+          5305,
+          38
+        ]
+      ]
+    },
+    "sl-2012-0489": {
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-10-04",
+          4577,
+          44
+        ]
+      ]
+    },
+    "sl-2012-0490": {
+      "anchors": [
+        [
+          0,
+          "559d71c3fdf18ad7c55f0627747732ccdbe894f0fa906d85f75af9c07360aba3"
+        ],
+        [
+          111051,
+          "28f471c70cc196b8300e74578774d59bdb7411f2bcef9b704c3ab9216a846af0"
+        ],
+        [
+          211506,
+          "be9599e1f7d03aed7a059cfbe8f92e94874bd929d3ef88484c4876714c4fe372"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2012-490",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-10-04",
+          5576,
+          38
+        ]
+      ]
+    },
+    "sl-2012-0492": {
+      "ocr": {
+        "date": "2012-10-04",
+        "url": "https://www.legislation.nsw.gov.au/file/2012-492%2020241004.pdf"
+      },
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2012-10-04",
+          5098,
+          44
+        ]
+      ]
+    },
+    "sl-2012-0493": {
+      "anchors": [
+        [
+          0,
+          "682ffa1c917fd347dd6af396dfa1cbfe7502eaf37c5ab75b06f9846afde766b4"
+        ],
+        [
+          74954,
+          "28005445871d33220483b4f546fa4acfd983cbcbe80c640783e40488897134cf"
+        ],
+        [
+          152275,
+          "ad6f7a6c623cc6de7669baffb4794475d9a8232bbe4e11cd47a6e7a1fd85178e"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2012-493",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2012-10-04",
+          5921,
+          38
+        ]
+      ]
+    },
+    "sl-2013-0367": {
+      "anchors": [
+        [
+          225,
+          "1cf53d87ff2add84f6f2246a4370fdb304c07bf00edbe7e63d83e09cf68c39b7"
+        ],
+        [
+          93103,
+          "1ef5ce3618c68e25bc1c5f5ef085b7ea3042b2fb42199fc90c7221fd6129df09"
+        ],
+        [
+          158501,
+          "61cb9cd2e74471beaa17c5eb922338bf4c34d618a91d9322d7e285192e37f96b"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2013-367",
+      "rules": []
+    },
+    "sl-2015-0629": {
+      "anchors": [
+        [
+          0,
+          "063976467f99d410e8d1a01f895c95d2e6bf68137c527d040e9f39986e999caf"
+        ],
+        [
+          36117,
+          "91b997ada66d4e35cc419caef7c2fa0b9d019fe7769d6c6b4e85e00f0df569c8"
+        ],
+        [
+          75923,
+          "f1c80217df876b9050e9369497d92b74d9a11cbc28873b0eb5ad402ed824fc3f"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2015-629",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2016-07-01",
+          3986,
+          66
+        ]
+      ]
+    },
+    "sl-2015-0630": {
+      "anchors": [
+        [
+          0,
+          "d36712de7c30fb8564181b5ef83ec258434045e205b7caa110e63d3099640ea9"
+        ],
+        [
+          51224,
+          "4277110f41d9ba6c72df8853a8d8417b3b64c95baccf5a411f68c8ac695b39c8"
+        ],
+        [
+          105431,
+          "90d5bf5845a8c0d074fe3af42bd17222c11fe58cf6ea6da090886ed3d75c2c19"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2015-630",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2016-07-01",
+          4224,
+          65
+        ]
+      ]
+    },
+    "sl-2015-0631": {
+      "anchors": [
+        [
+          0,
+          "7e2761c9337bb5db96ad60ee6da230f590bc7c3a04dcda32e7420e64f0c3e43b"
+        ],
+        [
+          46090,
+          "69af4d2e74c9d01baed70f044cf25d2deb33bf44e4b790b20cecfb898a17d387"
+        ],
+        [
+          95190,
+          "e59c3a0e71ceb0cee75aa2279dc8ac722b2612c1568a678c8fc13082274cac40"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2015-631",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2016-07-01",
+          4147,
+          66
+        ]
+      ]
+    },
+    "sl-2015-0685": {
+      "rules": [
+        [
+          "By-law",
+          "stated",
+          "2015-10-09",
+          790,
+          40
+        ]
+      ]
+    },
+    "sl-2016-0217": {
+      "anchors": [
+        [
+          30,
+          "6d8c34ca30f0b63b04e8c58232c66e7ce988100f528263c7b43fda6805b95ae6"
+        ],
+        [
+          885,
+          "d4091a2aef12f852bebae39f72830429a47e31a61686bdd8671cbbc2841a8f76"
+        ],
+        [
+          1759,
+          "da0d06355e9af5476e13f912039722ce4aea558525f9d22eff5b3ac3294b95cd"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-217",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2016-05-06",
+          1016,
+          88
+        ]
+      ]
+    },
+    "sl-2016-0229": {
+      "rules": [
+        [
+          "Notice",
+          "publication",
+          "2016-05-06",
+          860,
+          88
+        ]
+      ]
+    },
+    "sl-2016-0366": {
+      "anchors": [
+        [
+          0,
+          "ba8b2bf494d28a4727f423ef61ec07b4ee267086fa72c2a3faba18277cb3e776"
+        ],
+        [
+          60412,
+          "c84658182e8b33e72709167fdd512476d5c022a12ee3563f26a60c82b0f8db79"
+        ],
+        [
+          119518,
+          "720dcd4d0ef4eac9be9beab2658d53792c84af340a783a771c467025f298f466"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-366"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-366",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          4795,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0367": {
+      "anchors": [
+        [
+          0,
+          "a2996a99da92401f34db1c10c38d774c7a92994e149a65c15337b49565a1c9c3"
+        ],
+        [
+          72603,
+          "f34c727110b3fbb0c82c720c8eaa79eec8339b844e5fd5d66c290191f045b127"
+        ],
+        [
+          133791,
+          "8da994e1848bcdb6c5ad0485f713e872768ea5ac124a17b190feba47d265982a"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-367"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-367",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          4974,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0375": {
+      "anchors": [
+        [
+          0,
+          "b5f55a3808b7955d74275946c99c2f9bb5b19df7114a338f9005c846ebbd9266"
+        ],
+        [
+          52017,
+          "7fb40b9c65f4f978880db6bf153a381be1db2bd9155352c1f418b25a273dc0f8"
+        ],
+        [
+          102499,
+          "2bba838dbaff416be0444cbf1db2afa5418392919daec1ccb8ab56a9bc093f0e"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-375"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-375",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          4752,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0376": {
+      "anchors": [
+        [
+          0,
+          "616b096a99f292b792ccaec84acb07619747c092a819832f4ec3c67517001265"
+        ],
+        [
+          50257,
+          "3f4b0e63f8658032c76955f159c7ca08fe5ca7800cc0b55e82c26481fb5e9604"
+        ],
+        [
+          102352,
+          "035b4f750c902909297faf517f08ff92d9d8a2563b5c368a71fb284684c72671"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-376"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-376",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          4313,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0378": {
+      "anchors": [
+        [
+          0,
+          "18634fd932226bda0b0b264de36acb02c182bcb81746dc71f2b865db82ccfda2"
+        ],
+        [
+          51081,
+          "e7d7487708bfc8f2ecad5d52c97939ae4fd0a483427a99172b03fec4e09013e0"
+        ],
+        [
+          88933,
+          "815b04ce3df43f1129cef639e22911bb8c4c744806ea7dfc93d658549632a06a"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-378"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-378",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          5674,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0379": {
+      "anchors": [
+        [
+          0,
+          "8fae425574ac551ae15b20773daf07197c46f8b7c4c5a49699bcf5789dffdf08"
+        ],
+        [
+          52238,
+          "3fbf1b816a38bda3b7291f9a7b41b57e723fa5a9d4216f63c19a7419271c05bf"
+        ],
+        [
+          110211,
+          "54456c7eaeb6b95346ee45fd1b18313900908c32ce583b8241b0204ea9f135fc"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-379"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-379",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          6337,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0380": {
+      "anchors": [
+        [
+          0,
+          "a82eae86f5bfc39e8457188686830c955b3c50184433012868668da7b618be83"
+        ],
+        [
+          38001,
+          "75095fd1451496b1cedd9fd6f884456eea2d04c7de67781d6e5e3272c0cb2149"
+        ],
+        [
+          74530,
+          "f3544f9b582f31e41870fbb5a7180895518f61a58203f063383532f1219ab215"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-380"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-380",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          4405,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0381": {
+      "anchors": [
+        [
+          20,
+          "401a1b1315d3ce2a12b3629b68649c5b265734568032288ede88c4195fc8f122"
+        ],
+        [
+          85607,
+          "03cfaa5332cabcc5b4486c7780df864f7f7dc953a59e02439cbafdfbd5aab039"
+        ],
+        [
+          178759,
+          "c979c432ddfed8a86dcb7eb08b3b179e824b1b140eaba071d94ab9710fbe3369"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-381"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-381",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          5870,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0383": {
+      "anchors": [
+        [
+          0,
+          "0e0bdd3cb53dd5e74032b1f1667b768edcc3e380a8e23710e6feac35e6d481f2"
+        ],
+        [
+          54398,
+          "741a09bb882472c5ae0e46a09c8c3dc1c0b1b901f5af0c375ad47edb27f90686"
+        ],
+        [
+          113768,
+          "3b17f35fa8538e7222e0e65cd8a1f727d526d713c3d320915d4f08d89ac26d8c"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-383"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-383",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          5225,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0384": {
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/file/2016-384%2020241004.pdf"
+      },
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          5987,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0385": {
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/file/2016-385-20230701.pdf"
+      },
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          5616,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0386": {
+      "anchors": [
+        [
+          20,
+          "d9fe9ec983e211dbd1051f8b5f61c82e50d3cdd6fc3fb9ddd033229b2d3d4a16"
+        ],
+        [
+          55980,
+          "71f2a824f7d1cca851973117607f18570191d1568f542980113df18c3a4eb23c"
+        ],
+        [
+          112615,
+          "6d150b20b3e73903982d8a6fb666569040ef0b8a26fd8df447529ec7400016f2"
+        ]
+      ],
+      "ocr": {
+        "date": "2016-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-386"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-386",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-07-01",
+          5195,
+          35
+        ]
+      ]
+    },
+    "sl-2016-0509": {
+      "ocr": {
+        "date": "2016-08-12",
+        "url": "https://legislation.nsw.gov.au/file/2016-509.pdf"
+      },
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2016-08-12",
+          4753,
+          106
+        ]
+      ]
+    },
+    "sl-2016-0601": {
+      "anchors": [
+        [
+          23,
+          "2d0a69080ee461b5f92cebc0d1b0294242d497bb5e5b892a95ab6ed491afdd99"
+        ],
+        [
+          68999,
+          "40002e9ff87e8563fefc09aef84a64e1cd9fa9baa6e5c64e50ef84927dcb9052"
+        ],
+        [
+          120531,
+          "0709d63fa5faecdbcab36d5eeb12a4f166385af0ceab9121bf1e61407faa640d"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-601",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2016-09-30",
+          5527,
+          41
+        ]
+      ]
+    },
+    "sl-2017-0328": {
+      "conflict": "agency table gives 2017-06-30",
+      "rules": [
+        [
+          "Plan",
+          "stated",
+          "2017-06-29",
+          5052,
+          99
+        ]
+      ]
+    },
+    "sl-2017-0465": {
+      "anchors": [
+        [
+          2229,
+          "a91711601cc74043f7c08ae830a4ee84e3a4aaead09139425756513a896481a3"
+        ],
+        [
+          2529,
+          "a5597bc8adf328bbb8160ed5fddcc444b77400b1d75b1bc2152bd53c6be9d830"
+        ],
+        [
+          4940,
+          "2c90ca96f876097d889715c3b5453af04a8a7ab048f52cb025db0ccc7e523238"
+        ]
+      ],
+      "ocr": {
+        "date": "2017-09-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2017-465"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2017-465",
+      "rules": [
+        [
+          "Regulation",
+          "corrected",
+          "2017-09-01",
+          3029,
+          109
+        ]
+      ]
+    },
+    "sl-2017-0469": {
+      "anchors": [
+        [
+          0,
+          "7a7b080976db4fa9c2776d475aa41ec87bf364856fb7d0665cbd144f5d352df1"
+        ],
+        [
+          131605,
+          "272496e115ecfc927b308ff30fbb4650091abde41720ba9e69e4e625a1b4b069"
+        ],
+        [
+          246783,
+          "9e711c89319fe31b6ab3efdf14751260e6da789a1fd679efa04a614c1ada226e"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2017-469",
+      "rules": [
+        [
+          "Order",
+          "stated",
+          "2017-08-25",
+          643,
+          39
+        ]
+      ]
+    },
+    "sl-2018-0050": {
+      "rules": [
+        [
+          "Order",
+          "stated",
+          "2018-03-29",
+          1202,
+          76
+        ]
+      ]
+    },
+    "sl-2018-0083": {
+      "anchors": [
+        [
+          0,
+          "be10dfa4e355c76abdb310df6def456241075948bf0f00433c9e1bb8d3c053c4"
+        ],
+        [
+          61357,
+          "68e974dee24ac23a6c97e0387ec0b159e1cafce9f8fd0b1bf82c8cd9ffacc48c"
+        ],
+        [
+          61548,
+          "0457a9350ab4463d49950b239e4c02d1721e0075593ee3bc1bf73ce4d6f61b9b"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2018-83",
+      "rules": [
+        [
+          "Code",
+          "later",
+          "2018-03-10",
+          3444,
+          129
+        ]
+      ]
+    },
+    "sl-2019-0234": {
+      "rules": [
+        [
+          "Plan",
+          "publication",
+          "2019-06-07",
+          4999,
+          84
+        ]
+      ]
+    },
+    "sl-2019-0313": {
+      "anchors": [
+        [
+          191,
+          "10a508f440a271bd7ae43f27382ab9585d5338ee8c9f03996a83a88f771e7a8f"
+        ],
+        [
+          31459,
+          "653b13c45c5ae68a4bffdac0b15314e484283d13c511630675deeb16f418b03b"
+        ],
+        [
+          63124,
+          "bf771718cb45ed07ff3031edfd2a373eb75655c86746c3a6e2639ef55e5cff96"
+        ]
+      ],
+      "ocr": {
+        "date": "2019-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2019-313"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2019-313",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2019-07-01",
+          5588,
+          35
+        ]
+      ]
+    },
+    "sl-2019-0314": {
+      "anchors": [
+        [
+          28,
+          "96bab58ec79ac27f0144d6f13873d2da9522da4431ee2161f91a9c6e7ef91ebf"
+        ],
+        [
+          72876,
+          "6d8cc4506c8c859688b3308bf9b5630c75813a79a5d7a56082500aaa69734460"
+        ],
+        [
+          152239,
+          "7e43498f44342295a56a47e2e96eaa0cd4cbe35d7dfa5428e550ac0993d7c75b"
+        ]
+      ],
+      "ocr": {
+        "date": "2019-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2019-314"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2019-314",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2019-07-01",
+          4849,
+          35
+        ]
+      ]
+    },
+    "sl-2019-0605": {
+      "anchors": [
+        [
+          94,
+          "d363df2e1ef2de8f749d01b23c035bcdd5bd2dacccdac8038efce19f26a6ee5a"
+        ],
+        [
+          72107,
+          "47c59b7925e398c1238320c9e80e8638ddab103a663b62ad632b5c672a4c18bf"
+        ],
+        [
+          133802,
+          "66bce33db90a8cd4236a5a6c87636a0bca7c25ec1be94d8e623ad363c991f462"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2019-605",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2019-12-13",
+          5837,
+          79
+        ]
+      ]
+    },
+    "sl-2020-0342": {
+      "anchors": [
+        [
+          21,
+          "ef5b3c1825a972c25fd9a56e11368b33397fc1d411fb09e223860e022d0a0dab"
+        ],
+        [
+          38154,
+          "e5d3442d1b92f17d71d0b956cffb4cbb29b97bb9774b33ca849a0ba9ba122ba6"
+        ],
+        [
+          82412,
+          "7a82fa7bb6b9ec23306b0c5d1dce16ebc1642962b130b4730aa186b91094b9cb"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-342"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-342",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1177,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5359,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0343": {
+      "anchors": [
+        [
+          26,
+          "5a3fa7bcd952dd8aad174aae743bd6dfac1e4f4b9de2cbc85cd8086690bb31ae"
+        ],
+        [
+          41750,
+          "392149554cf09d0c4b0c4047fd46c936642acaa541dad75d8e290e65a0b214dd"
+        ],
+        [
+          83362,
+          "14e95e1fc1ed8a9f421c39861fe40785ae8ef93a08a4be55494c3c6480edc3b9"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-343",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1222,
+          79
+        ],
+        [
+          "Plan",
+          "stated",
+          "2020-07-01",
+          4638,
+          46
+        ]
+      ]
+    },
+    "sl-2020-0344": {
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/file/2020-344.pdf"
+      },
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1257,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5925,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0345": {
+      "anchors": [
+        [
+          21,
+          "b8658a21f888599167bcfaf89c4f35320401d65b3d1b65ab98c1ea06312e7de5"
+        ],
+        [
+          42546,
+          "f18edcd7a9fd753f69a37a97bcc7697a5421169aacd4cd64cd5455aa618f7551"
+        ],
+        [
+          85018,
+          "7282298275e5af2356af430953bacd81a19cddc9738a243b7364c3abc6fdfb5c"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-345"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-345",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1214,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5303,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0346": {
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/file/2020-346%2020241004.pdf"
+      },
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1182,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5581,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0347": {
+      "anchors": [
+        [
+          0,
+          "07c7ff33a597d5059b2c22bfbce31fb0b2749350a0bb7d5af5659d9b3e599bd6"
+        ],
+        [
+          36627,
+          "0d2b0118b1bf38f89a24ad4fb7da6a8806277430b5b09f7a09720a19f7c33ba3"
+        ],
+        [
+          75108,
+          "496ff96ae68cdef6ecd49ab2ea2a11e5173e9c72aaf8a4c88d42f87424bc5a85"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-347"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-347",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1235,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5837,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0348": {
+      "anchors": [
+        [
+          0,
+          "2737ff03ddb4877c99a81f50ce9f7530c158c8604f52e41013f1e32960520501"
+        ],
+        [
+          46948,
+          "88359a3b6411ee47fa74910e6d0df68a44dabeb6992c0e78e7e115cf669de52c"
+        ],
+        [
+          95892,
+          "9fd232aa74d79533e48fbd9f51045e6c055ea8a13ef8c076c87030878392c27a"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-348"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-348",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1298,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5656,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0349": {
+      "anchors": [
+        [
+          25,
+          "91a97ea9de3d14ed59021b540e89fc4000d2a2211cd8eb241f4c2023b5412297"
+        ],
+        [
+          40022,
+          "34bc73f6d685b8cd571205b866cfc7cf0ea90bbf537c59ca756e3ad44102d39b"
+        ],
+        [
+          80425,
+          "96f2c7bf1508a3de7e3262da6e53af945d0d547573b32f71e0d3505607582bda"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-349"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-349",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1266,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5421,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0350": {
+      "anchors": [
+        [
+          82,
+          "06a6212c61533d9cacf5f85eef3ac15cc4d55ed74cccb2ecb4ab51f82f964515"
+        ],
+        [
+          52807,
+          "42f5e56ba44b36468afb469e177466ab0e38adfa3da9e84b4cc5418c55ac1db1"
+        ],
+        [
+          101380,
+          "4f1f71a41af51a37ba54ab9382a2ba7f116c7740a4b8b43fd6f004446e0cca04"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-350"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-350",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5578,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0351": {
+      "anchors": [
+        [
+          0,
+          "60485521c117dbe2323cdcb666e3cbbb38527a9a7a0fed4d204322ebd3ff2484"
+        ],
+        [
+          36165,
+          "991f60186fa238ce6c2ff98cb720636a3fc9e2f5cf42bddb34b16a5aef10abea"
+        ],
+        [
+          72905,
+          "1bed404fe1af3c72227d845bb455e85b24980e3e87ebd3e49cfa776912752caf"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-351"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-351",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5420,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0352": {
+      "anchors": [
+        [
+          63,
+          "dd07889acea8226789ca81c55087acf44b6b10c67fea198495090214ee1441ba"
+        ],
+        [
+          37258,
+          "667e18791bc04993a6fc0cb8148ba6689d14a59fe1777c984ce0a36528a69292"
+        ],
+        [
+          74888,
+          "ffe6469ad211a60ec7e040d9fe4ad720642f685d87d23a50fb5364089539d67b"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-352"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-352",
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-06-30",
+          1331,
+          79
+        ],
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          5218,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0353": {
+      "anchors": [
+        [
+          176,
+          "0c21de627b1649f645eef5be8aa62f7def937f60414ba7d8f4b365d35a3c89e1"
+        ],
+        [
+          33809,
+          "a00b942f733660848c615ccfeedb97adc26f879a40a791519511a6e073c9de06"
+        ],
+        [
+          67778,
+          "9b0e7ca66fa70029b4c3a6480bd421c85687cea5fc02efe00d18bd7055d126d6"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-353"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-353",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          4724,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0354": {
+      "anchors": [
+        [
+          176,
+          "1047be995b16e85d403ea6416b25ac38ec401286d3525b8d4028f8471bf833d7"
+        ],
+        [
+          56026,
+          "d00e97d5542e64a7550a470ab148bd74c4ade99b3e313543f6154875d86b57af"
+        ],
+        [
+          106765,
+          "ba7d573ffdd7194afe0998a94ca93b0e3c9f7d35542cbb86be135cb6be6a7ad6"
+        ]
+      ],
+      "ocr": {
+        "date": "2020-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-354"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2020-354",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2020-07-01",
+          4940,
+          35
+        ]
+      ]
+    },
+    "sl-2020-0539": {
+      "rules": [
+        [
+          "Order",
+          "publication",
+          "2020-09-11",
+          1156,
+          79
+        ],
+        [
+          "Plan",
+          "publication",
+          "2020-09-11",
+          6803,
+          87
+        ]
+      ]
+    },
+    "sl-2021-0790": {
+      "anchors": [
+        [
+          0,
+          "488ce49f7f527a3824f9b87e760ff77c6481be2a5cfca6761991273c0f270cf9"
+        ],
+        [
+          6262,
+          "31249ecfe3b5195e9d8e6d25ebd0a0c857503dcd4b4108bfa7b6c3416924029e"
+        ],
+        [
+          12541,
+          "e10f2cc0e844c6404d65e6d4351112f7efb1afc92e651cd0df2a20dc352f4cea"
+        ]
+      ],
+      "ocr": {
+        "date": "2022-04-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2021-790"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2021-790",
+      "rules": [
+        [
+          "Order remainder",
+          "stated",
+          "2021-12-21",
+          1264,
+          257
+        ],
+        [
+          "Sch 2 cl 4, Sch 3, Sch 4[2]",
+          "corrected",
+          "2022-04-01",
+          1264,
+          257
+        ]
+      ]
+    },
+    "sl-2022-0260": {
+      "anchors": [
+        [
+          0,
+          "ba83898364a78e840ae4c58b0942cc7e5877943ee1e81e2cf8ccd30d0c845132"
+        ],
+        [
+          627,
+          "af92b5634d24d324f1f6b52ed1a9084074ce78b8941a9c19c57679b3b5d295b9"
+        ],
+        [
+          1230,
+          "b44763b67fc7fa27fa1a909ea4f0c9120a7fb6c40c76cf99d553d52eb288503f"
+        ]
+      ],
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-260",
+      "rules": [
+        [
+          "Proclamation",
+          "publication",
+          "2022-05-30",
+          1103,
+          95
+        ]
+      ]
+    },
+    "sl-2022-0356": {
+      "anchors": [
+        [
+          4400,
+          "dbfa0716ed34a88ec2f1b8e343bbd68d20fa507250c8d0aa27c2d50ffe936c32"
+        ],
+        [
+          28761,
+          "33aeba3b2de0633082e7c6adf57619ef353f16bf6699e04efcb4f80e205d356f"
+        ],
+        [
+          61212,
+          "64970ff0d511c68f92997bffb245cb3ff606f4d71a7ccc9a131b902fad58b81d"
+        ]
+      ],
+      "ocr": {
+        "date": "2022-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-356"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-356",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2022-07-01",
+          5840,
+          35
+        ]
+      ]
+    },
+    "sl-2022-0357": {
+      "anchors": [
+        [
+          1,
+          "a544d6365891e734e89c1f5dfc5c2f7bee45b5e3dbb3e2dd2530b08f2ed4ebd6"
+        ],
+        [
+          67228,
+          "f47786b1b1783b1fa2e835f8b0bfdc7aad2c69e1cd4fd0c31bdb20e3846f8f3b"
+        ],
+        [
+          118711,
+          "81238f4fe85ce3b0382a13d24dc57660a9fdb7a289b28b76c6e7200fa4db5fb9"
+        ]
+      ],
+      "ocr": {
+        "date": "2022-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-357"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-357",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2022-07-01",
+          6461,
+          35
+        ]
+      ]
+    },
+    "sl-2022-0358": {
+      "anchors": [
+        [
+          15,
+          "8a995f27a69f3a438c6255504dc817142784d232fbd891414560bda82ee53469"
+        ],
+        [
+          52363,
+          "69cb483b51583c698a007723abfd6c13cf6ec6665110cc230dc472d2541ab461"
+        ],
+        [
+          98375,
+          "33fdd880ce9fad563c44340c583ec0390997ee5e7285499f5fda370bd3d24090"
+        ]
+      ],
+      "ocr": {
+        "date": "2022-07-01",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-358"
+      },
+      "original": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-358",
+      "rules": [
+        [
+          "Plan",
+          "corrected",
+          "2022-07-01",
+          5982,
+          35
+        ]
+      ]
+    }
+  },
+  "summary": {
+    "anchors": 147,
+    "clauses": 75,
+    "corrected_records": 35,
+    "external": 71,
+    "inputs": 70,
+    "originals": 49,
+    "with_clause": 64,
+    "with_external": 50
+  }
+}

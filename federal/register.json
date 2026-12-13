@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "Act": {
+      "server_time": "2026-12-13T23:30:18+00:00",
+      "titles": 4799
+    },
+    "LegislativeInstrument": {
+      "server_time": "2026-12-13T23:30:31+00:00",
+      "titles": 24175
+    },
+    "NotifiableInstrument": {
+      "server_time": "2026-12-13T23:30:46+00:00",
+      "titles": 3605
+    }
+  },
+  "inputs": {
+    "Act": {
+      "query_sha256": "d7d4ed2f57899e430fccb36135cbd996cbfc8288e47b4681471085433e46d57a",
+      "sha256": "60770036ff9a6750001ec59b714773bc6800d52560a5d4b10ab888ec8cb43b13"
+    },
+    "LegislativeInstrument": {
+      "query_sha256": "d2db81937b87b3d4f18dda89100ffe59c165e83feba93d0c197089791bc807bb",
+      "sha256": "a69931a42a4c4b936603811abc9d441105cc299089d9706a0f56836c293c26b3"
+    },
+    "NotifiableInstrument": {
+      "query_sha256": "f7064e5999c409f3307fd3773fd0ba0c13e5e28408e39769579527343723f140",
+      "sha256": "a865a72f3975d817b3d637b5a00bcb5b0eec67b48ad88d465318ea201d406415"
+    },
+    "compiled": {
+      "query_sha256": "7b34eed4b920d6c6bec8f31a35337f29297d13653dc3a65f48f2667d9a8dafb1",
+      "sha256": "fa1479e798c968befc401117844f8ae7e412450e442e380b1f4975f8e0788235"
+    },
+    "t0": {
+      "query_sha256": "27ce186d4984c09e7e68e6aa02932f1c2aadaa0103f691a465f420163d1105f1",
+      "sha256": "6025994ddb8ee21016d59d3c45ff20e83a4cd88235d7dd464eaca1035803e20f"
+    },
+    "t1120": {
+      "query_sha256": "84ac753cd8597c5fc112a1f8bcbd95fdab4af6bd87cac20cc6184139ecad83e6",
+      "sha256": "0c0ad00fb827ba114af72e5a33655730a43a6f68d01177c4395e940401a70879"
+    },
+    "t1260": {
+      "query_sha256": "a3ecd0f0beb46f2e66432ace176f0c1e1d8188dc45f5971ee985f9c8c07a06f1",
+      "sha256": "e876c5c65c719d823b9e240ac44c48c320dbda144af37bacf0e3802f9a48a2ff"
+    },
+    "t140": {
+      "query_sha256": "1b43b0989ee47882f59087d9fb8d512b44035b96ce716c3d71e6c66faee4d4f9",
+      "sha256": "91f7ef80f136d1dc533d12992aa29bdeb45a5983eae63b6393e26359d901d660"
+    },
+    "t1400": {
+      "query_sha256": "290d98876206338d6e329467079ac8e26a3136a059c9193d7492dd7d9a12aad7",
+      "sha256": "6b4674294f634186e6e08db5c88379d524105197c0fde5017c1f3692895d1f21"
+    },
+    "t1540": {
+      "query_sha256": "055e805c907a6659837bf00beca339fe66645ddd667ad60d7447db37e618a1e8",
+      "sha256": "d821e972029e7812580b15cffa996107e336b9c30774d4809c2f821315c6a222"
+    },
+    "t1680": {
+      "query_sha256": "a0b9ec595e3ce5fe59183a784d2548352d85f6e0afbbea1121739dcf773822cd",
+      "sha256": "f3f0598f1a2e12e16089981f22c1327e4786342ec7baf0175c7c2e5df033ceb2"
+    },
+    "t1820": {
+      "query_sha256": "89e55b773f73bbdf4ef90421d8c444c6bd25a6386c322be014371f6f60f942d6",
+      "sha256": "fb97ecb7df902a9ed468b579d6bc9bb53065f7d529058bf8e8242a8bdd19130a"
+    },
+    "t1960": {
+      "query_sha256": "da0fcf4b63be04bd66c6837c32f25022cc3f2d874e7672c4243ff0a4e6081b41",
+      "sha256": "1d77214e8173e1ef240ceaafa5639e8fa5b0f2809d52c3dac9d34f8f0dc8e055"
+    },
+    "t280": {
+      "query_sha256": "e819e52b0bd48af146f3e170e91fcad5ce14230ade4dd2e6b58b9bd57778dc31",
+      "sha256": "b84a33ee57ec5ad13fdc8804d55567a52046440a7c249556e70614e367bd1c64"
+    },
+    "t420": {
+      "query_sha256": "e70486097db78179f625cfd5c2da5c43bcb95ae478d5de12b3a39080db70767e",
+      "sha256": "eb3a6d0d4fe17d3e1b5c761f9bf3350dc377ca6d65d81bfc604a37c1905fce4e"
+    },
+    "t560": {
+      "query_sha256": "deeacbfc286e5d394bd2399d515e0faa9f6d64a989bb98e2e9f74158f1fc8d9f",
+      "sha256": "9cf91e8df68ab20938f32fb70e25408515f047f41b06df4b9e79865c21d615a3"
+    },
+    "t700": {
+      "query_sha256": "a1a0ea5ffb1fd9ef17761c9281d113ab9d15ead182057d2453d9e28dfd827d10",
+      "sha256": "b03d66caf84b381e1fd41be7ade1be44a5dd14a9d7642eaddb708bbb0e415789"
+    },
+    "t840": {
+      "query_sha256": "e5d91fcd28abe3c59aa633f4865531b7595da2083c3d26c65881fbbc07d9d06a",
+      "sha256": "8d84e24a6e1954dda13ce2ffa43ea4fa75b919a252ad4fec21ecbc05038679b0"
+    },
+    "t980": {
+      "query_sha256": "1f292f6ab9491c1347343260380a8bad5231b19995fc02dbdae1fc613086c010",
+      "sha256": "575988b15567d572e002b6ee862dc7103261b71684d63ecd0946f9b74a9212e2"
+    },
+    "underlying": {
+      "query_sha256": "dc144ddea77aaa28198a0d933f82d5c431a782d2bd178417b21c71718d655eb7",
+      "sha256": "bcfcda20463b20bc5c9ae599a69ce5aea1df38c1253e14218b3c9070e74eaa4c"
+    }
+  },
+  "sha256": "2147822e362286b9894c9863b2ab102a95e88effaa824af3c60f73796de25039"
+}

@@ -1,0 +1,184 @@
+{
+  "duration": {
+    "axioms": {
+      "Proclamation.boundary": [
+        "propext"
+      ],
+      "Proclamation.no_positive_without_evidence": [
+        "propext"
+      ],
+      "Proclamation.overlong": [
+        "propext"
+      ],
+      "Proclamation.past_cap": [
+        "Quot.sound",
+        "propext"
+      ],
+      "Proclamation.revoked_closes": [
+        "propext"
+      ]
+    },
+    "days_after_publication": 1015,
+    "queries": 10080,
+    "results_sha256": "387ca68fa5fa5c2bd1c774cddd4f173e67bb7a85c7a17eda1590f9270826a5cf"
+  },
+  "sources": {
+    "asmade_sha256": "b98bd72948cfe6d059cbf47bc0759d1ba8d26cd257587307cb3ed21e3df30412",
+    "asmade_url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-260",
+    "checked": 70,
+    "complete_line_sets": {
+      "act-2014-038": {
+        "lines": 389,
+        "sha256": "6e2facd391783eccac83972640a3957099cc758ed016bc34958cec6b63b909d6",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/act-2014-38",
+        "windows": {
+          "archive": 2492,
+          "shared": 1937,
+          "witness": 2484
+        }
+      },
+      "epi-1993-0320": {
+        "lines": 358,
+        "sha256": "a6c9043b17d594959f9078ef1d8aff4b3525a834ba831d4b49cc4758ceabfa7d",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/epi-1993-320",
+        "windows": {
+          "archive": 2287,
+          "shared": 1881,
+          "witness": 2310
+        }
+      },
+      "epi-2018-0764": {
+        "lines": 95,
+        "sha256": "1984fc8f85d9e907c6a87f77af96d7231e323eaaa35d9419912f20d71a437f4f",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/epi-2018-764",
+        "windows": {
+          "archive": 559,
+          "shared": 410,
+          "witness": 563
+        }
+      },
+      "sl-1998-0369": {
+        "lines": 263,
+        "sha256": "23e3711343618115cf87edeaec1638b6233def8078555e8f842a9c778bf1c674",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-1998-369",
+        "windows": {
+          "archive": 1452,
+          "shared": 866,
+          "witness": 1370
+        }
+      },
+      "sl-2016-0217": {
+        "lines": 96,
+        "sha256": "b3f8b2138f833a3732fef08a7cb3f09ce96759dde2f0a796d93105094dcbf55f",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2016-217",
+        "windows": {
+          "archive": 551,
+          "shared": 543,
+          "witness": 543
+        }
+      },
+      "sl-2017-0465": {
+        "lines": 228,
+        "sha256": "67a761ea1783c232fe455d6d4f6e18cc59734372fe011db43a0eb221e315787e",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2017-465",
+        "windows": {
+          "archive": 1304,
+          "shared": 1145,
+          "witness": 1297
+        }
+      },
+      "sl-2021-0790": {
+        "lines": 677,
+        "sha256": "341bd02080baa925b7de52df36de51be011b9458e931d34069d05cc343f9125b",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2021-790",
+        "windows": {
+          "archive": 3155,
+          "shared": 2328,
+          "witness": 3162
+        }
+      },
+      "sl-2022-0260": {
+        "lines": 62,
+        "sha256": "b98bd72948cfe6d059cbf47bc0759d1ba8d26cd257587307cb3ed21e3df30412",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2022-260",
+        "windows": {
+          "archive": 329,
+          "shared": 251,
+          "witness": 335
+        }
+      }
+    },
+    "gazettes": {
+      "sl-2001-0229": {
+        "pages": [
+          1,
+          5
+        ],
+        "pdf_sha256": "13724844025a4ad7c6f6bb0958caf65fdc6cbe62917c400a9df215446755f59a",
+        "url": "https://gazette.nsw.gov.au/gazette/2001/3/2001-59.pdf",
+        "windows": {
+          "archive": 944,
+          "shared": 705,
+          "witness": 1008
+        },
+        "witness_sha256": "6b6a1c5359aa4715c00a25aad070228b617db55815f53c85ee13af9530574583"
+      },
+      "sl-2001-0338": {
+        "pages": [
+          1,
+          29
+        ],
+        "pdf_sha256": "4ef3c1d0400237f622a5e920cc432ab2780ab9dbc2f7faed693166b64271a84d",
+        "url": "https://gazette.nsw.gov.au/gazette/2001/5/2001-89.pdf",
+        "windows": {
+          "archive": 9127,
+          "shared": 7727,
+          "witness": 8990
+        },
+        "witness_sha256": "d348cca81245c5d4f367b92e2eea71e165a180db6f6108ea68df4808768f2090"
+      },
+      "sl-2015-0685": {
+        "pages": [
+          3,
+          8
+        ],
+        "pdf_sha256": "a99ef4e2a88863f96b2ed170c4949576951adfc88a3bb6ae76b88a9b874df131",
+        "url": "https://gazette.nsw.gov.au/gazette/2015/10/2015-88.pdf",
+        "windows": {
+          "archive": 3702,
+          "shared": 2916,
+          "witness": 3698
+        },
+        "witness_sha256": "954565d7e54c68f72612c10a64d410ff67c7c891bc3245d1288b412fb760a2d7"
+      },
+      "sl-2016-0229": {
+        "pages": [
+          36,
+          36
+        ],
+        "pdf_sha256": "9f473b8ce072a6ca6287d3bf3f6596d46349cbc2969bf345e39739bff9b4047f",
+        "url": "https://gazette.nsw.gov.au/gazette/2016/5/2016-34.pdf",
+        "windows": {
+          "archive": 501,
+          "shared": 296,
+          "witness": 456
+        },
+        "witness_sha256": "caaa76831be6ecf5905a04f9879791aab0e3e2ab4ef015be3563cded035c8738"
+      },
+      "sl-2018-0050": {
+        "pages": [
+          4,
+          4
+        ],
+        "pdf_sha256": "c167d1bf13a3cfa0decf92b86d796b1f274423f572d6b0767dafb8b3cd629e65",
+        "url": "https://gazette.nsw.gov.au/gazette/2018/2/2018-18.pdf",
+        "windows": {
+          "archive": 344,
+          "shared": 147,
+          "witness": 147
+        },
+        "witness_sha256": "d7141925d4a900a97cd60cd309aa72a7ef5564d7492f6fa49781b68f2f654cb4"
+      }
+    }
+  }
+}

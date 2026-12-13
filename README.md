@@ -4,16 +4,18 @@ This project uses Lean 4 and Python to check references in Australian legislatio
 
 ## Coverage on 14 December 2026
 
-Lean checked **34,359 historical legislative texts** and **124 separately classified NSW source records**. These checks preserve the extracted text and its identity. Only the specific rules and proofs linked below have formal interpretations. The project does not provide an exhaustive account of Australian law in force.
+Lean can import all **34,359 historical legislative texts** from 245 generated modules. The [commencement model](starts/README.md) recognises 5,341 candidate expressions. It supplies 5,031 conditional dates. **No claim of complete current coverage or legal correctness follows from a successful build.**
 
-| Question | Result | Inspect or reproduce |
+| Question | Verified result | Inspect or reproduce |
 | --- | --- | --- |
-| Which texts can I use in Lean? | 32,143 Commonwealth and 2,216 NSW records. All 951,050,352 body bytes survived replay. | [Build and query the archive](whole/README.md) · [Catalogue](LexAustralis/Catalogue.lean) |
-| What has changed since the NSW archive? | The 12 December search list contains 1,892 instrument IDs, including 252 absent from the archive. The combined index covers 2,689 IDs across sources and dates. | [Compare lists](register/README.md) · [Query a record](dates/README.md#check-individual-instruments-in-lean) |
-| Which additional sources were checked? | 76 bills, 41 Admission Board PDF links and 7 Gazette issues. The bill scanner flags 4,955 spans for review. | [Separate Lean source types](whole/SUPPLEMENT.md) · [Drafting cues](register/OPERATIONS.md) |
-| What happened on the 70 missing dates? | 70 publication or assent events were identified. All 70 original document dates remain unknown. | [Evidence and conflicts](dates/README.md) |
-| Can we reconstruct an amendment? | All three recorded s 15AA changes matched. Five of six NSW units matched. Rule 67 has a numbering difference. | [Commonwealth](amendments/README.md) · [NSW](amendments/new_south_wales/README.md) |
-| What happens to earlier rights, proceedings or qualifications? | Conditional models of savings, substitution, historical compensation and professional admission. | [Commonwealth and NSW](transitions/README.md) · [Admission Board rules](transitions/ADMISSION.md) |
+| Which texts are available? | 32,143 Commonwealth and 2,216 NSW records. Every body and version key survived import. | [Build the archive](whole/README.md) · [Object receipt](whole/objects.json) |
+| Which Commonwealth titles matched? | 29,447 of 32,571 observed positive IDs at title level, including five supplemental heading matches. The API reported eight more records. | [Register reconciliation](events/README.md) |
+| How broad is the NSW index? | 12,821 candidate keys across dates and stages. The 1,892-item December menu is a separate observation. Four official in-force tables remain unverified. | [12,275 assented bill records](nsw_current/README.md) · [Tabling and unproclaimed reports](statewide/README.md) · [Menu](register/README.md) |
+| What makes a date uncertain? | 298 clauses need a portion, 11 lack an appointment date and one has conflicting assent evidence. Another 29,018 texts have no supported expression. | [Query a date](starts/README.md) · [All withheld candidates](events/outcomes.json) |
+| What about the undated NSW PDFs? | 71 published edition dates cover 50 identifiers. None fixes the date of the exact text captured for any of the 70. | [Edition evidence](editions/README.md) · [Duration counterexample](provenance/README.md) |
+| Which amendments can we replay? | Three Commonwealth s 15AA changes matched. Of 31 NSW Board comparisons, 24 matched, two differ in spacing or punctuation and five require review. | [Commonwealth](amendments/README.md) · [Five NSW editions, rule 67 and fees](chronology/README.md) |
+| What can the rules do? | Test all 24 start dates in one NSW tenancy amendment schedule, selected savings, later validation of past acts and 102 paired start and repeal boundaries. | [Tenancies](savings/README.md) · [Coal industry](retrospective/README.md) · [Repeals](repeals/README.md) · [Earlier examples](transitions/README.md) |
+| What else was checked? | 76 bills, 41 Admission Board PDF links and seven Gazette issues. These have separate source types. | [Supplement](whole/SUPPLEMENT.md) · [Drafting cues](register/OPERATIONS.md) |
 
 ## Try two historical questions
 
@@ -61,6 +63,9 @@ For an existing checkout run `git submodule update --init` first. The default Py
 | `make proofs` | Compile the selected Lean modules, check axiom dependencies and compare Lean with Python on 61 rows |
 | `make research` | Run the inventory, authority and time tests, audit 15 more Lean declarations and compare 10,033 rows |
 | `make expanded` | Check NSW source metadata, dates, text changes, savings, admission rules and the compiled catalogue |
+| `make extensions` | Run event, edition, proclamation, savings, repeal and retrospective validation comparisons |
+| `make rebuild-objects` | Generate, compile and re-import 245 volumes using local source data |
+| `make archive-rules` | Repeat full-text scans and historical source comparisons with the local archive and Gazette cache |
 | `make archive` | Check every historical definition using [local source data](whole/README.md) |
 | `make inventory-replay` | Recheck the 19 cached [publisher pages](inventory/README.md) and 1,855 identifiers offline |
 | `make compare` | Verify pinned inputs and reproduce the comparison |

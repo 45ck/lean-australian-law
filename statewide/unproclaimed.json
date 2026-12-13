@@ -1,0 +1,154 @@
+{
+  "pages": {
+    "t192906": "edc93edeb529df7c94db954a63d338c60779e458a442a7d42bdb715d77150782",
+    "t192906.pdf": "d20184dcc983d2a51f97488d9a6b2498f352c6eadaf6aa2d9c51f5c5a08937f0",
+    "t192961": "ef4bdf330b5b38ba1840a3a8c8b183d3e154b2c2ad1d169cbceec64debf41a35",
+    "t192961.pdf": "234658faa128c35140b1db2a5ac66331011e4efec5268cdf865cac3d01bd093d",
+    "t193085": "e47fdff4223479cdc83b7edd541298e940ed59e9efe43ae02cce96266f019019",
+    "t193085.pdf": "ca3875ed9dc0fceafa1596b4ffff915b234f56ef339b2076a2119790306b3584",
+    "t193328": "cc03666218d8e5981f169ec7f9733c81f70ca66d5bc2eca9447fcab06efe768d",
+    "t193328.pdf": "aeb3c27ca263aa7bdc4882fbfdfb9e4467ef58fd5695ac31f8f8154a56a984ba",
+    "t193579": "32493f47364d7d10e51ce8afbf6ac41e9a074e9dd3d56734ebd69ab34e2d5bca",
+    "t193579.pdf": "f1302bc6cc8ffa2a6680cb3270d33c8d79b0eafb559b78875b462c5cbf0138c7",
+    "t193591": "abe98a19aed7518788f41299448a96b1ce9ac52412dbb2a40cae33ebc57712ea",
+    "t193591.pdf": "9c564d1bbdee5084216617050c30ebfba53cea785b4d51a0c639d72421194398",
+    "t211724": "025eb23ab630e3869b42c4bb9031099757802e8a665d57e1ecae047ee84b6cd6",
+    "t211724.pdf": "a4fb5735f6671d96f93a0aa4a97f741c558453d0512636f5c20549b7eccc29eb",
+    "t212007": "b2881e669c56454c788483f787e60fca38d335feec97546f23bc4074123425a6",
+    "t212007.pdf": "9fa763a50beedaf02ade031a0d17b4888e5aedebf3a3847fb1c20ba72aec3060",
+    "t212263": "82c2fe3b3d79aaa92635e2297923a305d9bc36fe724e6e8447d408daeaba0f30",
+    "t212263.pdf": "5cb88d53148dc25eee4a0e55ead68a1360bd660d390274a4a55e2d67d6dbdcc7",
+    "t212407": "ed0a469c0e698104c3fefff755bd8461d0438df42dc96b626b4b0377c8b46a8f",
+    "t212472": "5a8345a84468a305a23a5513d352cdffbe326f5ec0fb539427f8011ff8dd1f68",
+    "t212472.pdf": "979ac30f6d9f35977b4bdaee90c219129c74abbd97f44469fdcf5ef0cd6c0739",
+    "tab": "b1a8d047fea7b07b563ff11a5745e0ef639f83354c2e6336d87b438237ae16ac"
+  },
+  "reports": {
+    "2026-02-03": {
+      "counts": {
+        "P": 71,
+        "W": 9
+      },
+      "house": "Council",
+      "pages": 7,
+      "paper": "192906",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F192906%2FTabling%20LC%203%20February%202026.pdf",
+      "pdf_sha256": "d20184dcc983d2a51f97488d9a6b2498f352c6eadaf6aa2d9c51f5c5a08937f0",
+      "text_sha256": "c97126e3b20b2a6eb8eb4453620e166c0bb72c100d05f80353b0f8bffa0d9085"
+    },
+    "2026-03-17": {
+      "counts": {
+        "P": 77,
+        "W": 11
+      },
+      "house": "Council",
+      "pages": 8,
+      "paper": "192961",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F192961%2FTabling%20LC%2017%20March%202026.pdf",
+      "pdf_sha256": "234658faa128c35140b1db2a5ac66331011e4efec5268cdf865cac3d01bd093d",
+      "text_sha256": "118bc202a90d02d672e133035a5f4b1525425e6a35646502e0bc3f487927771d"
+    },
+    "2026-03-19": {
+      "counts": {
+        "P": 77,
+        "W": 11
+      },
+      "house": "Assembly",
+      "pages": 8,
+      "paper": "193085",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F193085%2FTabling%20LA%2019%20March%202026.pdf",
+      "pdf_sha256": "ca3875ed9dc0fceafa1596b4ffff915b234f56ef339b2076a2119790306b3584",
+      "text_sha256": "8f952a3cd1665e906067255342c9ef367c1bda4dcfbf6cb65cf621687054850c"
+    },
+    "2026-05-05": {
+      "counts": {
+        "P": 76,
+        "W": 8
+      },
+      "house": "Council",
+      "pages": 8,
+      "paper": "193328",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F193328%2FTabling%20LC%205%20May%202026.pdf",
+      "pdf_sha256": "aeb3c27ca263aa7bdc4882fbfdfb9e4467ef58fd5695ac31f8f8154a56a984ba",
+      "text_sha256": "f2f3b3f7304a304dd82d2f55984516c1d5f33c4f842aa5cbd8ecd16025f551c9"
+    },
+    "2026-06-02": {
+      "counts": {
+        "P": 79,
+        "W": 9
+      },
+      "house": "Council",
+      "pages": 8,
+      "paper": "193591",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F193591%2FTabling%20LC%202%20June%202026.pdf",
+      "pdf_sha256": "9c564d1bbdee5084216617050c30ebfba53cea785b4d51a0c639d72421194398",
+      "text_sha256": "6028b0d1756b6f72ca4a2689c5104a8b051667ec58b78160f4ce34bcb47d8fed"
+    },
+    "2026-06-04": {
+      "counts": {
+        "P": 79,
+        "W": 9
+      },
+      "house": "Assembly",
+      "pages": 8,
+      "paper": "193579",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F193579%2FTabling%20LA%204%20June%202026.pdf",
+      "pdf_sha256": "f1302bc6cc8ffa2a6680cb3270d33c8d79b0eafb559b78875b462c5cbf0138c7",
+      "text_sha256": "4327c7c9fb5475af2bf0c15a6fac7b92deeb30c31552e47b6553cdf2c16108fd"
+    },
+    "2026-08-04": {
+      "counts": {
+        "P": 72,
+        "W": 6
+      },
+      "house": "Council",
+      "pages": 7,
+      "paper": "211724",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F211724%2FTabling%20LC%204%20August%202026.pdf",
+      "pdf_sha256": "a4fb5735f6671d96f93a0aa4a97f741c558453d0512636f5c20549b7eccc29eb",
+      "text_sha256": "f2e23d3cde794d9a38d23461bc293eeda544e43e6086320148b7338d60199afd"
+    },
+    "2026-09-15": {
+      "counts": {
+        "P": 72,
+        "W": 8
+      },
+      "house": "Council",
+      "pages": 7,
+      "paper": "212007",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F212007%2FTabling%20LC%2015%20September%202026.pdf",
+      "pdf_sha256": "9fa763a50beedaf02ade031a0d17b4888e5aedebf3a3847fb1c20ba72aec3060",
+      "text_sha256": "62303b13ae89e058dabab6045f3203ab31dee761c69feff5596bf73cb0ab5b46"
+    },
+    "2026-10-13": {
+      "house": "Council",
+      "paper": "212407",
+      "pdf": null
+    },
+    "2026-10-15": {
+      "counts": {
+        "P": 73,
+        "W": 7
+      },
+      "house": "Assembly",
+      "pages": 7,
+      "paper": "212263",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F212263%2FTabling%20LA%2015%20October%202026%20(002).pdf",
+      "pdf_sha256": "5cb88d53148dc25eee4a0e55ead68a1360bd660d390274a4a55e2d67d6dbdcc7",
+      "text_sha256": "f99cfe93fff394044ae50e3dbb1919d565b691c026a9dd02c3fc47cff1820539"
+    },
+    "2026-11-10": {
+      "counts": {
+        "P": 73,
+        "W": 7
+      },
+      "house": "Council",
+      "pages": 7,
+      "paper": "212472",
+      "pdf": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact?serverRelativeUrl=%2Ftp%2Ffiles%2F212472%2FTabling%20LC%2010%20November%202026.pdf",
+      "pdf_sha256": "979ac30f6d9f35977b4bdaee90c219129c74abbd97f44469fdcf5ef0cd6c0739",
+      "text_sha256": "720d8f10ba4e41af21a1f6b6d19ceded859f13091897764535d047e95e8f2d89"
+    }
+  },
+  "sha256": "4c0c7e3fd7a371c799a0459e10cc023bc8f9f66601540bee0ee2b32dcb18be6e"
+}

@@ -1,0 +1,18 @@
+{
+  "earlier_than_version": 76,
+  "events": 159,
+  "ledger_sha256": "07b062e22410c769bf894b2b11b85458e4c39a3abddf6404c40480f5a39fdde8",
+  "other_ledger_agreements": 10,
+  "sources": {
+    "copy": 1,
+    "footer": 136,
+    "gazette": 1,
+    "header": 2,
+    "history": 2,
+    "legacy": 1,
+    "record": 6,
+    "table": 2,
+    "title": 5,
+    "water": 3
+  }
+}

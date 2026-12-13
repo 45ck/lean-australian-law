@@ -1,0 +1,24 @@
+{
+  "axioms": {
+    "Signals.either_house": [
+      "propext"
+    ],
+    "Signals.exact_day": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Signals.no_backfill": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Signals.unknown_stays_unknown": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "outputs_sha256": "c4b3da83b2c766c7badba6bd5fd8718c88e6383de5680e2cdfb950217386b81b",
+  "rows": 2247
+}

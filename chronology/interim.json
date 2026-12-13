@@ -1,0 +1,23 @@
+{
+  "axioms": {
+    "BoardInterim.closed_before": [
+      "propext"
+    ],
+    "BoardInterim.no_implicit_appointment": [
+      "propext"
+    ],
+    "BoardInterim.no_inferred_end": [
+      "propext"
+    ],
+    "BoardInterim.nomination_is_distinct": [
+      "propext"
+    ],
+    "BoardInterim.separate_receipt": [
+      "propext"
+    ]
+  },
+  "fields": 13122,
+  "notice": "0236eb7b60036a142803d16e489d9730861da2b4c4294a2a1793197f95ca412e",
+  "output_sha256": "7fbbc4e41dcaeff15dba09f965afb0f6549f2a2ae738da79fc06b69cce469f4e",
+  "rows": 2187
+}

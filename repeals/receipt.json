@@ -1,0 +1,40 @@
+{
+  "archive_records": 34359,
+  "axioms": {
+    "Repeal.before_gap": [
+      "propext"
+    ],
+    "Repeal.first_excluded": [
+      "propext"
+    ],
+    "Repeal.inside_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "Repeal.last_included": [
+      "propext"
+    ],
+    "Repeal.on_day_unknown": [
+      "propext"
+    ],
+    "Repeal.reversed": [
+      "propext"
+    ]
+  },
+  "boundaries": {
+    "end": 21,
+    "on": 29,
+    "start": 131
+  },
+  "comparisons": 3054,
+  "inputs_sha256": "e4704fbde0d029f6d6e70ade39cf18a917ae39181ae30f9d83e9b2084533971d",
+  "lean_sha256": "9057b6ef9c978b57bdd32a9fec7359dc4770b8ffddfafa791bb5b7bbc3c9d15b",
+  "ledger_sha256": "8df55cace5c7b865de8527d45c2904c25f4f705cb832a3b19aca98a49bfe0510",
+  "outputs_sha256": "0d22bb30a0662350dc05e989c0f8f0a8a2097e2a6b265c723e48a492e74640ea",
+  "paired": 102,
+  "starts": {
+    "fixed": 14,
+    "no_expression": 68,
+    "relative": 99
+  }
+}

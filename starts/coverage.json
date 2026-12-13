@@ -1,0 +1,67 @@
+{
+  "candidates": 5341,
+  "checked": 34359,
+  "classifications": {
+    "CP": {
+      "candidate": 1148,
+      "multiple": 52,
+      "no_body": 535,
+      "unbounded": 48,
+      "unsupported": 2878
+    },
+    "CS": {
+      "candidate": 3398,
+      "multiple": 19,
+      "no_body": 22066,
+      "unbounded": 1,
+      "unsupported": 1998
+    },
+    "NP": {
+      "candidate": 420,
+      "multiple": 5,
+      "no_body": 761,
+      "unbounded": 11,
+      "unsupported": 221
+    },
+    "NS": {
+      "candidate": 375,
+      "multiple": 2,
+      "no_body": 281,
+      "unbounded": 1,
+      "unsupported": 139
+    }
+  },
+  "corroboration": {
+    "agree": 316,
+    "assent": 869
+  },
+  "pages": 4,
+  "records_sha256": "5f83374bb8bfbabeb671dd84fa525e7d235122a2ecf3055d25739a6cc3328e8a",
+  "rules": {
+    "CP": {
+      "appointment": 7,
+      "assent": 531,
+      "assent1": 434,
+      "fixed": 174,
+      "portions": 2
+    },
+    "CS": {
+      "fixed": 1373,
+      "making": 5,
+      "registration": 236,
+      "registration1": 1784
+    },
+    "NP": {
+      "appointment": 23,
+      "assent": 78,
+      "fixed": 23,
+      "portions": 296
+    },
+    "NS": {
+      "fixed": 103,
+      "fixedPublication": 113,
+      "publication": 159
+    }
+  },
+  "source_audit_sha256": "6d67e4564e5e1c6066ac9856a814402433c49119c142618e9fea37ce19607e14"
+}

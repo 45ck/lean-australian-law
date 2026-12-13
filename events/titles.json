@@ -1,0 +1,602 @@
+{
+  "counts": {
+    "additional": 3129,
+    "archive": 32143,
+    "by_collection": {
+      "Act": {
+        "additional": 190,
+        "gap": 0,
+        "listed": 4799,
+        "matched": 4609,
+        "reported": 4799
+      },
+      "LegislativeInstrument": {
+        "additional": 1534,
+        "gap": 8,
+        "listed": 24167,
+        "matched": 22633,
+        "reported": 24175
+      },
+      "NotifiableInstrument": {
+        "additional": 1405,
+        "gap": 0,
+        "listed": 3605,
+        "matched": 2200,
+        "reported": 3605
+      }
+    },
+    "listed": 32571,
+    "matched": 29442,
+    "rejected": [
+      "LegislativeInstrument F2026L00773"
+    ],
+    "titles": 32138,
+    "unlinked": [
+      "C2010C00218",
+      "C2012C00753",
+      "C2012C00839",
+      "C2015C00338",
+      "C2019C00093"
+    ],
+    "unmatched": 2696
+  },
+  "pages": {
+    "Act0.txt": "70b940047c8f2369d428943949aeb7825ed0776b3edda9bd78fb0e49a0e09fc9",
+    "Act4000.txt": "d7c0894d9c36e2577eab86291232f87f1fea0b77fc51d34047e9bf0c2ee9b05b",
+    "LegislativeInstrument0.txt": "be5c58b3236d30e63f5eef5ed28bd99367874698d7ca55bded601b659616e76e",
+    "LegislativeInstrument12000.txt": "97418edf585d6a5789356a1b3a73889d4226cc4ab9a1c61dd23194995dffd8b7",
+    "LegislativeInstrument16000.txt": "cce74d60b04868afce76d9f4d193cec0877ea6ff8f59e1549caf821951a4eaf9",
+    "LegislativeInstrument20000.txt": "2837a368f269ac703d98dd62e3bb01d4f006be5a2cf5319ec9fb4cf81a9cc403",
+    "LegislativeInstrument24000.txt": "4ed21122178afb6e29a54e4ca546a7b0d77ba5e4c1fd303f02428672f367b7a9",
+    "LegislativeInstrument4000.txt": "adb626daaaaf9992bd8a3446ba9eca5dc2d1ef5a143bb6da7213b6ad8ea46a91",
+    "LegislativeInstrument8000.txt": "83b18163030a98133355c5b83a84c810463cf1eb669a35283e71cfb2569210e0",
+    "NotifiableInstrument0.txt": "d574c5d55690fe7ac142021e1fa9fd393824fa3bc20f8efbe02dc37ed186d582",
+    "links0.txt": "f66e1d36ec57da5a04173b01b9488b8d98754bd8cdf5cee20a71087078af7e3a",
+    "rejected0.txt": "8440962abced1a11cf8e65ce04a1a957bcf46c79d887b173ab08653876f2ea64",
+    "totals0.txt": "1a3923c8071fc8ed9708bf58d4326a1e20334015037f9f8c9e60a437f8f1d9ac"
+  },
+  "sources": {
+    "Act0": {
+      "query": "27e881d1a492341017de8e144cc2f2f4653581659b8720da2c4dc2ddb2188ff2",
+      "response": "f49399f57746cd378279ff1425bb8fb5c2628dc220fa1c471b7309a654f307cf",
+      "returned": 500,
+      "when": "2026-12-13T23:43:11+00:00"
+    },
+    "Act1000": {
+      "query": "bdf7b84a2ffcf945933ac69178f0d9320a6f6502b014c43d576e5639a71e4bbe",
+      "response": "e29fff16b02288e669f5062db40ea1c24b155b0dd5200c9af9dc5d49e6f3500b",
+      "returned": 500,
+      "when": "2026-12-13T23:43:24+00:00"
+    },
+    "Act1500": {
+      "query": "cb7e813e940c607f96a7755042c40fe2f24ddd96b4a9a4458c3a51e7b4b7fb34",
+      "response": "e848ca4ab8f8fdc754d861ce72061e3050e8425029c2fc0ddeb093c2238339eb",
+      "returned": 500,
+      "when": "2026-12-13T23:43:31+00:00"
+    },
+    "Act2000": {
+      "query": "707e663f38d59870e2dcbff688d43d5ea557f8c48f8f4303cc9187f472f2a389",
+      "response": "7545625747a392db520df820e98ffe77d9201b1636ea2e66094206c358585798",
+      "returned": 500,
+      "when": "2026-12-13T23:43:37+00:00"
+    },
+    "Act2500": {
+      "query": "8a64c8b51c1efc5a1f903a8eeab9786398487c66d35ec62d7d7c434a6a6151bd",
+      "response": "60795e521f1bcda80207806bd97c48e23560039f2d10dbc4d0fa20c4dc5335d6",
+      "returned": 500,
+      "when": "2026-12-13T23:43:44+00:00"
+    },
+    "Act3000": {
+      "query": "64a7176d50034d65a8a63b410bf4266c1bb12f866ba930c3006262818212fca9",
+      "response": "21599a9352be6553cf425e4cd90af99baca3ba7faec820c7dd65bfcac7dcf167",
+      "returned": 500,
+      "when": "2026-12-13T23:43:50+00:00"
+    },
+    "Act3500": {
+      "query": "d8fd7dc6c5c7879810f14b81fa289e9658bbcfe890d10cce1364ed4eb7d666e5",
+      "response": "cbe61bb6b84279600a2c85c7771a785c84de07a9f064bb05356b64a41fb662e2",
+      "returned": 500,
+      "when": "2026-12-13T23:43:55+00:00"
+    },
+    "Act4000": {
+      "query": "09709ca7787d9920cb8fb5e18daf0b9d97a452c8bbfed9677392ffd542054913",
+      "response": "d8c6a92bfd752ee9cb09ffd11fd135bc6467a737fdd131074447bb1ba3ce3a38",
+      "returned": 500,
+      "when": "2026-12-13T23:44:01+00:00"
+    },
+    "Act4500": {
+      "query": "a224f169bf12d935c47da4d3f003e3c462ee2a7bfe5bb09d4b7c0018dd699bc8",
+      "response": "550a8a7d95ee2485829b855d7a8cb4c0f88d490b3a4d9f3807ffdd8a77ff8931",
+      "returned": 299,
+      "when": "2026-12-13T23:44:06+00:00"
+    },
+    "Act500": {
+      "query": "53ce6ee7443e8f5e09f4a35a753c605fc09797e2a25d9258702b8215986145b0",
+      "response": "ff7cdb319101859b049d4b57ac31b68ebf58607aa05dd3374f6370c0b855b258",
+      "returned": 500,
+      "when": "2026-12-13T23:43:17+00:00"
+    },
+    "LegislativeInstrument0": {
+      "query": "9a7313941110c69a58787cbeda97b4b1f1c4033b733ee9848144c6c5d25c984b",
+      "response": "c7ff31874ac6ee778b23c5592073ef234483bfe1805b9696c952cb7d1bc2a047",
+      "returned": 500,
+      "when": "2026-12-13T23:44:12+00:00"
+    },
+    "LegislativeInstrument1000": {
+      "query": "0eea6f90b9ec92e80607ab97867ec4b70a027bc1eb39c28ba62f1bf31927726a",
+      "response": "96f50bad2bc4af43f265f36074085961a9f74601709a2a5412e8e797e7cfd95e",
+      "returned": 500,
+      "when": "2026-12-13T23:44:22+00:00"
+    },
+    "LegislativeInstrument10000": {
+      "query": "1dec72ff19e59cca2aac1f6bf9c327bf62167ed2942cf08f3a578eeae5742b09",
+      "response": "e5653824691921fb0bbe9b0189ab18e7104a43673affdf0ba54380571aaee0d0",
+      "returned": 500,
+      "when": "2026-12-13T23:46:29+00:00"
+    },
+    "LegislativeInstrument10500": {
+      "query": "11a15cc8b7fe59e858c4fed22f5f05aecbe89eb51b8122ba69b0cf606be7fcd2",
+      "response": "9ace9ece2c59fd6cc9b692f7a1a2c338e90db5408ce747ed24700cd475b4deec",
+      "returned": 500,
+      "when": "2026-12-13T23:46:34+00:00"
+    },
+    "LegislativeInstrument11000": {
+      "query": "24249d3303a9cc7941110c44826d59f4bc36832641ffc672167f463930d54621",
+      "response": "6b9facc4732ea45f63d4e8ba3b51ff75d6dda8cf5b1f9609c2db6ba09385eb2f",
+      "returned": 500,
+      "when": "2026-12-13T23:46:40+00:00"
+    },
+    "LegislativeInstrument11500": {
+      "query": "bc3277402ea84711183570775b0e12a8ec1d8f50a2810d6af99912d338b1ad4f",
+      "response": "4465d41acc8ff5217e220754c984e15ac76135ceb9bfe4325b242ca588cfa1e1",
+      "returned": 500,
+      "when": "2026-12-13T23:46:46+00:00"
+    },
+    "LegislativeInstrument12000": {
+      "query": "1ea475ede2ea31b35a5532cf4a39f43c0bdb96239e513da24b13c6d44841ce38",
+      "response": "ed01cda054b515ff9aed0eff53a8d8151ea5f8a5386b1e7e30468a8d0ca3c826",
+      "returned": 500,
+      "when": "2026-12-13T23:46:51+00:00"
+    },
+    "LegislativeInstrument12500": {
+      "query": "421641779d7faab6c4a954a6c2dd1574f2486d276906be19391cf548166494f4",
+      "response": "a98e6afb489065857707cc0a68809da7fc556e59128c2ba2185d6e5ce67b12bc",
+      "returned": 500,
+      "when": "2026-12-13T23:46:56+00:00"
+    },
+    "LegislativeInstrument13000": {
+      "query": "fb3156d3b3d239b0cd50acaa101674634ef440812d65af07b726e461b64682b6",
+      "response": "5096c6c7c62ae24afdd646cbafa341f0c5f61fc8258185916e092c3a1223c2f4",
+      "returned": 500,
+      "when": "2026-12-13T23:47:02+00:00"
+    },
+    "LegislativeInstrument13500": {
+      "query": "8f67edc7d7a5af4baa9b177435e53026e63c770e3396b6db64c70b8745743379",
+      "response": "10bce6d459745470bfe7da80a4d61e4c7c44ec8a748b600a04ce94cf4ff1fb10",
+      "returned": 500,
+      "when": "2026-12-13T23:47:09+00:00"
+    },
+    "LegislativeInstrument14000": {
+      "query": "7c27f0851720e7d834eb17543061b858471ee137633c5641c1eee6e959544887",
+      "response": "eccad907df1736cb685f23af5f0264b7f29bf83e23fa522c7d870901ac03308d",
+      "returned": 500,
+      "when": "2026-12-13T23:47:14+00:00"
+    },
+    "LegislativeInstrument14500": {
+      "query": "99ffa5e0021b9d02a68a0632579008d390af2d96512290fbcbcdb225b940c6da",
+      "response": "33be85a7383489212b04649ca8481ed1134e02c3413edd3f4366eb6a0f7ac1dc",
+      "returned": 500,
+      "when": "2026-12-13T23:47:20+00:00"
+    },
+    "LegislativeInstrument1500": {
+      "query": "bfdd2d5e231c21b4cb44df24d3db27ed57918b7ae84c8e279b15bd4a77de6171",
+      "response": "89633f9333e27d20eb8cf1a133bace19fbe5a10e8bcc1699813dbe3b4df1200d",
+      "returned": 500,
+      "when": "2026-12-13T23:44:28+00:00"
+    },
+    "LegislativeInstrument15000": {
+      "query": "546a0704664b008e990434c620943cfb5c5dfc591dfa023ad4efc18e7f0654fe",
+      "response": "87bf6408f9e0fd99aff15361d061ccf3bb66938b6c8042a8cc6fe2a26c9ae059",
+      "returned": 500,
+      "when": "2026-12-13T23:47:26+00:00"
+    },
+    "LegislativeInstrument15500": {
+      "query": "0ac285047020077ae41169a3e99cf5e05501eef3f8bb7b666f292a217344477f",
+      "response": "c23206149a811080278c8dc21aadff1e6b5341b57efc8d39ba4a8b6badf8135c",
+      "returned": 500,
+      "when": "2026-12-13T23:47:31+00:00"
+    },
+    "LegislativeInstrument16000": {
+      "query": "b0a4bfa39cc5608a79420427cea0a40c58b73acaf53a43ede520e3001666f981",
+      "response": "87e2c58f8f7350f8a4929ed0410b153c6e2d5648890c8f7335a6ff85ee47fba4",
+      "returned": 500,
+      "when": "2026-12-13T23:47:36+00:00"
+    },
+    "LegislativeInstrument16500": {
+      "query": "a8abe4f84062212fd88b968a8c022bcd848dd7bd62b50ff741238d4ae634b44f",
+      "response": "854bb82a3e21df3d5b6e1d791c06667f36150109312b291c5c8928e7e124d59b",
+      "returned": 500,
+      "when": "2026-12-13T23:47:42+00:00"
+    },
+    "LegislativeInstrument17000": {
+      "query": "1597c3b9f8cce2fd08dd4e13e72190eb718e22afb0493ca8ff3c7b644e37d2c9",
+      "response": "39e9d9ac572d51093f30b238fd9fff111e135dc25674b4b410fb95470c71c57b",
+      "returned": 500,
+      "when": "2026-12-13T23:47:47+00:00"
+    },
+    "LegislativeInstrument17500": {
+      "query": "617cf7562a9e3b820ccad759e2a383613e43166942d94e2828b5f1ada97a3ab2",
+      "response": "a263e1c77dae7e59705592cc1ef693a9bd64713d56d473f2dc67e130aa5d682b",
+      "returned": 500,
+      "when": "2026-12-13T23:47:53+00:00"
+    },
+    "LegislativeInstrument18000": {
+      "query": "e670129f482f40f9d569e2d4282ab1d736be392567fe7eb54633843c7f01d6d9",
+      "response": "84aaa5813cbe8258ea3edeefdf708c4b5b6cb9ffbd515760965df5b331c48d3f",
+      "returned": 499,
+      "when": "2026-12-13T23:47:58+00:00"
+    },
+    "LegislativeInstrument18500": {
+      "query": "e7baff537e590234bbef104e3be3b9d99c4266c46c7f72b40e624c590a7eed25",
+      "response": "6def03c0a2831e3f70cf090712bd84bc4ff022e737e629e217f5e872dee9227f",
+      "returned": 500,
+      "when": "2026-12-13T23:48:05+00:00"
+    },
+    "LegislativeInstrument19000": {
+      "query": "30673f4de6b1028b9b9632134cb9a768fcd25682bf180e1984c0c33332260e5c",
+      "response": "e510477b498d000d817f276ebd47dceb5994696331182dc377bfcc953b870dc2",
+      "returned": 500,
+      "when": "2026-12-13T23:48:11+00:00"
+    },
+    "LegislativeInstrument19500": {
+      "query": "710337070faf4f826d9a42c9a6a4a831933af16c8414829db609dc62e68138f9",
+      "response": "e3f31afc136afce5421de6976a8db6917829a4a9671e9d6e593f967463ac33f7",
+      "returned": 500,
+      "when": "2026-12-13T23:48:16+00:00"
+    },
+    "LegislativeInstrument2000": {
+      "query": "f91f77e6ba4bddbcb918a4c22c937bc459be67e6118685d26649ce9de3eac035",
+      "response": "5d2ca251958e7fdaf2af60117e7b316cf91873f3b32f6d9e6a1fcbbaf0986660",
+      "returned": 500,
+      "when": "2026-12-13T23:44:33+00:00"
+    },
+    "LegislativeInstrument20000": {
+      "query": "ffe1841d4baa9368bea67c897d7dacfe4e9283495c778ce6202571725b719653",
+      "response": "af651d2fa1141c52ea7e85755d077de8e5a5b5ce77f550e421251cc6d4935dc5",
+      "returned": 500,
+      "when": "2026-12-13T23:48:22+00:00"
+    },
+    "LegislativeInstrument20500": {
+      "query": "b1dd92e104a4f46ad1451387cea3eea1ab0478f68eba9aefb362b58d70da5261",
+      "response": "7c2e694cb88184a784f73dc5fe70f1c62da5b78c3feed30ab089f6b6d0a8dd76",
+      "returned": 499,
+      "when": "2026-12-13T23:48:28+00:00"
+    },
+    "LegislativeInstrument21000": {
+      "query": "0953c5ea5569b7ecfa39d9b73513dbc2064655f0c6cb62edb1bdd04a43e649d7",
+      "response": "7a249545c008648f5b33e9bcd6dacc26f5e71a053bc61dd1871bcd0ddc1fe545",
+      "returned": 499,
+      "when": "2026-12-13T23:48:33+00:00"
+    },
+    "LegislativeInstrument21500": {
+      "query": "185333b2d12d3a9cd074cc2938fe74b9c6961a9659f8cc318f066a39fbcf8782",
+      "response": "c152a7c24dee263c88e27f46b33971531ecdb56946cb1ea8bc7f460552b5b40a",
+      "returned": 500,
+      "when": "2026-12-13T23:48:39+00:00"
+    },
+    "LegislativeInstrument22000": {
+      "query": "d17f53e716c140b4ae6b9e8696ebed1cc3cbd157bb5fdd648cb64db069c6f305",
+      "response": "d2c0d698d0249d00c5b6abd2439d69c637a69f6116ff04a615f2d7b10cbb944e",
+      "returned": 500,
+      "when": "2026-12-13T23:48:45+00:00"
+    },
+    "LegislativeInstrument22500": {
+      "query": "827f97652f36c3cd013aeb341093efeb951bf069df209b855719fad1d20cb625",
+      "response": "e2c18588b0d2b6da67791d343a35d64194aa5443bbd9c945249a6b13aa962a58",
+      "returned": 500,
+      "when": "2026-12-13T23:48:51+00:00"
+    },
+    "LegislativeInstrument23000": {
+      "query": "db7ddf7d7cbf9efd2633b3ce9caf5b59092ab61c18b221dc6974e7c75ff1b1bb",
+      "response": "a958b5b56755a32f9416b2cccf5d458017a1aaac835a1ce8a4c5b10d19c0532e",
+      "returned": 500,
+      "when": "2026-12-13T23:48:57+00:00"
+    },
+    "LegislativeInstrument23500": {
+      "query": "233cc4a9587830e71860d88d17167631a44c563fc1e77207dbe01918a697cbcc",
+      "response": "fc33b127b1a0244b12733c4400eacee8796ae90ae3e3cd0d3f05c3e9a25fa578",
+      "returned": 500,
+      "when": "2026-12-13T23:49:04+00:00"
+    },
+    "LegislativeInstrument24000": {
+      "query": "3803ba06dcf1b470e68bba9c88d90f5029cc5a29499608e757b618a30ddc2f30",
+      "response": "6e1cbddcd46a476131a4022e66608cf49c04e847c811a005b357d6feb88c2757",
+      "returned": 175,
+      "when": "2026-12-13T23:49:41+00:00"
+    },
+    "LegislativeInstrument2500": {
+      "query": "bf120c9631ccf86e4c04c91b04491a01e0ab8caf1d942000cb41a67dc3eb2912",
+      "response": "e93b2766a46a8c5dd7d7876e236716c3e990ee02b079e954a2ee57c329483151",
+      "returned": 500,
+      "when": "2026-12-13T23:44:38+00:00"
+    },
+    "LegislativeInstrument3000": {
+      "query": "76387925df7c07ff0d1f582e2923c948c0efaaa0ea14623809cf566ad60d8002",
+      "response": "145c424fc140acd3719559b2d9709c519f3a72e806b01e11862a440d08c8b915",
+      "returned": 500,
+      "when": "2026-12-13T23:44:43+00:00"
+    },
+    "LegislativeInstrument3500": {
+      "query": "d3a15d41a7897df17586962a1a7ffee7c638385222853efe08f08c13da88de3b",
+      "response": "a444a0ca3d2e8ec73781bc9f71106cf56852f9f2df3497bf5d3cf433dae9253b",
+      "returned": 500,
+      "when": "2026-12-13T23:44:49+00:00"
+    },
+    "LegislativeInstrument4000": {
+      "query": "0c4a61b56b6fed38f20831bde20a2832e47b44b7ab518dcf3ca0238633a0bbc8",
+      "response": "b5ae17c3fb1960c3f2fc1bab843084f6e3c8c0a1bb3d19f715f8ef567fb7a298",
+      "returned": 500,
+      "when": "2026-12-13T23:44:54+00:00"
+    },
+    "LegislativeInstrument4500": {
+      "query": "82afbae4304d5c437a94501f3650ed6398b6cd9037d024ba1b239a464e193a77",
+      "response": "8c5cd1c09bca678385977709eaf8fd263c3766c2ad59cc82caf85d6f7728bc08",
+      "returned": 500,
+      "when": "2026-12-13T23:44:58+00:00"
+    },
+    "LegislativeInstrument500": {
+      "query": "4ee6577c296c43d22af75ebf03905096d82af183da7d7290a72420d861ab8ba2",
+      "response": "28f74933a9a95a8494eb32da8a6f490b325e144ad9c6112227cd2111e7140778",
+      "returned": 500,
+      "when": "2026-12-13T23:44:17+00:00"
+    },
+    "LegislativeInstrument5000": {
+      "query": "402d70abc4a2c42fc8502213bbb0c2bba15b743325f2255e424a86c535c329d2",
+      "response": "80876ccd3c271d6e9b9b9b7382510b1272718314121e5d926d1a14fbdd3f684f",
+      "returned": 499,
+      "when": "2026-12-13T23:45:04+00:00"
+    },
+    "LegislativeInstrument5500": {
+      "query": "01916b24304db87a5d32ed8c0d24d3ed4b2c3e5dc5e4aea7d4144cdceec05da4",
+      "response": "e56c2c0c9e3007fa7c549a8e6c63eaccc24ef0377b6d1c235e8448b4ef9c235b",
+      "returned": 500,
+      "when": "2026-12-13T23:45:39+00:00"
+    },
+    "LegislativeInstrument6000": {
+      "query": "a59d1e54c20e3e36e5632315934463da0501bd68b40bc98295c82567046bd100",
+      "response": "37c81162596ef1609d856f6fd9f8ad98d62f333dcc100e960b255eac189e2747",
+      "returned": 500,
+      "when": "2026-12-13T23:45:44+00:00"
+    },
+    "LegislativeInstrument6500": {
+      "query": "ce52a94b0c5403e706d0c1d0c65da622e089ae0ebfceb355e729f473ff90bd55",
+      "response": "c875b65f8f1900ac14b560b8f61d8b3dccdc12c589379f65c64df905da2dbd1f",
+      "returned": 500,
+      "when": "2026-12-13T23:45:50+00:00"
+    },
+    "LegislativeInstrument7000": {
+      "query": "acbd192b0c7f7054eed15beef1c5e00e0a47e49693c442cb07f01229a836b996",
+      "response": "35eddb9301b9dbcde7d858686d56c9add3029022fd1defe150ef5345d4a5a37c",
+      "returned": 500,
+      "when": "2026-12-13T23:45:55+00:00"
+    },
+    "LegislativeInstrument7500": {
+      "query": "23da3fa85f6ff75ee582ffcae78400396ec081377e1c2873d13295f8008402a9",
+      "response": "51dc6f6d7fac7c7037929fddc5c1ab74c071eb79861d6e543cb1c45cb9c5426a",
+      "returned": 500,
+      "when": "2026-12-13T23:46:00+00:00"
+    },
+    "LegislativeInstrument8000": {
+      "query": "3708f2221fe61a8efc76895c26ff88611e572873c0e0d15b3aebc625731d494c",
+      "response": "5780b2356f9fa450b1a2f385a432353d72ab36e142deb7c0691f0d35d4387d72",
+      "returned": 500,
+      "when": "2026-12-13T23:46:06+00:00"
+    },
+    "LegislativeInstrument8500": {
+      "query": "478d0c3ae113fd8a020ab1c0b7787df15d552f41d450fec123d0f85fce4d1c5e",
+      "response": "83eb5f744ac409c76b95bae0c46f57689649b51d831c772af32dc1433318fc3f",
+      "returned": 498,
+      "when": "2026-12-13T23:46:11+00:00"
+    },
+    "LegislativeInstrument9000": {
+      "query": "f9eb8361eb547b4852f6d333666f047458c61a74da60fb065f4db71e9b34100a",
+      "response": "5bc789419b8ae34e08dffa7abaf0b2d23d34bb7f1ae053cb9addfef8e616ae1a",
+      "returned": 500,
+      "when": "2026-12-13T23:46:17+00:00"
+    },
+    "LegislativeInstrument9500": {
+      "query": "cae625aee8ee05e125d28d1b933a5d0e650dbc385d72aa9f419fe7f15ff0e24e",
+      "response": "9d8b3127857ae8d1f0353f749e0248a6b27863b36afd707a20070d9f5bcb94b2",
+      "returned": 499,
+      "when": "2026-12-13T23:46:23+00:00"
+    },
+    "NotifiableInstrument0": {
+      "query": "bfbd245030e2347615f73188433bbcc279a2f69b997959f9577db85b1b0bb346",
+      "response": "de2ce9af7d53b4993905ca72d1c53ffea0f3c57d725a604f4dd3aa85dcb6a5ed",
+      "returned": 500,
+      "when": "2026-12-13T23:49:47+00:00"
+    },
+    "NotifiableInstrument1000": {
+      "query": "33e8cb7a7d40d34ab28fbb042b2f44399a47ccfc9c25f8f5daa4d4e91a24400a",
+      "response": "2a4f573e9e11e6816ef79747b380c36d66589fe934a9d730373ab4e802dd95f5",
+      "returned": 500,
+      "when": "2026-12-13T23:50:00+00:00"
+    },
+    "NotifiableInstrument1500": {
+      "query": "0a4b50d5866c385a07c69b2841c53477fcb75b56afdba633c5c23d6c8d22413f",
+      "response": "277caa38206942b3129e1db2ce2ca8e1a3ebe1f6aeeaa723fded0fd7c9365073",
+      "returned": 500,
+      "when": "2026-12-13T23:50:06+00:00"
+    },
+    "NotifiableInstrument2000": {
+      "query": "6bac9ee85282a4e17cc520c7e6811f3340b4a585b1c60bfd17c35e47c7a7fca7",
+      "response": "a3eacdadc36546680f3a5a5f617c344c4adc095fd524a42027c63a8818cb01ed",
+      "returned": 500,
+      "when": "2026-12-13T23:50:11+00:00"
+    },
+    "NotifiableInstrument2500": {
+      "query": "93b39db1dc797989499d92493469434957b20fc033e8e11b2143b5536fb329e4",
+      "response": "18b67430deb7902c3d08720433db8dc3e6cbbb088997e45e2eea1715bdded396",
+      "returned": 500,
+      "when": "2026-12-13T23:50:17+00:00"
+    },
+    "NotifiableInstrument3000": {
+      "query": "59070c96e596bacb58892266f29ff9a4f6ecac10284dbc394299661a1c1e6b78",
+      "response": "4cdd334c804d09abe89e96b5fe93c6c6ae627246e93976060059526d8c81de35",
+      "returned": 500,
+      "when": "2026-12-13T23:50:23+00:00"
+    },
+    "NotifiableInstrument3500": {
+      "query": "f90121c75b70b7c0711f7db3c67f97296ffcd4ad5f61f094640a9361578da9ec",
+      "response": "0366b3dd08fe82f000c15e22e0b8b7c1a3e2c5e344f89f87750e15fef82ffb95",
+      "returned": 105,
+      "when": "2026-12-13T23:50:28+00:00"
+    },
+    "NotifiableInstrument500": {
+      "query": "778e1d79e6d76bf43c6893c1b00418887f87eafc05546b84193a5ccc676c58f8",
+      "response": "330526ec1c727352ac8292c31229cc57452043040aaf00d468fe4ce0b57337b9",
+      "returned": 500,
+      "when": "2026-12-13T23:49:53+00:00"
+    },
+    "link0": {
+      "query": "6c83dbecf2b465781c9118414ceb32e9ec7454861fe8062e0056c0ba61871327",
+      "response": "8ab5bae1e6b473d897e7db92e89dda44a4bbcac28fe03227fa968599b5407200",
+      "when": "2026-12-13T23:40:36+00:00"
+    },
+    "link1": {
+      "query": "e7d58675f0395f958118a10c97747ee8e2b38461efc7fbba9f88515c2f0b35ca",
+      "response": "34787485dabf071545bdb8c7134c304171ea4310f57b9327fb298f149c5b20e9",
+      "when": "2026-12-13T23:40:41+00:00"
+    },
+    "link10": {
+      "query": "4c8555dd3ac0437c94802ffaa302b46e023714ba24aef4989fcc487dd7bbc3d6",
+      "response": "05e6d119edaa1ba1cf2484323df1e479fad405ceedf556e4dce722dfd73bea48",
+      "when": "2026-12-13T23:41:43+00:00"
+    },
+    "link11": {
+      "query": "81f4cc5b0014e03ea7d7c389134ead0fe0440a792e8853febe59726ea907e886",
+      "response": "d3d5f43172d16f8f4dc575e4bbbb653f159ea90046761f13dcc8a52acb5f051f",
+      "when": "2026-12-13T23:41:47+00:00"
+    },
+    "link12": {
+      "query": "78542b6ad3f3330f40965f103cbf96e2555168d2f8ce1ba12bf68a0c68fc25aa",
+      "response": "825f5d8db795f2c9b8aa4afc0a327b05487aa229eb83cc1b38ff0f2cb324c644",
+      "when": "2026-12-13T23:41:52+00:00"
+    },
+    "link13": {
+      "query": "58c130d2b6554e70a5b54d592a33e783547a92b3602ded87fb0cfe663362edd6",
+      "response": "ff9bdb5f123a6e713fee8f1b95b74c1e6b6b3c6a774838ddcab6362a6ee2b191",
+      "when": "2026-12-13T23:41:57+00:00"
+    },
+    "link14": {
+      "query": "bc083d5f7473841360dd728880f1e702cc2d3261bc74c6ecf3dcae679ac4c6a1",
+      "response": "60c033ef10ef52ea6e8e866886d1bfeed642b6b35b49605a96e4d142e4dac880",
+      "when": "2026-12-13T23:42:02+00:00"
+    },
+    "link15": {
+      "query": "ebb6c47fcaeb2ce8155b89d737934333ec2a6465e92cd70c1efcea6c29160599",
+      "response": "3ea71d01fe9ed8e2bec0a1dfa85d99ef7aa83ec589094eb7ca915ec8b9a8896a",
+      "when": "2026-12-13T23:42:07+00:00"
+    },
+    "link16": {
+      "query": "eefbc37c5cde2d5e16d568a061beda6e5e61749780433e5d799c7af4d751a30b",
+      "response": "12f8ab3707a10f76c26219b3d9ac1c173496bcd0d9e2172683375f6116f7501a",
+      "when": "2026-12-13T23:42:11+00:00"
+    },
+    "link17": {
+      "query": "96743874ea3d3905198a60bb41c5336d1ff8082c79c281b8261c7f30cae3ba61",
+      "response": "2e0986eea9a82cc2a8cfb8b7ebbcca26faba73546ed604cae6476c2f7eacf37b",
+      "when": "2026-12-13T23:42:16+00:00"
+    },
+    "link18": {
+      "query": "00f58e4f2aea9b7579a49dbc681ee1690bd48822add0e446f909cfe7f369b3c9",
+      "response": "8d0e6cb40a8606aa57eeff9143b24764e10dd24f6f381230ae5c46652c7a03ae",
+      "when": "2026-12-13T23:42:21+00:00"
+    },
+    "link19": {
+      "query": "9b41cb23bf57f19da9fad63b460098e71377d13ea461e4138a64ef811ae994bd",
+      "response": "da3bf118239f771e88d4ecf0e1028dccbbcdef12cb6a9ae8df55b843d1899d7c",
+      "when": "2026-12-13T23:42:27+00:00"
+    },
+    "link2": {
+      "query": "a22b8f2efcd5d8175cd967a0d19b07c726509bdcd4e3e8550c48e2631ce07495",
+      "response": "f12278524347dc6b471bf7515742729a2dd0f10b7d933b4084a6cb359c2c2edd",
+      "when": "2026-12-13T23:40:45+00:00"
+    },
+    "link20": {
+      "query": "c44f04ecc12a109fa064189b69dcdd41d3d98221b7db53d931df7b1a2c20df9b",
+      "response": "09ca5181599c315748e71d37194acd444d3eeb2c48609fb4f2ed89a6dbac4cf2",
+      "when": "2026-12-13T23:42:32+00:00"
+    },
+    "link21": {
+      "query": "4f174fd4b696b9f0d776c413f4cbf621f686d4ef8dc30149a6c0a9634b4ebc76",
+      "response": "9fceb084d13fc14ae362d8b76765d365ccde445b7247e154a03caf63a087953f",
+      "when": "2026-12-13T23:42:37+00:00"
+    },
+    "link22": {
+      "query": "bfa165ec100a62d87176cb887320f56d36bd792504d3aaedc919baefc937bf5c",
+      "response": "bd0bd6e05fe9f28b49702226f6f786b8707375e5d61c4735896899177b4dc12f",
+      "when": "2026-12-13T23:42:41+00:00"
+    },
+    "link23": {
+      "query": "820831ce24efc519c622a1d0c51990a349e8865c99807c22849cb947df7031c4",
+      "response": "b6e7fc664897e69c7b6376ea438956dd8027838622a8d0153ccf9584b17a82a3",
+      "when": "2026-12-13T23:42:45+00:00"
+    },
+    "link24": {
+      "query": "521dd4bd873a5f50dee3b99e044cc84a03820b667c89781b9c427d9c556a8627",
+      "response": "1ed978d7f13951381919f004124c2e92f7333dddfeecd10792fad20a474a4d1c",
+      "when": "2026-12-13T23:42:50+00:00"
+    },
+    "link25": {
+      "query": "9b6055d44972b5e6d7f1701537f6f08684a125e44047845b9e82e1b4ae38682e",
+      "response": "1aa1a3e99485697f9f9a803e2367e33be8075b9eea8a5565980023e2b8b631e4",
+      "when": "2026-12-13T23:42:54+00:00"
+    },
+    "link26": {
+      "query": "7529783539f09fd571912591b55887c00dc495c70811760b54a850e98bf4fe2d",
+      "response": "32fe446f9946cb52404bdb13f26b372244065860521580417e393c31b5859d49",
+      "when": "2026-12-13T23:42:59+00:00"
+    },
+    "link27": {
+      "query": "b67a8d54ac834174a8f3b49acb5a78cc498490c54f7787a0ef1c7620bf6bda03",
+      "response": "ee9610af59f977d91529db36729e50d8a496fb277e5da4a1f2d10232c13af9da",
+      "when": "2026-12-13T23:43:03+00:00"
+    },
+    "link3": {
+      "query": "c0d5f2f1ebea392d48f8ede8b896207ffed92c79b8b2f9b13e774cd5108c773d",
+      "response": "e703b231f0beab136a0fe3fb355933d3fd51acf4c263e44a8b4c4ae9a23d7467",
+      "when": "2026-12-13T23:41:09+00:00"
+    },
+    "link4": {
+      "query": "6e7c4e991132c8843b3f240bc6735532fc6f93d6f31e36c98bf86aba98e2f612",
+      "response": "3cc80ac9cb2554174754cc36f1142216712c886417694a59645d4f62982a1925",
+      "when": "2026-12-13T23:41:13+00:00"
+    },
+    "link5": {
+      "query": "46ce3fbd74d6cfa1d5b118fd9ee7d1f392f99d52d45b91e32359555e1fe4eaf1",
+      "response": "d68630c9b664792675af1a156a5128dbc13ae5f5dda71d6694e95faa11f3fe2b",
+      "when": "2026-12-13T23:41:18+00:00"
+    },
+    "link6": {
+      "query": "9969136dca051c458340f7895ad51cc59c5c41ccbc621c3ddced42bb72533334",
+      "response": "5a6ea650f0c0c8f50da1a00d73e61f026b41ee74738f5c5dde27ad905c2b57a0",
+      "when": "2026-12-13T23:41:24+00:00"
+    },
+    "link7": {
+      "query": "f438475ce64e702eeaa2c4c8316d642d187b6c6bca9d2c827650ec9b76289661",
+      "response": "ab1e11959df0ad2a598d841b4e4572c675059dcf1054f8ce341b995cc3477584",
+      "when": "2026-12-13T23:41:29+00:00"
+    },
+    "link8": {
+      "query": "30dae1f4b182bd9eebc1fa5891a21930a5bbef793353f6994388f7b39d27b15f",
+      "response": "ea686080f1124c9c7a03bd1dc970f12780ed46c71ba5384b92e7e4cf0a29f5bd",
+      "when": "2026-12-13T23:41:34+00:00"
+    },
+    "link9": {
+      "query": "3868980ee6e4b04d5397cd85a509810ffbe627db729d338239ba038508c4e808",
+      "response": "b469351e413bd6b2a7df0e4e6697ea1d6a87321ae6653faeb6653ac9a96d8255",
+      "when": "2026-12-13T23:41:39+00:00"
+    }
+  }
+}
