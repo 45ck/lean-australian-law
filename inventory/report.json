@@ -1,0 +1,43 @@
+{
+  "dated_after_observation": 0,
+  "dated_year_range": [
+    "1838",
+    "2024"
+  ],
+  "distinct_instruments": 1855,
+  "documents_with_heading_candidates": 1025,
+  "formats": {
+    "application/pdf": 549,
+    "text/html": 1306
+  },
+  "heading_candidates": {
+    "Chapter": 244,
+    "Division": 5935,
+    "Part": 10306,
+    "Schedule": 3920
+  },
+  "identifier_prefixes": {
+    "act": 1270,
+    "epi": 141,
+    "sl": 444
+  },
+  "observed_from": "2024-09-13",
+  "observed_through": "2024-09-14",
+  "outside_viewer": {
+    "primary": 148,
+    "secondary": 213
+  },
+  "page_commitment_sha256": "3b8139ccb81ff2470cc78596bedbf25b6baab4e9454d9ddb02450215506ea185",
+  "partial_viewer": true,
+  "publisher_counts": {
+    "primary": 1418,
+    "secondary": 798
+  },
+  "revision": "ef45e3fec41a960919a31149eee6dab9aa39f725",
+  "rows_checked": 1855,
+  "version_kind": {
+    "as_made": 549,
+    "dated": 1306
+  },
+  "viewer_rows": 1855
+}

@@ -1,0 +1,19 @@
+{
+  "additional_id_sha256": "23d79f7afff223de590891757a2a86086a333d86ea931a9a5fed7438995dcf39",
+  "additional_ids": 361,
+  "additional_prefixes": {
+    "act": 148,
+    "epi": 55,
+    "sl": 158
+  },
+  "mirror_disagreements": 0,
+  "mirror_distinct_instruments": 2216,
+  "mirror_identifier_prefixes": {
+    "act": 1418,
+    "epi": 196,
+    "sl": 602
+  },
+  "mirror_version_ids": 2216,
+  "pinned_bytes": 80334,
+  "viewer_ids_matched": 1855
+}

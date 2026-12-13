@@ -1,0 +1,83 @@
+{
+  "worthing-1988": {
+    "decision": "worthing",
+    "federal": "Telecommunications Act 1975 (Cth) s 21(3)",
+    "state": "Workers Compensation Act 1987 (NSW) Pt 2",
+    "facts": "The employee alleged injury in 1988 while working for the Australian Telecommunications Commission. The relevant liabilities did not attach to the Commonwealth.",
+    "source": "[6]–[8], [23]–[25]",
+    "page": 19,
+    "reading": "The joint reasons identify exclusive federal treatment of the Commission on this topic. No liability for this injury passed to Telstra.",
+    "premises": {"live": true, "applicable": true, "impairment": null, "exhaustive": true, "overlap": true}
+  },
+  "worthing-1993": {
+    "decision": "worthing",
+    "federal": "Safety, Rehabilitation and Compensation Act 1988 (Cth)",
+    "state": "Workers Compensation Act 1987 (NSW) ss 36, 37, 66, 67 and 113",
+    "facts": "The same employee alleged a later injury while working for Telstra. The compensation schemes treated incapacity, permanent impairment, pain and interest differently.",
+    "source": "[6], [26]–[32]",
+    "page": 22,
+    "reading": "The claimed entitlements would interfere with the federal scheme. The Court did not need an exhaustive field finding.",
+    "premises": {"live": true, "applicable": true, "impairment": true, "exhaustive": null, "overlap": null}
+  },
+  "bayside-cables": {
+    "decision": "bayside",
+    "federal": "Telecommunications Act 1997 (Cth) Sch 3 cls 39 and 44",
+    "state": "Local Government Act 1993 (NSW) s 611",
+    "facts": "NSW councils charged carriers for cables. Comparable installations generally benefited from exemptions.",
+    "source": "Joint reasons [2], [39]–[49]",
+    "page": 30,
+    "reading": "The challenged charges engaged the federal protection against discrimination. The declaration was limited to the specified operation of the charging provision.",
+    "premises": {"live": true, "applicable": true, "impairment": true, "exhaustive": null, "overlap": null}
+  },
+  "apla-advertising": {
+    "decision": "apla",
+    "federal": "Trade Practices Act 1974 (Cth), provisions in order 1(f)(C)",
+    "state": "Legal Profession Regulation 2002 (NSW) Pt 14",
+    "facts": "The proposed advertising concerned personal injury claims. The plaintiffs argued that the restriction impaired federal rights.",
+    "source": "Order 1(f)(C) on PDF p 3, Gummow J [207]–[212], Kirby J [299]",
+    "page": 85,
+    "reading": "The order rejects the challenge. Gummow J distinguished discouraging a wish to sue from impeding suit. The plaintiffs disclaimed the field argument, which this row excludes.",
+    "routes": ["direct"],
+    "premises": {"live": true, "applicable": true, "impairment": false, "exhaustive": null, "overlap": null}
+  },
+  "hamilton-charges": {
+    "decision": "hamilton",
+    "federal": "Occupational Health and Safety Act 1991 (Cth) s 4",
+    "state": "Occupational Health and Safety Act 2000 (NSW) s 8(1)–(2)",
+    "facts": "The alleged conduct occurred in 2005. The company acquired federal status before the NSW charges of 26 October 2007.",
+    "source": "[2]–[7], read with [2009] HCA 45 [23]–[25]",
+    "page": 8,
+    "reading": "The exclusion did not cover proceedings for conduct before the status change. The Court permitted the charges to proceed without deciding guilt.",
+    "premises": {"live": true, "applicable": false, "impairment": null, "exhaustive": null, "overlap": null}
+  },
+  "nucoal-copyright": {
+    "decision": "duncan",
+    "federal": "Copyright Act 1968 (Cth)",
+    "state": "Mining Act 1992 (NSW) Sch 6A cl 11",
+    "facts": "NuCoal asserted ownership. The agreed facts did not establish either copyright or ownership.",
+    "source": "[52]–[53], [55]",
+    "page": 32,
+    "reading": "The Court had no need to determine the separate copyright question on this record.",
+    "premises": {"live": false, "applicable": null, "impairment": null, "exhaustive": null, "overlap": null}
+  },
+  "cascade-copyright": {
+    "decision": "duncan",
+    "federal": "Copyright Act 1968 (Cth) ss 183(1), 183A",
+    "state": "Mining Act 1992 (NSW) Sch 6A cl 11",
+    "facts": "Ownership of copyright in two reports was agreed. The record did not support an inference of actual or threatened infringement by NSW.",
+    "source": "[52], [54]–[55]",
+    "page": 32,
+    "reading": "Even with ownership established, these facts did not require a decision on the copyright question.",
+    "premises": {"live": false, "applicable": null, "impairment": null, "exhaustive": null, "overlap": null}
+  },
+  "masson-parentage": {
+    "decision": "masson",
+    "federal": "Family Law Act 1975 (Cth) Pt VII Div 1",
+    "state": "Status of Children Act 1996 (NSW) s 14(2), (4)",
+    "facts": "The parentage question followed artificial conception. The biological father had intended to parent the child and took an active role.",
+    "source": "Joint reasons [48]–[54]",
+    "page": 32,
+    "reading": "The Division supplied the complete law on the relevant matter even though ss 60G and 60H alone did not exhaust the ways to qualify. The analysis here concerns s 109 alone.",
+    "premises": {"live": true, "applicable": true, "impairment": null, "exhaustive": true, "overlap": true}
+  }
+}

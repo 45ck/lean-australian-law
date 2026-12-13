@@ -1,0 +1,30 @@
+{
+  "characters": 216608233,
+  "dated_after_observation": 0,
+  "documents_with_heading_candidates": 1367,
+  "formats": {
+    "application/pdf": 619,
+    "text/html": 1597
+  },
+  "heading_candidates": {
+    "Chapter": 520,
+    "Division": 12047,
+    "Part": 17874,
+    "Schedule": 6371
+  },
+  "metadata_or_empty_text_failures": 0,
+  "mirror_only": 361,
+  "observed_from": "2024-09-13",
+  "observed_through": "2025-03-10",
+  "parquet_sha256": "fda8b78a38a3a9d819fb85aa9eeba6b043b0492f9d7b55e68cd51b9a440c7bb7",
+  "pdf_date_unknown_with_dated_locator": 70,
+  "prefixes": {
+    "act": 1418,
+    "epi": 196,
+    "sl": 602
+  },
+  "rows": 2216,
+  "strict_viewer_checks_passed": 2146,
+  "viewer_different": 0,
+  "viewer_exact": 1855
+}

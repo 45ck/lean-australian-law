@@ -1,0 +1,52 @@
+{
+  "axioms": {
+    "LexAustralis.Reasoning.compiler_correct": [
+      "propext"
+    ],
+    "LexAustralis.Reasoning.continuation": [
+      "propext"
+    ],
+    "LexAustralis.Reasoning.disagreement_visible": [],
+    "LexAustralis.Reasoning.double_negative": [],
+    "LexAustralis.Reasoning.irrelevant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Reasoning.missing_exception_cannot_support": [
+      "propext"
+    ],
+    "LexAustralis.Reasoning.nondecision": [
+      "propext"
+    ],
+    "LexAustralis.Reasoning.route_requires_applicability": [
+      "propext"
+    ],
+    "LexAustralis.Reasoning.routes": [
+      "propext"
+    ],
+    "LexAustralis.Temporal.latest": [
+      "propext"
+    ],
+    "LexAustralis.Temporal.no_resurrection": [
+      "propext"
+    ],
+    "LexAustralis.Temporal.pending": [
+      "propext"
+    ],
+    "LexAustralis.Temporal.separate": [
+      "propext"
+    ],
+    "LexAustralis.Temporal.unseen": [
+      "propext"
+    ],
+    "LexAustralis.Temporal.visible": [
+      "propext"
+    ]
+  },
+  "four_value_rows": 1024,
+  "ledger_sha256": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+  "output_sha256": "40d2851c26d4694f6ad15d1b17425e4b4cd006dd314f62238a19b471510c2d4c",
+  "temporal_queries": 9009,
+  "three_value_oracle_rows": 243
+}

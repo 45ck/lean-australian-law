@@ -1,3 +1,5 @@
+import LexAustralis.Reasoning
+import LexAustralis.Temporal
 import AuLaw
 import LexAustralis.Commencement
 import LexAustralis.Citations

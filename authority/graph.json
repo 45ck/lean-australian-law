@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "observed": "2026-12-14",
+  "court": "High Court of Australia",
+  "constitutional_source": "https://www.legislation.gov.au/C2004Q00685/asmade/1900-01-01/text/1/pdf#page=19",
+  "decisions": {
+    "worthing": {
+      "title": "Telstra Corporation Limited v Worthing",
+      "cite": "[1999] HCA 12",
+      "date": "1999-03-24",
+      "role": "NSW",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2025-10-28/HCA/Telstra%20Corporation%20Limited%20v%20Worthing%20%28S68-1998%29%20%5B1999%5D%20HCA%2012.pdf",
+      "pages": 27,
+      "note": "Two employers and two different grounds. The Court treated a direct conflict as sufficient without deciding whether the federal compensation scheme was exhaustive. [23]–[32]"
+    },
+    "bayside": {
+      "title": "Bayside City Council v Telstra Corporation Limited",
+      "cite": "[2004] HCA 19",
+      "date": "2004-04-28",
+      "role": "NSW",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2004/HCA/19.pdf",
+      "pages": 67,
+      "note": "The test concerns the NSW charges on carrier cables. The Victorian rating issue in the same decision is outside this sample. [39]–[49]"
+    },
+    "apla": {
+      "title": "APLA Limited v Legal Services Commissioner (NSW)",
+      "cite": "[2005] HCA 44",
+      "date": "2005-09-01",
+      "role": "NSW",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2005/HCA/44.pdf",
+      "pages": 191,
+      "note": "Order 1(f) supplies the outcome. The observations of individual judges below are distinct from the order of the Court."
+    },
+    "workcover": {
+      "title": "John Holland Pty Ltd v Victorian Workcover Authority",
+      "cite": "[2009] HCA 45",
+      "date": "2009-10-13",
+      "role": "context",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/45.pdf",
+      "pages": 16,
+      "note": "M16/2009. The employer acquired federal status after the alleged conduct. The limited exclusion in s 4 did not protect the employer against these proceedings. [23]–[25]"
+    },
+    "hamilton": {
+      "title": "John Holland Pty Ltd v Inspector Nathan Hamilton",
+      "cite": "[2009] HCA 46",
+      "date": "2009-10-13",
+      "role": "NSW",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2009/HCA/46.pdf",
+      "pages": 8,
+      "note": "The Court expressly refers readers to its companion case despite differences in the two state statutes. [5]–[7]"
+    },
+    "dickson": {
+      "title": "Dickson v The Queen",
+      "cite": "[2010] HCA 30",
+      "date": "2010-09-22",
+      "role": "context",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2010/HCA/30.pdf",
+      "pages": 21,
+      "note": "The state conspiracy offence extended to conduct deliberately excluded by the federal offence. [13]–[14], [22]"
+    },
+    "jemena": {
+      "title": "Jemena Asset Management (3) Pty Ltd v Coinvest Limited",
+      "cite": "[2011] HCA 33",
+      "date": "2011-09-07",
+      "role": "context",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2011/HCA/33.pdf",
+      "pages": 27,
+      "note": "Portable benefits complemented the federal leave instruments. The Court found no conflict under either approach. [39]–[44], [60]–[61]"
+    },
+    "duncan": {
+      "title": "Duncan v New South Wales and related matters",
+      "cite": "[2015] HCA 13",
+      "date": "2015-04-15",
+      "role": "NSW",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/13.pdf",
+      "pages": 33,
+      "note": "Only the separate copyright questions in NuCoal and Cascade are encoded. The response to the broader invalidity question cannot supply those answers. [52]–[55]"
+    },
+    "masson": {
+      "title": "Masson v Parsons",
+      "cite": "[2019] HCA 21",
+      "date": "2019-06-19",
+      "role": "NSW",
+      "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2019/HCA/21.pdf",
+      "pages": 41,
+      "note": "The joint reasons distinguish the s 79 Judiciary Act issue from the independent operation of NSW law under s 109. [48]–[52]"
+    }
+  },
+  "edges": [
+    {"from":"bayside","to":"worthing","kind":"history","page":10,"pin":"[4] n 6","target":"[9]","point":"The joint reasons trace the succession of corporate identities."},
+    {"from":"apla","to":"worthing","kind":"comparison","page":85,"pin":"Gummow J [211] n 173","target":"[28]","point":"The plaintiffs did not run the field argument."},
+    {"from":"apla","to":"worthing","kind":"principle","page":113,"pin":"Kirby J [300] n 277","target":"[28]","point":"The test for conflict is discussed in a separate opinion."},
+    {"from":"hamilton","to":"workcover","kind":"companion","page":7,"pin":"[5]–[6], M16/2009","target":"[23]–[25]","point":"The Court directs readers to the companion reasons. The target paragraphs identify our selected explanation of the timing issue."},
+    {"from":"dickson","to":"worthing","kind":"principle","page":11,"pin":"[13] n 11","target":"[28]","point":"The joint reasons restate the two routes to inconsistency."},
+    {"from":"dickson","to":"workcover","kind":"principle","page":19,"pin":"[33]–[34] n 41","target":"[21]","point":"Express federal exclusion language may disclose an intention to legislate exclusively."},
+    {"from":"dickson","to":"bayside","kind":"comparison","page":19,"pin":"[34] n 42","target":"[35]–[39]","point":"The Court identifies additional examples of express provisions for exclusion."},
+    {"from":"jemena","to":"dickson","kind":"principle","page":18,"pin":"[39] n 57","target":"[13]–[14]","point":"The Court restates the two approaches for concurrent powers."},
+    {"from":"jemena","to":"worthing","kind":"principle","page":18,"pin":"[39] n 59","target":"[28]","point":"Worthing appears within the Court's discussion of Dickson."},
+    {"from":"masson","to":"dickson","kind":"submission","page":31,"pin":"[49] nn 47–48","target":"[13]–[14]","point":"These footnotes accompany the competing submission about direct and indirect conflict. Read the response at [50]–[52]."},
+    {"from":"masson","to":"jemena","kind":"submission","page":31,"pin":"[49] n 47","target":"[39]–[41]","point":"The reasons reference the direct test while describing an argument. The Court's analysis follows."}
+  ]
+}

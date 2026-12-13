@@ -1,0 +1,149 @@
+{
+  "sources": {
+    "NSW": {
+      "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2022-12-21/act-1987-015/lh",
+      "scope": "Schedule identity only",
+      "through": "2022-12-21"
+    },
+    "C1901A00002": {
+      "url": "https://www.legislation.gov.au/C1901A00002/2024-12-11/2024-12-11/text/original/epub/OEBPS/document_1/document_1.html",
+      "scope": "Amendment history, endnotes 3 and 4. Excludes application and savings.",
+      "through": "2024-12-11"
+    },
+    "C2011A00129": {
+      "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6",
+      "scope": "Commencement table as enacted only. No subsequent status or application.",
+      "through": "2015-07-01"
+    }
+  },
+  "events": [
+    {
+      "id": "original-schedule",
+      "key": "NSW/1987-015/Sch1",
+      "kind": "insert",
+      "effective": "1987-09-01",
+      "known": "1987-08-28",
+      "span": "History p 3, Gazette 136 p 4809, s 2(4)(a)"
+    },
+    {
+      "id": "retired-schedule",
+      "key": "NSW/1987-015/Sch1",
+      "kind": "repeal",
+      "effective": "1999-12-03",
+      "known": "1999-12-03",
+      "span": "History pp 11, 17, 1999 No 85 Sch 4"
+    },
+    {
+      "id": "new-schedule",
+      "key": "NSW/1987-015/Sch1",
+      "kind": "insert",
+      "effective": "2022-04-13",
+      "known": "2022-04-13",
+      "span": "History pp 4, 17, 2022 No 8 Sch 5.6[2]"
+    },
+    {
+      "id": "purpose-1981",
+      "key": "C1901A00002/s15AA",
+      "kind": "insert",
+      "effective": "1981-06-12",
+      "known": "1981-06-12",
+      "span": "s 15AA, No 61 of 1981"
+    },
+    {
+      "id": "purpose-1984",
+      "key": "C1901A00002/s15AA",
+      "kind": "amend",
+      "effective": "1984-06-12",
+      "known": "1984-05-15",
+      "span": "s 15AA, No 27 of 1984"
+    },
+    {
+      "id": "materials-1984",
+      "key": "C1901A00002/s15AB",
+      "kind": "insert",
+      "effective": "1984-06-12",
+      "known": "1984-05-15",
+      "span": "s 15AB, No 27 of 1984"
+    },
+    {
+      "id": "purpose-2011",
+      "key": "C1901A00002/s15AA",
+      "kind": "replace",
+      "effective": "2011-12-27",
+      "known": "2011-06-27",
+      "span": "s 15AA, No 46 of 2011"
+    },
+    {
+      "id": "start-1",
+      "key": "C2011A00129/ss1-3-and-residual",
+      "kind": "commence",
+      "effective": "2011-11-03",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 1"
+    },
+    {
+      "id": "start-2",
+      "key": "C2011A00129/Sch1",
+      "kind": "commence",
+      "effective": "2011-11-03",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 2"
+    },
+    {
+      "id": "start-3",
+      "key": "C2011A00129/Sch2-Pt1",
+      "kind": "commence",
+      "effective": "2011-11-03",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 3"
+    },
+    {
+      "id": "start-4",
+      "key": "C2011A00129/Sch2-Pt2",
+      "kind": "commence",
+      "effective": "2011-12-27",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 4"
+    },
+    {
+      "id": "start-5",
+      "key": "C2011A00129/Sch3-Pt1",
+      "kind": "commence",
+      "effective": "2011-02-22",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 5"
+    },
+    {
+      "id": "start-6",
+      "key": "C2011A00129/Sch3-Pt2",
+      "kind": "commence",
+      "effective": "2011-11-03",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 6"
+    },
+    {
+      "id": "start-7",
+      "key": "C2011A00129/Sch3-Pt3-Div1",
+      "kind": "commence",
+      "effective": "2013-07-01",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 7"
+    },
+    {
+      "id": "start-8",
+      "key": "C2011A00129/Sch3-Pt3-Div2",
+      "kind": "commence",
+      "effective": "2014-07-01",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 8"
+    },
+    {
+      "id": "start-9",
+      "key": "C2011A00129/Sch3-Pt3-Div3",
+      "kind": "commence",
+      "effective": "2015-07-01",
+      "known": "2011-11-03",
+      "span": "s 2(1), table item 9"
+    }
+  ]
+}

@@ -18,3 +18,7 @@ The upstream CC0 dedication applies to its own work. Statutory material has sepa
 ## Updating a source
 
 Use a separate working branch. Review changes to rights, generated code, toolchain and input schema. Inspect changes to the two Git links, compare copied paths against the new commit, regenerate the digest records, and review the before and after counts. Preserve the old revision and record unmatched cases. Never assume that a moving `latest` link identifies the version used to generate a row.
+
+## Additional evidence
+
+The [historical inventory](inventory/README.md) identifies records from Isaacus and Umar Butler's [Open Australian Legal Corpus](https://doi.org/10.57967/hf/2833). See the inventory for the version, transformation, attribution and NSW notice. Legislative text from the dataset is excluded. [Change events](research/README.md) cite the legislation and historical notes used to encode them. [Decision records](authority/graph.json) link directly to official High Court of Australia judgments. The issue summaries and premise assignments are project annotations. No endorsement or independent legal review is implied.
