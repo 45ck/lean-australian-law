@@ -1,0 +1,45 @@
+{
+  "as_of": "2024-11-05",
+  "reviewed_on": "2026-12-14",
+  "NSW": {
+    "title": "act-1987-015",
+    "name": "Interpretation Act 1987 No 15",
+    "first_day": "2024-08-09",
+    "last_day": "2024-11-20",
+    "url": "https://legislation.nsw.gov.au/view/whole/pdf/inforce/2024-11-05/act-1987-015",
+    "pages": {
+      "2(2)": 7,
+      "24": 17,
+      "28": 18,
+      "29": 19,
+      "30": 19,
+      "30B": 21,
+      "33": 22,
+      "42": 28,
+      "43": 29,
+      "69A": 42,
+      "75": 44,
+      "80": 46
+    }
+  },
+  "Cth": {
+    "title": "C2004A02993",
+    "name": "Australian Citizenship Amendment Act 1984",
+    "url": "https://www.legislation.gov.au/C2004A02993/asmade/1984-01-22/text/original/pdf",
+    "pages": {"2(2)": 3}
+  },
+  "fragments": [
+    {
+      "source": "2(4)(b)",
+      "page": 7,
+      "form": "named_act",
+      "text": "section 2 (2) of the Australian Citizenship Amendment Act 1984 of the Commonwealth"
+    },
+    {
+      "source": "5(6)",
+      "page": 8,
+      "form": "section_list",
+      "text": "24, 28, 29, 30, 30B, 33, 42, 43, 69A, 75 and 80"
+    }
+  ]
+}

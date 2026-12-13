@@ -1,0 +1,28 @@
+{
+  "all_units": 200154,
+  "discrepancies": {
+    "failed_references": 0,
+    "invalid_destinations": 0,
+    "invalid_sources": 0
+  },
+  "in_force_units": 170985,
+  "input_sha256": "2947c0f9331df666166fd07571255e08a5645eead9338386593fd867509c5a27",
+  "matches_pinned_input": true,
+  "measurements": {
+    "act_provisions": 897475,
+    "act_titles": 1230,
+    "act_units": 96275,
+    "act_units_not_in_force": 19849,
+    "constitution_provisions": 242,
+    "constitution_titles": 1,
+    "constitution_units": 137,
+    "constitution_units_not_in_force": 1,
+    "instrument_provisions": 498036,
+    "instrument_titles": 4071,
+    "instrument_units": 74573,
+    "instrument_units_not_in_force": 9319,
+    "references": 204407
+  },
+  "subdivisions": 1224768,
+  "summary_mismatches": []
+}

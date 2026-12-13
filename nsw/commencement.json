@@ -1,0 +1,27 @@
+{
+  "jurisdiction": "NSW",
+  "instrument": "act-1987-015",
+  "rule": "2(4)",
+  "enacted": "https://legislation.nsw.gov.au/acts/1987-15.pdf#page=5",
+  "inputs": {
+    "NSW": {
+      "provision": "act-1987-015 s 2(2)",
+      "date": "1987-09-01",
+      "gazette": "NSW No 136, 28 August 1987, p 4809",
+      "source": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1987-015/lh#page=3"
+    },
+    "Cth": {
+      "provision": "C2004A02993 s 2(2)",
+      "date": "1987-05-01",
+      "gazette": "Commonwealth S68, 24 April 1987",
+      "source": "https://www.legislation.gov.au/C1948A00083/1987-12-18/1987-12-18/text/original/pdf#page=53",
+      "cross_check": "https://www.hcourt.gov.au/sites/default/files/eresources/2006/HCA/28.pdf#page=20"
+    }
+  },
+  "history": {
+    "original81": "1987-09-01",
+    "originalSchedule1": "1987-09-01",
+    "source": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1987-015/lh#page=3",
+    "identity": "https://legislation.nsw.gov.au/view/pdf/inforce/2022-12-21/act-1987-015/lh#page=17"
+  }
+}

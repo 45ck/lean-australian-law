@@ -1,0 +1,33 @@
+{
+  "AuLaw.Act.C1901A00002.Refs0.refs_ok": [],
+  "LexAustralis.both_required": [
+    "propext"
+  ],
+  "LexAustralis.commonwealth_count": [],
+  "LexAustralis.commonwealth_references": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LexAustralis.federal_later": [
+    "propext"
+  ],
+  "LexAustralis.has_started_iff": [
+    "Quot.sound",
+    "propext"
+  ],
+  "LexAustralis.historical_citations": [
+    "propext"
+  ],
+  "LexAustralis.historical_count": [],
+  "LexAustralis.missing_commonwealth": [
+    "propext"
+  ],
+  "LexAustralis.original_history": [
+    "propext"
+  ],
+  "LexAustralis.replacement_excluded": [
+    "propext"
+  ],
+  "LexAustralis.status_examples": []
+}

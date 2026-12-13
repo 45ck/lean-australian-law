@@ -1,0 +1,38 @@
+# Verification record
+
+Run on 14 December 2026 in a Linux workspace with Python 3.12.16. The reproducible checks run locally. There was no hosted CI or automatic publishing step.
+
+## Inputs
+
+[The source manifest](../sources.lock.json) pins two Git revisions, four data files and the vendored subset. [The replay digest](../corpus/baseline.json) covers the generated positive reference inputs separately.
+
+## Checks
+
+| Command | Observed result | Limit |
+| --- | --- | --- |
+| `make test` | 25 Python tests passed in three suites. All five targeted mutations failed their named test and the corrected copies passed. | Includes a bounded comparison over 320 synthetic positions, statuses and endpoint combinations. |
+| `make compare` | Both source revisions and all specified file digests matched. [Counts](comparison.json) reproduced. | The editions can differ. |
+| `make replay` | [204,407 checks](../corpus/replay.json) passed. All 13 summary measurements reconciled. | Runs a separate Python predicate on the published data. |
+| `lake build` | The 20-job local Lean 4.35.0 build succeeded. | Only the imported subset and local theorems are built. |
+
+The first pass counted inactive units with active ones. The six resulting mismatches led to [a two-unit regression test](../corpus/test_replay.py) and a corrected count. The reader retains 29,169 inactive units when it checks targets. The remaining 170,985 units are marked in force in the upstream representation.
+
+## Separate upstream check
+
+In a disposable checkout of [lean-aus-law at d203d72e](https://github.com/l0cka/lean-aus-law/tree/d203d72efe5a38d7e363e1699e230690b8cf1ee3), the following checks passed using its own Lean 4.16.0 toolchain and Python with the upstream dependencies available.
+
+```sh
+PYTHONPATH=python python3 -m unittest discover -s tests
+lake build AusLaw
+lake env lean AusLaw/SmokeTest.lean
+```
+
+This ran 13 upstream Python tests and built the kernel and smoke examples. One upstream unused-variable warning appeared in the theory smoke test. No full Federal Register harvest or generated proof rebuild was performed. Trying the CC0 kernel on the same older compiler failed at `String.ofList`. The public project therefore pins the CC0 project's own Lean version. Keep the two builds separate.
+
+## Proof scope
+
+[The axiom audit](axioms.json) covers twelve named declarations. Four have no axiom dependencies. The other eight use a subset of Lean's propositional extensionality, quotient soundness and classical choice. The audit rejects unapproved axioms, missing results and changes to the recorded dependency sets. It covers the listed declarations and their dependencies, not every theorem in both submodules.
+
+`Ref.ok` checks that a source exists and that a target is marked live. The historical NSW inventory checks presence in a named version without requiring current force. Keeping these predicates separate lets the model refer to an old commencement provision without claiming that it governs a current event.
+
+The independent Lean and Python implementations agreed on 61 outputs. These comprise 12 historical citation addresses and the full seven-by-seven matrix of two date inputs, including unknowns. The date calculation matched the recorded commencement of the original NSW provisions. See the [historical sources and assumptions](../nsw/HISTORY.md).
