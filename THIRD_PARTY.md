@@ -1,0 +1,20 @@
+# Attribution and sources
+
+This is independent research. Neither upstream author nor any government has endorsed this project.
+
+| Source | Pinned revision | How we use it |
+| --- | --- | --- |
+| [chaitanyarahalkar/australia-lean](https://github.com/chaitanyarahalkar/australia-lean) | [82e5af1d](https://github.com/chaitanyarahalkar/australia-lean/tree/82e5af1d5fd1c55c742222e23c77df9c91d45eeb) | Full Git submodule, plus fourteen unchanged Lean files in `AuLaw/`. We include the [CC0 1.0 dedication](AuLaw/LICENSE). |
+| [l0cka/lean-aus-law](https://github.com/l0cka/lean-aus-law) | [d203d72e](https://github.com/l0cka/lean-aus-law/tree/d203d72efe5a38d7e363e1699e230690b8cf1ee3) | External Git submodule. The comparison reads the author's pinned results locally. We found no licence grant at this revision. We include no copy of its source or result rows in the parent tree. |
+
+Both upstreams credit [lexifina/lean-us-law](https://github.com/lexifina/lean-us-law). [Lean Canadian Law](https://github.com/richardsondx/lean-canadian-law) inspired this project. Neither is an input to this build.
+
+## Import boundary
+
+[The source lock](sources.lock.json) records Git commits, toolchains and SHA-256 digests. Each imported Lean file keeps its upstream path. The seven kernel modules cover structures, indices, characters, words, faults, norms and logic. The remaining seven are the Constitution structure and index, the Acts Interpretation Act 1901 structure, index and reference list, and the two additional structure shards required by those references. The root `AuLaw.lean` is our import list. The rest of the upstream collection stays in the external checkout.
+
+The upstream CC0 dedication applies to its own work. Statutory material has separate terms. The Commonwealth source is the [Federal Register of Legislation](https://www.legislation.gov.au/help-and-resources/using-the-legislation-register/data-share-and-reuse), © Commonwealth of Australia. Upstream identifies the Commonwealth material as [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Confirm individual document exceptions before further reuse. NSW legislative material is © State of New South Wales. The [NSW notes](nsw/README.md) identify the selected passages and transformations. See the [NSW copyright notice](https://legislation.nsw.gov.au/view/pdf/asmade/sl-1996-490). This repository is unofficial.
+
+## Updating a source
+
+Use a separate working branch. Review changes to rights, generated code, toolchain and input schema. Inspect changes to the two Git links, compare copied paths against the new commit, regenerate the digest records, and review the before and after counts. Preserve the old revision and record unmatched cases. Never assume that a moving `latest` link identifies the version used to generate a row.

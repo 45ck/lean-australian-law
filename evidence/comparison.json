@@ -1,0 +1,35 @@
+{
+  "australia-lean": {
+    "distinct_pairs": 140,
+    "excluded": {
+      "other_basis": 17,
+      "outside_act_section_pair": 231
+    },
+    "input_rows": 404,
+    "selected_rows": 156
+  },
+  "classes": {
+    "different_designators": 12,
+    "multiple_rows": 15,
+    "path_unparsed": 19,
+    "same_designators": 59
+  },
+  "lean-aus-law": {
+    "distinct_pairs": 1007,
+    "excluded": {
+      "other_context": 3973,
+      "other_family": 2099,
+      "outside_act_section_pair": 5195
+    },
+    "input_rows": 12654,
+    "selected_rows": 1387
+  },
+  "left_only_pairs": 902,
+  "one_to_one": 90,
+  "revisions": {
+    "australia-lean": "82e5af1d5fd1c55c742222e23c77df9c91d45eeb",
+    "lean-aus-law": "d203d72efe5a38d7e363e1699e230690b8cf1ee3"
+  },
+  "right_only_pairs": 35,
+  "shared_section_pairs": 105
+}

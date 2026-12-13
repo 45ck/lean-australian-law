@@ -1,0 +1,9 @@
+name = "LeanAustralianLaw"
+version = "0.1.0"
+defaultTargets = ["LexAustralis"]
+
+[[lean_lib]]
+name = "AuLaw"
+
+[[lean_lib]]
+name = "LexAustralis"

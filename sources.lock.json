@@ -1,0 +1,37 @@
+{
+  "australia-lean": {
+    "inputs": {
+      "results/by-family/reference.jsonl": "0a959d0d71bcb905c362071e6633fe1e2eb21ab752aa41cc0bbe85c0682fb413",
+      "results/summary.json": "f79b7a42a8f259710fcd8c67635d50384e04ac170589330589d0191671f4fae1"
+    },
+    "repository": "https://github.com/chaitanyarahalkar/australia-lean",
+    "revision": "82e5af1d5fd1c55c742222e23c77df9c91d45eeb",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "vendored": {
+      "AuLaw/Act/C1901A00002/Index.lean": "404bcef62ca10c7db9ca40647c86750fd8aff6e33e53c6ead022e499a03bad1d",
+      "AuLaw/Act/C1901A00002/R0.lean": "712773023a7410704ab324ae213921fd0ce8612a75a57610b19eaf99aca5333e",
+      "AuLaw/Act/C1901A00002/S0.lean": "3bb26cb9927c2d365ff78e494cfc50edcc8fd6446aa61cb747e4679ea60e654c",
+      "AuLaw/Act/C1914A00012/S2.lean": "30ab5c0c7fd8bc3264b80ce43dff84855b1be277245851fe809fa93c52fb6400",
+      "AuLaw/Act/C2004A04858/S0.lean": "c9f260c4cd91d8925921c138ff229ca7178c74193473876e72e5e24c1498fecf",
+      "AuLaw/Const/Index.lean": "d555cfe6e67bdea6ce30a70773ee63895b90828398f2ac6dbe0676b793446d04",
+      "AuLaw/Const/S0.lean": "5bba8d07cc4440cebbaf0a33add407b820c710ce10a45b65984077b8bf72b218",
+      "AuLaw/Kernel/Basic.lean": "dc8ee0cf72bf537f0fce3dc54a6146e5779e50943edb33a71cb1de19df6bb172",
+      "AuLaw/Kernel/Chars.lean": "aca53e87a21a529502b9f887144585c47a63355aae1ed42e0229a0452b6ac264",
+      "AuLaw/Kernel/Fault.lean": "0bb392826da98162c1cd564c39f39c4dcb23dbed5e1b2b89ad960faa3d2073c5",
+      "AuLaw/Kernel/Index.lean": "a05758cdf6ed7b26f9501314a0f3d618b507057e2f9341d52541af571dfc2643",
+      "AuLaw/Kernel/Logic.lean": "6e9b18a4ba1b3a495d84c9e3f043d94f13fe959aaef7b0ca5e248d5272abe961",
+      "AuLaw/Kernel/Norm.lean": "4792aeea9383f232f6ec11eebe3aafa86f2ee6b896932f4d28657449ca46e359",
+      "AuLaw/Kernel/Words.lean": "a6b49cad15a94676e81c7e41bf16a03939dd249ed3358f0d50226ad0b2a3c1bd",
+      "AuLaw/LICENSE": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    }
+  },
+  "lean-aus-law": {
+    "inputs": {
+      "results/proved.jsonl": "90280575d169ba3bba6de6b84dc54f3b7d5c8259be681ddfcaf849f8a9db775a",
+      "results/summary.json": "42f907925c806fc013b48be8841c2ee9e87904d322188911d4418b15a951a84f"
+    },
+    "repository": "https://github.com/l0cka/lean-aus-law",
+    "revision": "d203d72efe5a38d7e363e1699e230690b8cf1ee3",
+    "toolchain": "leanprover/lean4:v4.16.0"
+  }
+}
