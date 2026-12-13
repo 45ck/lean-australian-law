@@ -1,0 +1,25 @@
+{
+  "axioms": {
+    "LexAustralis.Admission.arrangement_insufficient": [
+      "propext"
+    ],
+    "LexAustralis.Admission.continuity_needs_basis": [
+      "propext"
+    ],
+    "LexAustralis.Admission.credit_suffices": [
+      "propext"
+    ],
+    "LexAustralis.Admission.cutoff": [
+      "propext"
+    ],
+    "LexAustralis.Admission.no_automatic_relief": [
+      "propext"
+    ],
+    "LexAustralis.Admission.outstanding_original": [
+      "propext"
+    ]
+  },
+  "outputs": 969,
+  "result_sha256": "a47beec32bd1350c64f8aa809b58572314377774866f6f8ec868489f0b9bb990",
+  "source_pdf_sha256": "be46ec5a83e6229e615bf7f8ddf8f5b15182e1fc528997f51b381d7e769a4156"
+}

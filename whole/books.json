@@ -1,0 +1,23 @@
+{
+  "archive_bytes": 952865372,
+  "excluded": {
+    "norfolk_island": 213
+  },
+  "framed_sha256": "93ba38995c9a985d3e7a7a730f23570c3b3852f44a32e7d8a9aede17f6e23c57",
+  "index_sha256": "4d95ae1241c9e3bfd16de475e7a2599d552dea0370ec067c76e1660da9aaa9ba",
+  "totals": {
+    "C": {
+      "P": 4661,
+      "S": 27482,
+      "bytes": 733772426,
+      "characters": 731104103
+    },
+    "N": {
+      "P": 1418,
+      "S": 798,
+      "bytes": 217277926,
+      "characters": 216608233
+    }
+  },
+  "versions": 34359
+}

@@ -1,0 +1,20 @@
+{
+  "by_stage_and_category": {
+    "bill-passed-heading": 74,
+    "bill-passed-listing": 1,
+    "bill-second-print": 1,
+    "board": 41,
+    "gazette": 7
+  },
+  "definitions": 124,
+  "framed_sha256": "c73fbe060aa920e27cc18d1ba53629ef42ad3248773048b4038c2606cabf03cf",
+  "kernel_receipt": "verified 124 #[74, 1, 1, 41, 7] 2583927 wrong-type-rejected",
+  "metadata_sha256": {
+    "agency": "4c2981720f61760b48abdb7811cd83de92555ef0b72b67cbea253cf6be2e7d29",
+    "pages": "9c9e5d8af287ee6f72df4eced0be0345d7aaa0a9777de71b46495a6ed1546443",
+    "recent": "f90e41a31468fdda2a2c30aef28ee0cb196aaf342d8c05151b1835e043c9eb52"
+  },
+  "pages": 1531,
+  "pdf_bytes": 41230027,
+  "utf8_bytes": 2583927
+}

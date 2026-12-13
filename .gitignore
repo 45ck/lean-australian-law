@@ -8,3 +8,10 @@ __pycache__/
 local/
 review/
 *.log
+*.parquet
+*.olean
+books.dat
+books.tmp
+/Volumes/
+/register/var/cache/
+/var/cache/

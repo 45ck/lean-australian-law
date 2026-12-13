@@ -1,0 +1,849 @@
+{
+  "board": [
+    {
+      "blank_pages": 0,
+      "bytes": 332745,
+      "extracted_sha256": "3c404f4d09719cf04eb6a247ac5313e6f3fd124d9fb44c027cb7e21021ff8a58",
+      "file": "0.pdf",
+      "label": "NSW Admission Board Rules 2015",
+      "pages": 26,
+      "sha256": "be46ec5a83e6229e615bf7f8ddf8f5b15182e1fc528997f51b381d7e769a4156",
+      "url": "https://lpab.nsw.gov.au/documents/rules/nsw_admission_board_rules_2015_30_june_2026.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 147497,
+      "extracted_sha256": "435c86701e45a9c96b45ff26b52fde3b7847213fff8ea14e84a81c4d8323bd82",
+      "file": "1.pdf",
+      "label": "NSW Admission Board Fifth Amendment Rule 2025",
+      "pages": 1,
+      "sha256": "f1798bae3da6c573fe3c0e784f138bc115f37f9f1cc264532f2041505c65183e",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Fifth_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 79902,
+      "extracted_sha256": "77cd1862d52b0113ff0a39ceed4e5ffecdcb5b6f2096df062d352e09d5f52cf7",
+      "file": "2.pdf",
+      "label": "NSW Admission Board Sixth Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "9edca720a03da1fe6f6816ca44d64b7b6e09cf4162b346b52c61ae045a95785f",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Sixth_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 78627,
+      "extracted_sha256": "f27897bf5bbd1643c3291f5c2a474a329dde751d9dba80cc3731edcdaddd12c0",
+      "file": "3.pdf",
+      "label": "NSW Admission Board Seventh Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "b394fa7d2ffd4dd6519c9a5b8bd02ae1b78570a69d59f8ffa34caa623738a5cc",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Seventh_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 130036,
+      "extracted_sha256": "a5191f349fd725e941c72d3efd7c88e4f7dc6002c93d5eb233eeccdb2885a073",
+      "file": "4.pdf",
+      "label": "NSW Admission Board Eighth Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "e8cc1a705873c9d552c264ac1faaf0e45f36ebb79b6926a9eb526abe54a3804d",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Eighth_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 165898,
+      "extracted_sha256": "64ed494a1af939a01032d2518e9ef1cc363959d6fc7b8497fd8de78f41791cca",
+      "file": "5.pdf",
+      "label": "NSW Admission Board Eighth Amendment Rule 2025 - erratum",
+      "pages": 1,
+      "sha256": "c66dcef031a4ce21f31120a91c608d7a14c1915ae5856cbe45beafd83385df6b",
+      "url": "https://lpab.nsw.gov.au/documents/rules/nsw_admission_board_eighth_amendment_rule_2025_erratum.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 81834,
+      "extracted_sha256": "39857a7407f21b408df5b1274ee7aa42212f36e485bf90af475f13532c86d565",
+      "file": "6.pdf",
+      "label": "NSW Admission Board Ninth Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "22facb3b6579e165ad2d97f67bf23c97062710c15b02e0f13bf2b54259e78b19",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Ninth_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 98451,
+      "extracted_sha256": "229fd1e44153b08bf1aa226d8b07b1b3bb070a2f6c3eb119e6dd31ef84e67e70",
+      "file": "7.pdf",
+      "label": "NSW Admission Board Tenth Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "344a7612f47f6a37c200eaa6c9721b2ffbe9062b6ca94a92807e087433f1f5bd",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Tenth_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 91518,
+      "extracted_sha256": "e1bf15c47b3abb6c38b5eb0a8e80b96da2c5236e7a088623d4d7f414512045ca",
+      "file": "8.pdf",
+      "label": "NSW Admission Board Tenth Amendment Rules 2025 - erratum",
+      "pages": 1,
+      "sha256": "67b3637674e7f3095b1b0e524dbd37a84878ff614509ca30d7ff9b0fb0b9debb",
+      "url": "https://lpab.nsw.gov.au/documents/rules/nsw_admission_board_tenth_amendment_rule_2025_errata.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 100122,
+      "extracted_sha256": "f22097896fb216de50fe2ba86a7f58cefaee247eceb6db9bc07d24e08b31bb16",
+      "file": "9.pdf",
+      "label": "NSW Admission Board (Third Fees) Rule 2025",
+      "pages": 1,
+      "sha256": "194122951e8c2345d83d1d40b2320140ca849687ac6ce1d9ae21c6d67813a6b9",
+      "url": "https://lpab.nsw.gov.au/documents/rules/NSW_Admission_Board_Third_Fees_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 104723,
+      "extracted_sha256": "a70a296a19f51312923ffd2a89a4c358a9379787ef50684478b4bc50d19e4cd8",
+      "file": "10.pdf",
+      "label": "NSW Admission Board Amendment (Fees) Rule 2026",
+      "pages": 3,
+      "sha256": "65bd1695cb5c1c1132030df6fbfcba3f2ab5ae6a25a21d88a7cd24c58bfa3bd2",
+      "url": "https://lpab.nsw.gov.au/documents/rules/nsw_admission_board_amendment_fees_rule_2026.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 809540,
+      "extracted_sha256": "24488178fd62283a94a13e0b2e911e6d17ddaae5e67e298d14e5cccbd98a59c6",
+      "file": "11.pdf",
+      "label": "NSW Admission Board Further Amendment (Fees) Rule 2026",
+      "pages": 4,
+      "sha256": "92491273b20a7b8a86ae0c3b8ddf38e47f371d18611877007daa995c38398375",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/2026-10_433-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 1637562,
+      "extracted_sha256": "67591ce864616d3e99080e818853697dfaa26b3018a69067763d2c6be6385181",
+      "file": "12.pdf",
+      "label": "NSW Admission Board Further Amendment (Fees) Rule 2026 - erratum",
+      "pages": 2,
+      "sha256": "b1a910e7942e04274dde06c96e940e7736450c1ae80cc4c2110e0af2c1d2e7b7",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/2026-10_448-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 441754,
+      "extracted_sha256": "022afbf334c9a7d78bbd68e6ca6faf447822ef83646bf338d13986ed0bad6595",
+      "file": "13.pdf",
+      "label": "Public Notaries Appointment Rules",
+      "pages": 16,
+      "sha256": "d693f4be86fa33377647d85eb944783d9715f39dd989441a05a118903b8781c4",
+      "url": "https://lpab.nsw.gov.au/documents/rules/public_notaries_appointment_rules_consolidated_3_july_2026.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 562643,
+      "extracted_sha256": "92f2c9289a7fc65b343fca003781adc14f8382b9db3739241ebb550a4bdaa6ad",
+      "file": "14.pdf",
+      "label": "Public Notaries Appointment Amendment (Second Fee) Rule 2024",
+      "pages": 2,
+      "sha256": "ec67e3531a64053285b8394ddeffbd8d41e9d22e27ead9005271b062ad5dc818",
+      "url": "https://lpab.nsw.gov.au/documents/rules/Public_Notaries_Appointment_Amendment_Second_Fees_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 559590,
+      "extracted_sha256": "c21e672e1673cef3384791c0b82bb4cbd728b81ee2dc7f73dc78fa0f0683cb52",
+      "file": "15.pdf",
+      "label": "Public Notaries Appointment Amendment (Fees) Rule 2025",
+      "pages": 2,
+      "sha256": "844578ee0d204d12da84cdb0a9cb96ef657b01dc093907efd6bbd63fc7791cd5",
+      "url": "https://lpab.nsw.gov.au/documents/rules/Public_Notaries_Appointment_Amendment_Fees_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 79095,
+      "extracted_sha256": "b29f2be0d2cc066652b7c76c40cf9f2fb6743b55f70b10b467764b9e12b8aff7",
+      "file": "16.pdf",
+      "label": "Public Notaries Appointment Second Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "04e51cf970b8dddb181b6fd84dfe45b49458a6fa01d8fa0476adb72d5053bb5b",
+      "url": "https://lpab.nsw.gov.au/documents/rules/Public_Notaries_Appointment_Second_Amendment_Rule_2025.doc.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 124952,
+      "extracted_sha256": "22c260c74b8b4903c0872df9545712bd78e8da23544c22e8ca1f9a3b35d6ce60",
+      "file": "17.pdf",
+      "label": "Public Notaries Appointment Amendment Rule 2025 - erratum",
+      "pages": 1,
+      "sha256": "646baa521dcf984000e38b6e5d6682106bcadd0e3c500d5b596cd14c1c861a3a",
+      "url": "https://lpab.nsw.gov.au/documents/rules/Public_Notaries_Appointment_Amendment_Rule_2025_-_erratum.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 101180,
+      "extracted_sha256": "497ec3b2d5999325e17d174e89610e21a935daade0aa4c224c43a70d0bdfd627",
+      "file": "18.pdf",
+      "label": "Public Notaries Appointment Third Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "996ba73fd21a37d038b66a287f1095627d1b6cd47ea6fc0c471286a453f62d43",
+      "url": "https://lpab.nsw.gov.au/documents/rules/Public_Notaries_Appointment_Third_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 144758,
+      "extracted_sha256": "fb8657149573a7dcb32b28d55169a6a01394914205a95d661882871f3738eeff",
+      "file": "19.pdf",
+      "label": "Public Notaries Appointment Amendment (Fees) Rule 2026",
+      "pages": 1,
+      "sha256": "153a29705664df0077f77de30360bc8f3daea95f5d4da5c5ff2e49907feb81be",
+      "url": "https://lpab.nsw.gov.au/documents/rules/public_notaries_appointment_amendment_fees_rule_2026.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 279608,
+      "extracted_sha256": "d804030f848e0e9acdfd8a63d1e2b2c1d9b42c7f22a09268a8d58fe77def2d1a",
+      "file": "20.pdf",
+      "label": "Public Notaries Appointment Amendment (Fees) Rule 2026 - erratum",
+      "pages": 1,
+      "sha256": "725c4aa75e498322f3af3849995c092bff25b092ab455ffab2bead103a9ca348",
+      "url": "https://lpab.nsw.gov.au/documents/rules/public_notaries_appointment_amendment_fees_rule_2026_erratum.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 126191,
+      "extracted_sha256": "9c63090a1a715d7ecc12759d0fcd2b20952dd34a509da27764e5facc52c6cec7",
+      "file": "21.pdf",
+      "label": "Public Notaries Appointment Amendment (Fees) Rule 2026 - erratum",
+      "pages": 1,
+      "sha256": "396117811b4841b5bb0040b0a340273da8a07532b4d42651f11235073e64042d",
+      "url": "https://lpab.nsw.gov.au/documents/rules/public_notaries_appointment_amendment_fees_rule_2026_erratum_2.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 588517,
+      "extracted_sha256": "9c118553672500fdd073c5a7e69d99543db04ca1e82d45afdbe3efb968cf004c",
+      "file": "22.pdf",
+      "label": "NSW Admission Board Rules 2015",
+      "pages": 18,
+      "sha256": "af9fcfd8bab06759f65336b575f657d7154baddc4120b5728d79401aff3010f2",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Rules_2015_as_at_17_July_2015.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 400443,
+      "extracted_sha256": "140a00d04107c2ed288b30b56f026de1966c02659cb9b9d180307edcf86a4123",
+      "file": "23.pdf",
+      "label": "NSW Admission Board Rules 2015",
+      "pages": 20,
+      "sha256": "7a06edf39d1ad9090d8a3756cc78b300faee0a60a162f8448384815048cb76dd",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Rules_2015_as_at_8_August_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 119915,
+      "extracted_sha256": "3790b521a4f0b01fdc9adf8331f9672b53f87212d4ac51872b8b2ca51a688adb",
+      "file": "24.pdf",
+      "label": "NSW Admission Board Fifth Amendment Rule 2024",
+      "pages": 1,
+      "sha256": "3687713cde82377a301cd0c3439d24564de1977b159962c9eb65247bc0d05d20",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Fifth_Amendment_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 161238,
+      "extracted_sha256": "ef1d50108b4bb7e0b2e767683bc69cbbc36bf8c87d3c58a1bbfcf2798a1bd226",
+      "file": "25.pdf",
+      "label": "NSW Admission Board Sixth Amendment Rule 2024",
+      "pages": 3,
+      "sha256": "c0254f24616f67a8d6d9dd6383bd5b3141b385ab14939d51a1638ac98ff9379d",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Sixth_Amendment_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 111822,
+      "extracted_sha256": "709bedbc55b7bdab63e729d059ed694eff75cf19c736abaa0188ae2a070c1599",
+      "file": "26.pdf",
+      "label": "NSW Admission Board Seventh Amendment Rule 2024",
+      "pages": 1,
+      "sha256": "5743be73440219000cfe83a937608132f475bac1f31bdf1208a852509420b1f6",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Seventh_Amendment_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 113369,
+      "extracted_sha256": "5d725e673c52a5c87ce2da3686032d1d6a399acaedeac836e78f7cf5b4fda83d",
+      "file": "27.pdf",
+      "label": "NSW Admission Board (withdraw without penalty) Amendment Rule 2024",
+      "pages": 1,
+      "sha256": "b0d8b6135c59020008d45a04dc4dafe8a242cd4738b109d85ba2434781b3594e",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_withdraw_without_penalty_Amendment_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 114985,
+      "extracted_sha256": "c8b4b02100be5bbb0a6a0f52fe0d0609699a74ce2bbafedb340b6943f044fac7",
+      "file": "28.pdf",
+      "label": "NSW Admission Board Eight Amendment Rule 2024",
+      "pages": 1,
+      "sha256": "939d2a888f5436095147ccce57c63761b42229e8112ada34797a2ee6e952cfdc",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Eighth_Amendment_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 147251,
+      "extracted_sha256": "13e93b061333dcb53e5a70b346ff956574e22df2ac565feeabb9e16346c5808d",
+      "file": "29.pdf",
+      "label": "NSW Admission Board Ninth Amendment Rule 2024",
+      "pages": 4,
+      "sha256": "273e1e2d80218a556d315cacb7b6dc8a1afa935bc9617c88fe853f21a00fa4c2",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Ninth_Amendment_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 550147,
+      "extracted_sha256": "72b09ca87cb1db267f1303ef2fad02173ae396ab543101c0bbb677fb48279d81",
+      "file": "30.pdf",
+      "label": "NSW Admission Board Ninth Amendment Rule 2024 - Errata",
+      "pages": 2,
+      "sha256": "9bcf0f84480c9715acd87cfeff0be868435216455edf6d34cdaf40c59075f0d0",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/2025-1_8-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 181029,
+      "extracted_sha256": "f024baf732bcc5728d0b102dc98271c8495ea224d1b735d0b5a000d05ecdd5bd",
+      "file": "31.pdf",
+      "label": "NSW Admission Board Amendment (Fees) Rule 2024",
+      "pages": 3,
+      "sha256": "dda0b0d6d7f43b1ab348b19f1f7ee91699cf8345d349b4ba2a1bc0defbf809dc",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Amendment_Fees_Rule_2024_Erratum.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 49440,
+      "extracted_sha256": "d32e07ad766393e1441ab465ad24e2d1ee337f3577dfbf3f30a1064615a98d55",
+      "file": "32.pdf",
+      "label": "NSW Admission Board First Amendment Rule 2025",
+      "pages": 3,
+      "sha256": "8cc964daecf5c32ffe72a2097de71ba5d4c97eed9d00148f349eec99fe3d6dbe",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_First_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 87495,
+      "extracted_sha256": "1538adec9208bae220a97fe86b85793fd7d21d22c7d4ee3413e177a079ba0b97",
+      "file": "33.pdf",
+      "label": "NSW Admission Board Second Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "f7236c66b3c09cf61ffd44e63434ab1377c93f381ebc3d10bdea5475e198d8ad",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Second_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 554557,
+      "extracted_sha256": "f20be13845b3c6ee95c435fd24ce04b87340ecfcd35f0a246d5e008bf3769946",
+      "file": "34.pdf",
+      "label": "NSW Admission Board Second Amendment Rule 2025 - Errata",
+      "pages": 2,
+      "sha256": "2582800d9d1b7bfb3c1d7cff93b03d0e45642e797dc72dae0267bf597681f73f",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Second_Amendment_Rule_2025_-_Erratum.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 640871,
+      "extracted_sha256": "f0234a5366930a4e45c0eda5b0ce99f0eb2b34aaaf6a7c9898146e125e7249b0",
+      "file": "35.pdf",
+      "label": "NSW Admission Board Amendment (Fees) Rule 2025",
+      "pages": 4,
+      "sha256": "f719b024376a7a70120edfc8b5742bd9e6f30a4001f97a344fff89c7e69dfce3",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Amendment_Fees_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 490900,
+      "extracted_sha256": "a7318e04db131f546cfe582202f0686e575a01b4e8aaf76fb14d9864b5c1519e",
+      "file": "36.pdf",
+      "label": "NSW Admission Board Third Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "2b5f6c0fe16de2138afb645e6480ff9bad0f2083e9198645d88b16626e7ab595",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Third_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 491056,
+      "extracted_sha256": "f9c8eda704b9def85b2b6b5aa448916e5f3a85bf1750a61bcf5bb84fdc731f25",
+      "file": "37.pdf",
+      "label": "NSW Admission Board Fourth Amendment Rule 2025",
+      "pages": 2,
+      "sha256": "fe02e6e4a6e6c99cf6c89742ab9f05b87014acf0e2e203ebe5903c858b2c2213",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/NSW_Admission_Board_Fourth_Amendment_Rule_2025.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 123827,
+      "extracted_sha256": "845fbd25654f5a1a329ec5096a521f06a513fefb4fa1a32dfbc23b15075398c6",
+      "file": "38.pdf",
+      "label": "Public Notaries Appointment Amendment (Fees) Rule 2024",
+      "pages": 1,
+      "sha256": "b5d817ca05e4fcbaea1a6e1c633008995483b3cdcbb08f97c96f4a8a71741126",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/Public_Notaries_Appointment_Amendment_Fees_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 607885,
+      "extracted_sha256": "9826063b202f2a04532d1d84ce82da1823fb91522fbc50570e7a25126d1ffe8a",
+      "file": "39.pdf",
+      "label": "Public Notaries Appointment Amendment (Miscellaneous) Rule 2024",
+      "pages": 5,
+      "sha256": "02949110db458a62fd08ce0671cd6a6623d92ea3d4a6a7aa744a622a0a0605a2",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/Public_Notaries_Appointment_Amendment_Miscellaneous_Rule_2024.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 562643,
+      "extracted_sha256": "92f2c9289a7fc65b343fca003781adc14f8382b9db3739241ebb550a4bdaa6ad",
+      "file": "40.pdf",
+      "label": "Public Notaries Appointment Amendment (Second Fee) Rule 2024",
+      "pages": 2,
+      "sha256": "ec67e3531a64053285b8394ddeffbd8d41e9d22e27ead9005271b062ad5dc818",
+      "url": "https://lpab.nsw.gov.au/content/dam/dcj/legal-professional-admission-board/documents/rules/Public_Notaries_Appointment_Amendment_Second_Fees_Rule_2024.pdf"
+    }
+  ],
+  "gazettes": [
+    {
+      "blank_pages": 0,
+      "bytes": 1207398,
+      "extracted_sha256": "a6a83ad4347a8532144cec74927ede6c7d221cbdd5ed7006883fa584529d6053",
+      "file": "g0.pdf",
+      "pages": 12,
+      "sha256": "eb8bf16c42a96dadc063f3cdfd66225ecb6a573f1b721b748868a82be53cea2a",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/8/2026-8_329-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 1234714,
+      "extracted_sha256": "d4e56618cabcff66699185fea48d2488df9d2339c8d189c1d24d659f53a0590f",
+      "file": "g1.pdf",
+      "pages": 6,
+      "sha256": "b81572388c00f5c2418dd0cd01e09029e968084d2be93e205d7ff7d855baaa15",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/4/2026-4_148-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 631833,
+      "extracted_sha256": "29311c2672e620067c4ee6a0677267fa9e0f8f096f71a478f6e9b60aae95d606",
+      "file": "g2.pdf",
+      "pages": 4,
+      "sha256": "15ec918340c350fd99b4302a510e393e2240ba35c1cc630d5e58f21df75f1e88",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/3/2026-3_122-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 1500707,
+      "extracted_sha256": "2726fb77cb4eebe43bccc0c19b6af00af2e9b24870305fc1a297f8ca54834af8",
+      "file": "g3.pdf",
+      "pages": 13,
+      "sha256": "442e5588841b6c8297f9b0b0d2cfdc48678c8d7d8d6bdc358e7c286f847ce2a5",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/2/2026-2_43-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 798104,
+      "extracted_sha256": "a22164a3a43c9e5370859f405a946bd923bbd918c54e4721986acbdebeec3692",
+      "file": "g4.pdf",
+      "pages": 8,
+      "sha256": "b03077f615962803806a93be130dbf79a8d4ebbc6ffde3c81ed300283f267c31",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/10/2025-10_449-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 1745221,
+      "extracted_sha256": "1632e35819e65541c2c70406cff718db8479197ecb61b8d7103fb0108a6a75e2",
+      "file": "g5.pdf",
+      "pages": 25,
+      "sha256": "ea4ca9de983e8a23a31bd7b73bd00e2da8f1fe7f2d4f9b7f935d0b478dc5ca73",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/9/2025-9_360-gazette.pdf"
+    },
+    {
+      "blank_pages": 0,
+      "bytes": 801010,
+      "extracted_sha256": "4eebc40c46bee93330771837165475a4089f87587a1d2c561b491c7f12f7f84c",
+      "file": "g6.pdf",
+      "pages": 12,
+      "sha256": "bed0f8d69881ed9d576b61c5e1eb23b5ad50c7724306860c3708238c4e5ec023",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/5/2025-5_192-gazette.pdf"
+    }
+  ],
+  "index_bytes_sha256": {
+    "lpab": "60ff56ea687f1b8583b7ef37c96de47771a609d262aa9c5b76740be18f371594",
+    "res": "a4d3717155b5ac3854e64ca1ab63dcbab19b7b753fb3907e6bccb7b833044df4"
+  },
+  "index_urls": [
+    "https://lpab.nsw.gov.au/publications-resources/legislation-and-rules.html",
+    "https://www.resources.nsw.gov.au/resources-regulator/safety/advice-and-resources/gazettals/current-and-force"
+  ],
+  "resources": [
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "329: 14/08/2026",
+      "locator": "329-2",
+      "title_sha256": "43fd19a6f52b9ad7831518bbf2eceaffdf956913080d2da6244cd1eaeed11fbe",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/8/2026-8_329-gazette.pdf#page=5"
+    },
+    {
+      "basis": "WHS Act 2011WHS (MPS) Act 2013",
+      "listing": "148; 17/04/2026",
+      "locator": "148-2",
+      "title_sha256": "9ccde2f9fe8661e70432efc23c91799a52166311745cae11633d5314ae9ed508",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/4/2026-4_148-gazette.pdf#page=6"
+    },
+    {
+      "basis": "WHS(MPS) Reg 2022",
+      "listing": "122; 27/03/2026",
+      "locator": "122-1",
+      "title_sha256": "d55f5feff70053e78ee041fe853e00a9a764e40b78e11e2cfdc354ab6893d7b9",
+      "type": "Ancillary reports",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/3/2026-3_122-gazette.pdf#page=2"
+    },
+    {
+      "basis": "WHS(MPS) Reg 2022",
+      "listing": "43: 06/02/2026",
+      "locator": "43-4",
+      "title_sha256": "325b0de1cba8d15df11ced138ded82b38a9c96a3a49354de4a10ceac19e28dc5",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2026/2/2026-2_43-gazette.pdf"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "449; 31/10/2025",
+      "locator": "449-1",
+      "title_sha256": "e3976c58fe4744deb4c0b9d150194a28fd64c9b0397b94928ed40461f797d21c",
+      "type": "Ancillary reports",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/10/2025-10_449-gazette.pdf"
+    },
+    {
+      "basis": "WHS Act 2011 WHS (MPS) Reg 2022",
+      "listing": "360: 05/09/2025",
+      "locator": "360-4",
+      "title_sha256": "5bbeb3514ccae1cb164abe82081e68271a77a96ff0b83996cd1e5197bbe65a10",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/9/2025-9_360-gazette.pdf#page=6"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "192: 16/05/2025",
+      "locator": "192-1",
+      "title_sha256": "43ebfbac782fddf50415ca85eafc3ab2e07f9f806236ce2b8e54fb3920861fef",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/5/2025-5_192-gazette.pdf#page=2"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "192: 16/05/2025",
+      "locator": "192-2",
+      "title_sha256": "b5e75d05c621a2715eb85d7cfe8d9d0a69b9bccc93d1180961651b9d1df954a3",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2025/5/2025-5_192-gazette.pdf#page=3"
+    },
+    {
+      "basis": "WHS Reg 2017",
+      "listing": "265: 12/07/2024",
+      "locator": "7534",
+      "title_sha256": "b9280edd1f9c5acf9226f7eaea85546217297f2d0b5f523245badd0fe71b525f",
+      "type": "Exemption",
+      "url": "https://gazette.nsw.gov.au/gazette/2024/7/2024-7_265-gazette.pdf"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "244: 28/06/2024",
+      "locator": "1212",
+      "title_sha256": "a98598db7e69951b4bff67bc1b51f79df3e081af826cc79fe23f92f99f73f6cb",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2024/6/2024-244.pdf#page=4"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "288: 26/07/2024",
+      "locator": "288-5",
+      "title_sha256": "9bbda5c42fc0c0b3af57322562e0c7293cd63f17c21c9f90b83d944845247dc6",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2024/7/2024-7_288-gazette.pdf#page=12"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "346: 06/09/2024",
+      "locator": "346-1",
+      "title_sha256": "8702e0e71249fb2fbd6cc4f9bb42d782f97b25e304b090b0de302bf1a74fa845",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2024/9/2024-9_346-gazette.pdf"
+    },
+    {
+      "basis": "WHS Reg 2017",
+      "listing": "476: 13/10/2023",
+      "locator": "1884",
+      "title_sha256": "3e1bdbec659c53e78f043007fa31637f2196805baa24150660f383f1ec56f6d3",
+      "type": "Exemption",
+      "url": "https://gazette.nsw.gov.au/gazette/2023/10/2023-476.pdf#page=10"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "420: 09/09/2022",
+      "locator": "1776",
+      "title_sha256": "99a92c9afd33f096af490f820bed73d00719c742e9dffec6bef4035983fa56b6",
+      "type": "Ancillary Reports",
+      "url": "https://gazette.nsw.gov.au/gazette/2022/9/2022-420.pdf#page=41"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2022",
+      "listing": "420: 09/09/2022",
+      "locator": "1775",
+      "title_sha256": "d7274bd7b682702adc5c94d45cfc1452507dcc44796e7708ca81f8595a1ce943",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2022/9/2022-420.pdf#page=34"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2014",
+      "listing": "16: 24/01/2020",
+      "locator": "317",
+      "title_sha256": "c7e23b6f2931b8ec7c4835aaac8e64c5e13b39b6333c5a45455a24e47a4448b2",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2020/1/2020-16.pdf#page=9"
+    },
+    {
+      "basis": "WHS Reg 2017",
+      "listing": "39: 28/02/2020",
+      "locator": "691",
+      "title_sha256": "1bbfcfdcb279b20c933741dd58601df1227a45052e04c11defda445b8c28103d",
+      "type": "Exemption",
+      "url": "https://gazette.nsw.gov.au/gazette/2020/2/2020-39.pdf#page=10"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2014",
+      "listing": "207: 11/09/2020",
+      "locator": "3973",
+      "title_sha256": "298f23e00aad2ccdbfc9ab7cdef75fb4c5527164c3904e2588ff49695492d868",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2020/9/2020-207.pdf"
+    },
+    {
+      "basis": "WHS Reg 2017",
+      "listing": "116: 05/06/2020",
+      "locator": "2314",
+      "title_sha256": "e9c39db54fc282f397d365ec92d70100d3ba5eedb65e5994683e62a3a0bcb4d8",
+      "type": "Exemption",
+      "url": "https://gazette.nsw.gov.au/gazette/2020/6/2020-116.pdf#page=30"
+    },
+    {
+      "basis": "WHS Act 2011",
+      "listing": "17: 22/02/2019",
+      "locator": "392",
+      "title_sha256": "cf1c6bb319c539b8dfcd888e209696c4843a1c4647bd7ece58064c18b65bbd58",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2019/2/2019-17.pdf#page=17"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2014",
+      "listing": "12: 02/02/2018",
+      "locator": "476",
+      "title_sha256": "61ed32ab443313b92ac9173d1a1e8bfbca9b16eee43a637749aa5981bfd26200",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2018/2/2018-12.pdf#page=7"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2014",
+      "listing": "23: 23/02/2018",
+      "locator": "786",
+      "title_sha256": "cf87959710f3660d47e4faa4e367083f5a362a57f65ad2fa9727e2b9085b49fd",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2018/2/2018-23.pdf#page=14"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2014",
+      "listing": "52: 25/05/2018",
+      "locator": "3063",
+      "title_sha256": "6f971c06dd1af78a379b1cfad3fbd1557c56e47ade32d860eb1b44a4eec8ea6a",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2018/5/2018-52.pdf#page=68"
+    },
+    {
+      "basis": "WHS (MPS) Reg 2014",
+      "listing": "21: 24/03/2016",
+      "locator": "528",
+      "title_sha256": "74c3290fc0180140282670956b54c01de82d680bd4385c06826b8f259140cbe4",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2016/3/2016-21.pdf#page=9"
+    },
+    {
+      "basis": "WHS (Mines) Reg 2014",
+      "listing": "8: 30/01/2015",
+      "locator": "119",
+      "title_sha256": "c97213e080e425b59096ede771b850ab1352d39d8327a6dfc3c8ecc1a7826586",
+      "type": "Order",
+      "url": "https://gazette.nsw.gov.au/gazette/2015/1/2015-8.pdf#page=9"
+    },
+    {
+      "basis": "CMHS Reg 2006",
+      "listing": "159: 22/11/2013",
+      "locator": "5314",
+      "title_sha256": "fb3cb5fb66deacb642053a67f2064fd069883b9a33cce99af7af395da41c6fac",
+      "type": "Exemption",
+      "url": "https://gazette.nsw.gov.au/gazette/2013/11/2013-159.pdf#page=8"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "113: 20/09/2013",
+      "locator": "4144",
+      "title_sha256": "a42627fc9f61bca12594a666c1d2b86af5689b15d3b0279dd474e3c838733a25",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2013/9/2013-113.pdf#page=14"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "38: 21/04/2011",
+      "locator": "2678",
+      "title_sha256": "a6403a3e201634e31e1fa8718ca3a6640ab512921fa732df00e7a2b60fe510eb",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2011/4/2011-38.pdf"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "88: 09/09/2011",
+      "locator": "5470",
+      "title_sha256": "c503e7351e71b7f17db3978a17e766a8f9cd6121c62a7a642fd964ea94a9a292",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2011/9/2011-88.pdf#page=8"
+    },
+    {
+      "basis": "MHS Act 2004",
+      "listing": "111: 18/11/2011",
+      "locator": "6603",
+      "title_sha256": "c503e7351e71b7f17db3978a17e766a8f9cd6121c62a7a642fd964ea94a9a292",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2011/11/2011-111.pdf#page=13"
+    },
+    {
+      "basis": "CMHS Reg 2006",
+      "listing": "41: 19/03/2010",
+      "locator": "1289",
+      "title_sha256": "ce7be4d39f12de3b258f16d6f010a93c54378e5994372ff87a7c6bac8bb74ca5",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2010/3/2010-41.pdf#page=3"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "93: 26/06/2009",
+      "locator": "3601",
+      "title_sha256": "4c5365a4ff48207934581b31c45f217608d1926921972942470eea585020660f",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2009/6/2009-93.pdf#page=23"
+    },
+    {
+      "basis": "MHS Act 2004",
+      "listing": "87: 12/06/2009",
+      "locator": "3047",
+      "title_sha256": "c503e7351e71b7f17db3978a17e766a8f9cd6121c62a7a642fd964ea94a9a292",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2009/6/2009-87.pdf#page=23"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "52: 12/05/2008",
+      "locator": "3867",
+      "title_sha256": "c503e7351e71b7f17db3978a17e766a8f9cd6121c62a7a642fd964ea94a9a292",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2008/5/2008-52.pdf"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "10: 25/01/2008",
+      "locator": "181",
+      "title_sha256": "e8c0dded2e870f7d77c16640cea3b970ac19e1444f2ad071bb3cfcd564b73583",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2008/1/2008-10.pdf#page=33"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "10: 25/01/2008",
+      "locator": "182",
+      "title_sha256": "1c391039b096f7cfaa3c960ad9147ee398eb8f865eab1155b3a7a8f06b6449a9",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2008/1/2008-10.pdf#page=34"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "24: 02/02/2007",
+      "locator": "662",
+      "title_sha256": "b8890456da3c7fa0ef809e4c4a3683954250c313186b85b42689a68d9bf3355c",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2007/2/2007-24.pdf#page=78"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "24: 02/02/2007",
+      "locator": "662",
+      "title_sha256": "81d8f80df5f07b08c1fa151dc17713e1680858ad8f53d176ad725ba911c2a237",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2007/2/2007-24.pdf#page=78"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "24: 02/02/2007",
+      "locator": "663",
+      "title_sha256": "e1aea6b0010dfe09f82e5159ceadebfd7b39c880dacb8041935f5b7416b30365",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2007/2/2007-24.pdf#page=79"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "24: 02/02/2007",
+      "locator": "663",
+      "title_sha256": "00a76047c90a6c8e41805532b6fad57f882315870e18725ff176e921d8768f0e",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2007/2/2007-24.pdf#page=79"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "42: 16/03/2007",
+      "locator": "1804",
+      "title_sha256": "7261cdd95c34ff283e58ef3454c25a677d526ecded25997c137ef5ea776305ee",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2007/3/2007-42.pdf#page=20"
+    },
+    {
+      "basis": "CMHS Act 2002",
+      "listing": "24: 02/02/2007",
+      "locator": "663",
+      "title_sha256": "26f80c48321a4187b6c3ea58abd95c93071da892f07d44ecaf8c1aaeb970f69d",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2007/2/2007-24.pdf#page=79"
+    },
+    {
+      "basis": "CMR Act 1982",
+      "listing": "32: 10/03/2006",
+      "locator": "1333",
+      "title_sha256": "4fd001b191d185b131faa4e5d5323a9658c9c62d15f5bcfe8a13a34f8386f1c0",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2006/3/2006-32.pdf#page=183"
+    },
+    {
+      "basis": "CMR Act 1982",
+      "listing": "32: 10/03/2006",
+      "locator": "1328",
+      "title_sha256": "200e7fb47f2a506415c225e45d48379677996cbd044f6cbae0ef82fbdeca7006",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2006/3/2006-32.pdf#page=178"
+    },
+    {
+      "basis": "CMR Act 1982",
+      "listing": "32: 10/03/2006",
+      "locator": "1325",
+      "title_sha256": "03e6f23cac3d74ccb52d6708697b0d74b85420241a52bf411ee2106dad071dcf",
+      "type": "Notice",
+      "url": "https://gazette.nsw.gov.au/gazette/2006/3/2006-32.pdf#page=175"
+    }
+  ]
+}

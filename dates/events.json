@@ -1,0 +1,632 @@
+{
+  "act-1993-031": {
+    "day": "1993-06-08",
+    "event": "assent",
+    "length": 23,
+    "locator": "2025-03-10",
+    "start": 3384,
+    "text_sha256": "deb2172bd9f9a01da46538975bbda4ff7f902db16b2ae9879ee77a3aeb0cfbfc",
+    "upstream_date": null
+  },
+  "act-2014-038": {
+    "day": "2014-06-24",
+    "event": "assent",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 651,
+    "text_sha256": "e145ef0455efd2cf56d040f6a0c546f209b4efb6609cbbf8ee87afaeb78275f2",
+    "upstream_date": null
+  },
+  "act-2018-036": {
+    "day": "2018-06-27",
+    "event": "assent",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 417,
+    "text_sha256": "44a93dedf1a8f4b6da661f591dfe23d94425d6cea238c773fdfd3065fb87bf3f",
+    "upstream_date": null
+  },
+  "epi-1993-0320": {
+    "day": "1993-07-16",
+    "event": "gazette_publication",
+    "length": 43,
+    "locator": "2025-03-10",
+    "start": 150,
+    "text_sha256": "628df99ea92e03243a0b075323fc62361514c10afe7fb2c21089baa70359ed91",
+    "upstream_date": null
+  },
+  "epi-2018-0764": {
+    "day": "2018-12-21",
+    "event": "legislation_website_publication",
+    "length": 29,
+    "locator": "2025-03-10",
+    "start": 365,
+    "text_sha256": "06835a5ee2ada5e43644d9b751cca110372c466dc1c72e529945e5afcd07bf4f",
+    "upstream_date": null
+  },
+  "sl-1998-0369": {
+    "day": "1998-07-03",
+    "event": "gazette_publication",
+    "length": 42,
+    "locator": "2025-03-10",
+    "start": 1826,
+    "text_sha256": "2a04669770395420a720511383f65189b61035fffdb12ebced072c447db46d73",
+    "upstream_date": null
+  },
+  "sl-2001-0229": {
+    "day": "2001-03-23",
+    "event": "gazette_publication",
+    "length": 43,
+    "locator": "2025-03-10",
+    "start": 370,
+    "text_sha256": "0386a3143121fe279baec5c6db197abfeabda93d1c65e663d881f53c0ab87b7f",
+    "upstream_date": null
+  },
+  "sl-2001-0338": {
+    "day": "2001-05-25",
+    "event": "gazette_publication",
+    "length": 41,
+    "locator": "2025-03-10",
+    "start": 625,
+    "text_sha256": "2fc53441c2e137a8f2cf43fdec774226d66846e436232f4079e29ca79fcb2398",
+    "upstream_date": null
+  },
+  "sl-2011-0489": {
+    "day": "2011-09-16",
+    "event": "legislation_website_publication",
+    "length": 30,
+    "locator": "2025-03-10",
+    "start": 1244,
+    "text_sha256": "5a36d68ff77625f9f5d7d076ab0139699d0496fd5d7b5dfa40ae255a98efd411",
+    "upstream_date": null
+  },
+  "sl-2011-0490": {
+    "day": "2011-09-16",
+    "event": "legislation_website_publication",
+    "length": 30,
+    "locator": "2025-03-10",
+    "start": 1235,
+    "text_sha256": "c45af16bad5d33e860f66b7d920919f6818782df70e772ead221a8be0d6f31aa",
+    "upstream_date": null
+  },
+  "sl-2011-0573": {
+    "day": "2011-11-11",
+    "event": "legislation_website_publication",
+    "length": 29,
+    "locator": "2025-03-10",
+    "start": 796,
+    "text_sha256": "44297d2469f24b66a90bc1bd2cab9c061ef75e9a15df31df88b98822b085ace2",
+    "upstream_date": null
+  },
+  "sl-2012-0022": {
+    "day": "2012-01-27",
+    "event": "legislation_website_publication",
+    "length": 28,
+    "locator": "2025-03-10",
+    "start": 804,
+    "text_sha256": "4a88aaa6f202ad18583a3057a3ea921aae4db526eb0f298b0b9a0042973096e8",
+    "upstream_date": null
+  },
+  "sl-2012-0023": {
+    "day": "2012-01-27",
+    "event": "legislation_website_publication",
+    "length": 28,
+    "locator": "2025-03-10",
+    "start": 750,
+    "text_sha256": "2ac25eae151074dbe35d33afedef28918d288d505076ed220542415439493557",
+    "upstream_date": null
+  },
+  "sl-2012-0210": {
+    "day": "2012-06-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 781,
+    "text_sha256": "da2d4bb2fd65d1f3ede445a3aa83634717ff00a8eddf9ca021629a1ac91d1675",
+    "upstream_date": null
+  },
+  "sl-2012-0355": {
+    "day": "2012-08-03",
+    "event": "legislation_website_publication",
+    "length": 26,
+    "locator": "2025-03-10",
+    "start": 752,
+    "text_sha256": "6d1672078eb5892b70322d9f8817bde835043c726d01b9fbe29ad1cd519c63d4",
+    "upstream_date": null
+  },
+  "sl-2012-0458": {
+    "day": "2012-09-14",
+    "event": "legislation_website_publication",
+    "length": 30,
+    "locator": "2025-03-10",
+    "start": 760,
+    "text_sha256": "c196039d8e233d03a7b3c87f73952831cc99d29c04048be4839f32794638002a",
+    "upstream_date": null
+  },
+  "sl-2012-0488": {
+    "day": "2012-10-04",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 787,
+    "text_sha256": "f40dfe070feb5a11111ed4f53091b5e9048dcb5747a48372b9017d8e867d2f74",
+    "upstream_date": null
+  },
+  "sl-2012-0489": {
+    "day": "2012-10-04",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 740,
+    "text_sha256": "685a0b2796e970434d2a8b3be4b4449861ba5284626a2c618d26043c63124206",
+    "upstream_date": null
+  },
+  "sl-2012-0490": {
+    "day": "2012-10-04",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 781,
+    "text_sha256": "5d791f8e396372d04d01e7900f538a917c22de312a3a659f32ffc65918232862",
+    "upstream_date": null
+  },
+  "sl-2012-0492": {
+    "day": "2012-10-04",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 774,
+    "text_sha256": "de6002141f5b6aaff4e2b14136b68c0b2aad8106f61d9c03db77eae745c16c89",
+    "upstream_date": null
+  },
+  "sl-2012-0493": {
+    "day": "2012-10-04",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 760,
+    "text_sha256": "ea7a585e88b0df1f30fb58d3e1dcaa886fffa1d80f13decba361add0338d0d1f",
+    "upstream_date": null
+  },
+  "sl-2013-0367": {
+    "day": "2013-07-01",
+    "event": "deemed_publication_for_subordinate_legislation_act_s10",
+    "length": 87,
+    "locator": "2025-03-10",
+    "start": 1615,
+    "text_sha256": "c1233be56b326a437934f587d1fa8be08ee194ee530b537a99ac7aa9b0a8dc70",
+    "upstream_date": null
+  },
+  "sl-2015-0629": {
+    "day": "2015-10-16",
+    "event": "legislation_website_publication",
+    "length": 28,
+    "locator": "2025-03-10",
+    "start": 712,
+    "text_sha256": "4f414efa4c139d24ccae076d9dc671ed79d807a86a4b977cf66e7e54f9a47f92",
+    "upstream_date": null
+  },
+  "sl-2015-0630": {
+    "day": "2015-10-16",
+    "event": "legislation_website_publication",
+    "length": 28,
+    "locator": "2025-03-10",
+    "start": 765,
+    "text_sha256": "0cbd7ac86ee9a0a1a031605c8f083cfcbf141e46ee014df74519f12c7141364e",
+    "upstream_date": null
+  },
+  "sl-2015-0631": {
+    "day": "2015-10-16",
+    "event": "legislation_website_publication",
+    "length": 28,
+    "locator": "2025-03-10",
+    "start": 843,
+    "text_sha256": "72e220e1803bfbfa7cfd01aa944823f561e5bb14a4fc319455bd2cae85bb85cf",
+    "upstream_date": null
+  },
+  "sl-2015-0685": {
+    "day": "2015-10-09",
+    "event": "gazette_publication",
+    "length": 41,
+    "locator": "2025-03-10",
+    "start": 1509,
+    "text_sha256": "7f0dc1952a6a2679067163e2eb9d908dbed9f9514a115e26c913e83763f91542",
+    "upstream_date": null
+  },
+  "sl-2016-0217": {
+    "day": "2016-05-06",
+    "event": "legislation_website_publication",
+    "length": 23,
+    "locator": "2025-03-10",
+    "start": 809,
+    "text_sha256": "8681bb9628f372bac30d5bbc344136d42832aa182ab34a634fec5fc38dddd6af",
+    "upstream_date": null
+  },
+  "sl-2016-0229": {
+    "day": "2016-05-06",
+    "event": "gazette_publication",
+    "length": 37,
+    "locator": "2025-03-10",
+    "start": 535,
+    "text_sha256": "307849b692a5ec4605865d250968ab0ec04407183d44be90514f927b18fedf7d",
+    "upstream_date": null
+  },
+  "sl-2016-0366": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 823,
+    "text_sha256": "3b0e74fcc48a3580e41e3852d331822b553db2e946b816e98ec36a6baf12c1be",
+    "upstream_date": null
+  },
+  "sl-2016-0367": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 729,
+    "text_sha256": "de9bbf6d514302efa32f01dba5368497a027d321ae9e6ddbd4faa4029763f53b",
+    "upstream_date": null
+  },
+  "sl-2016-0375": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 781,
+    "text_sha256": "5a00e70f549dfe62d3eeff8560e8ffcf989352c8cdfab2ebca807e00bff6edd0",
+    "upstream_date": null
+  },
+  "sl-2016-0376": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 702,
+    "text_sha256": "cc4e6b77b33d7d0904d5e5813a5b847cedefd08a08504747f6b92937a1270388",
+    "upstream_date": null
+  },
+  "sl-2016-0378": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 748,
+    "text_sha256": "d93fe1d2bf68656436f077ba66f658981fd39d86729bba1dc44cb74da1bf8066",
+    "upstream_date": null
+  },
+  "sl-2016-0379": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 759,
+    "text_sha256": "9665818c7a50efe80e7df0fdc9479a6ddf7095836ef3b84e9f9e27648ed0c043",
+    "upstream_date": null
+  },
+  "sl-2016-0380": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 703,
+    "text_sha256": "0753567332eef8bfbed3774db3f389299112dbd6a42f537ff5ac3efb513c7100",
+    "upstream_date": null
+  },
+  "sl-2016-0381": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 795,
+    "text_sha256": "87846c08d1fd848959f9e178a139a1a3b5e8d235152a4db859eb078348d85a6e",
+    "upstream_date": null
+  },
+  "sl-2016-0383": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 743,
+    "text_sha256": "ee82002ed2acdd5e9a2244f768c19d8e6a2f967aed65f6712f9ae6e2225996ff",
+    "upstream_date": null
+  },
+  "sl-2016-0384": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 791,
+    "text_sha256": "e816b50741fec11e9457d70e7748f1e1098ac9d27d28cdbba4edc0ae4c46eeb7",
+    "upstream_date": null
+  },
+  "sl-2016-0385": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 773,
+    "text_sha256": "d2a5f3a58e3af08671cf8ba9a9d5f4e9c898d291ba88bb92f336df7e012a4c5b",
+    "upstream_date": null
+  },
+  "sl-2016-0386": {
+    "day": "2016-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 781,
+    "text_sha256": "d4d6099cec1fa195c7fdfb53a4acbd85b5625d24c5de945c3d3ecaa2b1d31ad9",
+    "upstream_date": null
+  },
+  "sl-2016-0509": {
+    "day": "2016-08-12",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 699,
+    "text_sha256": "2a1a47574c1d9a823cedc90af2462b0040ded390d06701193087d9073d1f4497",
+    "upstream_date": null
+  },
+  "sl-2016-0601": {
+    "day": "2016-09-30",
+    "event": "legislation_website_publication",
+    "length": 30,
+    "locator": "2025-03-10",
+    "start": 787,
+    "text_sha256": "25295bdd2d428cd91d575f6e98b2f93c19a761b9ba7fcb10fc253779a7b708ee",
+    "upstream_date": null
+  },
+  "sl-2017-0328": {
+    "day": "2017-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 842,
+    "text_sha256": "c9e2ca03a1a5e326f282c47532a0967544256f86d55b6a97b8d5219e4aaac676",
+    "upstream_date": null
+  },
+  "sl-2017-0465": {
+    "day": "2017-08-25",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 1875,
+    "text_sha256": "b005833b955ce1dfd4a4ad7f976741da5ba7e5e9b90d303ae92d4e25b0f5b416",
+    "upstream_date": null
+  },
+  "sl-2017-0469": {
+    "day": "2017-08-25",
+    "event": "legislation_website_publication",
+    "length": 27,
+    "locator": "2025-03-10",
+    "start": 433,
+    "text_sha256": "c8cecb9a13423b2881ec156880dd895635feb71de115873e9b36bb122a4cb9a9",
+    "upstream_date": null
+  },
+  "sl-2018-0050": {
+    "day": "2018-02-16",
+    "event": "gazette_publication",
+    "length": 43,
+    "locator": "2025-03-10",
+    "start": 2110,
+    "text_sha256": "9e5cd41e6b2372396e1babf2ab31a96eebd8b412c8603e38928cbb417f555ee1",
+    "upstream_date": null
+  },
+  "sl-2018-0083": {
+    "day": "2018-03-09",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 622,
+    "text_sha256": "d08d545181a0560b4cffce20e5ab29e6f6a0de2d8a88e68fe50adaeb385bb180",
+    "upstream_date": null
+  },
+  "sl-2019-0234": {
+    "day": "2019-06-07",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 753,
+    "text_sha256": "f6f3a88ddd3ed4d02721ac83cc1fff93dfecc28d010247ed9a9f0346784c69b5",
+    "upstream_date": null
+  },
+  "sl-2019-0313": {
+    "day": "2019-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 855,
+    "text_sha256": "528a010294705a594a9ded2efae4169bada3aa68c073c93ac19e58bc56a42537",
+    "upstream_date": null
+  },
+  "sl-2019-0314": {
+    "day": "2019-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 831,
+    "text_sha256": "76a9fb3151b2a5b38684b9619bda94ed76966c3b671d37fed9c75d089c55fdd5",
+    "upstream_date": null
+  },
+  "sl-2019-0605": {
+    "day": "2019-12-13",
+    "event": "legislation_website_publication",
+    "length": 29,
+    "locator": "2025-03-10",
+    "start": 1196,
+    "text_sha256": "94f7449dc2b2a06c9ee9365ebc19157468768a91c57a6abca085cdfd4ebfb437",
+    "upstream_date": null
+  },
+  "sl-2020-0342": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 915,
+    "text_sha256": "b230ff4731a1fc6835960ebedb6965d328f20d3fb31b64dd1a2345946fa36c1b",
+    "upstream_date": null
+  },
+  "sl-2020-0343": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 952,
+    "text_sha256": "b2848c94abe8bb66eb681584b81def100a1716cc234cb1ce40c24f24558f675e",
+    "upstream_date": null
+  },
+  "sl-2020-0344": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 995,
+    "text_sha256": "4f80b4dfe32f9091e066da479972cfcc23e76a08636779b69989f810c873117f",
+    "upstream_date": null
+  },
+  "sl-2020-0345": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 940,
+    "text_sha256": "febe4cc2706bc8ce83f15a16cfa0e77cc28ced8f02edf34bc82d96ba065d5a6d",
+    "upstream_date": null
+  },
+  "sl-2020-0346": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 923,
+    "text_sha256": "61d552aa8b84b2839d6e17d3127cd233ef4338bff2ad910736aa758845f086bc",
+    "upstream_date": null
+  },
+  "sl-2020-0347": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 938,
+    "text_sha256": "6e7952c0946b5976d5ccb3da73af00dcdf6b17b32d5328ba26bc10e371c85989",
+    "upstream_date": null
+  },
+  "sl-2020-0348": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 986,
+    "text_sha256": "a5c82f96c8d04f9fbb4e6a2d2d79d98ab70fd45b17db5d8428273af0d5d4f1af",
+    "upstream_date": null
+  },
+  "sl-2020-0349": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 956,
+    "text_sha256": "84cd2e551100242bcb5c7777e7bae0581b2b0575feefaa361cbfee6d6fce75b2",
+    "upstream_date": null
+  },
+  "sl-2020-0350": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 921,
+    "text_sha256": "be68744dfa4ce324d0edcae806b9b5711c4bc4ccbdab4434b38bf518a4b43b34",
+    "upstream_date": null
+  },
+  "sl-2020-0351": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 1370,
+    "text_sha256": "32d26fa7977b6c5f4872c014333e57a511db960144f6cb0275da0f9cc5579706",
+    "upstream_date": null
+  },
+  "sl-2020-0352": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 1001,
+    "text_sha256": "733c851ac0e0b9f95e897d94fd3527079a6b21c13d20dc710893761a512c707f",
+    "upstream_date": null
+  },
+  "sl-2020-0353": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 946,
+    "text_sha256": "f96246ba8f4d3fef31b8f6a9d79a66514a1dcd585ecbabf1508b9de76982d82d",
+    "upstream_date": null
+  },
+  "sl-2020-0354": {
+    "day": "2020-06-30",
+    "event": "legislation_website_publication",
+    "length": 25,
+    "locator": "2025-03-10",
+    "start": 861,
+    "text_sha256": "847169776e57e58a3b843628fd771e9834c4de218636a1bb6ce36374b437e62e",
+    "upstream_date": null
+  },
+  "sl-2020-0539": {
+    "day": "2020-09-11",
+    "event": "legislation_website_publication",
+    "length": 30,
+    "locator": "2025-03-10",
+    "start": 813,
+    "text_sha256": "4cafd8ee4d6386cfa309638c0608ce4451332bd334f3db4458127aed25609d01",
+    "upstream_date": null
+  },
+  "sl-2021-0790": {
+    "day": "2021-12-21",
+    "event": "legislation_website_publication",
+    "length": 29,
+    "locator": "2025-03-10",
+    "start": 440,
+    "text_sha256": "3ac0b6e3d11fbc5736ed1cb974527b9b45acb44942e46518401351f1e8347f09",
+    "upstream_date": null
+  },
+  "sl-2022-0260": {
+    "day": "2022-05-30",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 862,
+    "text_sha256": "e9f2cc371d99f3a57b415b4140e5ba708186481ac005109f9aeaac779489b5bd",
+    "upstream_date": null
+  },
+  "sl-2022-0356": {
+    "day": "2022-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 323,
+    "text_sha256": "83cde60c8d9f5b70f284518b24a6c7e359742be9adbbefe79cd1b0273ea469b6",
+    "upstream_date": null
+  },
+  "sl-2022-0357": {
+    "day": "2022-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 297,
+    "text_sha256": "b287fde94dc0a02edd888346734f7080c9f281650ea529dabecbc3af20520fda",
+    "upstream_date": null
+  },
+  "sl-2022-0358": {
+    "day": "2022-07-01",
+    "event": "legislation_website_publication",
+    "length": 24,
+    "locator": "2025-03-10",
+    "start": 326,
+    "text_sha256": "edda137308ffb10598dce560743fde92a40a94acaaf786b64313a6795c331287",
+    "upstream_date": null
+  }
+}

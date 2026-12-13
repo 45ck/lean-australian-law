@@ -1,0 +1,4 @@
+import LexAustralis.Observations
+#print axioms LexAustralis.Observations.preserve_locator
+#print axioms LexAustralis.Observations.discovery_preserves_evidence
+#print axioms LexAustralis.Observations.exact_kind

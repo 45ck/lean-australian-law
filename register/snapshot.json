@@ -1,0 +1,124 @@
+{
+  "comparison": {
+    "both": {
+      "act": 848,
+      "epi": 193,
+      "sl": 599
+    },
+    "historical": {
+      "act": 1418,
+      "epi": 196,
+      "sl": 602
+    },
+    "historical_only": {
+      "act": 570,
+      "epi": 3,
+      "sl": 3
+    },
+    "parliamentary_assents_by_act_year": {
+      "2024": {
+        "also_in_historical": 11,
+        "also_in_twin": 11,
+        "assented": 96,
+        "twin_only": []
+      },
+      "2025": {
+        "also_in_historical": 2,
+        "also_in_twin": 14,
+        "assented": 86,
+        "twin_only": []
+      },
+      "2026": {
+        "also_in_historical": 0,
+        "also_in_twin": 12,
+        "assented": 76,
+        "twin_only": []
+      }
+    },
+    "twin": {
+      "act": 904,
+      "epi": 195,
+      "sl": 793
+    },
+    "twin_only": {
+      "act": 56,
+      "epi": 2,
+      "sl": 194
+    }
+  },
+  "external_counts": {
+    "acts": 882,
+    "as_at": "2026-12-12T04:46:31.651727+11:00",
+    "environmental_planning_instruments": 191,
+    "statutory_instruments": 562,
+    "total": 1635
+  },
+  "fingerprints": {
+    "assents.tsv": "9fb9b8e640d4b79da5f8166f4afa1eaaf4bbc2ac149b284619d9c9e51fdc2b41",
+    "ids.txt": "88939c4715683386481bd8cbeafef860e5e8e2794af336576974f634d3564713"
+  },
+  "gazette_options_excluded": 7075,
+  "inputs": {
+    "2024-1.html": {
+      "sha256": "5eeb691a42067c64f5ecb5911f59fbeb4b1577ccc4ad4d8141c135ecfe34b615",
+      "size": 172468,
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/bills/assented-bills?f.Year%7CactYear=2024"
+    },
+    "2024-31.html": {
+      "sha256": "8efd259634de3cce4e71fe39adf27189e8a73efd01aa00b9ff2c486b5990c3a8",
+      "size": 88282,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2024&profile=bills-assented&userkeys=5&start_rank=31"
+    },
+    "2024-61.html": {
+      "sha256": "88dd5d3726325c4d7f37fb8e6d6217c7a047799fa000cc78b517f82e28d9e273",
+      "size": 87901,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2024&profile=bills-assented&start_rank=61&userkeys=5"
+    },
+    "2024-91.html": {
+      "sha256": "f5a58834e65374a0355b6e5ed36b88e997c43c0fd0c4b965b4bb9d8d13fc59e5",
+      "size": 41141,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2024&profile=bills-assented&start_rank=91&userkeys=5"
+    },
+    "2025-1.html": {
+      "sha256": "5c97fce3e6e32902b9dcf874e10bb9530dd0ffd08ee0e226ea532c761bab7f9b",
+      "size": 171988,
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/bills/assented-bills?f.Year%7CactYear=2025"
+    },
+    "2025-31.html": {
+      "sha256": "703b706ff6afc3d9fb928c33edff93f299ddabf5aa12fd332536715be49eae05",
+      "size": 87991,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2025&profile=bills-assented&userkeys=5&start_rank=31"
+    },
+    "2025-61.html": {
+      "sha256": "8b7fe4f4e68a5f6f015e93033db488131b878a095aefc0ec8e9a80100bf7f0f2",
+      "size": 79215,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2025&profile=bills-assented&start_rank=61&userkeys=5"
+    },
+    "2026-1.html": {
+      "sha256": "d1639e2ad914e0b65df698ed0400e5e0b3475bb32fab0d291215e8249b87d43e",
+      "size": 172344,
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/bills/assented-bills?f.Year%7CactYear=2026"
+    },
+    "2026-31.html": {
+      "sha256": "6252b0477ddee2062b3f3db2abf10de0a7ed79a0d59ddd4c06dc946b842be016",
+      "size": 87699,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2026&profile=bills-assented&userkeys=5&start_rank=31"
+    },
+    "2026-61.html": {
+      "sha256": "397548b81d133072aeb29bd35902e65296dbeeb560873540bd9756c4d2a8fad9",
+      "size": 59733,
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb?collection=pon1~sp-bills&f.Year%7CactYear=2026&profile=bills-assented&start_rank=61&userkeys=5"
+    },
+    "ctr": {
+      "sha256": "a162f1a2c2b70055e8092ccbac1f002d410a72ad2c61e04c187fece7e51076f4",
+      "size": 9085,
+      "url": "https://cuttheredtape.au/data/nsw.json"
+    },
+    "layout": {
+      "sha256": "41f5a3fcb1a7a3a502b27ce99e05a67a68cdc48cb7a936220a94856dd8f381d1",
+      "size": 1986891,
+      "url": "https://legislationtwin.dac.nsw.gov.au/_dash-layout"
+    }
+  },
+  "instruments_updated": "2026-12-12"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "event": "purpose-1981",
+    "before": "1981-06-11",
+    "after": "1981-06-12",
+    "operation": "insert",
+    "argument_sha256": "f3d7566e7a8cfc6e77be8a34c9bbd62d827e16475f25298ac6191a44ccdeb25a",
+    "before_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "after_sha256": "f3d7566e7a8cfc6e77be8a34c9bbd62d827e16475f25298ac6191a44ccdeb25a",
+    "characters": 618
+  },
+  {
+    "event": "purpose-1984",
+    "before": "1984-06-11",
+    "after": "1984-06-12",
+    "operation": "amend",
+    "argument_sha256": "0e77e68ba5473d98840c3212f4a8cb801226494f1162c8001a9f4ed7b00cbaa8",
+    "before_sha256": "f3d7566e7a8cfc6e77be8a34c9bbd62d827e16475f25298ac6191a44ccdeb25a",
+    "after_sha256": "381980fe5ce5646c7a2e4a5707a01a0ad9f48261369c68bb09f7655d541aff33",
+    "characters": 331
+  },
+  {
+    "event": "purpose-2011",
+    "before": "2011-12-26",
+    "after": "2011-12-27",
+    "operation": "replace",
+    "argument_sha256": "d90be5fbae854a47a02cea9f76311b728c00cd25f5bd685c2acb6b046bc5d2cb",
+    "before_sha256": "381980fe5ce5646c7a2e4a5707a01a0ad9f48261369c68bb09f7655d541aff33",
+    "after_sha256": "d90be5fbae854a47a02cea9f76311b728c00cd25f5bd685c2acb6b046bc5d2cb",
+    "characters": 293
+  }
+]

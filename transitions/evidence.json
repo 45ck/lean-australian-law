@@ -1,0 +1,54 @@
+{
+  "axioms": {
+    "LexAustralis.Catalogue.pinned": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Library.decoded": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Library.no_fallback": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.apply_exact": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.gap_ends": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.later_definition_irrelevant": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.no_assumed_saving": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.no_general_revival": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.prior_definition_matters": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.prior_saving": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.specific_first": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.survives_gap": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.untouched": [
+      "propext"
+    ],
+    "LexAustralis.Transitions.wrong_edition": [
+      "propext"
+    ]
+  },
+  "checked": 1842,
+  "output_sha256": "7e34a4ce6fabc7e23d31e8d5b992cf37f86ed2ce5ea45a4b827e55cff134377d",
+  "patch_steps": 6,
+  "scenarios": 1836
+}

@@ -1,0 +1,40 @@
+{
+  "editions": 34359,
+  "editions_with_hit": {
+    "C": {
+      "application": 26446,
+      "commencement": 14043,
+      "edit": 9317,
+      "expiry": 4025,
+      "retrospectivity": 274,
+      "transition": 5874
+    },
+    "N": {
+      "application": 1800,
+      "commencement": 1885,
+      "edit": 1341,
+      "expiry": 527,
+      "retrospectivity": 32,
+      "transition": 1282
+    }
+  },
+  "occurrences": {
+    "C": {
+      "application": 310197,
+      "commencement": 144360,
+      "edit": 378549,
+      "expiry": 12840,
+      "retrospectivity": 1030,
+      "transition": 61395
+    },
+    "N": {
+      "application": 82462,
+      "commencement": 29395,
+      "edit": 9568,
+      "expiry": 2376,
+      "retrospectivity": 59,
+      "transition": 10678
+    }
+  },
+  "span_sha256": "1c799d0f2f0ade95c9a5179838e4c6483cf06e56743a8e6104870292ee828ec6"
+}

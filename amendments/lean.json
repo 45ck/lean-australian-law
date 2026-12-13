@@ -1,0 +1,34 @@
+{
+  "axioms": {
+    "LexAustralis.TextEdit.adjacent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.TextEdit.compose": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.TextEdit.reject_bad_result": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.TextEdit.reject_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "official": {
+    "rejected": 18,
+    "rows": 33,
+    "sha256": "421db096d1be9b113d4903acb7d715ef086535e8987d0638e9bcc6454cc56865"
+  },
+  "synthetic": {
+    "rejected": 18,
+    "rows": 33,
+    "sha256": "1a94a3a532d49cb32763c32a1b809e6e62cb8bd4a86ff5b0316e7712f2cde910"
+  }
+}

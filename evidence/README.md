@@ -13,7 +13,7 @@ Run on 14 December 2026 in a Linux workspace with Python 3.12.16. The reproducib
 | `make test` | 25 Python tests passed in three suites. All five targeted mutations failed their named test and the corrected copies passed. | Includes a bounded comparison over 320 synthetic positions, statuses and endpoint combinations. |
 | `make compare` | Both source revisions and all specified file digests matched. [Counts](comparison.json) reproduced. | The editions can differ. |
 | `make replay` | [204,407 checks](../corpus/replay.json) passed. All 13 summary measurements reconciled. | Runs a separate Python predicate on the published data. |
-| `lake build` | The 22-job local Lean 4.35.0 build succeeded. | Only the imported subset and local theorems are built. |
+| `lake build` | The initial 22-job local Lean 4.35.0 build succeeded. | Only the imported subset and local theorems are built. |
 
 The first pass counted inactive units with active ones. The six resulting mismatches led to [a two-unit regression test](../corpus/test_replay.py) and a corrected count. The reader retains 29,169 inactive units when it checks targets. The remaining 170,985 units are marked in force in the upstream representation.
 
@@ -43,4 +43,21 @@ The [history and evidence audit](../research/evidence.json) adds 15 named declar
 
 Run `make checks` for the additional Python tests, including deliberate defects that leak a future event, reverse a repeal, skip a replacement or treat an unanswered legal question as a rejection. Each named test must fail on the broken version and pass on the original. Run `make research` to include Lean. See [the NSW comparison](../inventory/FULL.md) for separate source verification and reproduction requirements.
 
-The default Python suites ran 61 tests in total, with 25 in `make test` and 36 in `make checks`. The nine explicit mutation controls are additional. The original Lean driver compares 61 rows separately, bringing the two Lean to Python comparisons to 10,094 rows. No result here estimates the accuracy of applying the law to new facts.
+The original Python suites ran 61 tests in total, with 25 in `make test` and 36 in `make checks`. The nine explicit mutation controls are additional. The original Lean driver compares 61 rows separately, bringing the two Lean to Python comparisons to 10,094 rows. No result here estimates the accuracy of applying the law to new facts.
+
+## Combined verification
+
+On 14 December 2026, the expanded `make verify` completed in the Linux workspace. The 38-job Lake build and 115 Python unit tests passed. The earlier 61 tests are included. The independent Commonwealth reference replay again returned zero failures across 204,407 references. The six named audits cover 54 declarations. Their recorded dependencies are within the project's axiom allowlist.
+
+| Additional comparison | Outputs | Reproduction |
+| --- | ---: | --- |
+| [Savings, timing and patch replay](../transitions/evidence.json) | 1,842 | `python3 -m transitions.replay` |
+| [Individual NSW records](../dates/census.json) | 2,689 | `python3 -m dates.census` |
+| [NSW Admission Board](../transitions/admission.json) | 969 | `python3 -m transitions.admission` |
+| [Synthetic text edits](../amendments/lean.json) | 33 | `python3 -m amendments.lean_check` |
+
+With the original 10,094 comparisons, this gives 15,627 output comparisons. These are heterogeneous checks, including rejected inputs. They do not measure legal accuracy. A separate [official s 15AA replay](../amendments/README.md) added 33 outputs, including the same deliberate corruption patterns on historical text. The [NSW replay](../amendments/new_south_wales/README.md) reproduces the rule 67 discrepancy. Poppler gave an optional content warning for the Eighth Amendment. The receipt covers extracted text only.
+
+The [historical kernel run](../whole/README.md) rejected the wrong type, checked 34,359 declarations and matched the complete archive hash twice. A second [source run](../whole/SUPPLEMENT.md) checked 124 NSW source records with 123 unique PDF digests. The [location scan](../whole/locations.json) indexed 1,042,909 word matches in six groups. Repeated terms, headings and irrelevant senses are included. Full reconstruction of the law from these observations remains open.
+
+The optional source runs require the pinned external inputs. The ordinary tests rely on committed data and synthetic fixtures. No reviewer has certified the legal readings.

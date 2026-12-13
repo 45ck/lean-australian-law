@@ -1,0 +1,26 @@
+[
+  {
+    "name": "cth0",
+    "url": "https://huggingface.co/datasets/Emm9625/OALC-subsets/resolve/06e1a2bb95d54ab3445eefa4e6f2661dedad2fad/federal_register_legislation/train-00000-of-00003.parquet",
+    "sha256": "c0b083e6454ca8d62293bbd9145d3dcf470aa726ab37a6ee98bc677d5284b596",
+    "bytes": 54994666
+  },
+  {
+    "name": "cth1",
+    "url": "https://huggingface.co/datasets/Emm9625/OALC-subsets/resolve/06e1a2bb95d54ab3445eefa4e6f2661dedad2fad/federal_register_legislation/train-00001-of-00003.parquet",
+    "sha256": "366766596286be3df1e0a75eb0da2a873ecb498c623c0841d1b63647705dbbf6",
+    "bytes": 57454208
+  },
+  {
+    "name": "cth2",
+    "url": "https://huggingface.co/datasets/Emm9625/OALC-subsets/resolve/06e1a2bb95d54ab3445eefa4e6f2661dedad2fad/federal_register_legislation/train-00002-of-00003.parquet",
+    "sha256": "56467b613a06f7c77d8c8885355fcd324a592dede8cdcde142d0c08ee054c1ea",
+    "bytes": 119082522
+  },
+  {
+    "name": "nsw",
+    "url": "https://huggingface.co/datasets/Emm9625/OALC-subsets/resolve/06e1a2bb95d54ab3445eefa4e6f2661dedad2fad/nsw_legislation/train-00000-of-00001.parquet",
+    "sha256": "fda8b78a38a3a9d819fb85aa9eeba6b043b0492f9d7b55e68cd51b9a440c7bb7",
+    "bytes": 71994629
+  }
+]

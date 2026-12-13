@@ -1,0 +1,15 @@
+{
+  "axioms": {
+    "LexAustralis.Observations.discovery_preserves_evidence": [],
+    "LexAustralis.Observations.exact_kind": [
+      "propext"
+    ],
+    "LexAustralis.Observations.preserve_locator": []
+  },
+  "historical": 2216,
+  "menu": 1892,
+  "parliamentary": 258,
+  "recovered": 70,
+  "rows": 2689,
+  "sha256": "13e7c212fb1ab5e55c5885237122e862323daef07b8868523304c6925fe97b63"
+}

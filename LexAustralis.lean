@@ -1,3 +1,9 @@
+import LexAustralis.TextEdit
+import LexAustralis.Admission
+import LexAustralis.Supplement
+import LexAustralis.Observations
+import LexAustralis.Catalogue
+import LexAustralis.Transitions
 import LexAustralis.Reasoning
 import LexAustralis.Temporal
 import AuLaw

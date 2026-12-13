@@ -22,3 +22,9 @@ Use a separate working branch. Review changes to rights, generated code, toolcha
 ## Additional evidence
 
 The [historical inventory](inventory/README.md) identifies records from Isaacus and Umar Butler's [Open Australian Legal Corpus](https://doi.org/10.57967/hf/2833). See the inventory for the version, transformation, attribution and NSW notice. Legislative text from the dataset is excluded. [Change events](research/README.md) cite the legislation and historical notes used to encode them. [Decision records](authority/graph.json) link directly to official High Court of Australia judgments. The issue summaries and premise assignments are project annotations. No endorsement or independent legal review is implied.
+
+## Full archive and NSW updates
+
+The [archive attribution](whole/README.md#provenance-and-rights) extends the historical selection to Commonwealth records in Emm9625’s OALC-subsets, revision 06e1a2bb95d54ab3445eefa4e6f2661dedad2fad. The four [data pins](whole/inputs.json) identify exact inputs. Only compact factual keys, classes, byte lengths and verification metadata enter the catalogue. Generated texts stay local.
+
+[Parliament of NSW, the NSW Data Analytics Centre and Cut The Red Tape](register/README.md#attribution) supply dated records and aggregate counts. [Board and Gazette observations](register/AGENCY.md) and [amendment comparisons](amendments/new_south_wales/README.md) use NSW agency publications, © State of New South Wales. The [s 15AA reconstruction](amendments/README.md) uses the Federal Register of Legislation. This project derives hashes, comparisons, locators and model inputs. It excludes source PDFs, Parquet files and generated full-text volumes from version control.

@@ -1,0 +1,53 @@
+[
+  {
+    "target": "22",
+    "status": "matched",
+    "before_sha256": "ad631fd7aef4a07e018905438c8b7543da73d4c885de1b336e24cc2497b51506",
+    "patch_result_sha256": "b95805a27bc4cc8c9f18537420ddb290d82b71503fd8595283dcb753d9344fc6",
+    "compilation_sha256": "b95805a27bc4cc8c9f18537420ddb290d82b71503fd8595283dcb753d9344fc6",
+    "result_chars": 219
+  },
+  {
+    "target": "23",
+    "status": "matched",
+    "before_sha256": "d7a90212ce18359da517b42035340ce72337ca8a4d2e3c184045d264c052282f",
+    "patch_result_sha256": "604538524a1964167e431305265ac1cfcff923180f8d79f65fcb67f657358713",
+    "compilation_sha256": "604538524a1964167e431305265ac1cfcff923180f8d79f65fcb67f657358713",
+    "result_chars": 253
+  },
+  {
+    "target": "97(8)",
+    "status": "matched",
+    "before_sha256": "b9b1e1261e78221136d1e264fcb9b7ffc8905e523538bfcf1ad86d5a3d685e91",
+    "patch_result_sha256": "40fc7ef7ed6984cd94f12c76c7ee6eb7afe8a4c2ddddebaa81554b5bf08db7bb",
+    "compilation_sha256": "40fc7ef7ed6984cd94f12c76c7ee6eb7afe8a4c2ddddebaa81554b5bf08db7bb",
+    "result_chars": 129
+  },
+  {
+    "target": "116",
+    "status": "matched",
+    "before_sha256": "56585403f772ad4b4d9d82f90a73c28c60a7f6328aebbe27571cb501e3a01897",
+    "patch_result_sha256": "0bae74ea07ee389704520d153dfb91067cb1c4875670a441b91e0c6f4d0d1500",
+    "compilation_sha256": "0bae74ea07ee389704520d153dfb91067cb1c4875670a441b91e0c6f4d0d1500",
+    "result_chars": 930
+  },
+  {
+    "target": "67",
+    "status": "review_numbering",
+    "before_sha256": "65fc307ad6562d110e77fbacda80abba25507e99660438691a48f889f492b11b",
+    "patch_result_sha256": "62393787c77e5d9ddb88c0ac53c5ba75b894a759c4b7ebe9e4d83887e5ad2cd3",
+    "compilation_sha256": "c100dff8fc547758b0ddfdaff9678558746191f1daff2c05bfed2ee134236099",
+    "result_chars": 792
+  },
+  {
+    "target": "Second Schedule",
+    "status": "matched",
+    "before_sha256": "9ac15aced131a00cc34e48e143f4d00ce9b003e463a0598197ca6f85da88592d",
+    "patch_result_sha256": "5858c11135ff50384fd9bea9480d8e4a6686eeefbd09cfc3562e515f2993c743",
+    "compilation_sha256": "5858c11135ff50384fd9bea9480d8e4a6686eeefbd09cfc3562e515f2993c743",
+    "result_chars": 581,
+    "original_substitution_sha256": "29485e436ca85aa20d8b98ef5b19ec4a1a79f007458a741f360c2206fdb262ff",
+    "first_erratum_sha256": "914a7d78dcb8ae24cb327b805ce7eb9b9f50d48af7df9643e00d335290e071d1",
+    "fee_entries": 8
+  }
+]
