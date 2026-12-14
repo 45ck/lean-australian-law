@@ -13,6 +13,8 @@ The [Parliament of NSW listing](https://www.parliament.nsw.gov.au/parliamentary-
 | Unique pairs outside the [previous 3,252-ID index](../statewide/README.md) | 9,569 |
 | Combined candidate instrument keys across all years | 12,821 |
 
+This is the union produced by this module. The later [inventory reconciliation](../nsw_inventory/README.md) adds 13 identifiers, giving a broader discovery union of 12,834. Neither count establishes statewide in-force coverage.
+
 The new keys follow the archive's zero-padding convention. A unique parliamentary pair supplies a **candidate key**. It does not guarantee a matching legislation website identifier, particularly for early years. Bill types are Parliament's labels. This historical index cannot establish how many Acts are in force. That question still requires dated authoritative [NSW tables](../register/README.md#compare-authoritative-tables-when-available).
 
 ## Two date conflicts

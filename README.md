@@ -1,82 +1,94 @@
 # Lean Australian Law
 
-This project uses Lean 4 and Python to check references in Australian legislation, replay historical amendments and test selected Commonwealth–NSW conflicts. It is independent research. A proof establishes a property of the encoded model. Legal interpretation, commencement in a particular matter and the effect of transitional provisions require separate review.
+**Traceable sources. Executable rules. Checkable results.**
 
-## Coverage on 14 December 2026
+Lean Australian Law is a research library for Commonwealth and NSW legislation. It preserves selected source texts, expresses selected legal rules as programs, and checks properties of those programs with Lean and Python. Its purpose is to make a legal claim's source, dates, assumptions and calculation available for inspection.
 
-Lean can import all **34,359 historical legislative texts** from 245 generated modules. A separate current-source capture adds **448 Act editions**, represented by 504 XHTML parts and 1,788 typed image assets. Every captured text and image byte survived compilation and import. The [commencement model](starts/README.md) recognises 5,341 candidate expressions and supplies 5,041 conditional dates before provision selection. **Current statewide coverage, full executable legal meaning and independent professional validation remain incomplete.**
+**Status:** the source and model checks run. Complete current coverage, the legal meaning of every provision, and independent professional validation remain open. [Coverage and limits](docs/coverage.md)
 
-| Question | Verified result | Inspect or reproduce |
+[Why this matters for AI](docs/ai.md) · [Run the tutorial](docs/tutorial.md) · [Architecture](docs/architecture.md) · [Command reference](docs/reference.md) · [Verification](evidence/README.md) · [Vector figure pack](docs/figures/figures.pdf)
+
+![Architecture: source capture and rule translation feed separate data and model checks before supported query results.](docs/figures/architecture.svg)
+
+*Figure 1. The implemented local system. Source-to-model translation remains a separate legal-review obligation. [Editable source and caption](docs/figures/README.md#figure-1-source-model-and-result).*
+
+## Why this is useful for AI
+
+An AI assistant that answers a legal question needs more than a relevant passage. It must identify the applicable edition, distinguish the relevant dates, check exceptions and state the facts on which its answer depends. This project makes selected parts of that work executable and repeatable. A proposed answer can be checked against explicit model inputs, and missing evidence can remain visible. [Design and evidence](docs/ai.md)
+
+An integration can use the existing command-line tools to ask a supported question and retain its exact result, source references and limits. **There is no deployed AI assistant, general legal-language compiler or unified service API here.** The [AI workflow](docs/ai.md#how-an-ai-application-could-use-the-tools) marks that application work as proposed. The project has not measured an improvement in AI accuracy, hallucination rate or professional time.
+
+| An AI application could support | What works now | Essential limit |
 | --- | --- | --- |
-| Which texts are available? | 32,143 Commonwealth and 2,216 NSW records. Every body and version key survived import. | [Build the archive](whole/README.md) · [Object receipt](whole/objects.json) |
-| Which Commonwealth versions matched? | Of 32,571 earlier positive title IDs, 28,113 current register IDs occur in the archive, 4,178 do not, and 280 current versions are unregistered. An ID match does not prove equal rectifications or text. | [51,712-record census](current/README.md) · [Earlier title reconciliation](events/README.md) |
-| Which new Act sources were imported? | 448 missing registered Act editions: 504 XHTML parts in 200 modules and 1,788 images in 12 modules. | [Text capture and readback](current/README.md) · [Binary assets](current_assets/README.md) |
-| Which amendments remain pending? | 281 unregistered current records across the full census have 323 recorded amendment reasons from 191 amending titles. Their current text has not been reconstructed. | [Pending ledger](current/pending.json) |
-| How broad is the NSW index? | 12,834 candidate keys across dates and stages. Two December inventories have a 1,927-ID union and 327 membership differences. Four official statewide in-force tables remain inaccessible. | [Inventory comparison](nsw_inventory/README.md) · [Assented bills](nsw_current/README.md) · [Tabling records](statewide/README.md) |
-| What makes a date uncertain? | Before provision selection, 298 clauses need a portion, one lacks a safe appointment binding and one has conflicting assent evidence. Another 29,018 texts have no supported expression. | [Query a date](starts/README.md) · [Original notices](appointments/README.md) · [Withheld candidates](events/outcomes.json) |
-| Which original provisions have a handler? | 175 source-grounded profiles: 161 complete original partitions and 14 partial. One further record uses the Coal handler. Of the 298 portion records, 122 remain unsupported. Unit identity and membership are required inputs. | [Original provision model](provisions/README.md) · [All research attempts](provisions/attempts.json) |
-| What about the undated NSW PDFs? | 71 published edition dates cover 50 identifiers. None fixes the date of the exact text captured for any of the 70. | [Edition evidence](editions/README.md) · [Duration counterexample](provenance/README.md) |
-| Which amendments can we replay? | Three Commonwealth s 15AA changes matched. Of 31 NSW Board comparisons, 24 matched, two differ in spacing or punctuation and five require review. | [Commonwealth](amendments/README.md) · [Five NSW editions, rule 67 and fees](chronology/README.md) |
-| What can the rules do? | Test all 24 start dates in one NSW tenancy amendment schedule, selected savings, later validation of past acts and 102 paired start and repeal boundaries. | [Tenancies](savings/README.md) · [Coal industry](retrospective/README.md) · [Repeals](repeals/README.md) · [Earlier examples](transitions/README.md) |
-| What else was checked? | 76 bills, 41 Admission Board PDF links and seven Gazette issues. These have separate source types. | [Supplement](whole/SUPPLEMENT.md) · [Drafting cues](register/OPERATIONS.md) |
+| Source and edition checks | Captured identifiers, version fields, source hashes and byte readback | An identifier match alone does not establish equal text or current legal force |
+| Commencement questions | Conditional original-provision dates, exceptions and missing-input handling | Original-unit identity and membership are supplied facts |
+| Historical research | Separate effective dates and information cutoffs; distinct reused provision identities | The event ledger is selected metadata, not complete historical law |
+| Amendment review | Selected text-edit replays, savings conditions and discrepancy ledgers | General amendment reconstruction is incomplete |
+| Constitutional research | Explicit premises and separate outcomes for inconsistency not established or a question not reached | Eight annotated issues are a research sample, not predictions for new disputes |
 
-## Try two historical questions
-
-From a local checkout with Python 3.11 or later, run
-
-```sh
-python3 -m research.history NSW/1987-015/Sch1 2000-01-01 2000-01-01
-python3 -m research.history NSW/1987-015/Sch1 2022-04-13 2022-04-13
-python3 -m authority.benchmark --issue nucoal-copyright
-```
-
-The [first example](research/README.md) distinguishes repeal from the later reuse of the same schedule number. The [second](authority/README.md) shows why a question the Court did not need to decide must stay separate from one it rejected.
-
-## Earlier benchmarks
-
-| Question | Result | Evidence |
-| --- | --- | --- |
-| How much NSW material is indexed? | 2,216 historical records in the selected collection. All 1,855 texts available in both sources matched. 70 PDF records lack a document date despite a dated URL. | [Data and limits](inventory/FULL.md) · [Publisher sample](inventory/README.md) |
-| Can we separate an effective date from an information cutoff? | 16 recorded events across three Acts. The implementations agree on 9,009 date queries. | [History and examples](research/README.md) · [Ledger](research/changes.json) |
-| How do we test constitutional arguments? | Eight annotated issues from six High Court judgments. Nine judgments and 11 citations in the graph. | [Issue model and limitations](authority/README.md) · [Graph](authority/graph.json) |
-| Does compilation preserve the meaning of the rule expression? | Lean proves this for the defined expression language. Python and the Lean machine agree on 1,024 evidence combinations. | [Compiler](LexAustralis/Reasoning.lean) · [Check results](research/evidence.json) |
-| Do the successful Commonwealth references in the upstream model point to the recorded provisions? | The independent Python reader checked 204,407 references across 5,302 structured titles. | [Full replay](corpus/replay.json) · [Method](corpus/README.md) |
-| Do the two Commonwealth projects flag the same section pairs? | 105 shared pairs. Of these, 59 have one row per side and matching parsed designators. | [Counts](evidence/comparison.json) · [Exclusions](docs/method.md) |
-| What does Lean recheck locally? | The indexed Constitution structure, the Acts Interpretation Act 1901 reference list of 64 entries, historical NSW references and a commencement rule. | [Proofs](LexAustralis.lean) · [Dependencies](evidence/axioms.json) |
-| Can a NSW reference select a Commonwealth provision over a local provision with the same number? | The historical example resolves one federal reference and eleven local references. Removing the federal target gives an unknown result. | [Source spans and procedure](nsw/README.md) |
-| Does the model reproduce a known commencement date? | For the original NSW s 81 and Schedule 1, it returns 1 September 1987. A replacement schedule is outside this rule. | [History and sources](nsw/HISTORY.md) · [Lean](LexAustralis/Commencement.lean) |
-
-The Commonwealth replay checks the generated positive reference set. Its result says nothing about uncaptured references or omitted laws. The local Lean proof of Commonwealth references covers a selected subset of the upstream data. The NSW collection is a historical research corpus. It cannot establish the complete law in force today. The issue labels and legal premises came from the same reading of each judgment. They remain unreviewed.
+[Worked examples](docs/tutorial.md) show each distinction with actual commands. [The AI technical note](docs/ai.md) explains the design, related research and the evaluation still needed.
 
 ## Start here
 
-With Git, Python 3.11 or later, Make and Lean 4.35.0 available through Elan, run
+You need Git, Python 3.11 or later, Make, and the pinned **Lean 4.35.0** toolchain available through Elan.
 
 ```sh
 git clone --recurse-submodules https://github.com/45ck/lean-australian-law.git
 cd lean-australian-law
-make verify
+lake build LexAustralis.ProvisionsData
+python3 -m provisions.check --id act-2017-010 --original \
+  --field domain=schedule --field schedule=4 --field clause=2 \
+  --as-of 2017-12-01
 ```
 
-For an existing checkout run `git submodule update --init` first. The default Python checks use the standard library. Optional [NSW source replay](inventory/FULL.md) uses DuckDB and a local source cache. With the toolchain installed, `make test proofs` works without the submodules. The full comparison and replay require both pinned checkouts. The replay indexes all generated units in memory.
+The model returns a candidate original commencement date of **1 December 2017** for Motor Accident Injuries Act 2017 Schedule 4 clause 2. This example preserves an express exception to the earlier stage. Removing `--original` withholds the date. The flag asserts original-unit identity; the program cannot establish that assertion for the caller. [Sources, inputs and full output](docs/tutorial.md)
 
-| Command | Purpose |
+A Python-only example shows why a later Schedule 1 does not revive the earlier one:
+
+```sh
+python3 -m research.history NSW/1987-015/Sch1 2000-01-01 2000-01-01
+python3 -m research.history NSW/1987-015/Sch1 2022-04-13 2022-04-13
+```
+
+## What is preserved and checked?
+
+The measurements below describe different objects. They must not be added as a count of laws proved.
+
+| Measurement | Recorded result | Evidence |
+| --- | ---: | --- |
+| Historical source texts imported from compiled Lean modules | 34,359 texts / 245 modules | [Archive receipt](whole/objects.json) |
+| Additional captured current Act editions | 448 editions / 504 XHTML parts / 200 modules | [Text readback](current/packed.json) |
+| Image bytes preserved for those editions | 1,788 assets / 12 modules | [Asset readback](current_assets/proof.json) |
+| Conditional original commencement profiles | 175 profiles, plus one delegated Coal handler | [Scope and comparison receipt](provisions/evidence.json) |
+| Lean–Python provision comparisons | 103,031 outputs / 17 audited proofs | [Verification](provisions/README.md) |
+| Positive Commonwealth reference replay | 204,407 checks | [Replay receipt](corpus/replay.json) |
+| Independent professional reviews | 0 | [Validation boundary](docs/coverage.md) |
+
+Generated full-text Lean volumes, downloaded EPUB/PDF files and build objects stay in local caches. The repository contains their generators, pinned selectors, hashes and receipts. [Reproduction and source requirements](docs/reference.md)
+
+## Read the documentation by purpose
+
+| Your purpose | Start here |
 | --- | --- |
-| `make test` | Run regression, boundary and mutation tests |
-| `make proofs` | Compile the selected Lean modules, check axiom dependencies and compare Lean with Python on 61 rows |
-| `make research` | Run the inventory, authority and time tests, audit 15 more Lean declarations and compare 10,033 rows |
-| `make expanded` | Check NSW source metadata, dates, text changes, savings, admission rules and the compiled catalogue |
-| `make extensions` | Run event, edition, proclamation, savings, repeal and retrospective validation comparisons |
-| `make continuation` | Check current-version metadata, captured source receipts, NSW inventory differences, original notices and provision selectors |
-| `make current-sources` | Replay the captured Commonwealth responses and EPUBs from the local cache |
-| `make current-objects` | Compile and read back all captured current XHTML and image assets from the local cache |
-| `make rebuild-objects` | Generate, compile and re-import 245 volumes using local source data |
-| `make archive-rules` | Repeat full-text scans and historical source comparisons with the local archive and Gazette cache |
-| `make archive` | Check every historical definition using [local source data](whole/README.md) |
-| `make inventory-replay` | Recheck the 19 cached [publisher pages](inventory/README.md) and 1,855 identifiers offline |
-| `make compare` | Verify pinned inputs and reproduce the comparison |
-| `make replay` | Recompute the upstream reference check and compare its input hash and totals |
-| `python3 nsw/commencement.py` | Show the historical rule output and its scope boundary |
+| Understand the project and its AI use | [AI technical note](docs/ai.md) |
+| Learn by running real examples | [Tutorial](docs/tutorial.md) |
+| Select a command and understand its output | [Reference](docs/reference.md) |
+| Understand the architecture and proof boundary | [Architecture and assurance](docs/architecture.md) |
+| Inspect every coverage measurement and open gap | [Coverage](docs/coverage.md) |
+| Reproduce checks or add a model | [Contributor guide](docs/contributing.md) |
+| Reuse or edit a figure | [SVGs, PDF and editable sources](docs/figures/README.md) |
+| Inspect the original upstream comparison | [Comparison method](docs/method.md) |
+
+## Verify the checkout
+
+```sh
+make verify
+make docs-check
+```
+
+The core checks use Python's standard library and the pinned Lean toolchain. `make verify` also needs both upstream submodules; initialise an existing checkout with `git submodule update --init`. Source replays and full source-object builds need the separate local inputs described in the [command reference](docs/reference.md). Figure regeneration has optional rendering dependencies; checking the committed figures does not.
+
+[The verification record](evidence/README.md) distinguishes kernel-checked proofs, bounded model checks, software tests, source comparisons and legal review. The [full coverage chapter](docs/coverage.md) retains the unresolved statewide tables, undated PDFs, pending amendments and unsupported provision records.
 
 ## Upstream credit
 

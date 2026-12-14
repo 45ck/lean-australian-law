@@ -1,0 +1,35 @@
+{
+  "figures": 4,
+  "inputs": {
+    "LexAustralis/Reasoning.lean": "4b2c7485d0dcf7444c09673a8e6218e89fb10febb6e36947e9ec8cca8a03290f",
+    "LexAustralis/Temporal.lean": "c43ca7eb556fe364b79d5d8afc75b2ae89199a476287b3fd04ca6116e3fc79ab",
+    "authority/benchmark.py": "0655de06732699c6f35c766b48ffd09bdfb434cab47c2d37e3b18307d06b5bae",
+    "current/README.md": "1012af6f4a66274efc535b57056d4e09da019b4ae0c2c6dc2f86f89fa578959a",
+    "current/census.py": "b8d6ce811064df3a2b6687806897146b5756492821544d1b45357cfc335d5f7b",
+    "docs/figures/ai-use.dot": "5e133b9d71916a87dcbd085b43cf6f9fe0aa4bde7f73cc929a8a30da7eb96612",
+    "docs/figures/architecture.dot": "fd3d67a03c853a2040e427fe23e0e77265b6356bffe039d7d504084464b6b2a2",
+    "docs/figures/figures.json": "2d1ea11034aace174bcd94aae616adc920ccd8d6d46f7b4a70eb970fe5fe8b23",
+    "docs/render_figures.py": "616eda83c17ca89d0df18a0eb2e7bcf7f0ad01ac223e5480d3418b90eef84497",
+    "evidence/continuation.json": "fa1cc8986b2b9b98834c96d90ff06aaea2e8b431dbcd57d764301db489eee128",
+    "provisions/README.md": "886866d8062321ef94b3f60e00e432d58d0aa643f4ffdde2208722d79b71534a",
+    "provisions/check.py": "7f8e83fab485979c6349dcce36df194b35f6dc8ef3dc8653cf6f4eb278e79d71",
+    "research/README.md": "0bde3c6d9177aa930893184026772afcaebb1674a46c336156ae3fc72e18a5e1",
+    "research/changes.json": "53293bdf763bac0f4e34f35a7aee800ea8af0eeebdea94cc2376170bfbb56ef1",
+    "research/history.py": "34c190f4c962dafd681a9ca90400da5a0d1bbb634e53b5af634695f94238482c"
+  },
+  "legal_validation": "not performed by figure rendering",
+  "outputs": {
+    "ai-use.svg": "c0c4cb35f911524278651ac2d2721bbb90f754b21334ded4ad2ae01d992b0cba",
+    "architecture.svg": "a95eac9c9529f9fe66a9869b1c934ae6722b44d9475e9fe6d344f33cea1b8fc2",
+    "evidence-states.svg": "57b06ee327d8d34c973ac9ba79a1a0d1af00b4523f55591f2cc2efdd4d968cb0",
+    "figures.pdf": "a35fb9e4c2e7c9c52dbf1f66ae7c736b8c97fed949c81662218b9a02db7788f4",
+    "temporal-data.json": "9785fc3affac91148eaf3dc395ec8c85cf86e8bf8918a6cbe7d7d035a0c4320b",
+    "two-clocks.svg": "f049fa4654771b33b435bc765257dafe8308997010d383a45a3a7bddfc1e0a28"
+  },
+  "renderers": {
+    "graphviz": "dot - graphviz version 2.42.4 (0)",
+    "matplotlib": "3.10.8",
+    "pymupdf": "1.26.6"
+  },
+  "temporal_queries": 9
+}

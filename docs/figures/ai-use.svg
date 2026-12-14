@@ -1,0 +1,183 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="798pt" height="863pt" viewBox="0.00 0.00 798.20 863.20" role="img" aria-labelledby="ai-use-title ai-use-desc">
+<title id="ai-use-title">A checkable AI workflow</title><desc id="ai-use-desc">Proposed AI integration shown as a UML activity diagram. Dashed amber nodes are application work still to build; solid teal nodes use existing CLI capabilities. Exact unresolved labels and command errors must remain visible.</desc><g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 841.6)">
+<title>AIUse</title>
+<polygon fill="white" stroke="transparent" points="-21.6,21.6 -21.6,-841.6 776.6,-841.6 776.6,21.6 -21.6,21.6" />
+<text text-anchor="middle" x="244" y="-803.2" font-family="DejaVu Sans" font-size="16.00">02  A CHECKABLE AI WORKFLOW</text>
+<text text-anchor="middle" x="244" y="-785.2" font-family="DejaVu Sans" font-size="16.00">UML activity view · proposed integration with existing CLIs</text>
+
+<g id="node1" class="node">
+<title>prepare</title>
+<path fill="#fff4e9" stroke="#ae7044" stroke-width="1.3" stroke-dasharray="5,2" d="M629.5,-747C629.5,-747 381.5,-747 381.5,-747 375.5,-747 369.5,-741 369.5,-735 369.5,-735 369.5,-677 369.5,-677 369.5,-671 375.5,-665 381.5,-665 381.5,-665 629.5,-665 629.5,-665 635.5,-665 641.5,-671 641.5,-677 641.5,-677 641.5,-735 641.5,-735 641.5,-741 635.5,-747 629.5,-747" />
+<text text-anchor="middle" x="505.5" y="-728" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Prepare a structured query</text>
+<text text-anchor="middle" x="505.5" y="-711" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">[proposed AI application / caller]</text>
+<text text-anchor="middle" x="505.5" y="-694" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Edition · provision · dates</text>
+<text text-anchor="middle" x="505.5" y="-677" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Stated premises</text>
+</g>
+
+<g id="node2" class="node">
+<title>supported</title>
+<path fill="#ffffff" stroke="#9aaab8" stroke-width="1.3" d="M493.92,-642.87C493.92,-642.87 347.08,-603.13 347.08,-603.13 341.29,-601.57 341.29,-598.43 347.08,-596.87 347.08,-596.87 493.92,-557.13 493.92,-557.13 499.71,-555.57 511.29,-555.57 517.08,-557.13 517.08,-557.13 663.92,-596.87 663.92,-596.87 669.71,-598.43 669.71,-601.57 663.92,-603.13 663.92,-603.13 517.08,-642.87 517.08,-642.87 511.29,-644.43 499.71,-644.43 493.92,-642.87" />
+<text text-anchor="middle" x="505.5" y="-605" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Supported command</text>
+<text text-anchor="middle" x="505.5" y="-588" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">and scope?</text>
+</g>
+
+<g id="edge2" class="edge">
+<title>prepare-&gt;supported</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M505.5,-664.79C505.5,-661.1 505.5,-657.32 505.5,-653.54" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="507.95,-653.29 505.5,-646.29 503.05,-653.29 507.95,-653.29" />
+</g>
+
+<g id="node3" class="node">
+<title>run</title>
+<path fill="#eaf4f3" stroke="#3d7d78" stroke-width="1.3" d="M538,-524C538,-524 283,-524 283,-524 277,-524 271,-518 271,-512 271,-512 271,-471 271,-471 271,-465 277,-459 283,-459 283,-459 538,-459 538,-459 544,-459 550,-465 550,-471 550,-471 550,-512 550,-512 550,-518 544,-524 538,-524" />
+<text text-anchor="middle" x="410.5" y="-505" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Run the selected CLI</text>
+<text text-anchor="middle" x="410.5" y="-488" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">[implemented]</text>
+<text text-anchor="middle" x="410.5" y="-471" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Argument list → exit code + JSON</text>
+</g>
+
+<g id="edge3" class="edge">
+<title>supported-&gt;run</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M473.07,-562.65C463.55,-551.97 453.13,-540.29 443.57,-529.57" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="445.15,-527.66 438.66,-524.07 441.49,-530.92 445.15,-527.66" />
+<text text-anchor="middle" x="470" y="-536.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">[yes]</text>
+</g>
+
+<g id="node7" class="node">
+<title>gap</title>
+<path fill="#fff4e9" stroke="#ae7044" stroke-width="1.3" stroke-dasharray="5,2" d="M743,-415.5C743,-415.5 458,-415.5 458,-415.5 452,-415.5 446,-409.5 446,-403.5 446,-403.5 446,-362.5 446,-362.5 446,-356.5 452,-350.5 458,-350.5 458,-350.5 743,-350.5 743,-350.5 749,-350.5 755,-356.5 755,-362.5 755,-362.5 755,-403.5 755,-403.5 755,-409.5 749,-415.5 743,-415.5" />
+<text text-anchor="middle" x="600.5" y="-396.5" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Unsupported or failed query</text>
+<text text-anchor="middle" x="600.5" y="-379.5" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">[proposed caller handling]</text>
+<text text-anchor="middle" x="600.5" y="-362.5" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Report the execution or coverage gap</text>
+</g>
+
+<g id="edge4" class="edge">
+<title>supported-&gt;gap</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M534,-561.5C548.25,-542.75 562.5,-524 562.5,-524 562.5,-524 583.5,-450 583.5,-450 583.5,-450 586.79,-437.24 590.47,-422.94" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="592.93,-423.23 592.3,-415.84 588.18,-422.01 592.93,-423.23" />
+<text text-anchor="middle" x="593" y="-488.7" font-family="DejaVu Sans" font-size="11.00" fill="#465766">[no]</text>
+</g>
+
+<g id="node4" class="node">
+<title>status</title>
+<path fill="#ffffff" stroke="#9aaab8" stroke-width="1.3" d="M275.15,-425.1C275.15,-425.1 163.85,-386.9 163.85,-386.9 158.17,-384.95 158.17,-381.05 163.85,-379.1 163.85,-379.1 275.15,-340.9 275.15,-340.9 280.83,-338.95 292.17,-338.95 297.85,-340.9 297.85,-340.9 409.15,-379.1 409.15,-379.1 414.83,-381.05 414.83,-384.95 409.15,-386.9 409.15,-386.9 297.85,-425.1 297.85,-425.1 292.17,-427.05 280.83,-427.05 275.15,-425.1" />
+<text text-anchor="middle" x="286.5" y="-388" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Read the exact</text>
+<text text-anchor="middle" x="286.5" y="-371" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">command result</text>
+</g>
+
+<g id="edge5" class="edge">
+<title>run-&gt;status</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M373.63,-458.83C359.89,-447.03 344.17,-433.53 329.9,-421.27" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="331.21,-419.17 324.3,-416.47 328.01,-422.88 331.21,-419.17" />
+<text text-anchor="middle" x="399" y="-441.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">[exit code 0]</text>
+</g>
+
+<g id="edge6" class="edge">
+<title>run-&gt;gap</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M464.07,-458.9C482.92,-447.78 499.5,-438 499.5,-438 499.5,-438 515.67,-429.36 535.06,-418.99" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="536.44,-421.03 541.46,-415.57 534.13,-416.71 536.44,-421.03" />
+<text text-anchor="middle" x="540.5" y="-441.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">[non-zero exit]</text>
+</g>
+
+<g id="node5" class="node">
+<title>conditional</title>
+<path fill="#eaf4f3" stroke="#3d7d78" stroke-width="1.3" d="M285,-298.5C285,-298.5 12,-298.5 12,-298.5 6,-298.5 0,-292.5 0,-286.5 0,-286.5 0,-245.5 0,-245.5 0,-239.5 6,-233.5 12,-233.5 12,-233.5 285,-233.5 285,-233.5 291,-233.5 297,-239.5 297,-245.5 297,-245.5 297,-286.5 297,-286.5 297,-292.5 291,-298.5 285,-298.5" />
+<text text-anchor="middle" x="148.5" y="-279.5" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Conditional result</text>
+<text text-anchor="middle" x="148.5" y="-262.5" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">[existing model output]</text>
+<text text-anchor="middle" x="148.5" y="-245.5" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Keep supplied facts, date and scope</text>
+</g>
+
+<g id="edge7" class="edge">
+<title>status-&gt;conditional</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M248.06,-349.97C230.71,-335.51 210.14,-318.37 192.21,-303.42" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="193.68,-301.46 186.73,-298.86 190.54,-305.23 193.68,-301.46" />
+<text text-anchor="middle" x="267.5" y="-319.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">supported value</text>
+</g>
+
+<g id="node6" class="node">
+<title>unresolved</title>
+<path fill="#f4f7fa" stroke="#9aaab8" stroke-width="1.3" d="M550.5,-307C550.5,-307 334.5,-307 334.5,-307 328.5,-307 322.5,-301 322.5,-295 322.5,-295 322.5,-237 322.5,-237 322.5,-231 328.5,-225 334.5,-225 334.5,-225 550.5,-225 550.5,-225 556.5,-225 562.5,-231 562.5,-237 562.5,-237 562.5,-295 562.5,-295 562.5,-301 556.5,-307 550.5,-307" />
+<text text-anchor="middle" x="442.5" y="-288" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Exact unresolved state</text>
+<text text-anchor="middle" x="442.5" y="-271" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">[existing model output]</text>
+<text text-anchor="middle" x="442.5" y="-254" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">null · unknown</text>
+<text text-anchor="middle" x="442.5" y="-237" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">outside_scope · not_reached</text>
+</g>
+
+<g id="edge8" class="edge">
+<title>status-&gt;unresolved</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M328.31,-351.18C344.85,-338.99 364.18,-324.74 382.18,-311.46" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="384.05,-313.13 388.23,-307 381.14,-309.19 384.05,-313.13" />
+<text text-anchor="middle" x="434" y="-319.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">withheld / unresolved</text>
+</g>
+
+<g id="node10" class="node">
+<title>merge</title>
+<path fill="white" stroke="#9aaab8" stroke-width="1.3" d="M440.33,-203.83C440.33,-203.83 438.17,-201.67 438.17,-201.67 437.08,-200.58 437.08,-198.42 438.17,-197.33 438.17,-197.33 440.33,-195.17 440.33,-195.17 441.42,-194.08 443.58,-194.08 444.67,-195.17 444.67,-195.17 446.83,-197.33 446.83,-197.33 447.92,-198.42 447.92,-200.58 446.83,-201.67 446.83,-201.67 444.67,-203.83 444.67,-203.83 443.58,-204.92 441.42,-204.92 440.33,-203.83" />
+</g>
+
+<g id="edge9" class="edge">
+<title>conditional-&gt;merge</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M275.36,-233.48C295.31,-228.53 309.5,-225 309.5,-225 309.5,-225 398.37,-208.63 430.82,-202.65" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="431.33,-205.05 437.77,-201.37 430.44,-200.23 431.33,-205.05" />
+</g>
+
+<g id="edge10" class="edge">
+<title>unresolved-&gt;merge</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M442.5,-224.88C442.5,-220.73 442.5,-216.77 442.5,-213.29" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="444.95,-213.18 442.5,-206.18 440.05,-213.18 444.95,-213.18" />
+</g>
+
+<g id="edge11" class="edge">
+<title>gap-&gt;merge</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" stroke-dasharray="5,2" d="M595.24,-350.23C587.64,-304.35 574.5,-225 574.5,-225 574.5,-225 486.3,-208.63 454.09,-202.65" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="454.53,-200.24 447.2,-201.37 453.63,-205.06 454.53,-200.24" />
+</g>
+
+<g id="node8" class="node">
+<title>explain</title>
+<path fill="#fff4e9" stroke="#ae7044" stroke-width="1.3" stroke-dasharray="5,2" d="M565,-174C565,-174 320,-174 320,-174 314,-174 308,-168 308,-162 308,-162 308,-104 308,-104 308,-98 314,-92 320,-92 320,-92 565,-92 565,-92 571,-92 577,-98 577,-104 577,-104 577,-162 577,-162 577,-168 571,-174 565,-174" />
+<text text-anchor="middle" x="442.5" y="-155" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Explain the result with evidence</text>
+<text text-anchor="middle" x="442.5" y="-138" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">[proposed AI application]</text>
+<text text-anchor="middle" x="442.5" y="-121" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Cite sources and assumptions</text>
+<text text-anchor="middle" x="442.5" y="-104" font-family="DejaVu Sans" font-size="15.00" fill="#172b3a">Include the result’s limits</text>
+</g>
+
+<g id="node11" class="node">
+<title>finish</title>
+<ellipse fill="#172b3a" stroke="#172b3a" stroke-width="1.3" cx="442.5" cy="-64" rx="5" ry="5" />
+<ellipse fill="none" stroke="#172b3a" stroke-width="1.3" cx="442.5" cy="-64" rx="9" ry="9" />
+</g>
+
+<g id="edge13" class="edge">
+<title>explain-&gt;finish</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M442.5,-91.87C442.5,-87.74 442.5,-83.76 442.5,-80.17" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="444.95,-80.08 442.5,-73.08 440.05,-80.08 444.95,-80.08" />
+</g>
+
+<g id="node9" class="node">
+<title>start</title>
+<ellipse fill="#172b3a" stroke="#172b3a" stroke-width="1.3" cx="505.5" cy="-771" rx="5" ry="5" />
+</g>
+
+<g id="edge1" class="edge">
+<title>start-&gt;prepare</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M505.5,-765.87C505.5,-763.07 505.5,-759.05 505.5,-754.4" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="507.95,-754.21 505.5,-747.21 503.05,-754.21 507.95,-754.21" />
+</g>
+
+<g id="edge12" class="edge">
+<title>merge-&gt;explain</title>
+<path fill="none" stroke="#5b6c7a" stroke-width="1.15" d="M442.5,-192.55C442.5,-189.56 442.5,-185.64 442.5,-181.24" />
+<polygon fill="#5b6c7a" stroke="#5b6c7a" stroke-width="1.15" points="444.95,-181 442.5,-174 440.05,-181 444.95,-181" />
+</g>
+
+<g id="node12" class="node">
+<title>legend</title>
+<path fill="#f4f7fa" stroke="transparent" stroke-width="1.3" d="M549,-36C549,-36 336,-36 336,-36 330,-36 324,-30 324,-24 324,-24 324,-12 324,-12 324,-6 330,0 336,0 336,0 549,0 549,0 555,0 561,-6 561,-12 561,-12 561,-24 561,-24 561,-30 555,-36 549,-36" />
+<text text-anchor="middle" x="442.5" y="-27.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">Solid teal: existing query capability.</text>
+<text text-anchor="middle" x="442.5" y="-15.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">Dashed amber: proposed application work.</text>
+<text text-anchor="middle" x="442.5" y="-3.2" font-family="DejaVu Sans" font-size="11.00" fill="#465766">Each CLI keeps its own result schema.</text>
+</g>
+
+</g>
+</svg>

@@ -1,0 +1,475 @@
+{
+  "environment": {
+    "cwd": "/workspace/scratch/a5a53e8fce7e/public",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "machine": "x86_64",
+    "python_executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "python_version": "3.12.16",
+    "system": "Linux"
+  },
+  "examples": [
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "act-2017-010",
+        "--field",
+        "domain=schedule",
+        "--field",
+        "schedule=4",
+        "--field",
+        "clause=2",
+        "--original",
+        "--as-of",
+        "2017-12-01"
+      ],
+      "exit_code": 0,
+      "name": "motor_clause2_on_start",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": "2017-12-01",
+        "commencement_date_reached": true,
+        "original_unit_asserted": true
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "1ecdb386af03e3df2b8f1035b7c816f2d543416e6cbaea08bd7a1b8ca523bec3"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "act-2017-010",
+        "--field",
+        "domain=schedule",
+        "--field",
+        "schedule=4",
+        "--field",
+        "clause=2",
+        "--original",
+        "--as-of",
+        "2017-11-30"
+      ],
+      "exit_code": 0,
+      "name": "motor_clause2_before_start",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": "2017-12-01",
+        "commencement_date_reached": false
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "453db465f1af67ddd1eddc29966718fe3f86ce802342c2dc1486cec179bbb9f3"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "act-2017-010",
+        "--field",
+        "domain=schedule",
+        "--field",
+        "schedule=4",
+        "--field",
+        "clause=2",
+        "--as-of",
+        "2017-12-01"
+      ],
+      "exit_code": 0,
+      "name": "motor_original_not_established",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": null,
+        "commencement_date_reached": null,
+        "original_unit_asserted": false
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ba7696d952ea0afd0150ff6d30b145a9f4900baf627d5c2939c6ce03f20c35b1"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "act-2017-010",
+        "--original",
+        "--field",
+        "domain=schedule",
+        "--field",
+        "schedule=4",
+        "--as-of",
+        "2017-12-01"
+      ],
+      "exit_code": 0,
+      "name": "motor_clause_not_supplied",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": null,
+        "commencement_date_reached": null
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "fbbeed47e40affb4c65a51e543867de570464fb9e0b153737c6fcde56a0fe9fb"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "act-1998-133",
+        "--original",
+        "--field",
+        "domain=body",
+        "--field",
+        "part=4",
+        "--field",
+        "division=1",
+        "--field",
+        "section=34",
+        "--as-of",
+        "1999-02-01"
+      ],
+      "exit_code": 0,
+      "name": "privacy_literal_division",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": "1999-02-01",
+        "commencement_date_reached": true,
+        "fields.division": "1",
+        "fields.part": "4",
+        "fields.section": "34"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "8c37c985e1cd80fee0220e8e3f97bd9af858075ba7f1d4dc75fe5d561a0851f6"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "research.history",
+        "NSW/1987-015/Sch1",
+        "2000-01-01",
+        "2000-01-01"
+      ],
+      "exit_code": 0,
+      "name": "schedule_retired",
+      "needs_lean": false,
+      "selected": {
+        "event.effective": "1999-12-03",
+        "event.id": "retired-schedule",
+        "event.kind": "repeal",
+        "state": "repealed"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d1972cc998254d9a63f2a4c14a5f10592cfee99172a5c85d588facb7e4a313c3"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "research.history",
+        "NSW/1987-015/Sch1",
+        "2022-04-13",
+        "2022-04-13"
+      ],
+      "exit_code": 0,
+      "name": "schedule_number_reused",
+      "needs_lean": false,
+      "selected": {
+        "event.effective": "2022-04-13",
+        "event.id": "new-schedule",
+        "event.kind": "insert",
+        "state": "version_recorded"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "ca96d172a91575783c3d171c1d736b3f61c9b532f23e406c34acf75004496e7d"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "research.history",
+        "NSW/1987-015/Sch1",
+        "2023-01-01",
+        "2023-01-01"
+      ],
+      "exit_code": 0,
+      "name": "schedule_beyond_coverage",
+      "needs_lean": false,
+      "selected": {
+        "event": null,
+        "source.through": "2022-12-21",
+        "state": "outside_scope"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "c1df23f4e9acd61087d9f8550cbbc3343345944dad198cbebf6906f4c2fb633c"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "research.history",
+        "C2011A00129/Sch3-Pt1",
+        "2011-02-22",
+        "2011-11-02"
+      ],
+      "exit_code": 0,
+      "name": "retrospective_event_before_information",
+      "needs_lean": false,
+      "selected": {
+        "event": null,
+        "state": "no_visible_event"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "a2677fd66a0ad4698a6207ba04c68c240f1560b9dd560c9f7a3cb31f5a1897af"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "research.history",
+        "C2011A00129/Sch3-Pt1",
+        "2011-02-22",
+        "2011-11-03"
+      ],
+      "exit_code": 0,
+      "name": "retrospective_event_after_information",
+      "needs_lean": false,
+      "selected": {
+        "event.effective": "2011-02-22",
+        "event.id": "start-5",
+        "event.known": "2011-11-03",
+        "state": "commencement_recorded"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "5742bd4b89fa180bc80c67de31efb22e29e80fa834cb86e89411e4a727080760"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "current.census",
+        "--id",
+        "C1915A00004"
+      ],
+      "exit_code": 0,
+      "name": "current_version_unregistered",
+      "needs_lean": false,
+      "selected": {
+        "historical_rectification_and_text_equality": "unverified",
+        "legal_operation": "unassessed",
+        "records.0.assessment": "unregistered_current",
+        "records.0.hasUnincorporatedAmendments": true,
+        "records.0.isCurrent": true,
+        "records.0.isLatest": false,
+        "records.0.registerId": null,
+        "records.0.start": "1920-10-30T00:00:00",
+        "records.0.titleId": "C1915A00004"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "43a265e068ece5c5f659950ec6602d489c95fa15d955b352a68f864e678ca66d"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "current.pending",
+        "--id",
+        "C1915A00004"
+      ],
+      "exit_code": 0,
+      "name": "pending_version_withholds_predecessor",
+      "needs_lean": false,
+      "selected": {
+        "amendment_application": "not_reconstructed",
+        "current.reasons.0.affectedByTitle.provisions": "s 3",
+        "current.reasons.0.affectedByTitle.titleId": "C1920A00038",
+        "current.registerId": null,
+        "current.start": "1920-10-30T00:00:00",
+        "current_text_available": false,
+        "latest_registered.isCurrent": false,
+        "latest_registered.registerId": "C1915A00004",
+        "latest_registered.start": "1915-05-01T00:00:00"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "d13851ae3d29c9ca7dbc4356401bc8b0796c32eaea68aff6cbc7260cf883ab29"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "authority.benchmark",
+        "--issue",
+        "nucoal-copyright",
+        "--as-of",
+        "2015-04-15"
+      ],
+      "exit_code": 0,
+      "name": "court_issue_not_reached",
+      "needs_lean": false,
+      "selected": {
+        "cite": "[2015] HCA 13",
+        "effective_inputs.live": false,
+        "pin": "[52]–[53], [55]",
+        "result": "not_reached",
+        "sensitive_to_removal": [
+          "live"
+        ],
+        "url": "https://www.hcourt.gov.au/sites/default/files/eresources/2015/HCA/13.pdf#page=32"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "61986e3e0b56a08010da66e18222deace2d985a9902179ff80cc3096472172bb"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "authority.benchmark",
+        "--issue",
+        "nucoal-copyright",
+        "--as-of",
+        "2015-04-14"
+      ],
+      "exit_code": 0,
+      "name": "court_decision_after_cutoff",
+      "needs_lean": false,
+      "selected": {
+        "reason": "decision after cutoff",
+        "result": "unknown"
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "946baef7695e105693d0b83d03db7a1bebc4142fe6241805a35b454eaae47475"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "C2004A00800",
+        "--original",
+        "--as-of",
+        "2002-01-01",
+        "--identified",
+        "--otherwise-effective",
+        "--knowledge-as-of",
+        "2002-04-03"
+      ],
+      "exit_code": 0,
+      "name": "coal_before_validation_evidence",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": null,
+        "commonwealth_scope": false,
+        "nsw_scope": null
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "40304388a46775b4438fd88a9db071114ca34c56be2a11fdd8c44b0b6e77a752"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-m",
+        "provisions.check",
+        "--id",
+        "C2004A00800",
+        "--original",
+        "--as-of",
+        "2002-01-01",
+        "--identified",
+        "--otherwise-effective",
+        "--knowledge-as-of",
+        "2002-04-04"
+      ],
+      "exit_code": 0,
+      "name": "coal_after_validation_evidence",
+      "needs_lean": true,
+      "selected": {
+        "candidate_day": "2002-01-01",
+        "commonwealth_scope": null,
+        "nsw_scope": null
+      },
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "2b85bf9c8e60899c1ecc086b5abc5b432390349328248dba8191c9029fdf35ce"
+    }
+  ],
+  "hash_note": "Data manifests pin their subordinate pages; each CLI checks those pins. The catalogue files are pinned directly. Hashes identify local inputs, not publisher authenticity.",
+  "hashes": {
+    "data": {
+      "LexAustralis/Catalogue/P0.lean": "2da9abfc7e43d99d81b5c84c0e51b95f572fe35c82e449796df3b2aff3036611",
+      "LexAustralis/Catalogue/P1.lean": "7b7d5261e810ef2845b7e994beb89cca6f42066b0a1c46a5fc24a66adb7e6878",
+      "LexAustralis/Catalogue/P2.lean": "4a5cdab5ca933d8627d92e03f72aa9f14951f7cc4fdc1f7c971d82fe4d088277",
+      "LexAustralis/Catalogue/P3.lean": "94151cb6a04c7cda0191f80ab9567eb7576f516ed1005e00aea183ac36de343f",
+      "LexAustralis/Catalogue/P4.lean": "924f04448cc7f3b1f94f4cdfa941d064849527afbdd30b702ad173d85f9fd525",
+      "LexAustralis/Catalogue/P5.lean": "87e4f08bc7856d9a9817f8c56d899db03f9dee058c0c9a3a938b7f51c4dd9ae1",
+      "LexAustralis/Catalogue/P6.lean": "fbde5c1fe09866bc9d028e17eea5db65ff9f2a46843b5e7add1334b627a9035d",
+      "LexAustralis/Catalogue/P7.lean": "5a9e2e0fffc088feefda7056faf102c0a7db9887b456e5834d6d2cb83d376e33",
+      "LexAustralis/Catalogue/P8.lean": "c1be378943a313f2e14c3dc0339696ace280b5a665a6409693e4efa5ac09bc2e",
+      "authority/graph.json": "18ecf6b6b860ac3e5c4ffc1f57b5d277aa62f0f4fed5b929a78d96d6d48c5f19",
+      "authority/issues.json": "e2cfea7b2959fdf36920f219ed81258544c9d8c98654a5e7fc620a96c28e46d0",
+      "current/census.json": "12de7bcd11be4ce13f376d1f451ad063379570e118759553d1cb1122fb147608",
+      "current/pending.json": "6327c70c6f08dc0b053caf8cfaf1b2191369555ef4637aac5bde4727a4d4c76b",
+      "events/titles.json": "6498e182830513f10f22b187413f7226f114a588be44d12732f1a2414f442a3c",
+      "provisions/attempts.json": "8dca62b8710496ac9a94a0cc62d6d0de8af34c6fd95b661fdbc4418143753419",
+      "provisions/data.json": "6fb98a31bccc83a485542ee0aede1f8d884545d1447102a33fe9f3c27d774694",
+      "provisions/evidence.json": "7dd4034e4f8c25404ca8e2fd37c6f993e72548fa2e50eeb06d0ec24869eeab51",
+      "provisions/regression.json": "6288dbf0303146b4463b7ec27224bc9dded4be05f43cc864afe6ea0cf59b5b9d",
+      "research/changes.json": "53293bdf763bac0f4e34f35a7aee800ea8af0eeebdea94cc2376170bfbb56ef1",
+      "retrospective/results.json": "c22bf7fe663d90b56f60c79304e8210cc1d9b5aae30ca78fa3a53519cf715a1a",
+      "starts/coverage.json": "3f3187cf8093558f64c5325b417dc9f4e3c9598cdd3b32366f888b559c74dec0",
+      "whole/inputs.json": "d82d981d6e570e66ba2bff936d7a64b3873a4a7c444e96bc52a5a052c22e1ebf"
+    },
+    "source": {
+      "LexAustralis/Provisions.lean": "ccc9b1f1c9596b11db673db444850a4eaa05ff2172783dc84e3808b74d5edfa4",
+      "LexAustralis/ProvisionsData.lean": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79",
+      "authority/benchmark.py": "0655de06732699c6f35c766b48ffd09bdfb434cab47c2d37e3b18307d06b5bae",
+      "axiom_check.py": "790f03fbc7f650dc1fe11d5181a2badcff5ef25312911c915e0487ec0b923bcd",
+      "current/census.py": "b8d6ce811064df3a2b6687806897146b5756492821544d1b45357cfc335d5f7b",
+      "current/pending.py": "70f898397cfcabae696001fab825e0a3f67ab74087c2f1830d45f928a0d9a016",
+      "docs/examples.py": "4e292e4f9f3b3fd5602edd45127f6a1cb723f37e37795cce8e2b3f046aee4da1",
+      "events/source.py": "9913f622e1a7a35544449e8c3f45d7ef66e5829bb021e931210d96c68c6899a4",
+      "events/titles.py": "882a952fde544f3b5e3e593f497d7fb0d4baf7208e59a75fbffee4411fe1c4ec",
+      "federal/verify.py": "f91cc419c55d813a39b96ad673e7d3201ed595b32a689c487b52830364111e05",
+      "lakefile.toml": "0027d0aa0c5583be63cae2078f5c9ed7e352dcfc8508ed409707ea73229ef28a",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "provisions/Audit.lean": "a35c78a30ad8bc00fda20a7ae397274c551f7ee1dfd95a36d552413be6844851",
+      "provisions/Check.lean": "ebaae1ebe6387bfdd9b35cf4cb13a634f37f1561be60850e2af29bc11bb974b1",
+      "provisions/check.py": "7f8e83fab485979c6349dcce36df194b35f6dc8ef3dc8653cf6f4eb278e79d71",
+      "provisions/defect.py": "9a877195138f637250a52631f1e110bdb477c4f3afd51a9999eaa663cc01f6f7",
+      "provisions/model.py": "69b4596758e0966f3b1bcd3cf174c139433b3b7f314fb17c6f25c39de4b3e5c5",
+      "provisions/routes.py": "8ea54406e79b79e905e38495e447a4954e160404f15722da9115351ef0f540d9",
+      "provisions/test_check.py": "bf9e91f141715d9741e56135f7051faf5453628ce78f0e4424934157979e33cd",
+      "research/history.py": "34c190f4c962dafd681a9ca90400da5a0d1bbb634e53b5af634695f94238482c",
+      "retrospective/Coal.lean": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6",
+      "starts/run.py": "5a55089b70cdb3fbda65cef2d97097cc019e862ba69babb0af92d0767177dd46",
+      "whole/pack.py": "41e97b833eea03a6cc94e407b771ba2b2bfac12990db18abc94605bcfa4e7c4e"
+    }
+  },
+  "observed_at_utc": "2026-12-14T03:23:16.547267+00:00",
+  "output_contract": {
+    "green_implementation": "canonical JSON with allow_nan=False",
+    "green_result": "passed",
+    "integer_boolean_pairs_rejected": 4,
+    "matching_boolean_pairs_accepted": 2,
+    "name": "json_boolean_type_preserved",
+    "red_failure": "integer output accepted as a JSON boolean",
+    "red_implementation": "ordinary Python equality"
+  },
+  "schema": 1,
+  "scope": "Actual CLI observations for the documented source examples. Not complete legal validation.",
+  "setup": [
+    {
+      "argv": [
+        "lake",
+        "build",
+        "LexAustralis.ProvisionsData"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # When does a commencement expression supply a date?
 
-The [extractor](extract.py) recognised **5,341 candidate expressions** in 34,359 historical records. With the [linked events](../events/README.md), Lean returns a candidate day for 5,031. These are dates under an interpretation of selected words. They cannot establish whether a law governed a particular person or remains in force.
+The [extractor](extract.py) recognised **5,341 candidate expressions** in 34,359 historical records. With the [linked events](../events/README.md), Lean returns a candidate day for 5,041. These are dates under an interpretation of selected words. They cannot establish whether a law governed a particular person or remains in force.
+
+The refreshed [event ledger](../events/outcomes.json) includes ten new bindings from [original notices](../appointments/README.md). These totals precede the separate [original-provision selectors](../provisions/README.md).
 
 ## Run a historical query
 
@@ -18,9 +20,9 @@ The first example adds one day to registration. The second returns null because 
 | Result with no extra input | Records |
 | --- | ---: |
 | Express fixed day | 1,786 |
-| Day calculated from a linked event | 3,245 |
+| Day calculated from a linked event | 3,255 |
 | Needs a portion and evidence for that portion | 298 |
-| No verified appointment day | 11 |
+| No safe appointment binding | 1 |
 | Conflicting assent dates | 1 |
 | No supported expression | 29,018 |
 

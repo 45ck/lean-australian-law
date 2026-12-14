@@ -26,7 +26,7 @@ research: checks
 inventory-replay:
 	$(PYTHON) inventory/check.py
 	$(PYTHON) inventory/ids.py
-verify: test compare proofs research expanded extensions continuation replay
+verify: test compare proofs research expanded extensions continuation replay docs-check
 
 BOOKS ?= local/books
 .PHONY: expanded archive
@@ -124,3 +124,11 @@ current-objects:
 	lake env lean ObjectCheck.lean
 	lake env $(PYTHON) -m current.pack current/.cache current/.cache/lean --compile
 	lake env $(PYTHON) -m current_assets.pack current/.cache current_assets/.cache/build --compile
+
+.PHONY: docs-check figures
+docs-check:
+	$(PYTHON) docs/check.py
+	$(PYTHON) docs/render_figures.py --check
+	$(PYTHON) docs/examples.py
+figures:
+	$(PYTHON) docs/render_figures.py

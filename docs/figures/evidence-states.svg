@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="748.8pt" height="482.4pt" viewBox="0 0 748.8 482.4" version="1.1" role="img" aria-labelledby="evidence-states-title evidence-states-desc">
+ <title id="evidence-states-title">Missing evidence and disagreement are different states</title><desc id="evidence-states-desc">The four possible values of the implemented two-bit evidence type. Positive and negative support are independent. The diagram is a schematic of the datatype, not probabilities, legal dispositions or a shared response schema for every CLI.</desc><defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 482.4  L 748.8 482.4  L 748.8 0  L 0 0  z " style="fill: #ffffff" />
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 187.2 371.448  L 703.872 371.448  L 703.872 106.128  L 187.2 106.128  z " style="fill: #ffffff" />
+   </g>
+   <g id="patch_3">
+    <path d="M 187.2 106.128  L 445.536 106.128  L 445.536 238.788  L 187.2 238.788  z " clip-path="url(#p651c06d70e)" style="fill: #f1f4f7; stroke: #ffffff; stroke-width: 5; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_4">
+    <path d="M 445.536 106.128  L 703.872 106.128  L 703.872 238.788  L 445.536 238.788  z " clip-path="url(#p651c06d70e)" style="fill: #eaf4f3; stroke: #ffffff; stroke-width: 5; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_5">
+    <path d="M 187.2 238.788  L 445.536 238.788  L 445.536 371.448  L 187.2 371.448  z " clip-path="url(#p651c06d70e)" style="fill: #fff4e9; stroke: #ffffff; stroke-width: 5; stroke-linejoin: miter" />
+   </g>
+   <g id="patch_6">
+    <path d="M 445.536 238.788  L 703.872 238.788  L 703.872 371.448  L 445.536 371.448  z " clip-path="url(#p651c06d70e)" style="fill: #f7ecee; stroke: #ffffff; stroke-width: 5; stroke-linejoin: miter" />
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1" />
+     <g id="text_1">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #465766" x="316.368" y="390.566125" transform="rotate(-0 316.368 390.566125)">Absent</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2" />
+     <g id="text_2">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #465766" x="574.704" y="390.566125" transform="rotate(-0 574.704 390.566125)">Present</text>
+     </g>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3a" x="445.536" y="417.939719" transform="rotate(-0 445.536 417.939719)">Positive support</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3" />
+     <g id="text_4">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #465766" x="177.2" y="177.017063" transform="rotate(-0 177.2 177.017063)">Absent</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_4" />
+     <g id="text_5">
+      <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #465766" x="177.2" y="309.677063" transform="rotate(-0 177.2 309.677063)">Present</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172b3a" x="111.479531" y="238.788" transform="rotate(-90 111.479531 238.788)">Negative support</text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #465766" x="316.368" y="166.2602" transform="rotate(-0 316.368 166.2602)">Neither recorded</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #465766" x="316.368" y="192.877081" transform="rotate(-0 316.368 192.877081)">pos = false · neg = false</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #176b69" x="574.704" y="166.1977" transform="rotate(-0 574.704 166.1977)">Support only</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #176b69" x="574.704" y="192.877081" transform="rotate(-0 574.704 192.877081)">pos = true · neg = false</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #864221" x="316.368" y="298.8577" transform="rotate(-0 316.368 298.8577)">Opposition only</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #864221" x="316.368" y="325.537081" transform="rotate(-0 316.368 325.537081)">pos = false · neg = true</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #8f3f4b" x="574.704" y="298.9202" transform="rotate(-0 574.704 298.9202)">Both recorded</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #8f3f4b" x="574.704" y="325.537081" transform="rotate(-0 574.704 325.537081)">pos = true · neg = true</text>
+   </g>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172b3a" x="44.928" y="28.944" transform="rotate(-0 44.928 28.944)">04  MISSING EVIDENCE ≠ DISAGREEMENT</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #465766" x="44.928" y="55.476" transform="rotate(-0 44.928 55.476)">The implemented Evidence type stores support and opposition independently</text>
+  </g>
+  <g id="text_17">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #465766" x="44.928" y="438.984" transform="rotate(-0 44.928 438.984)">Datatype schematic from LexAustralis/Reasoning.lean. These cells are not probabilities.</text>
+  </g>
+  <g id="text_18">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #465766" x="44.928" y="460.692" transform="rotate(-0 44.928 460.692)">Court dispositions and the three-valued commencement models have separate output vocabularies.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p651c06d70e">
+   <rect x="187.2" y="106.128" width="516.672" height="265.32" />
+  </clipPath>
+ </defs>
+</svg>

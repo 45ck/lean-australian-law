@@ -23,7 +23,7 @@ def execute(cases, data=None, mutant=False):
     payload=''.join('\t'.join([str(i),'1' if o is True else '0' if o is False else '-',str(q) if q is not None else '-',*(x if x is not None else '-' for x in facts)])+'\n' for i,o,q,facts in cases)
     if mutant or data != load():
         # Mutate the executable generated program in an isolated file; keep tracked code intact.
-        with TemporaryDirectory(dir=HERE/'.cache') as tmp:
+        with TemporaryDirectory() as tmp:
             path=Path(tmp)/'Mutant.lean'
             runner=(HERE/'Check.lean').read_text().replace('import LexAustralis.ProvisionsData\n','')
             if mutant=='allow-heading':

@@ -1,0 +1,38 @@
+python3 docs/check.py
+47 Markdown files, 552 local links and 9 image descriptions checked
+python3 docs/render_figures.py --check
+4 vector figures, 9 recorded temporal queries and all source/output hashes checked
+python3 docs/examples.py
+{
+  "examples": 16,
+  "lean_queries": 7,
+  "python_only_queries": 9,
+  "receipt": "matched",
+  "output_contract": {
+    "name": "json_boolean_type_preserved",
+    "red_implementation": "ordinary Python equality",
+    "red_failure": "integer output accepted as a JSON boolean",
+    "green_implementation": "canonical JSON with allow_nan=False",
+    "green_result": "passed",
+    "integer_boolean_pairs_rejected": 4,
+    "matching_boolean_pairs_accepted": 2
+  },
+  "results": {
+    "motor_clause2_on_start": "passed",
+    "motor_clause2_before_start": "passed",
+    "motor_original_not_established": "passed",
+    "motor_clause_not_supplied": "passed",
+    "privacy_literal_division": "passed",
+    "schedule_retired": "passed",
+    "schedule_number_reused": "passed",
+    "schedule_beyond_coverage": "passed",
+    "retrospective_event_before_information": "passed",
+    "retrospective_event_after_information": "passed",
+    "current_version_unregistered": "passed",
+    "pending_version_withholds_predecessor": "passed",
+    "court_issue_not_reached": "passed",
+    "court_decision_after_cutoff": "passed",
+    "coal_before_validation_evidence": "passed",
+    "coal_after_validation_evidence": "passed"
+  }
+}

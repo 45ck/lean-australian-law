@@ -1,0 +1,165 @@
+{
+  "ai_performance_evaluation": "not performed",
+  "base_commit": "2441fe5ad8ee42680cffeb9447155585e09f0dbf",
+  "commands": [
+    {
+      "bytes": 57165,
+      "command": "make verify",
+      "exit_code": 0,
+      "output": "documentation-verify-2026-12-14.txt",
+      "sha256": "940718c6dac9339b64b2116149f60725640b04488372baeb04b606a7ca09b8cf"
+    },
+    {
+      "bytes": 1446,
+      "command": "make docs-check",
+      "exit_code": 0,
+      "output": "documentation-check-2026-12-14.txt",
+      "sha256": "7e5ba678dfb88b5c34499f9650f5c1303b2657e4ea467ec0a62df57e53afa18c"
+    }
+  ],
+  "date": "2026-12-14",
+  "date_timezone": "Australia/Sydney",
+  "defect_controls": {
+    "green_result": "Both use system temporary directories; the named test passes.",
+    "json_type_contract": {
+      "green_implementation": "canonical JSON with allow_nan=False",
+      "green_result": "passed",
+      "integer_boolean_pairs_rejected": 4,
+      "matching_boolean_pairs_accepted": 2,
+      "name": "json_boolean_type_preserved",
+      "red_failure": "integer output accepted as a JSON boolean",
+      "red_implementation": "ordinary Python equality"
+    },
+    "new_test": "test_fresh_checkout_without_cache_directory",
+    "provision_cases": 5,
+    "receipt": "../provisions/regression.json",
+    "red_failure": "Coal query and isolated rule run fail when an untracked repository cache directory is absent."
+  },
+  "documentation": {
+    "command_examples": 16,
+    "example_receipt": "../docs/examples.json",
+    "examples_executing_lean": 7,
+    "figure_receipt": "../docs/figures/build.json",
+    "image_descriptions": 9,
+    "local_links": 552,
+    "markdown_files": 47,
+    "pdf_pages": 4,
+    "svg_figures": 4,
+    "temporal_queries": 9
+  },
+  "environment": {
+    "execution": "local workspace; no hosted CI run",
+    "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "machine": "x86_64",
+    "python": "3.12.16",
+    "system": "Linux"
+  },
+  "figure_review": {
+    "final_pdf_sha256": "a35fb9e4c2e7c9c52dbf1f66ae7c736b8c97fed949c81662218b9a02db7788f4",
+    "findings_closed": [
+      "missing execution-error edge label",
+      "error label overlapping the CLI box border",
+      "workflow status not exposed by the documented JSON CLIs"
+    ],
+    "method": "Rendered all four A4 PDF pages and inspected the SVG workflow. After corrections, reinspected page 2 and verified unchanged other figures.",
+    "pdf_quality": [
+      {
+        "page": 1,
+        "raster_images": 0,
+        "text_spans_outside_page": 0
+      },
+      {
+        "page": 2,
+        "raster_images": 0,
+        "text_spans_outside_page": 0
+      },
+      {
+        "page": 3,
+        "raster_images": 0,
+        "text_spans_outside_page": 0
+      },
+      {
+        "page": 4,
+        "raster_images": 0,
+        "text_spans_outside_page": 0
+      }
+    ],
+    "reviewers": "Two AI-assisted documentation reviews; no professional legal review.",
+    "scope": "Layout, labels, vector content and declared input/output hashes; not full accessibility or notation conformance."
+  },
+  "file_sha256": {
+    "LexAustralis/Provisions.lean": "ccc9b1f1c9596b11db673db444850a4eaa05ff2172783dc84e3808b74d5edfa4",
+    "LexAustralis/ProvisionsData.lean": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79",
+    "LexAustralis/Reasoning.lean": "4b2c7485d0dcf7444c09673a8e6218e89fb10febb6e36947e9ec8cca8a03290f",
+    "LexAustralis/Temporal.lean": "c43ca7eb556fe364b79d5d8afc75b2ae89199a476287b3fd04ca6116e3fc79ab",
+    "Makefile": "2794ddbc516b54c28ed83adfb70ff42153f9d6f54de279a197f290306ab2c486",
+    "README.md": "e118e8f33f67ec848d7c5a23b5b7f92e63e519dde08a32824e6c7b7875d85806",
+    "authority/benchmark.py": "0655de06732699c6f35c766b48ffd09bdfb434cab47c2d37e3b18307d06b5bae",
+    "axiom_check.py": "790f03fbc7f650dc1fe11d5181a2badcff5ef25312911c915e0487ec0b923bcd",
+    "current/README.md": "1012af6f4a66274efc535b57056d4e09da019b4ae0c2c6dc2f86f89fa578959a",
+    "current/census.py": "b8d6ce811064df3a2b6687806897146b5756492821544d1b45357cfc335d5f7b",
+    "current/pending.py": "70f898397cfcabae696001fab825e0a3f67ab74087c2f1830d45f928a0d9a016",
+    "docs/README.md": "73b25147302bda4d721a44df1ab0e1de2649961128a75f49f5e1cab4ae9e43d7",
+    "docs/ai.md": "c168b4ace039bcee725ebde9e6ea76880abb51a42aea16acbe193748602e7c73",
+    "docs/architecture.md": "8f0d8ab26cdcc3a3bc240e85963aa4a346381ddea40ae8d33a6329d3ddfc21ba",
+    "docs/check.py": "156118144eadac83005ea47d1efbb8e161f8676b6ca719175801bc4cf72850b5",
+    "docs/contributing.md": "7d8b251fc59ec050c7ee5afcc371eb8034be27f2eb3075e2301a80434d52dd8a",
+    "docs/coverage.md": "71304ae194830b458979e7e5720ce6d5cd28c3ffc7c891b0f8c8bb11c41b6cc4",
+    "docs/examples.json": "dcb1219ab7942acbb44074d5d5ff7c848f9103503a43990bf9bf94ea88bfeb8f",
+    "docs/examples.py": "4e292e4f9f3b3fd5602edd45127f6a1cb723f37e37795cce8e2b3f046aee4da1",
+    "docs/figures/README.md": "0d558f8d740f9cdabc339a782d1a17fd42b9a5a4b53548b846e282b03fe5f258",
+    "docs/figures/ai-use.dot": "5e133b9d71916a87dcbd085b43cf6f9fe0aa4bde7f73cc929a8a30da7eb96612",
+    "docs/figures/ai-use.svg": "c0c4cb35f911524278651ac2d2721bbb90f754b21334ded4ad2ae01d992b0cba",
+    "docs/figures/architecture.dot": "fd3d67a03c853a2040e427fe23e0e77265b6356bffe039d7d504084464b6b2a2",
+    "docs/figures/architecture.svg": "a95eac9c9529f9fe66a9869b1c934ae6722b44d9475e9fe6d344f33cea1b8fc2",
+    "docs/figures/build.json": "602cb2d61b91a6de634bbc03660e1875b1a9bae970c6e4b1ab72af0a5b11d9bf",
+    "docs/figures/evidence-states.svg": "57b06ee327d8d34c973ac9ba79a1a0d1af00b4523f55591f2cc2efdd4d968cb0",
+    "docs/figures/figures.json": "2d1ea11034aace174bcd94aae616adc920ccd8d6d46f7b4a70eb970fe5fe8b23",
+    "docs/figures/figures.pdf": "a35fb9e4c2e7c9c52dbf1f66ae7c736b8c97fed949c81662218b9a02db7788f4",
+    "docs/figures/temporal-data.json": "9785fc3affac91148eaf3dc395ec8c85cf86e8bf8918a6cbe7d7d035a0c4320b",
+    "docs/figures/two-clocks.svg": "f049fa4654771b33b435bc765257dafe8308997010d383a45a3a7bddfc1e0a28",
+    "docs/method.md": "bedc048a7e8034cce355f0796cbdd5d07506b112df89ac988c6d5108c9df6c89",
+    "docs/reference.md": "8beea69ccfeb3ea287a28ec3f88bb7e5876ea372956f77090e66c843e49bf6b4",
+    "docs/render_figures.py": "616eda83c17ca89d0df18a0eb2e7bcf7f0ad01ac223e5480d3418b90eef84497",
+    "docs/tutorial.md": "c2ab5d671f8cbd570e11523017370f7fbf01cfe040b2692d99c6338ec6d502d0",
+    "events/source.py": "9913f622e1a7a35544449e8c3f45d7ef66e5829bb021e931210d96c68c6899a4",
+    "events/titles.py": "882a952fde544f3b5e3e593f497d7fb0d4baf7208e59a75fbffee4411fe1c4ec",
+    "evidence/README.md": "ea3073381c009baaab50909956e2ea434db4524ebf1ce933d31336b60cfb5a44",
+    "evidence/continuation.json": "fa1cc8986b2b9b98834c96d90ff06aaea2e8b431dbcd57d764301db489eee128",
+    "federal/verify.py": "f91cc419c55d813a39b96ad673e7d3201ed595b32a689c487b52830364111e05",
+    "lakefile.toml": "0027d0aa0c5583be63cae2078f5c9ed7e352dcfc8508ed409707ea73229ef28a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "nsw_current/README.md": "3f0c5ba2cdd10059f0456080e1ce4ad0793cc221025d6416cb0f882d7f5539e0",
+    "provisions/Audit.lean": "a35c78a30ad8bc00fda20a7ae397274c551f7ee1dfd95a36d552413be6844851",
+    "provisions/Check.lean": "ebaae1ebe6387bfdd9b35cf4cb13a634f37f1561be60850e2af29bc11bb974b1",
+    "provisions/README.md": "886866d8062321ef94b3f60e00e432d58d0aa643f4ffdde2208722d79b71534a",
+    "provisions/check.py": "7f8e83fab485979c6349dcce36df194b35f6dc8ef3dc8653cf6f4eb278e79d71",
+    "provisions/defect.py": "9a877195138f637250a52631f1e110bdb477c4f3afd51a9999eaa663cc01f6f7",
+    "provisions/model.py": "69b4596758e0966f3b1bcd3cf174c139433b3b7f314fb17c6f25c39de4b3e5c5",
+    "provisions/routes.py": "8ea54406e79b79e905e38495e447a4954e160404f15722da9115351ef0f540d9",
+    "provisions/test_check.py": "bf9e91f141715d9741e56135f7051faf5453628ce78f0e4424934157979e33cd",
+    "research/README.md": "0bde3c6d9177aa930893184026772afcaebb1674a46c336156ae3fc72e18a5e1",
+    "research/changes.json": "53293bdf763bac0f4e34f35a7aee800ea8af0eeebdea94cc2376170bfbb56ef1",
+    "research/history.py": "34c190f4c962dafd681a9ca90400da5a0d1bbb634e53b5af634695f94238482c",
+    "retrospective/Coal.lean": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6",
+    "starts/README.md": "6d25119ad67c386c668fa7fb90932ced157f8797c5c8b153eb548270dcad5145",
+    "starts/run.py": "5a55089b70cdb3fbda65cef2d97097cc019e862ba69babb0af92d0767177dd46",
+    "whole/pack.py": "41e97b833eea03a6cc94e407b771ba2b2bfac12990db18abc94605bcfa4e7c4e"
+  },
+  "independent_professional_reviews": 0,
+  "reference_replay": {
+    "discrepancies": 0,
+    "positive_references": 204407,
+    "receipt": "../corpus/replay.json"
+  },
+  "schema": 1,
+  "scope": "Software behaviour, documented examples, source-record checks and selected conditional models. No comprehensive legal correctness claim.",
+  "source_builds": "Historical 245-module, current 200-module and asset 12-module readbacks were performed in the baseline release; they were not repeated for this documentation release.",
+  "unit_tests": {
+    "distinct_verbose_test_ids": 305,
+    "executions": 305,
+    "scope": "Top-level unittest suites. Isolated defect and repeated green controls are separate.",
+    "suite_invocations": 13
+  },
+  "verification_order": "Full make verify ran on the code changes. Subsequent changes were documentation, figure layout and evidence records; make docs-check was rerun after the final figure corrections."
+}

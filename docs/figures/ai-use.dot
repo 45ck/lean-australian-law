@@ -1,0 +1,36 @@
+digraph AIUse {
+  graph [rankdir=TB, bgcolor="white", pad="0.3", nodesep="0.35", ranksep="0.24", splines=polyline, fontname="DejaVu Sans", fontsize=16, labelloc=t, labeljust=l,
+    label="02  A CHECKABLE AI WORKFLOW\nUML activity view · proposed integration with existing CLIs"];
+  node [shape=box, style="rounded,filled", fillcolor="#F4F7FA", color="#9AAAB8", fontcolor="#172B3A", fontname="DejaVu Sans", fontsize=15, margin="0.18,0.10", penwidth=1.3];
+  edge [color="#5B6C7A", fontcolor="#465766", fontname="DejaVu Sans", fontsize=11, arrowsize=0.7, penwidth=1.15];
+
+  prepare [label="Prepare a structured query\n[proposed AI application / caller]\nEdition · provision · dates\nStated premises", style="rounded,dashed,filled", fillcolor="#FFF4E9", color="#AE7044"];
+  supported [shape=diamond, label="Supported command\nand scope?", fillcolor="#FFFFFF", margin="0.08"];
+  run [label="Run the selected CLI\n[implemented]\nArgument list → exit code + JSON", fillcolor="#EAF4F3", color="#3D7D78"];
+  status [shape=diamond, label="Read the exact\ncommand result", fillcolor="#FFFFFF", margin="0.08"];
+  conditional [label="Conditional result\n[existing model output]\nKeep supplied facts, date and scope", fillcolor="#EAF4F3", color="#3D7D78"];
+  unresolved [label="Exact unresolved state\n[existing model output]\nnull · unknown\noutside_scope · not_reached"];
+  gap [label="Unsupported or failed query\n[proposed caller handling]\nReport the execution or coverage gap", style="rounded,dashed,filled", fillcolor="#FFF4E9", color="#AE7044"];
+  explain [label="Explain the result with evidence\n[proposed AI application]\nCite sources and assumptions\nInclude the result’s limits", style="rounded,dashed,filled", fillcolor="#FFF4E9", color="#AE7044"];
+
+  start [shape=circle, width=.14, height=.14, fixedsize=true, label="", fillcolor="#172B3A", color="#172B3A"];
+  merge [shape=diamond, width=.18, height=.18, fixedsize=true, label="", fillcolor="white"];
+  finish [shape=doublecircle, width=.14, height=.14, fixedsize=true, label="", fillcolor="#172B3A", color="#172B3A"];
+  start -> prepare;
+  prepare -> supported;
+  supported -> run [label="[yes]"];
+  supported -> gap [label="[no]"];
+  run -> status [label="[exit code 0]"];
+  run -> gap [label="[non-zero exit]"];
+  {rank=same; status; gap;}
+  status -> conditional [label="supported value"];
+  status -> unresolved [label="withheld / unresolved"];
+  {rank=same; conditional; unresolved;}
+  conditional -> merge;
+  unresolved -> merge;
+  gap -> merge [style=dashed];
+  merge -> explain;
+  explain -> finish;
+  legend [shape=plain, label="Solid teal: existing query capability.\nDashed amber: proposed application work.\nEach CLI keeps its own result schema.", fontsize=11, fontcolor="#465766"];
+  finish -> legend [style=invis];
+}

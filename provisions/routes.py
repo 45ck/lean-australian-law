@@ -24,7 +24,7 @@ def coal(known,at_day,identified=None,otherwise_effective=None,past=None,commonw
     source+=f'  IO.println (Coal.dayCode (Coal.validate {known} {at_day} {e(identified)} {e(otherwise_effective)}))\n'
     source+=f'  IO.println (Coal.code (Coal.cth {known} {at_day} {e(past)} {e(commonwealth_power)}))\n'
     source+=f'  IO.println (Coal.code (Coal.nsw {e(nsw_applies)} {e(past)} {e(nsw_power)}))\n'
-    with TemporaryDirectory(dir=HERE/'.cache') as tmp:
+    with TemporaryDirectory() as tmp:
         p=Path(tmp)/'CoalRoute.lean';p.write_text(source)
         result=subprocess.check_output(['lake','env','lean','--run',str(p)],cwd=ROOT,text=True).splitlines()
     assert len(result)==3

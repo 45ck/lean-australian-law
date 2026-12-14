@@ -1,0 +1,37 @@
+digraph Architecture {
+  graph [rankdir=TB, bgcolor="white", pad="0.35", nodesep="0.45", ranksep="0.45", splines=polyline, fontname="DejaVu Sans", fontsize=16, labelloc=t, labeljust=l,
+    label="01  SOURCE → MODEL → RESULT\nC4 container view · local research system"];
+  node [shape=box, style="rounded,filled", fillcolor="#F4F7FA", color="#9AAAB8", fontcolor="#172B3A", fontname="DejaVu Sans", fontsize=15, margin="0.20,0.15", penwidth=1.3];
+  edge [color="#5B6C7A", fontcolor="#465766", fontname="DejaVu Sans", fontsize=11, arrowsize=0.7, penwidth=1.15];
+
+  publishers [label="Legislation and judgments\n[external source systems]\nFederal Register · NSW · High Court", fillcolor="#FFFFFF"];
+  translator [label="Model contributor\n[person]\nTranslates selected rules\nRecords assumptions", fillcolor="#FFF4E9", color="#AE7044"];
+  {rank=same; publishers; translator;}
+
+  subgraph cluster_local {
+    label="LEAN AUSTRALIAN LAW  /  repository + local build";
+    color="#9AAAB8"; style=rounded; margin=20; fontsize=12; fontcolor="#465766";
+
+    capture [label="Capture and reconciliation\n[Python applications]\nPin editions, pages\nand file identities", fillcolor="#EAF4F3", color="#3D7D78"];
+    rules [label="Rules and source annotations\n[versioned file store]\nLean definitions · selectors\nStated premises", shape=folder, fillcolor="#FFF4E9", color="#AE7044"];
+    {rank=same; capture; rules;}
+
+    data [label="Captured data and receipts\n[file store]\nText · image bytes\nIdentifiers · hashes", shape=folder];
+    lean [label="Lean toolchain and audits\n[local application]\nCompile · check proofs\nInspect axioms", fillcolor="#EAF4F3", color="#3D7D78"];
+    {rank=same; data; lean;}
+
+    query [label="Supported query commands\n[local Python applications]\nSome queries execute Lean\nSeparate CLIs; no service API", fillcolor="#EAF4F3", color="#3D7D78"];
+    outputs [label="Results and verification evidence\n[JSON / text / file store]\nExact status · sources · scope\nComparison receipts", shape=folder];
+  }
+  publishers -> capture [label="retrieve selected sources"];
+  translator -> rules [label="encode interpretation"];
+  capture -> data [label="preserve bytes and provenance"];
+  rules -> lean [label="formal definitions and claims"];
+  data -> lean [label="data imports", style=dashed];
+  data -> query [label="pinned data"];
+  lean -> query [label="checked Lean modules"];
+  query -> outputs [label="evaluate supported questions"];
+  lean -> outputs [label="audit receipts", constraint=false];
+  note [shape=plain, label="Source-to-model translation still needs independent legal review.\nSource bytes, model properties and legal meaning are separate claims.", fontcolor="#465766", fontsize=11];
+  outputs -> note [style=invis];
+}

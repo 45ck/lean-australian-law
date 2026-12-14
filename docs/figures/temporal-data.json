@@ -1,0 +1,179 @@
+{
+  "effective": [
+    "2011-02-21",
+    "2011-02-22",
+    "2011-02-23"
+  ],
+  "key": "C2011A00129/Sch3-Pt1",
+  "known": [
+    "2011-11-02",
+    "2011-11-03",
+    "2011-11-04"
+  ],
+  "queries": [
+    {
+      "effective": "2011-02-21",
+      "event": null,
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-02",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "no_visible_event"
+    },
+    {
+      "effective": "2011-02-22",
+      "event": null,
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-02",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "no_visible_event"
+    },
+    {
+      "effective": "2011-02-23",
+      "event": null,
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-02",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "no_visible_event"
+    },
+    {
+      "effective": "2011-02-21",
+      "event": null,
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-03",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "no_visible_event"
+    },
+    {
+      "effective": "2011-02-22",
+      "event": {
+        "effective": "2011-02-22",
+        "id": "start-5",
+        "key": "C2011A00129/Sch3-Pt1",
+        "kind": "commence",
+        "known": "2011-11-03",
+        "span": "s 2(1), table item 5"
+      },
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-03",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "commencement_recorded"
+    },
+    {
+      "effective": "2011-02-23",
+      "event": {
+        "effective": "2011-02-22",
+        "id": "start-5",
+        "key": "C2011A00129/Sch3-Pt1",
+        "kind": "commence",
+        "known": "2011-11-03",
+        "span": "s 2(1), table item 5"
+      },
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-03",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "commencement_recorded"
+    },
+    {
+      "effective": "2011-02-21",
+      "event": null,
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-04",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "no_visible_event"
+    },
+    {
+      "effective": "2011-02-22",
+      "event": {
+        "effective": "2011-02-22",
+        "id": "start-5",
+        "key": "C2011A00129/Sch3-Pt1",
+        "kind": "commence",
+        "known": "2011-11-03",
+        "span": "s 2(1), table item 5"
+      },
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-04",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "commencement_recorded"
+    },
+    {
+      "effective": "2011-02-23",
+      "event": {
+        "effective": "2011-02-22",
+        "id": "start-5",
+        "key": "C2011A00129/Sch3-Pt1",
+        "kind": "commence",
+        "known": "2011-11-03",
+        "span": "s 2(1), table item 5"
+      },
+      "key": "C2011A00129/Sch3-Pt1",
+      "known": "2011-11-04",
+      "ledger": "a0ce87c1e0549d05e862b2e55bb6bee3dea4f97b978565c337f246bd6996de11",
+      "limitation": "Historical metadata only. Application, exceptions and savings unresolved.",
+      "model": "event-selection-v1",
+      "source": {
+        "scope": "Commencement table as enacted only. No subsequent status or application.",
+        "through": "2015-07-01",
+        "url": "https://www.legislation.gov.au/C2011A00129/asmade/2011-02-22/text/original/pdf#page=6"
+      },
+      "state": "commencement_recorded"
+    }
+  ],
+  "scope": "Historical event metadata; application and savings unresolved."
+}

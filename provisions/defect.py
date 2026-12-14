@@ -1,4 +1,4 @@
-"""Replay four material defect regressions against isolated defective implementations."""
+"""Replay five material defect regressions against isolated defective implementations."""
 from datetime import date
 from hashlib import sha256
 import json
@@ -13,6 +13,9 @@ CASES=[
  ('allow-heading','test_heading_does_not_fall_into_remainder',"['729755:?', '736298:?'] != ['?', '?']",'heading treated as remainder','unknown'),
  ('composite-division','test_literal_divisions',str(date(2000,7,1).toordinal()),'literal Division 1 missed by invented composite alias','source-specific early dates'),
  ('ignore-boundary','test_truncated_original_block_withheld','is not None','date returned from a truncated source block','unknown'),
+ ('repo-temp-cache','test_fresh_checkout_without_cache_directory','fresh checkout requires missing .cache directory',
+  'Coal query and isolated rule run fail when the repository cache directory is absent',
+  'both runs succeed using system temporary directories'),
 ]
 
 def run():
@@ -26,7 +29,14 @@ def run():
         green=subprocess.run(command,cwd=ROOT,env=env,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
         assert green.returncode==0 and '\nOK\n' in green.stdout,green.stdout
         outcomes.append({'test':test,'mutation':mode,'red_exit':red.returncode,'red_result':observed,'expected':expected,'green_exit':green.returncode})
-    return {'cases':outcomes,'mutation_location':'isolated generated Lean or parser source; checked source unchanged','data_sha256':sha256((HERE/'data.json').read_bytes()).hexdigest(),'program_sha256':sha256((ROOT/'LexAustralis/ProvisionsData.lean').read_bytes()).hexdigest(),'model_sha256':sha256((ROOT/'LexAustralis/Provisions.lean').read_bytes()).hexdigest()}
+    return {'cases':outcomes,'mutation_location':'isolated generated Lean, parser source or temporary-directory factory; checked source unchanged',
+            'data_sha256':sha256((HERE/'data.json').read_bytes()).hexdigest(),
+            'program_sha256':sha256((ROOT/'LexAustralis/ProvisionsData.lean').read_bytes()).hexdigest(),
+            'model_sha256':sha256((ROOT/'LexAustralis/Provisions.lean').read_bytes()).hexdigest(),
+            'runner_sha256':sha256((HERE/'check.py').read_bytes()).hexdigest(),
+            'routes_sha256':sha256((HERE/'routes.py').read_bytes()).hexdigest(),
+            'tests_sha256':sha256((HERE/'test_check.py').read_bytes()).hexdigest(),
+            'harness_sha256':sha256((HERE/'defect.py').read_bytes()).hexdigest()}
 
 if __name__=='__main__':
     result=run();pin=HERE/'regression.json'

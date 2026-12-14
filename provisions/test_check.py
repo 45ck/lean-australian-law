@@ -2,8 +2,11 @@
 from copy import deepcopy
 from datetime import date
 from pathlib import Path
+from contextlib import ExitStack
+from tempfile import TemporaryDirectory
 import os
 import unittest
+from unittest.mock import patch
 from provisions.model import environment, load, oracle, render
 from provisions.check import execute, fixtures, validate
 
@@ -51,6 +54,37 @@ class ProvisionTests(unittest.TestCase):
         self.assertIsNone(oracle(p,f,True))
         altered=deepcopy(self.data);altered['profiles'][0]=p
         self.assertEqual(execute([(0,True,None,f)],altered),['?'])
+
+    def test_fresh_checkout_without_cache_directory(self):
+        """Coal queries and isolated rule runs must work without a repository cache."""
+        from provisions import check as runner, routes
+        i=self.ids['act-2017-010'];f=environment(domain='schedule',schedule='4',clause='2')
+        altered=deepcopy(self.data);altered['profiles'][i]['note']+=' [isolated execution]'
+        with TemporaryDirectory() as folder, ExitStack() as stack:
+            empty=Path(folder)
+            (empty/'Check.lean').write_text((Path(__file__).parent/'Check.lean').read_text())
+            self.assertFalse((empty/'.cache').exists())
+            stack.enter_context(patch.object(runner,'HERE',empty))
+            stack.enter_context(patch.object(routes,'HERE',empty))
+            if os.getenv('PROVISIONS_MUTANT')=='repo-temp-cache':
+                def legacy_temp(*args,**kwargs):
+                    kwargs['dir']=empty/'.cache'
+                    return TemporaryDirectory(*args,**kwargs)
+                stack.enter_context(patch.object(runner,'TemporaryDirectory',legacy_temp))
+                stack.enter_context(patch.object(routes,'TemporaryDirectory',legacy_temp))
+            cases=[
+                ('Coal query',lambda:routes.coal(date(2002,4,4).toordinal(),date(2002,1,1).toordinal(),True,True),
+                 {'candidate_day':'2002-01-01','commonwealth_scope':None,'nsw_scope':None}),
+                ('isolated rule run',lambda:execute([(i,True,None,f)],altered),
+                 [str(date(2017,12,1).toordinal())+':?'])]
+            for label,call,expected in cases:
+                with self.subTest(component=label):
+                    try:actual=call()
+                    except FileNotFoundError as error:
+                        if '.cache' not in Path(error.filename or '').parts:raise
+                        self.fail('fresh checkout requires missing .cache directory: '+str(error))
+                    self.assertEqual(actual,expected)
+            self.assertFalse((empty/'.cache').exists())
 
     def test_data_join_and_reject_changed_ordinal(self):
         self.assertEqual(validate(self.data)['profiles'],len(self.data['profiles']))

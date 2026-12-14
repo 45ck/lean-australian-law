@@ -2,9 +2,19 @@
 
 Run on 14 December 2026 in a Linux workspace with Python 3.12.16. The reproducible checks run locally. There was no hosted CI or automatic publishing step.
 
+## Documentation and fresh-checkout release on 14 December 2026
+
+The integrated `make verify` passed **305 Python test executions across 13 suite invocations**, the Lean builds and audits, the model comparisons and the upstream replay of **204,407 positive references with zero discrepancies**. The new `make docs-check` target also runs all **16 documented CLI examples**, including seven that execute Lean. The [complete output](documentation-verify-2026-12-14.txt) and [run manifest](documentation.json) identify the commands, environment, input hashes and limits. These counts measure different checks; they are not a count of legally correct provisions.
+
+The tutorial exposed a fresh-checkout failure: the Coal adapter and isolated provision runner required an untracked repository cache directory to exist. Both now use system temporary directories. The [named regression](../provisions/regression.json) fails on the old directory requirement and passes on the fix. This is the fifth provision defect control. The executable tutorial also rejects an integer where a JSON boolean is expected; its [record](../docs/examples.json) includes the observed failure of ordinary Python equality and the passing strict JSON comparison.
+
+The [documentation check](../docs/check.py) verifies local Markdown destinations, heading anchors and non-empty image descriptions. The [final documentation replay](documentation-check-2026-12-14.txt) records the results after the figure corrections. The [figure manifest](../docs/figures/build.json) binds four standalone SVGs, a four-page vector PDF and nine temporal-query results to their source inputs. All four PDF pages were visually inspected; a missing execution-error arrow label was corrected before the final documentation replay. These checks do not establish full accessibility conformance, source authenticity, legal correctness or an improvement in AI performance.
+
+The [AI technical note](../docs/ai.md) distinguishes implemented commands from proposed AI integration. The [coverage report](../docs/coverage.md) preserves the measured source scope and the open work. No new source corpus build or independent professional legal review is claimed by this documentation release.
+
 ## Current-source and provision release on 14 December 2026
 
-The final integrated `make verify` passed **304 Python test executions across 13 suite invocations**, the Lean builds, axiom audits and separate model comparisons. The upstream replay checked **204,407 positive references with zero discrepancies**. The [complete command output](verify-2026-12-14.txt) and [run manifest](continuation.json) record the checks. Repeated bounded cases and different kinds of comparisons are separate measures; their sum is not a count of laws proved.
+These results were published in [revision 2441fe5](https://github.com/45ck/lean-australian-law/commit/2441fe5ad8ee42680cffeb9447155585e09f0dbf). Its integrated `make verify` passed **304 Python test executions across 13 suite invocations**, the Lean builds, axiom audits and separate model comparisons. The upstream replay checked **204,407 positive references with zero discrepancies**. The [complete command output](verify-2026-12-14.txt) and [run manifest](continuation.json) record the checks. Repeated bounded cases and different kinds of comparisons are separate measures; their sum is not a count of laws proved.
 
 | Checked property | Final local result | Evidence |
 | --- | --- | --- |
@@ -19,7 +29,7 @@ The final integrated `make verify` passed **304 Python test executions across 13
 
 The final integrated event ledger returns **5,041 conditional candidate dates** before provision selection. Of 298 portion-dependent records, 175 have profiles and one uses the existing Coal handler. The profiles include 161 complete original source partitions and 14 partial partitions. The remaining 122 have no executable handler. A complete original partition assumes the unit existed in the original Act and has the supplied membership; it does not establish later amendment origin or current force.
 
-The [four provision regressions](../provisions/regression.json) expose a dropped express exception, a heading treated as a body provision, an invented Division label and a truncated original-history block. Each defective implementation failed its named test, and the same test passed on the final implementation. All 110 automatically classified single-date histories now have complete captured Original legislation → Amending legislation boundaries. The [image regressions](../current_assets/tests.json) separately reject a lost image, changed bytes and wrong source identity. The current-source regressions reject title-level substitution for an edition, ignored pending amendments, latest/current confusion and a dropped second spine document.
+The [four provision regressions](https://github.com/45ck/lean-australian-law/blob/2441fe5ad8ee42680cffeb9447155585e09f0dbf/provisions/regression.json) expose a dropped express exception, a heading treated as a body provision, an invented Division label and a truncated original-history block. Each defective implementation failed its named test, and the same test passed on the final implementation. All 110 automatically classified single-date histories now have complete captured Original legislation → Amending legislation boundaries. The [image regressions](../current_assets/tests.json) separately reject a lost image, changed bytes and wrong source identity. The current-source regressions reject title-level substitution for an edition, ignored pending amendments, latest/current confusion and a dropped second spine document.
 
 The Coal test first ran against published revision `a47e82db375b452a8e256b3f683fc20ddd5198be`. It returned a negative result for the conditional reach of validation to an earlier act after assent. The fixed model returns the expected positive result when the past-act and Commonwealth-power predicates are supplied as true. The model still withholds unsupported predicates. This is a verified correction to the encoded rule, not a finding that any actual act is legally valid.
 
@@ -29,19 +39,21 @@ The historical 245-module archive remains a separate collection. The new text an
 
 ## Earlier verification on 14 December 2026
 
+These results belong to [revision a47e82d](https://github.com/45ck/lean-australian-law/commit/a47e82db375b452a8e256b3f683fc20ddd5198be). Later results above supersede the two changed measurements linked below.
+
 The public `make verify` passed **210 Python tests** across 12 suites. The default Lean build completed 39 jobs. The upstream replay again checked 204,407 positive references with no discrepancy. The additional checks below exercise separate properties. Their counts overlap and should not be added to obtain a number of laws proved.
 
 | Checked property | Local result | Evidence |
 | --- | --- | --- |
 | All archive definitions survive compilation and import | 245 modules, 34,359 definitions, 952,865,372 bytes. SHA-256 matches the archive. | [Reader and rerun](../whole/README.md#generate-ordinary-lean-sources) |
 | Commencement expressions and statutory defaults | 66,703 archive scenarios, 756 default cases, 105 express appointment cases, 13 proofs audited | [Lean dependencies and digests](../starts/evidence.json) |
-| Recorded date inputs | 34,359 evaluations with no caller facts. 5,031 candidate dates | [Outcomes and unresolved keys](../events/outcomes.json) |
+| Recorded date inputs | 34,359 evaluations with no caller facts. 5,031 candidate dates | [Earlier outcomes](https://github.com/45ck/lean-australian-law/blob/a47e82db375b452a8e256b3f683fc20ddd5198be/events/outcomes.json) |
 | NSW parliamentary signals | 2,247 outputs and four proofs | [Receipt](../statewide/proof.json) |
 | NSW membership transitions | 2,187 assignments across six fields, five proofs | [Receipt](../chronology/interim.json) |
 | NSW tenancy amendments | 10,160 outputs and ten proofs | [Receipt](../savings/receipt.json) |
 | Duration and uncertain revocation | 10,080 answers and five proofs | [Receipt](../provenance/evidence.json) |
 | Repeal timing | 3,054 comparisons and six proofs | [Receipt](../repeals/receipt.json) |
-| Retrospective validation in two jurisdictions | 4,544 comparisons and seven proofs | [Receipt](../retrospective/results.json) |
+| Retrospective validation in two jurisdictions | 4,544 comparisons and seven proofs | [Earlier receipt](https://github.com/45ck/lean-australian-law/blob/a47e82db375b452a8e256b3f683fc20ddd5198be/retrospective/results.json) |
 
 The three [commencement regressions](../starts/test_regression.py) first returned unknown for a late default proclamation, missed the next-day calculation for F2019L01021 and reported 4 June 1989 for the conflicting Quorum Act record. The same tests passed after the fixes. The [retrospective test](../retrospective/test_check.py) also caught an injected look-ahead error at row 268. Source ambiguity and interpretation errors can persist even with perfect software agreement.
 

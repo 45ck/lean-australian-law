@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-14",
+  "scope": "Documentation figures; no new legal validation or AI performance claim.",
+  "figures": [
+    {
+      "id": "architecture",
+      "title": "Source, model and result",
+      "description": "C4 container view of the implemented local research system. Source capture and rule translation are separate inputs. Python query commands use pinned data and selected Lean models. Legal review of the translation remains outstanding.",
+      "source": "architecture.dot",
+      "kind": "architecture",
+      "evidence": ["current/README.md", "provisions/README.md", "research/README.md", "evidence/continuation.json"]
+    },
+    {
+      "id": "ai-use",
+      "title": "A checkable AI workflow",
+      "description": "Proposed AI integration shown as a UML activity diagram. Dashed amber nodes are application work still to build; solid teal nodes use existing CLI capabilities. Exact unresolved labels and command errors must remain visible.",
+      "source": "ai-use.dot",
+      "kind": "proposed integration",
+      "evidence": ["provisions/check.py", "research/history.py", "authority/benchmark.py", "current/census.py"]
+    },
+    {
+      "id": "two-clocks",
+      "title": "Effective time and information cutoff",
+      "description": "Nine actual event-selector queries for Schedule 3 Part 1 of the Tax Laws Amendment (2011 Measures No. 6) Act 2011. A recorded retrospective commencement becomes visible only when both the effective date and the information cutoff permit it. This is historical metadata, not a decision on application or savings.",
+      "source": "../render_figures.py",
+      "kind": "computed model example",
+      "evidence": ["research/history.py", "research/changes.json", "LexAustralis/Temporal.lean"]
+    },
+    {
+      "id": "evidence-states",
+      "title": "Missing evidence and disagreement are different states",
+      "description": "The four possible values of the implemented two-bit evidence type. Positive and negative support are independent. The diagram is a schematic of the datatype, not probabilities, legal dispositions or a shared response schema for every CLI.",
+      "source": "../render_figures.py",
+      "kind": "datatype schematic",
+      "evidence": ["LexAustralis/Reasoning.lean", "research/README.md"]
+    }
+  ]
+}
