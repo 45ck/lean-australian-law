@@ -1,0 +1,111 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 196965,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 48467,
+            "path": "OEBPS/document.ncx",
+            "sha256": "06101698656d6c6529545219df74a45b2fe27892f13080ceef0fa0df13fbafd9"
+          },
+          {
+            "bytes": 1471,
+            "path": "OEBPS/document.opf",
+            "sha256": "14eab69adf01404c2db56bdea85349b3cf36d7fd28ac03c6f195051b7ce13616"
+          },
+          {
+            "bytes": 1625553,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f99401a17e104f1abf22c1c7191533e440ebcac4ead9e2d991384f545f4e1d24"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "a0ae07b448f0f09f7f85e3f4633101bbe9c0a8596872e5e376abea3cf5aa3c39"
+          },
+          {
+            "bytes": 3816,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "5b031bb5d879b7af74e658bba845ac8eafe712095e625e8d37f970f5d69a2241"
+          },
+          {
+            "bytes": 2780,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "ecb82a2bf08459ab4c158e15a3f36252a99bb63b8787cba0a5e446aa1c6d068f"
+          },
+          {
+            "bytes": 4557,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "e0a9ed09a071e4e60677569e29fceaaf0c8aa21771264d59a232f1fc83d4cb62"
+          },
+          {
+            "bytes": 2259,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "6bc67cd86702cc014f1957c3c1aad78e99cc2128b009220eb6e385ae6cbd25b3"
+          },
+          {
+            "bytes": 29418,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2c35adaa90f7a82541fdbf8d93e5ae9cc74fb1dafc93c721be34ec89db0fa0c5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "7dea0ae24ec3a6289f108623b8af0a5330535262215667bd03cab8bb54e54535",
+        "spine": [
+          {
+            "bytes": 1625553,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f99401a17e104f1abf22c1c7191533e440ebcac4ead9e2d991384f545f4e1d24"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00006',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:25:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-03-18T19:56:14.9259030",
+        "registerId": "C2026C00006",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 196965,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2025A00017",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Veterans\u2019 Entitlements, Treatment and Support (Simplification and Harmonisation) Act 2025",
+    "registerId": "C2026C00006",
+    "registeredAt": "2026-01-07T11:35:00.8677231",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00017"
+  }
+}

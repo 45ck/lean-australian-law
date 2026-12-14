@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43567,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1871,
+            "path": "OEBPS/document.ncx",
+            "sha256": "31eedd09cb3f94562c6435461d9eb34d6a0cfdaf2512fca6b9a16cf49375a98a"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "a95ccd907301c248ec7ca793db1c9ff7870e84a12e8112909139a5a570c6df3a"
+          },
+          {
+            "bytes": 42297,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "082f1b5587bcd86bae1fde7726f4c15424dd3003fa4485632cbcd9d15495bcae"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 28925,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "dda5f255460e1dfc6512c90e00c94a0d914b814572e40118ded5bb7296def16c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "67e5ee73828801a4fa0b3525ddf1e6daa7dc70694556f328373ab7de4313e6c4",
+        "spine": [
+          {
+            "bytes": 42297,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "082f1b5587bcd86bae1fde7726f4c15424dd3003fa4485632cbcd9d15495bcae"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00020',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:56+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-02T11:04:32.2165737",
+        "registerId": "C2026A00020",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 43567,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2026A00020",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Fair Work Amendment (Fairer Fuel) Act 2026",
+    "registerId": "C2026A00020",
+    "registeredAt": "2026-04-02T11:04:32.2165737",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00020"
+  }
+}

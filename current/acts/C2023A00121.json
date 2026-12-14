@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 129302,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 106606,
+            "path": "OEBPS/document.ncx",
+            "sha256": "57fe6b590db239da07db1e8199eb72dfad075a217730603718bc0f696c77fe39"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "815f75fa30043bb8b7ca0166016d45707b90b7ea6f054af84e3026cd6dc5fcea"
+          },
+          {
+            "bytes": 1113332,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4fcf6adf633a0d5caf0f663805bc56104a19547c6be885ee3a72dd6c09672a1a"
+          },
+          {
+            "bytes": 17627,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c8af2bd66e89f6322e18f5201e6a4e8d1cbd840d852f13ad1910908f2b379e81"
+          },
+          {
+            "bytes": 28941,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4f05d9afc4e3f71b57b4e69c19f60e7c697ace265c7316425de9383d0ffcb1ab"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "eba26a7ad3d3e11e35c11d6557792baf358bc698ae7a5805a864898c5f8a92cf",
+        "spine": [
+          {
+            "bytes": 1113332,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4fcf6adf633a0d5caf0f663805bc56104a19547c6be885ee3a72dd6c09672a1a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00392',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-07T17:35:41.9652256",
+        "registerId": "C2026C00392",
+        "retrospectiveStart": "2026-08-24T00:00:00",
+        "sizeInBytes": 129302,
+        "start": "2026-08-24T00:00:00",
+        "titleId": "C2023A00121",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Nature Repair Act 2023",
+    "registerId": "C2026C00392",
+    "registeredAt": "2026-09-07T17:35:41.9652256",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-24T00:00:00",
+    "start": "2026-08-24T00:00:00",
+    "status": "InForce",
+    "titleId": "C2023A00121"
+  }
+}

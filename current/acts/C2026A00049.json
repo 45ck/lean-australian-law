@@ -1,0 +1,123 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 80796,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 9566,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4f1558852808f5cd09b6b3e401bf6470b0ba326473ac41a0d10238defde1a47e"
+          },
+          {
+            "bytes": 1669,
+            "path": "OEBPS/document.opf",
+            "sha256": "2770ff027b427d8c76d3db61de2a266946950af1a33859fd79fe6c67038d7169"
+          },
+          {
+            "bytes": 333065,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5319c84aa1a22b4ba007905e1c20d3a243a7125207bf4d4d4fcf0265c354cd9c"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 2044,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "ab64874f5a3f5b5794372e8620f67c6ece38867aa609bbcf68dc359c5af78769"
+          },
+          {
+            "bytes": 2034,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "760d6871a4ac89c9dec09f99c400a17d4507f427ad2afc9e435035eda70614d9"
+          },
+          {
+            "bytes": 1922,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "5b5c2a3916c8b2910bf508dabfc9efd44bd34b4e48308c6c968372789bd4746c"
+          },
+          {
+            "bytes": 1730,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "59644d8322ae6042ac4a351d95236cb0edc59cbe7280ccf3a4a0f80dd4561cfd"
+          },
+          {
+            "bytes": 856,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "065d253c4d26d9e0b8b9856d5926b319ae272731f75e33a46d43d30915abe3d9"
+          },
+          {
+            "bytes": 29737,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9b9d843fddaa98639dced209f827adddcefd18d9a439dfc44a9be7ee024ffd44"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c95b9623b55f5abfc49a43392b6c3e82e38444e18e46c2ae85f83fe2b8cce9a9",
+        "spine": [
+          {
+            "bytes": 333065,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5319c84aa1a22b4ba007905e1c20d3a243a7125207bf4d4d4fcf0265c354cd9c"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00049',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:07:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-09-09T14:00:04.6955158",
+        "registerId": "C2026A00049",
+        "retrospectiveStart": "2026-06-26T00:00:00",
+        "sizeInBytes": 80796,
+        "start": "2026-06-26T00:00:00",
+        "titleId": "C2026A00049",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Tax Reform No. 1) Act 2026",
+    "registerId": "C2026A00049",
+    "registeredAt": "2026-06-26T18:26:51.0503789",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-26T00:00:00",
+    "start": "2026-06-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00049"
+  }
+}

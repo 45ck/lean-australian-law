@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57385,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 31479,
+            "path": "OEBPS/document.ncx",
+            "sha256": "68c0e4f431ebcaa1393614b943d9e1b7e54c45def12cdaa6e686e165a8c32fcf"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "6ce672c8803e2140a8d4e901f3485a2c111c6f3ffe235a579c5638ee5c4058e8"
+          },
+          {
+            "bytes": 402821,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "acfccda322c6f354318bc982c1f5ad8e4f55f21982e5d2c67bf9533ca7284821"
+          },
+          {
+            "bytes": 18179,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "034386ff884daf5016788886233a05620d55e74b41d38fec7bdf56ac21218cf3"
+          },
+          {
+            "bytes": 29439,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a815cea0f46c61ecd952de57aeccf6cb69763f4fc0cc552e224d40331429ef32"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ec8c89d365c2d0e419d2c345305a2e094e10939b9e487df22d5e3ff4635556b0",
+        "spine": [
+          {
+            "bytes": 402821,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "acfccda322c6f354318bc982c1f5ad8e4f55f21982e5d2c67bf9533ca7284821"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00211',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:10+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-18T11:19:53.1614738",
+        "registerId": "C2025C00211",
+        "retrospectiveStart": "2025-03-03T00:00:00",
+        "sizeInBytes": 57385,
+        "start": "2025-03-03T00:00:00",
+        "titleId": "C2012A00166",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Illegal Logging Prohibition Act 2012",
+    "registerId": "C2025C00211",
+    "registeredAt": "2025-03-18T11:19:53.1614738",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-03T00:00:00",
+    "start": "2025-03-03T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00166"
+  }
+}

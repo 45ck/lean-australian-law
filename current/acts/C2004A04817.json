@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 32306,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 9408,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6c78d1a935804c73418ccb71bf6f8ad892be675d21d2a5066d92cc7e45cbe7b2"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2bb5d74b3c873bf6b201858124572db71c90735a79237ca109e2f093d2f424a3"
+          },
+          {
+            "bytes": 84040,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7e3f630875d5eae13a609e92796f492d5b563c8fc18cfb4f1c0743db82e1a234"
+          },
+          {
+            "bytes": 17946,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "59d93e2e2c59bbacf8ee0e733357510e2e65f7a15f50af881bc84c0fc51a7b29"
+          },
+          {
+            "bytes": 28834,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "c3613e5c616e75b804b91a2d5b3fc96f177a32893d092b34152aaedeb91a34d5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b62f98898a1a76483a6e8a4888d1255deb907a5e3ac52b42951d229b112553e5",
+        "spine": [
+          {
+            "bytes": 84040,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7e3f630875d5eae13a609e92796f492d5b563c8fc18cfb4f1c0743db82e1a234"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00418',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-30T10:24:59.1763045",
+        "registerId": "C2026C00418",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 32306,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A04817",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "AeroSpace Technologies of Australia Limited Sale Act 1994",
+    "registerId": "C2026C00418",
+    "registeredAt": "2026-09-30T10:24:59.1763045",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04817"
+  }
+}

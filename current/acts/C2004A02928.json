@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41566,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11255,
+            "path": "OEBPS/document.ncx",
+            "sha256": "8df101556568517e200933f5b379948601154c9285b11abbf622032c3e4184fe"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "83c581a1a86e1cdf9921baae8da6efd3950b2f69e1ba6651c99b50b986c29afc"
+          },
+          {
+            "bytes": 185295,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2690844d4194ac838a79637827996c0f09059f67a3c4688238bc0aafe22487ef"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29001,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2d69e10c2e68451beaa024a1979c884d381577beee4939b594d31fa85bc5cb5e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1b7ef62b0cf14cf2a32301721fe77b861e32c19079510af38f998d5ee2c59d93",
+        "spine": [
+          {
+            "bytes": 185295,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2690844d4194ac838a79637827996c0f09059f67a3c4688238bc0aafe22487ef"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00093',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:59+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-20T09:15:33.1856446",
+        "registerId": "C2026C00093",
+        "retrospectiveStart": "2026-03-14T00:00:00",
+        "sizeInBytes": 41566,
+        "start": "2026-03-14T00:00:00",
+        "titleId": "C2004A02928",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Members of Parliament (Staff) Act 1984",
+    "registerId": "C2026C00093",
+    "registeredAt": "2026-03-20T09:15:33.1856446",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-14T00:00:00",
+    "start": "2026-03-14T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02928"
+  }
+}

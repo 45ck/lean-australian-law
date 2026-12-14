@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 68622,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 42718,
+            "path": "OEBPS/document.ncx",
+            "sha256": "26422bf069e4c7b654401de4f4c58f82e774635a507aefc3b26c645b0e4d5d98"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "4e5f437e456cf0e314d029b9b9999810934fb8aa06914b05a38afe3c32497087"
+          },
+          {
+            "bytes": 518212,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b22fdc11b53a1aeaa7735535f549ba62aea07321ff083fba0a248af39a3ce364"
+          },
+          {
+            "bytes": 18355,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b302978f2b708e5a8a99e357597bccf586d962764052252fa047ab9db33dc639"
+          },
+          {
+            "bytes": 28959,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0f441427fc34e59586b042fb9ed414881430432258dd40b344b03749e045d600"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5682a9669e8d33b541562da50f4320045779d44b15a3c2469f6562a41cbab189",
+        "spine": [
+          {
+            "bytes": 518212,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b22fdc11b53a1aeaa7735535f549ba62aea07321ff083fba0a248af39a3ce364"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00547',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T22:30:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-12T19:03:32.6870698",
+        "registerId": "C2026C00547",
+        "retrospectiveStart": "2026-12-06T00:00:00",
+        "sizeInBytes": 68622,
+        "start": "2026-12-06T00:00:00",
+        "titleId": "C2004A01385",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Security Information (Criminal and Civil Proceedings) Act 2004",
+    "registerId": "C2026C00547",
+    "registeredAt": "2026-12-12T19:03:32.6870698",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-06T00:00:00",
+    "start": "2026-12-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A01385"
+  }
+}

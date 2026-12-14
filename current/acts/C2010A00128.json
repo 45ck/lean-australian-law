@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 31359,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5438,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6fbf59fdcf7ff26243ecc16c83cd74f30d5d184138aea0979544fcf4655774b3"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "7b21906002e72a14c3048c434dee8bb53d0daa03761efbf7a729b0eee7f5051b"
+          },
+          {
+            "bytes": 62838,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "22556a20d77d47cce3218cc048752d4ef49e32fd4a54d35e0cd1e0b1f1112aec"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29014,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "acf9b9ebaae01045b5de52299e57b6f2d0f8f0de15d37841040783d1dd1cedee"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b67009c7cdf9c1358a3597c6f913e740e55b56f07f6fd16170491a242c770765",
+        "spine": [
+          {
+            "bytes": 62838,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "22556a20d77d47cce3218cc048752d4ef49e32fd4a54d35e0cd1e0b1f1112aec"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00211',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:44+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-05T14:40:47.1816637",
+        "registerId": "C2026C00211",
+        "retrospectiveStart": "2026-06-04T00:00:00",
+        "sizeInBytes": 31359,
+        "start": "2026-06-04T00:00:00",
+        "titleId": "C2010A00128",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Parliamentary Joint Committee on Law Enforcement Act 2010",
+    "registerId": "C2026C00211",
+    "registeredAt": "2026-06-05T14:40:47.1816637",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-04T00:00:00",
+    "start": "2026-06-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2010A00128"
+  }
+}

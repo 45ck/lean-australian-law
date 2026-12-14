@@ -1,0 +1,111 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 73425,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 46214,
+            "path": "OEBPS/document.ncx",
+            "sha256": "39da3523eae9d74dbfc06c7f42e289a4c7423a7c811b858802ede1fc47ce8679"
+          },
+          {
+            "bytes": 1471,
+            "path": "OEBPS/document.opf",
+            "sha256": "94fe9a4a61087730bda80e0c980c0843d3d1bec3cbf4e1abf67192ee67738408"
+          },
+          {
+            "bytes": 420713,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c3ffefd9282388453015e9b982e7ae6c8c34752e19bb5cd720dee52ed2e95045"
+          },
+          {
+            "bytes": 18486,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b9a85fa4a53609dfdd1f2d83142b41096ba0b3279424a3087d3ea7faf6c1493d"
+          },
+          {
+            "bytes": 1929,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "5d028775c2fc3351d1b45bd55a17907cb24422ffc51105d100f6772a7ba1b5c7"
+          },
+          {
+            "bytes": 1713,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "50f5061bf5dfad4bf3278e315b5714dae99ac2dd09395fabc9d6e4a7138a3531"
+          },
+          {
+            "bytes": 1900,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "fe7f0639693df1b16bff15576e5786586369ad7b63c94234be0b029f10a5b3df"
+          },
+          {
+            "bytes": 2164,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "41816e75ec578a03f59287868e5f2af01149070b8b5b86977d551abc030e625e"
+          },
+          {
+            "bytes": 28891,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7b307a2d5bcc52e23dc9f0875a8a032233bfed64ae22e192d62815b62750cd39"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "cc5796f2fcc710ac9db9e31ab3bafe4c1f99100a5d7e255d9c8c6e7dffe425d3",
+        "spine": [
+          {
+            "bytes": 420713,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c3ffefd9282388453015e9b982e7ae6c8c34752e19bb5cd720dee52ed2e95045"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00311',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:18+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-18T11:57:27.4427696",
+        "registerId": "C2026C00311",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 73425,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A04905",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Small Superannuation Accounts Act 1995",
+    "registerId": "C2026C00311",
+    "registeredAt": "2026-07-18T11:57:27.4427696",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04905"
+  }
+}

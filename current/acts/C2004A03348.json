@@ -1,0 +1,159 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 92252,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png",
+          "OEBPS/document_1/image.011.png",
+          "OEBPS/document_1/image.012.png",
+          "OEBPS/document_1/image.013.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 19256,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0086df206e7b53e410662f9c365929bcae173acc2542acee3b446bad2079a953"
+          },
+          {
+            "bytes": 2263,
+            "path": "OEBPS/document.opf",
+            "sha256": "3c186ccf96c35f4bf6d50674d8925392d37f66501da69f5a1ed438bdd5da693b"
+          },
+          {
+            "bytes": 489711,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "739be2b126edaac77adf0f2d715dc60dd5e58f22b4d24314461e2352bf98d883"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 442,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "264ed99e68faaa8004fc262171c5cfde6eaf175cc710f416a98beaa44a8ce3ee"
+          },
+          {
+            "bytes": 442,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "b118a3c4695f27f736c91b3bb7435b5e9e5d2ff0220119f236b79edc04b9dc7d"
+          },
+          {
+            "bytes": 444,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "016f635610154bcfefacbf8aaf339adcffd4facb7a19435fae439b6a4027c402"
+          },
+          {
+            "bytes": 2194,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "9e7e2a89766efed037e4912f12d8c2c75ead14eead7b7a6a7093cddd44e09430"
+          },
+          {
+            "bytes": 1925,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "043e32ef43af1837d9edf22c1d438b5d57920cc07991caf9053266f7d0032d6b"
+          },
+          {
+            "bytes": 2786,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "dc91fc2bac0773e5353ee7ed084e8ad7bf3f2fbe7881f9d67188f623ab64c695"
+          },
+          {
+            "bytes": 2653,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "1bc5a1320a77d437f64dd90070a1f7db83533a855ff4b5a6fc7a6499c2a4df42"
+          },
+          {
+            "bytes": 4755,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "f38c46ecc9ec662e88be34304915e80aece8851d18f5a8e8d7d5c536c7fbcaf2"
+          },
+          {
+            "bytes": 8182,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "f2dcbad349b83f637be08e15e613a04e3fe1a8f09f74d62c8795091d08e44e13"
+          },
+          {
+            "bytes": 9899,
+            "path": "OEBPS/document_1/image.011.png",
+            "sha256": "a3d241536d519a187f1a686ef8c3cd820aa14a5bf6da00ac1bf91f7a0c0d1d83"
+          },
+          {
+            "bytes": 459,
+            "path": "OEBPS/document_1/image.012.png",
+            "sha256": "71ec97db831263128b26e93fa7880546bcbca306dd498f14e738294f87318bf2"
+          },
+          {
+            "bytes": 602,
+            "path": "OEBPS/document_1/image.013.png",
+            "sha256": "88f855a0bb3a29e8e82e80d527cfa5c410fa3be78bbebb2d4f47e2780fa35e75"
+          },
+          {
+            "bytes": 28985,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7f7b6ec1f87981343fa85c7c31d4680cff888f3f312ebb4282562ede8b89dc73"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ab7b3aac2e7972f4d8af7a1384687438007c6136202464e2c39022e4ce545534",
+        "spine": [
+          {
+            "bytes": 489711,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "739be2b126edaac77adf0f2d715dc60dd5e58f22b4d24314461e2352bf98d883"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00300',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-16T13:22:15.9369466",
+        "registerId": "C2026C00300",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 92252,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A03348",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-01-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Income Tax Rates Act 1986",
+    "registerId": "C2026C00300",
+    "registeredAt": "2026-07-16T13:22:15.9369466",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03348"
+  }
+}

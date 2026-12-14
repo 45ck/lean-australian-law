@@ -1,0 +1,111 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 395953,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 253605,
+            "path": "OEBPS/document.ncx",
+            "sha256": "24a5a33f95abf1f480bcb8787e7c8a1299722ca7027d0c807462d3ac45d84646"
+          },
+          {
+            "bytes": 1471,
+            "path": "OEBPS/document.opf",
+            "sha256": "6eb6c9fde99e2195f7984cb38f414f72e85818adbe9740dee4b46249109d4a92"
+          },
+          {
+            "bytes": 3721540,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "425107834de31cd613181cb46e66f83b873196e1f3699929aef8aee383afdda3"
+          },
+          {
+            "bytes": 18260,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "eaddc40e62178717b2522b83900cfb68032553476ee0a2ebf52d6b1b62354918"
+          },
+          {
+            "bytes": 2118,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "c7108e0d1f5c920c0485c407568af7582410df10f31f2757ca7a1865c3e09e4c"
+          },
+          {
+            "bytes": 7924,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "34312032ee4fd36202fbb7ce4907708b290c676b31393621b8c99e2e0ed3b53d"
+          },
+          {
+            "bytes": 10844,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "5cccd76f4454612c9977677e2ec48dc9d5d327ffdd890a5ad7e55800e78d918d"
+          },
+          {
+            "bytes": 1887,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "05d54f0352b3745e2a42b4d69f0c90903bafa0e292b8c19ab8400eb6de90d91f"
+          },
+          {
+            "bytes": 29151,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6908376bd9a52917cf903199ddb611ab49527fc5c9fa9c2ad970707c5e09fc28"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b1cab0b03222ea76170ad5f485f97443faba38f728630b52cb7f928652c083fd",
+        "spine": [
+          {
+            "bytes": 3721540,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "425107834de31cd613181cb46e66f83b873196e1f3699929aef8aee383afdda3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00215',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:48+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-09T14:23:00.5775932",
+        "registerId": "C2026C00215",
+        "retrospectiveStart": "2026-05-21T00:00:00",
+        "sizeInBytes": 395953,
+        "start": "2026-05-21T00:00:00",
+        "titleId": "C1966A00033",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Bankruptcy Act 1966",
+    "registerId": "C2026C00215",
+    "registeredAt": "2026-06-09T14:23:00.5775932",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-05-21T00:00:00",
+    "start": "2026-05-21T00:00:00",
+    "status": "InForce",
+    "titleId": "C1966A00033"
+  }
+}

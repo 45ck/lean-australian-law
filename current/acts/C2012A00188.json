@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 56845,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 29964,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1876ac6408166a8bc2f1e50ea24c35f95a5e24aa50b65395f1022233e0c38fbb"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "432003e6c05276fc59d89e070cd24ca22ddcce7ad2ff6fc81d390330f2684e9f"
+          },
+          {
+            "bytes": 272931,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "85818a624bb59909ffe13750a263106fe135f12ef8eb26c41f8ca110573a6772"
+          },
+          {
+            "bytes": 18203,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "e73f1390ccef5703dcfd6347c3249fcec35fddc4d7ebe0597a73e0170199e773"
+          },
+          {
+            "bytes": 29051,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "77de6edf26d06a39f385cb1c8791d1683971549598aa6f22bc30c66052787641"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f436a9cd1c1dc079ec70b87ba9fd349186b6b890bb4b1f31d86dfcc644de2ffc",
+        "spine": [
+          {
+            "bytes": 272931,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "85818a624bb59909ffe13750a263106fe135f12ef8eb26c41f8ca110573a6772"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00121',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-07T12:59:01.0496059",
+        "registerId": "C2026C00121",
+        "retrospectiveStart": "2026-03-28T00:00:00",
+        "sizeInBytes": 56845,
+        "start": "2026-03-28T00:00:00",
+        "titleId": "C2012A00188",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Judicial Misbehaviour and Incapacity (Parliamentary Commissions) Act 2012",
+    "registerId": "C2026C00121",
+    "registeredAt": "2026-04-07T12:59:01.0496059",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-28T00:00:00",
+    "start": "2026-03-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00188"
+  }
+}

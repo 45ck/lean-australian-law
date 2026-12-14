@@ -2,7 +2,32 @@
 
 Run on 14 December 2026 in a Linux workspace with Python 3.12.16. The reproducible checks run locally. There was no hosted CI or automatic publishing step.
 
-## Latest verification on 14 December 2026
+## Current-source and provision release on 14 December 2026
+
+The final integrated `make verify` passed **304 Python test executions across 13 suite invocations**, the Lean builds, axiom audits and separate model comparisons. The upstream replay checked **204,407 positive references with zero discrepancies**. The [complete command output](verify-2026-12-14.txt) and [run manifest](continuation.json) record the checks. Repeated bounded cases and different kinds of comparisons are separate measures; their sum is not a count of laws proved.
+
+| Checked property | Final local result | Evidence |
+| --- | --- | --- |
+| Current Act text survives compilation and import | 448 EPUBs, 504 XHTML definitions, 200 Lean modules; 372,300,302 framed bytes reproduced | [Capture](../current/capture.json) · [Readback](../current/packed.json) |
+| Image bytes and source identity survive import | 1,788 assets in 12 Lean modules; 16,970,894 decoded bytes reproduced | [Typed assets and proof](../current_assets/proof.json) |
+| Current-version metadata is classified consistently | 51,712 observed records, all 64 finite flag combinations and five audited proofs | [Model receipt](../current/checks.json) |
+| Unregistered versions are kept separate from predecessors | 281 pairs; 323 amendment reasons from 191 distinct amending titles | [Pending-version ledger](../current/pending.json) |
+| NSW inventory differences remain visible | 1,927-ID union, 327 membership differences and 13 new discovery IDs | [Inventory receipt](../nsw_inventory/receipt.json) · [Source findings](../nsw_inventory/evidence.json) |
+| Original commencement notices bind to the correct editions | Eleven notices located, ten bound; 48 Lean queries; two numbered publication copies and one identity crosswalk | [Notice evidence](../appointments/evidence.json) |
+| Original provision selectors respect scope and exclusions | 175 profiles, 266 rules, 103,031 Lean–Python comparisons, 96 source fixtures, 17 audited proofs | [Receipt](../provisions/evidence.json) · [Research attempts](../provisions/attempts.json) |
+| Retrospective validation distinguishes event, review and knowledge dates | 13,292 comparisons and ten audited proofs | [Receipt](../retrospective/results.json) · [Observed old-code failure](../retrospective/regression.json) |
+
+The final integrated event ledger returns **5,041 conditional candidate dates** before provision selection. Of 298 portion-dependent records, 175 have profiles and one uses the existing Coal handler. The profiles include 161 complete original source partitions and 14 partial partitions. The remaining 122 have no executable handler. A complete original partition assumes the unit existed in the original Act and has the supplied membership; it does not establish later amendment origin or current force.
+
+The [four provision regressions](../provisions/regression.json) expose a dropped express exception, a heading treated as a body provision, an invented Division label and a truncated original-history block. Each defective implementation failed its named test, and the same test passed on the final implementation. All 110 automatically classified single-date histories now have complete captured Original legislation → Amending legislation boundaries. The [image regressions](../current_assets/tests.json) separately reject a lost image, changed bytes and wrong source identity. The current-source regressions reject title-level substitution for an edition, ignored pending amendments, latest/current confusion and a dropped second spine document.
+
+The Coal test first ran against published revision `a47e82db375b452a8e256b3f683fc20ddd5198be`. It returned a negative result for the conditional reach of validation to an earlier act after assent. The fixed model returns the expected positive result when the past-act and Commonwealth-power predicates are supplied as true. The model still withholds unsupported predicates. This is a verified correction to the encoded rule, not a finding that any actual act is legally valid.
+
+The final `make archive-rules BOOKS=../books` also passed. It replayed the historical scans, selected source comparisons, all thirteen new notice/publication edition joins, four source PDF hashes and the provision capture checks. Its [complete output](archive-rules-2026-12-14.txt) is separate from the ordinary offline suite. The current text and image receipts above record the complete compiled-source readbacks performed for this release.
+
+The historical 245-module archive remains a separate collection. The new text and image imports do not establish agreement with authorised PDFs, legal meaning or current application. Four authoritative NSW statewide tables remain inaccessible, all 70 captured PDF compilation dates remain unknown, pending amendments are not fully reconstructed, and **zero independent professional reviewers** have assessed these models.
+
+## Earlier verification on 14 December 2026
 
 The public `make verify` passed **210 Python tests** across 12 suites. The default Lean build completed 39 jobs. The upstream replay again checked 204,407 positive references with no discrepancy. The additional checks below exercise separate properties. Their counts overlap and should not be added to obtain a number of laws proved.
 

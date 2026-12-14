@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 68469,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 32606,
+            "path": "OEBPS/document.ncx",
+            "sha256": "80deacb6cc292518745248ac9f7b25033a2e5835d957fbcdbd8b54cb89bcb300"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "21f2e1e5a9a9fd49d2cfcbc272f222489b9baf7ef5045d65f529d444c5d2c01d"
+          },
+          {
+            "bytes": 353282,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "eee4d4985e84e2e0124ef91adedfdf0755ff0b0e0d9c4f10210cbe427f86663f"
+          },
+          {
+            "bytes": 17627,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "207c57ce8d77d5207ffa2c472bad9a0e15faba8a2a4a7a87a18ab8c856772622"
+          },
+          {
+            "bytes": 3619,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "ae7b13b15edba76e6415beaa85af4b70709a74f7f226442e916c95812fdf5994"
+          },
+          {
+            "bytes": 3169,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "2c38815decaf1b454b01d0ff43582f4ff604c111885f01966652fd5d378469b9"
+          },
+          {
+            "bytes": 28999,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "65d7abfc940d09dbc53020bc545ceedde3b3aa90eb45b02a5558513370a79f7f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ff7eb6b576f99c1020dc693795bf487aa37f7b68ac3c846d07bb487adc1e3f58",
+        "spine": [
+          {
+            "bytes": 353282,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "eee4d4985e84e2e0124ef91adedfdf0755ff0b0e0d9c4f10210cbe427f86663f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00689',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:20+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-22T13:16:36.8474896",
+        "registerId": "C2025C00689",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 68469,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2021A00065",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Fuel Security Act 2021",
+    "registerId": "C2025C00689",
+    "registeredAt": "2025-12-22T13:16:36.8474896",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2021A00065"
+  }
+}

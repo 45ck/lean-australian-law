@@ -1,0 +1,98 @@
+{
+  "schema": 2,
+  "fields": [
+    "domain",
+    "part",
+    "division",
+    "section",
+    "subsection",
+    "schedule",
+    "clause",
+    "subclause",
+    "item",
+    "extent",
+    "paragraph",
+    "chapter"
+  ],
+  "scope": "Conditional commencement of an identified original enactment unit. No current force or amendment-origin conclusion.",
+  "supporting_sources": [
+    {
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2017-497#page=1",
+      "scope": "Motor Accident Injuries Act 2017 first stage, including Schedule 4 except clause 2."
+    },
+    {
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-2017-638#page=1",
+      "scope": "Motor Accident Injuries Act 2017 uncommenced provisions on 1 December 2017."
+    }
+  ],
+  "translation": "Scope expressions are explicit, manually transcribed readings of official original-legislation histories. Date anchors and source spans are mechanically checked. Missing selectors remain unknown.",
+  "profiles_pages": [
+    {
+      "file": "profiles0.json",
+      "sha256": "9035a050e7c4fbe68573d421158bf1dae797044a1c47dfe7395a9c94b4a5f6d0",
+      "rows": 23
+    },
+    {
+      "file": "profiles1.json",
+      "sha256": "2bb3b21ff673aca73378644e765291480ed9085adf11af33b793cb5b4f5eba0d",
+      "rows": 34
+    },
+    {
+      "file": "profiles2.json",
+      "sha256": "6005b8087d208709f05166c2b661473648640a6e2f636b77ca77bf249d830c7c",
+      "rows": 57
+    },
+    {
+      "file": "profiles3.json",
+      "sha256": "a0c84d171145c7f4ee2032f364b19628b3c2b6b2af6fa8b621c1aa0054a63964",
+      "rows": 5
+    },
+    {
+      "file": "profiles4.json",
+      "sha256": "b57eb2b8b5964e8b1226bfc27d8086f5e4560103a46fe2fd768332d399a5931a",
+      "rows": 10
+    },
+    {
+      "file": "profiles5.json",
+      "sha256": "22861a249c5df60ec25cce82c702675f30f375b9e87d58cab51e1eef793ac500",
+      "rows": 3
+    },
+    {
+      "file": "profiles6.json",
+      "sha256": "4afb599b2be7d31c3ad84b012e0bf8a2c4227c90a573911960a566e59bc32521",
+      "rows": 8
+    },
+    {
+      "file": "profiles7.json",
+      "sha256": "c96b7447f37d413f76419c2f9dd7510509b92921efaa59d5dc09ce444e312b3d",
+      "rows": 24
+    },
+    {
+      "file": "profiles8.json",
+      "sha256": "236bcaceacc29ddd6dc77adb4b0b72370c01d5360be26a9952c1b49417d57b74",
+      "rows": 5
+    },
+    {
+      "file": "profiles9.json",
+      "sha256": "6a6d8b80f58bf6ce601e82c5ace76f7ca76c0f43bd80feee4eabb5b4286c33aa",
+      "rows": 4
+    },
+    {
+      "file": "profiles10.json",
+      "sha256": "30c756bc78202b76ccbb9195cc1e258f4a7751d782f01be880b3a5f0b9fc0435",
+      "rows": 2
+    }
+  ],
+  "sources_pages": [
+    {
+      "file": "sources0.json",
+      "sha256": "a019fa889c1d5385350261a84c34d714e5563bfde5d12692500bf6828a750943",
+      "rows": 131
+    },
+    {
+      "file": "sources1.json",
+      "sha256": "27bb8777b918dadc965789a5d2c7bf05e33d5ba7aae369e83c4a5e227776d92f",
+      "rows": 45
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 146744,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 82798,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ff6a8d0deb03ff49d193ec2f07642ec1a4ba2a1a2e3673c17374df2b72782b13"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "a404d12fee5b05c69fbfd66714372e6a7ffc0f3da8cb9564f4608fe2720071ca"
+          },
+          {
+            "bytes": 1296892,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "29abf5b5304eef9227b9ae5f664bb0c82d6f48874b7e7c76a40f5900222be47b"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29331,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8079553c835bccf265e562d7332ddc0d7ab71ab1d7b68e894eee3de6c6aa3aa2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "63036cacf9f4ad331ab0312f9fd1821cceb21815def95a2a1b4a60e2b764514a",
+        "spine": [
+          {
+            "bytes": 1296892,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "29abf5b5304eef9227b9ae5f664bb0c82d6f48874b7e7c76a40f5900222be47b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00475',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-23T11:15:13.3539544",
+        "registerId": "C2026C00475",
+        "retrospectiveStart": "2026-10-17T00:00:00",
+        "sizeInBytes": 146744,
+        "start": "2026-10-17T00:00:00",
+        "titleId": "C2004A01611",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Ombudsman Act 1976",
+    "registerId": "C2026C00475",
+    "registeredAt": "2026-10-23T11:15:13.3539544",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-17T00:00:00",
+    "start": "2026-10-17T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A01611"
+  }
+}

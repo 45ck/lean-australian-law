@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48989,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 32449,
+            "path": "OEBPS/document.ncx",
+            "sha256": "add43db6e6e11c6903cbe92bcdd70d1ee4647e7c625a1aef6bc6636c3bbab3cb"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "90c0ade9742f7c4f9cdddd7ff92427c0194b858f6c550c87338b0fa5d54de811"
+          },
+          {
+            "bytes": 197693,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "dc6749732fdf4470a32450bd5e4e79766da95f4a82976b19e50f9a1d51e77680"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 1682,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e9352d7dc7a38ef6fc5d524f1f633069e0f46695c2006251c20c0e5b0ef49de6"
+          },
+          {
+            "bytes": 28631,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0851d49072ec73d126405fa998a788e70d43908ada737036d46e53bf602fa367"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2d92a147317825b0022abc692df4d93ec617ac5dbdb8e947752b5af0a3844c82",
+        "spine": [
+          {
+            "bytes": 197693,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "dc6749732fdf4470a32450bd5e4e79766da95f4a82976b19e50f9a1d51e77680"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00440',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:28+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-07T14:50:32.6000297",
+        "registerId": "C2026C00440",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 48989,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A05102",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "CFM Sale Act 1996",
+    "registerId": "C2026C00440",
+    "registeredAt": "2026-10-07T14:50:32.6000297",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05102"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 83581,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 43658,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d800075b79b5b380d5cccfd7569cf6a617d91c8ccb31bef42be7c89f6e8042d6"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "317c0d0b55ceb807a7a69f086df0872b43918a169b5626e7784cedb790113f57"
+          },
+          {
+            "bytes": 396696,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7b1dfc52473f7742478510db67a0ddcb93fa4558811edd852adbdc12425ecd90"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29137,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4f2bc8e7139b5a25d1d79b7775e4a7c8973b3dd96a1c53df8f519a1f4ce17ebb"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "57cb8cbcf84f3b0432b16b00ce428a8e5a32c012884d9ac932849b49c78ee66a",
+        "spine": [
+          {
+            "bytes": 396696,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7b1dfc52473f7742478510db67a0ddcb93fa4558811edd852adbdc12425ecd90"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00075',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:42+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-28T14:42:43.2374477",
+        "registerId": "C2026A00075",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 83581,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00075",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "News Journalism Payments Act 2026",
+    "registerId": "C2026A00075",
+    "registeredAt": "2026-08-28T14:42:43.2374477",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00075"
+  }
+}

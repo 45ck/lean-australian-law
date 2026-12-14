@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 28692,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3673,
+            "path": "OEBPS/document.ncx",
+            "sha256": "00e88d0c1284c1c5c5e77f6cf00a0fd2bc2b7a6b694ea2de88e17229149f6a79"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "8c1707eba4e026cbeb1f445dc6a26702936f3baa67caee6bb0a3406e14978169"
+          },
+          {
+            "bytes": 47382,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6bdd62c43b9e7632af9697b94bd25c643a7db6ab997cee32a5593cf21e3a3f94"
+          },
+          {
+            "bytes": 17656,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9de2943e3e6dc698d6336cb27d55c369f3b2675d511ae7acebb18b81047476b7"
+          },
+          {
+            "bytes": 29041,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6eba9f78a9395f9a025d0cff03e179d43b8b9a586213796abd6001d40c10cd71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c3d6f609fa079b9f42d81b011d0ab284c6eb51c0c7e9cd23743d6f5b46fbf241",
+        "spine": [
+          {
+            "bytes": 47382,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6bdd62c43b9e7632af9697b94bd25c643a7db6ab997cee32a5593cf21e3a3f94"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00167',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-22T13:38:06.7919566",
+        "registerId": "C2026C00167",
+        "retrospectiveStart": "2026-04-09T00:00:00",
+        "sizeInBytes": 28692,
+        "start": "2026-04-09T00:00:00",
+        "titleId": "C1966A00025",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Asian Development Bank Act 1966",
+    "registerId": "C2026C00167",
+    "registeredAt": "2026-04-22T13:38:06.7919566",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-09T00:00:00",
+    "start": "2026-04-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C1966A00025"
+  }
+}

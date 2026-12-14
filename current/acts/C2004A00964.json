@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 26115,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1904,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c251a084fd556d623b88c76d2e1e09b202acd5e6a68172ddb8fc9e7c4e307357"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "ed14f3c39cd7d3edd071b508eef52f6cd3b39a7cbc1cf669ceb7c60ae6de0583"
+          },
+          {
+            "bytes": 23247,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0f25c5f5972f4b0c7d5d696615bb2455383ca195a0f3c9233ff2754dfd564de7"
+          },
+          {
+            "bytes": 18980,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "0a5c6fc370eb4c4de0bba9eef63e67b3f43a411f7d954ea021e4935b9a6cae38"
+          },
+          {
+            "bytes": 21215,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "802bed6dcc6bfb41ebfd068505b8664cef09c9d69d8588549bb0aea7207a439c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "212b7b8d180884b6671897d666a187311f0299a556fb8df97130241a7a25ccd4",
+        "spine": [
+          {
+            "bytes": 23247,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0f25c5f5972f4b0c7d5d696615bb2455383ca195a0f3c9233ff2754dfd564de7"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2005C00500',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2005-07-25T17:55:35",
+        "registerId": "C2005C00500",
+        "retrospectiveStart": "2002-04-05T00:00:00",
+        "sizeInBytes": 26115,
+        "start": "2002-03-11T00:00:00",
+        "titleId": "C2004A00964",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Financial Services Reform (Consequential Provisions) Act 2002",
+    "registerId": "C2005C00500",
+    "registeredAt": "2005-07-25T17:55:35",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2002-04-05T00:00:00",
+    "start": "2002-03-11T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00964"
+  }
+}

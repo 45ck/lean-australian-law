@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 39144,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 13215,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e3f3dcbef1ea903d1fee5d1bc5c7636ca55deedde3fd0603cd24f0729a61e65d"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "3ff01b3f09d9b8920f990439e3b363d426ade8b7ec5227e74a81b400945dfe58"
+          },
+          {
+            "bytes": 143275,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "72a301c64ee9fcd7a7f78767189b2d6b19f2fe59b232420b35a1da73b662f509"
+          },
+          {
+            "bytes": 18061,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "565bc4226422db2a75fae1f45a73e11f9b634e7b13776d3ac34aee3399003771"
+          },
+          {
+            "bytes": 28992,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d01c45aa2dba17a31bac1b8e718f867f544da1c9ab416bc8fbb45c16556870db"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "450cd4c1f27652ee52ef6f9178d70591a76fa4480760a2503949e499cffe87a9",
+        "spine": [
+          {
+            "bytes": 143275,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "72a301c64ee9fcd7a7f78767189b2d6b19f2fe59b232420b35a1da73b662f509"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00485',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:34+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-04T12:13:22.8752970",
+        "registerId": "C2026C00485",
+        "retrospectiveStart": "2026-11-04T00:00:00",
+        "sizeInBytes": 39144,
+        "start": "2026-11-04T00:00:00",
+        "titleId": "C2015A00138",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Immunisation Register Act 2015",
+    "registerId": "C2026C00485",
+    "registeredAt": "2026-11-04T12:13:22.8752970",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-04T00:00:00",
+    "start": "2026-11-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2015A00138"
+  }
+}

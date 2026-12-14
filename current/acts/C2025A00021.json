@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 47296,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5734,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a573edd14addb7800f6a3032089de69444fa9ad26273264b5b846c7e4806be89"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "e5e47a136997c3a4c697a921ce56f74c03cd88a79c1002ded1bfc8634cc8fb0d"
+          },
+          {
+            "bytes": 138813,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8ccbd053a0f8272cc1cf82a6e52a557559c430b6c28b93150434f81e8fdf2869"
+          },
+          {
+            "bytes": 17236,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c889216e5e95096a69a50b04f3393bd08e22e0369ff1d277fbbe082841d0cb6e"
+          },
+          {
+            "bytes": 18109,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "ca77f6f26661e2163efa71b86ddf8ef1b42e5da50b9207f6233d9703ede25b9b"
+          },
+          {
+            "bytes": 29019,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d398f26ddac4bb0309d405e0e278a89b7d8bdfd116a07a32db163b5f69815c40"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "046d0ca6ef85a608bf7d9b5561932291071ea0247ebeab445fc778ede65f135e",
+        "spine": [
+          {
+            "bytes": 138813,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8ccbd053a0f8272cc1cf82a6e52a557559c430b6c28b93150434f81e8fdf2869"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00021',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:03:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-31T13:48:42.8631492",
+        "registerId": "C2025A00021",
+        "retrospectiveStart": "2025-03-27T00:00:00",
+        "sizeInBytes": 47296,
+        "start": "2025-03-27T00:00:00",
+        "titleId": "C2025A00021",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2028-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Supply (Parliamentary Departments) Act (No. 1) 2025-2026",
+    "registerId": "C2025A00021",
+    "registeredAt": "2025-03-31T13:48:42.8631492",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-27T00:00:00",
+    "start": "2025-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00021"
+  }
+}

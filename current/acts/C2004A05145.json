@@ -1,0 +1,129 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 573492,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_2/image.001.png",
+          "OEBPS/document_3/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 415703,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c5150fc5ed3f91c5d5a2cb12e25c3915d59b35350f0644fcdacd300ee5095b60"
+          },
+          {
+            "bytes": 1791,
+            "path": "OEBPS/document.opf",
+            "sha256": "518a52b029f6d0ae11b0263b8e1e39523deb90d4ecc2188a083e3ba8e2f2476d"
+          },
+          {
+            "bytes": 1550841,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "49d592227cebfa652dde8c33b358460b494121566bb16c3749ad5c59f319eada"
+          },
+          {
+            "bytes": 17820,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "efc07a4beff28b3e66a2c24e72ad681223bac5a56f69254e1e8927d79e93cbbb"
+          },
+          {
+            "bytes": 29313,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9b791b256fe4005129a2aad0c7707b285f9d373115f05d4f647d489fa7c332c1"
+          },
+          {
+            "bytes": 2820190,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "a99c383c10ba2446a4ff5baf683a5185ae6fc3f08ad4a3444557aecc5f31080f"
+          },
+          {
+            "bytes": 17820,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "efc07a4beff28b3e66a2c24e72ad681223bac5a56f69254e1e8927d79e93cbbb"
+          },
+          {
+            "bytes": 29313,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "9b791b256fe4005129a2aad0c7707b285f9d373115f05d4f647d489fa7c332c1"
+          },
+          {
+            "bytes": 1892378,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "2033d3216488f48a9126c8660a485726fa2a7d398cc205fdd50381d852b5a026"
+          },
+          {
+            "bytes": 17820,
+            "path": "OEBPS/document_3/image.001.png",
+            "sha256": "efc07a4beff28b3e66a2c24e72ad681223bac5a56f69254e1e8927d79e93cbbb"
+          },
+          {
+            "bytes": 28992,
+            "path": "OEBPS/document_3/styles.css",
+            "sha256": "2b44bbcd2bb1b5cab9cf853b94d6f6b71d4ad76aeb088cb954d9d3fe9e92610b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2120f505d9f54f6b5254f2e010283f6918b56294f4b745496819c1c1994a0369",
+        "spine": [
+          {
+            "bytes": 1550841,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "49d592227cebfa652dde8c33b358460b494121566bb16c3749ad5c59f319eada"
+          },
+          {
+            "bytes": 2820190,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "a99c383c10ba2446a4ff5baf683a5185ae6fc3f08ad4a3444557aecc5f31080f"
+          },
+          {
+            "bytes": 1892378,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "2033d3216488f48a9126c8660a485726fa2a7d398cc205fdd50381d852b5a026"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00487',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:38+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-05T11:41:15.1341706",
+        "registerId": "C2026C00487",
+        "retrospectiveStart": "2026-10-27T00:00:00",
+        "sizeInBytes": 573492,
+        "start": "2026-10-27T00:00:00",
+        "titleId": "C2004A05145",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Telecommunications Act 1997",
+    "registerId": "C2026C00487",
+    "registeredAt": "2026-11-05T11:41:15.1341706",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-27T00:00:00",
+    "start": "2026-10-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05145"
+  }
+}

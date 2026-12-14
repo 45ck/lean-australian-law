@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 50352,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5678,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4986940c7547f4254492aeaca26dc8dcac548149fb666155ff1eb04d91f71366"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "8b37899d845fdd015cf9b95baceddf3dc18eb9e9211c9fe6900a56524ea8ea6a"
+          },
+          {
+            "bytes": 94975,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c79a8f2ba22b501390d7698a7a3e429374e3ad660c4c4e4d3dd9ae9945120884"
+          },
+          {
+            "bytes": 17194,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "416bbef165da93d89bbf5151cfa76fca4a6997979db3412e9b5120e74dc27c19"
+          },
+          {
+            "bytes": 18168,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e3d1bc4073778dd30adbca02cf43ec4b303f5927fbb5f0537b3ea8567b2d6175"
+          },
+          {
+            "bytes": 29670,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "18648bd1af650ca7defecb63b23183dfbc5f5b5ab2238dc8167bd6698cd1167e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "93018a67556a8dee23e3805033bc8d210c79fada63b9b86db38cfb5f4c0356fc",
+        "spine": [
+          {
+            "bytes": 94975,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c79a8f2ba22b501390d7698a7a3e429374e3ad660c4c4e4d3dd9ae9945120884"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00071',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:32+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-28T16:04:32.9894123",
+        "registerId": "C2026A00071",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 50352,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00071",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Tax Reform No. 2) Act 2026",
+    "registerId": "C2026A00071",
+    "registeredAt": "2026-08-28T16:04:32.9894123",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00071"
+  }
+}

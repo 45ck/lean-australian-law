@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 39421,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 10578,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9931ca2416f312253ff45b2f8e94a7da3c3743118883598eabaee7ccfec8c80f"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "042d809a756b4c863b3eb0c2e892eec24ce78db195dd8f8dfd01595889f5ba34"
+          },
+          {
+            "bytes": 173199,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "670d033292ffa7d9e75d7cd3bf640de218784e17b77cb7e3e03e075c6b0667d0"
+          },
+          {
+            "bytes": 17656,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9de2943e3e6dc698d6336cb27d55c369f3b2675d511ae7acebb18b81047476b7"
+          },
+          {
+            "bytes": 29355,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "04c453893834ab34ab1429b8956ff5df1b51b1092ddaad3afc4ad286c05dfa77"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d90ee8e3ed7ee2942bf092b2815541ffb79ca131c8d44f170a8e5dd2c4d7f35d",
+        "spine": [
+          {
+            "bytes": 173199,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "670d033292ffa7d9e75d7cd3bf640de218784e17b77cb7e3e03e075c6b0667d0"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00309',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:20+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-18T11:08:47.0297947",
+        "registerId": "C2026C00309",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 39421,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2007A00066",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Social Security and Veterans' Affairs Legislation Amendment (One-off Payments and Other 2007 Budget Measures) Act 2007",
+    "registerId": "C2026C00309",
+    "registeredAt": "2026-07-18T11:08:47.0297947",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2007A00066"
+  }
+}

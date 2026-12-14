@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 156089,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 128851,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f9a53c731708acd0f0ebed774846e829da2e0bc8682b6967c716e251c7582eb9"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "ac751d121d87adc267daaed406f2cff69f30eef010c69516686b995c2892b9b1"
+          },
+          {
+            "bytes": 1218801,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c40c40e058b134e02f28d7a25ea5d0c2afdcc2e05bbf00e7abc00fafeb604d90"
+          },
+          {
+            "bytes": 17658,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "80d0bd46b6ccb6244b40659b7006605e4ce643280d71d53ffc291d783466dd71"
+          },
+          {
+            "bytes": 28999,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "65d7abfc940d09dbc53020bc545ceedde3b3aa90eb45b02a5558513370a79f7f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9281fb88a7559ea1190ae5e506b5541d0035d64d901cf90635c7c7d08f5ec4c4",
+        "spine": [
+          {
+            "bytes": 1218801,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c40c40e058b134e02f28d7a25ea5d0c2afdcc2e05bbf00e7abc00fafeb604d90"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00529',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T10:31:42+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-08T16:57:56.9103958",
+        "registerId": "C2026C00529",
+        "retrospectiveStart": "2026-11-27T00:00:00",
+        "sizeInBytes": 156089,
+        "start": "2026-11-27T00:00:00",
+        "titleId": "C2024A00040",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Administrative Review Tribunal Act 2024",
+    "registerId": "C2026C00529",
+    "registeredAt": "2026-12-08T16:57:56.9103958",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-27T00:00:00",
+    "start": "2026-11-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2024A00040"
+  }
+}

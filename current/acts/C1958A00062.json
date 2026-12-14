@@ -1,0 +1,108 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 558401,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_2/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 344698,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d0033d2df10066f24d4440a0c2caf06217497d11f670cc6a36b4f9bbbd7864a7"
+          },
+          {
+            "bytes": 1433,
+            "path": "OEBPS/document.opf",
+            "sha256": "59389b7342a52e750e244e45d88238fcb9aa71d96a653de7b4d431244c9ff998"
+          },
+          {
+            "bytes": 2671232,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4e4467bfb5aeef23d4aee4e60d6d6b0abb884dd4f226c21d4a05b6f5f16fd02f"
+          },
+          {
+            "bytes": 18367,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "11a01f399a292f07f9a4d2a57e4c8ab6a961f02a33913bec563dbd00b879e1a8"
+          },
+          {
+            "bytes": 28992,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a7ed327a2459bb878d9b1faad5d7471f6f08c2c8a8c943debdd15ff5d514229b"
+          },
+          {
+            "bytes": 3651990,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "d1c83f9f3d22e7d5833fe053c3f2c65b7a67c18cc6950087e631f8a80373c151"
+          },
+          {
+            "bytes": 18154,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "e40e2be7071727412accb4ee6fb5a55ca7dbdd9ed0a8fec0067bf395b3fc2381"
+          },
+          {
+            "bytes": 29198,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "4d96bf80dda119848f277ef81daf1fdc22973f31f9c4ae9d3b1831a9f6868ca5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4a4700aa3f10e03482c75416f9979975c184a95c6ec900696323c4dbb532ef0f",
+        "spine": [
+          {
+            "bytes": 2671232,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4e4467bfb5aeef23d4aee4e60d6d6b0abb884dd4f226c21d4a05b6f5f16fd02f"
+          },
+          {
+            "bytes": 3651990,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "d1c83f9f3d22e7d5833fe053c3f2c65b7a67c18cc6950087e631f8a80373c151"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00522',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T10:31:38+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-08T13:19:47.7735511",
+        "registerId": "C2026C00522",
+        "retrospectiveStart": "2026-11-27T00:00:00",
+        "sizeInBytes": 558401,
+        "start": "2026-11-27T00:00:00",
+        "titleId": "C1958A00062",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Migration Act 1958",
+    "registerId": "C2026C00522",
+    "registeredAt": "2026-12-08T13:19:47.7735511",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-27T00:00:00",
+    "start": "2026-11-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C1958A00062"
+  }
+}

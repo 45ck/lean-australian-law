@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57650,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 20794,
+            "path": "OEBPS/document.ncx",
+            "sha256": "53543ca53ade355c2a54442d4001747d535b648d4810f558571ac420dc22f359"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "a9698fd0b24307081a1d3555b648458d07c4e349d5737f0565d1a2e3b66b1185"
+          },
+          {
+            "bytes": 335722,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f49c1825b8406093ffdd919ca00a5b85fa140cfbba67b2e4d03155bc3379877f"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 28874,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0abd1eb5f80fdbffc782564518d1d94dfa59c8074fe53390d70e1b630402ac59"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c701b2e3d9acab247705855f2ccfe8c5a96f95d9fe577c6a1a9a58f81983d65e",
+        "spine": [
+          {
+            "bytes": 335722,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f49c1825b8406093ffdd919ca00a5b85fa140cfbba67b2e4d03155bc3379877f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00687',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:50+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-22T11:40:21.3176143",
+        "registerId": "C2025C00687",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 57650,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2004A02869",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Liquid Fuel Emergency Act 1984",
+    "registerId": "C2025C00687",
+    "registeredAt": "2025-12-22T11:40:21.3176143",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02869"
+  }
+}

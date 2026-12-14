@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43246,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1878,
+            "path": "OEBPS/document.ncx",
+            "sha256": "81211e10cbc81e8fc336c8dcf185c6235d1ce6fe965895308cbb63af29e180e7"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "c46bf00406ed6a580d8dc2bd5fb470511154d16f992c4f8dfc9942da2702351e"
+          },
+          {
+            "bytes": 14098,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a592863822573556842ee0501534b5a5a88f4c5866241a51f87dfb4f36580671"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 2194,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "9e7e2a89766efed037e4912f12d8c2c75ead14eead7b7a6a7093cddd44e09430"
+          },
+          {
+            "bytes": 28874,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "abf77e2ee8683f8666426dfc73586fe54729c8816b489f5df911af0ed0c1b6b2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4a905029b2ecfe960cbac5b39908b235d3cca3c2fc7ba43d6c135eb9a0428fec",
+        "spine": [
+          {
+            "bytes": 14098,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a592863822573556842ee0501534b5a5a88f4c5866241a51f87dfb4f36580671"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00050',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-26T16:41:32.6642132",
+        "registerId": "C2026A00050",
+        "retrospectiveStart": "2026-06-26T00:00:00",
+        "sizeInBytes": 43246,
+        "start": "2026-06-26T00:00:00",
+        "titleId": "C2026A00050",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Income Tax Rates Amendment (Tax Reform No. 1) Act 2026",
+    "registerId": "C2026A00050",
+    "registeredAt": "2026-06-26T16:41:32.6642132",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-26T00:00:00",
+    "start": "2026-06-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00050"
+  }
+}

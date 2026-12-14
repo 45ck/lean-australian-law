@@ -1,0 +1,123 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 68878,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7329,
+            "path": "OEBPS/document.ncx",
+            "sha256": "210bf61690bb54d56056ec0dfc558e17cc3e32dfd343c8b2a79cb1a0172da1ce"
+          },
+          {
+            "bytes": 1669,
+            "path": "OEBPS/document.opf",
+            "sha256": "9be095311b2028b00c79520c64b8bdd8f158d1732f520157815f8a5db6c8f03e"
+          },
+          {
+            "bytes": 220224,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a306696d3e1ad77ab10aee18c4771d390000bcdd43266798c6fe7c193e0c75bd"
+          },
+          {
+            "bytes": 19220,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7c168681ed6c5a31fdde98ff6ddfb1c198d5ffd6f352f197e72cb1db24b380d1"
+          },
+          {
+            "bytes": 8219,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "4fbf57e8eb76ddfda95556354ba5a57add56ef8a9ad06164901cbedde0ed6ab5"
+          },
+          {
+            "bytes": 4001,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "37f89b3716449bd16816ffbefa452703f17669a36af2daab671d13d79fcae031"
+          },
+          {
+            "bytes": 3997,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "6dae10b9297f3b7bb1dee3e97d08ed685f3e4d1a635f643b20ec64fa1d3fc2d2"
+          },
+          {
+            "bytes": 3927,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "1dc377a6f2ea8c05dbb3b5be3fcf49264713ef201fc22fa122b0f3d0e2f944d9"
+          },
+          {
+            "bytes": 3955,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "7bcae6991ba5541197b8d47aadf060dff845559c9bc43d4fb5695501d93597d6"
+          },
+          {
+            "bytes": 3999,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "71c0955fc7621adfe50d5f37b614aaec043387a087a86bc1501aa2dfb6725dcf"
+          },
+          {
+            "bytes": 28927,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "94a4acad72a801504744bc64453f8315c7343ef566424c9571c756cb46151c64"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d100f58e20a0719aad38112e3cce660bb1f9a0ad3faf85d1eae99eed903e283d",
+        "spine": [
+          {
+            "bytes": 220224,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a306696d3e1ad77ab10aee18c4771d390000bcdd43266798c6fe7c193e0c75bd"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00295',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-15T15:50:52.3977552",
+        "registerId": "C2026C00295",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 68878,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A03351",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Medicare Levy Act 1986",
+    "registerId": "C2026C00295",
+    "registeredAt": "2026-07-15T15:50:52.3977552",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03351"
+  }
+}

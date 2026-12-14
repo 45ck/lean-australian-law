@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 76515,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 40276,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f8643d8a834b748f48f10c66a4e7bfe9e65a2bbec5891a069e01d796cbbb511b"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "e4532e85a8830acc7affe26002b785972819ef960aa704a1b821ad6c3e85956d"
+          },
+          {
+            "bytes": 535690,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "31aa0f0a3798665abc9a8633cfb2bafc249bfa74147f62ffeea959855b429791"
+          },
+          {
+            "bytes": 18401,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "46f6bdb4e4704f4722362feee83ba37697392c89858b7016d95eed7660faa605"
+          },
+          {
+            "bytes": 1101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "65be643f3d10eb927502bbfc4ac26e63601bd23d8d7755dca3b227bb967f5fdf"
+          },
+          {
+            "bytes": 29134,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4bdb88d2a1e3acbc12353e8a604e7b84bf84b9725563a59d6c92a25bec90ba7e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3df8a883c498b5f691db9d9e0a02beb28e7acde531bf6212ba295b71e2367d0f",
+        "spine": [
+          {
+            "bytes": 535690,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "31aa0f0a3798665abc9a8633cfb2bafc249bfa74147f62ffeea959855b429791"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00408',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:35+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-07-01T11:04:19.1298445",
+        "registerId": "C2025C00408",
+        "retrospectiveStart": "2025-07-01T00:00:00",
+        "sizeInBytes": 76515,
+        "start": "2025-07-01T00:00:00",
+        "titleId": "C2010A00030",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Midwife Professional Indemnity (Commonwealth Contribution) Scheme Act 2010",
+    "registerId": "C2025C00408",
+    "registeredAt": "2025-07-01T11:04:19.1298445",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-07-01T00:00:00",
+    "start": "2025-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2010A00030"
+  }
+}

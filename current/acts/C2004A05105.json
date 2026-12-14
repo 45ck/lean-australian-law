@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43600,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7544,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a0e4ca673716042cd91a7b8f6f7e0b647725550f5d3a3c92b8f92619b1d0c742"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "7614da114ac25507a7e1bbc801c95af1433ce36e174db31a3a511faf124f1ab4"
+          },
+          {
+            "bytes": 71802,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "70244fe7868e7e7370d0e66f390d6606f84dedd226056446e0a47a7cb9171d36"
+          },
+          {
+            "bytes": 18044,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c1bb409c00f77bf8536b63bbb0751775bd8493fa33a7aa7ca8db3deecef0c28b"
+          },
+          {
+            "bytes": 6373,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "18a3c34ad81a7dbb78d47bcd5ad6eec5256b79d0e2529cb64d4f65591acab056"
+          },
+          {
+            "bytes": 6638,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "956e9fca03a188975d96587aa8b75a078881f015b82e63cee0544946d259cde1"
+          },
+          {
+            "bytes": 28959,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a4dfe055f0e0b3d9f619d0cc8bb1084c68cd617730e9a3cd87f7167a495dda46"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4bbddcc2f45526bca0fe8abd8757fb6cbe63cc2fb801f6ecbbd97cedba89167a",
+        "spine": [
+          {
+            "bytes": 71802,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "70244fe7868e7e7370d0e66f390d6606f84dedd226056446e0a47a7cb9171d36"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00192',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:33+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-11T15:58:51.4880586",
+        "registerId": "C2025C00192",
+        "retrospectiveStart": "2025-03-05T00:00:00",
+        "sizeInBytes": 43600,
+        "start": "2025-03-05T00:00:00",
+        "titleId": "C2004A05105",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Customs Licensing Charges Act 1997",
+    "registerId": "C2025C00192",
+    "registeredAt": "2025-03-11T15:58:51.4880586",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-05T00:00:00",
+    "start": "2025-03-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05105"
+  }
+}

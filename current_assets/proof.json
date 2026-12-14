@@ -1,0 +1,17 @@
+{
+  "acts": 448,
+  "asset_type_sha256": "406be8c81ab6e34bbb6e560852ccda9a91cfc1548db6eb7ee26fc24445bdf7a1",
+  "capture_sha256": "1cf2fa2fef693e35a7e66b3d4cb8c19b4517a534c16fa2b7718ca82141d759ea",
+  "encoding": "base64",
+  "epubs": 448,
+  "image_bytes": 16970894,
+  "images": 1788,
+  "importer_sha256": "7720208e82649e401c010c7e150fd742fd2bc882135ea4a307eb2c3376efa06e",
+  "largest_module_bytes": 2096923,
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "manifest_sha256": "85bd85d6eda4df85947446c3dca9b9ef04eaf4400b2c5cf22887a5554002cc50",
+  "module_byte_budget": 2097152,
+  "modules": 12,
+  "scope": "recorded EPUB image members",
+  "source_bound_sha256": "7f3fcc504ffae4b9a79ee4213e085753765f5d8db15ea20858a73cbb00bafb25"
+}

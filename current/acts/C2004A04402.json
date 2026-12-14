@@ -1,0 +1,129 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 120271,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 40027,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c8b9bf032f944176557f7460479056b79f7a4c35f65537af150e9f81dfef38c0"
+          },
+          {
+            "bytes": 1768,
+            "path": "OEBPS/document.opf",
+            "sha256": "081dce696e3d8095f08afdfae0ede12bcfa27bf8a4726ca46424905f36d2f32f"
+          },
+          {
+            "bytes": 732362,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "70319e370fe47364d771ac141a70d129359753af443d6ec84e5fcd898bb77e38"
+          },
+          {
+            "bytes": 18240,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "81150a80da77d257c194fc11980e997edce8801aa85c6a6a5db23008a4ca3da0"
+          },
+          {
+            "bytes": 2381,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "6d3cc3bcab85aa1613b0e39af7a3ff73316584c29c45f65aac34402c6160941e"
+          },
+          {
+            "bytes": 2707,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "4305e692d343da863fb0676e97e5fd6cad3755cab774d8c4c246e9a766fad5ac"
+          },
+          {
+            "bytes": 3065,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "534570469c56d2c416e7e21c8009fe01cfe6202eb1ffbc3208edd727edbac2b6"
+          },
+          {
+            "bytes": 4010,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "0457bb54b03606d75316a50acf73a33e603512e83dc8be14d8e9a58d24bc44d3"
+          },
+          {
+            "bytes": 4204,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "2cc4a55f0e885c3b36076f42b2de3738e628b50b2ff6203c5b1915dc80025a73"
+          },
+          {
+            "bytes": 1706,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "36a091746cb2650e156b49e1468555417eedf81b6edcbae85337f46e0ff5f87c"
+          },
+          {
+            "bytes": 13918,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "efda86bd5b538258d866dd8b8aa9f829ef0a5ed8820a4f87ec1b6a9a1aba71a5"
+          },
+          {
+            "bytes": 29133,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "56a5b3ba2097cca614cbe1999f1cc58823bc19fd40d8403488ee86afb2fbf114"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3a4a2a3495aaa3c5c89f8d0577cb804a2dae3165c464b134b5ce77458a41b0e2",
+        "spine": [
+          {
+            "bytes": 732362,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "70319e370fe47364d771ac141a70d129359753af443d6ec84e5fcd898bb77e38"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00272',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:58+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-08T16:17:57.1835266",
+        "registerId": "C2026C00272",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 120271,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A04402",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Superannuation Guarantee (Administration) Act 1992",
+    "registerId": "C2026C00272",
+    "registeredAt": "2026-07-08T16:17:57.1835266",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04402"
+  }
+}

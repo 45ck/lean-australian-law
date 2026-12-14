@@ -1,0 +1,1017 @@
+{
+  "C2004A02927": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Public Service Reform Act 1984",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Prime Minister and Cabinet Legislation Amendment Act 1991",
+            "number": 199,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A04274",
+            "year": 1991
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 1 of the [Prime Minister and Cabinet Legislation Amendment Act 1991](/C2004A04274)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-12-18T00:00:00",
+      "start": "1991-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02927"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Public Service Reform Act 1984",
+      "reasons": [],
+      "registerId": "C2004A02927",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-06-25T00:00:00",
+      "start": "1984-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02927"
+    }
+  },
+  "C2004A02936": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1984",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1985",
+            "number": 65,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03104",
+            "year": 1985
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 1) 1985](/C2004A03104)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-07-03T00:00:00",
+      "start": "1985-07-03T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02936"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-07-23T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1984",
+      "reasons": [],
+      "registerId": "C2004A02936",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-06-04T00:00:00",
+      "start": "1982-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02936"
+    }
+  },
+  "C2004A02942": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Social Security and Repatriation Legislation Amendment Act 1984",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Affairs Legislation Amendment Act (No. 1) 1995",
+            "number": 35,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A04888",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 1 of the [Veterans' Affairs Legislation Amendment Act (No. 1) 1995](/C2004A04888)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-04-12T00:00:00",
+      "start": "1995-04-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02942"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1986-05-22T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Social Security and Repatriation Legislation Amendment Act 1984",
+      "reasons": [],
+      "registerId": "C2004A02942",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-10-27T00:00:00",
+      "start": "1982-10-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02942"
+    }
+  },
+  "C2004A02993": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Australian Citizenship Amendment Act 1984",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1985",
+            "number": 65,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03104",
+            "year": 1985
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 1) 1985](/C2004A03104)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-07-03T00:00:00",
+      "start": "1985-07-03T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02993"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1985-07-03T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Australian Citizenship Amendment Act 1984",
+      "reasons": [],
+      "registerId": "C2004A02993",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-10-25T00:00:00",
+      "start": "1984-10-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02993"
+    }
+  },
+  "C2004A03029": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1984",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Industry, Technology and Commerce Legislation Amendment Act 1989",
+            "number": 91,
+            "optionalSeriesNumber": null,
+            "provisions": "s 28, sch 2",
+            "seriesType": "Act",
+            "titleId": "C2004A03839",
+            "year": 1989
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 28, sch 2 of the [Industry, Technology and Commerce Legislation Amendment Act 1989](/C2004A03839)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-06-27T00:00:00",
+      "start": "1989-06-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03029"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-10-25T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1984",
+      "reasons": [],
+      "registerId": "C2004A03029",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-07-14T00:00:00",
+      "start": "1982-07-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03029"
+    }
+  },
+  "C2004A03064": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Banks (Shareholdings) Amendment Act 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1985",
+            "number": 193,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03232",
+            "year": 1985
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 2) 1985](/C2004A03232)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-12-16T00:00:00",
+      "start": "1985-12-16T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03064"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1985-12-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Banks (Shareholdings) Amendment Act 1985",
+      "reasons": [],
+      "registerId": "C2004A03064",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-05-22T00:00:00",
+      "start": "1985-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03064"
+    }
+  },
+  "C2004A03104": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Defence Legislation Amendment Act 1990",
+            "number": 75,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A04006",
+            "year": 1990
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Defence Legislation Amendment Act 1990](/C2004A04006)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-10-22T00:00:00",
+      "start": "1990-10-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03104"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1985-12-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1985",
+      "reasons": [],
+      "registerId": "C2004A03104",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-12-13T00:00:00",
+      "start": "1984-12-13T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03104"
+    }
+  },
+  "C2004A03129": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Repatriation Legislation Amendment Act 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Social Security and Veterans' Affairs (Miscellaneous Amendments) Act 1986",
+            "number": 106,
+            "optionalSeriesNumber": null,
+            "provisions": "s 116(2)",
+            "seriesType": "Act",
+            "titleId": "C2004A03347",
+            "year": 1986
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 116(2) of the [Social Security and Veterans' Affairs (Miscellaneous Amendments) Act 1986](/C2004A03347)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Entitlements Act 1986",
+            "number": 27,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03268",
+            "year": 1986
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Veterans' Entitlements Act 1986](/C2004A03268)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-22T00:00:00",
+      "start": "1986-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03129"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1985-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Repatriation Legislation Amendment Act 1985",
+      "reasons": [],
+      "registerId": "C2004A03129",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-06-06T00:00:00",
+      "start": "1985-06-06T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03129"
+    }
+  },
+  "C2004A03205": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Public Service and Statutory Authorities Amendment Act 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1986",
+            "number": 76,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03317",
+            "year": 1986
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 1) 1986](/C2004A03317)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-06-24T00:00:00",
+      "start": "1986-06-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03205"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1986-06-24T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Public Service and Statutory Authorities Amendment Act 1985",
+      "reasons": [],
+      "registerId": "C2004A03205",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-03-15T00:00:00",
+      "start": "1981-03-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03205"
+    }
+  },
+  "C2004A03226": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Australian Trade Commission (Transitional Provisions and Consequential Amendments) Act 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+            "number": 141,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03550",
+            "year": 1987
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act 1987](/C2004A03550)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03226"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1986-06-24T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Australian Trade Commission (Transitional Provisions and Consequential Amendments) Act 1985",
+      "reasons": [],
+      "registerId": "C2004A03226",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-12-16T00:00:00",
+      "start": "1985-12-16T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03226"
+    }
+  },
+  "C2004A03231": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Companies and Securities Legislation (Miscellaneous Amendments) Act 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Corporations Legislation Amendment Act (No. 2) 1991",
+            "number": 201,
+            "optionalSeriesNumber": null,
+            "provisions": "s 13, 14",
+            "seriesType": "Act",
+            "titleId": "C2004A04276",
+            "year": 1991
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 13, 14 of the [Corporations Legislation Amendment Act (No. 2) 1991](/C2004A04276)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-12-18T00:00:00",
+      "start": "1991-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03231"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Companies and Securities Legislation (Miscellaneous Amendments) Act 1985",
+      "reasons": [],
+      "registerId": "C2004A03231",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-07-01T00:00:00",
+      "start": "1982-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03231"
+    }
+  },
+  "C2004A03232": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1985",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Industry, Technology and Commerce Legislation Amendment Act 1989",
+            "number": 91,
+            "optionalSeriesNumber": null,
+            "provisions": "s 28, sch 2",
+            "seriesType": "Act",
+            "titleId": "C2004A03839",
+            "year": 1989
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 28, sch 2 of the [Industry, Technology and Commerce Legislation Amendment Act 1989](/C2004A03839)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-06-27T00:00:00",
+      "start": "1989-06-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03232"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1989-06-27T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1985",
+      "reasons": [],
+      "registerId": "C2004A03232",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-08-26T00:00:00",
+      "start": "1985-08-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03232"
+    }
+  },
+  "C2004A03251": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs Administration (Transitional Provisions and Consequential Amendments) Act 1986",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+            "number": 141,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03550",
+            "year": 1987
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act 1987](/C2004A03550)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03251"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs Administration (Transitional Provisions and Consequential Amendments) Act 1986",
+      "reasons": [],
+      "registerId": "C2004A03251",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-13T00:00:00",
+      "start": "1986-05-13T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03251"
+    }
+  },
+  "C2004A03392": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Legislation Amendment Act (No. 2) 1986",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+            "number": 141,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03550",
+            "year": 1987
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act 1987](/C2004A03550)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03392"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Legislation Amendment Act (No. 2) 1986",
+      "reasons": [],
+      "registerId": "C2004A03392",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-12-18T00:00:00",
+      "start": "1986-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03392"
+    }
+  },
+  "C2004A03394": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Public Service Legislation (Streamlining) Act 1986",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+            "number": 141,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03550",
+            "year": 1987
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act 1987](/C2004A03550)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03394"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Public Service Legislation (Streamlining) Act 1986",
+      "reasons": [],
+      "registerId": "C2004A03394",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-12-18T00:00:00",
+      "start": "1986-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03394"
+    }
+  },
+  "C2004A03409": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1986",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+            "number": 141,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03550",
+            "year": 1987
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act 1987](/C2004A03550)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03409"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1986",
+      "reasons": [],
+      "registerId": "C2004A03409",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-12-18T00:00:00",
+      "start": "1986-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03409"
+    }
+  },
+  "C2004A03449": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Aboriginal Land Rights (Northern Territory) Amendment Act 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Aboriginal Land Rights (Northern Territory) Amendment Act 1989",
+            "number": 2,
+            "optionalSeriesNumber": null,
+            "provisions": "s 17",
+            "seriesType": "Act",
+            "titleId": "C2004A03933",
+            "year": 1990
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 17 of the [Aboriginal Land Rights (Northern Territory) Amendment Act 1989](/C2004A03933)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-01-17T00:00:00",
+      "start": "1990-01-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03449"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1990-01-17T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Aboriginal Land Rights (Northern Territory) Amendment Act 1987",
+      "reasons": [],
+      "registerId": "C2004A03449",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-06-30T00:00:00",
+      "start": "1986-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03449"
+    }
+  },
+  "C2004A03484": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Aboriginal Land Rights (Northern Territory) Amendment Act (No. 3) 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Aboriginal Land Rights (Northern Territory) Amendment Act 1989",
+            "number": 2,
+            "optionalSeriesNumber": null,
+            "provisions": "s 18",
+            "seriesType": "Act",
+            "titleId": "C2004A03933",
+            "year": 1990
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 18 of the [Aboriginal Land Rights (Northern Territory) Amendment Act 1989](/C2004A03933)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-01-17T00:00:00",
+      "start": "1990-01-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03484"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1990-01-17T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Aboriginal Land Rights (Northern Territory) Amendment Act (No. 3) 1987",
+      "reasons": [],
+      "registerId": "C2004A03484",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-06-05T00:00:00",
+      "start": "1987-06-05T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03484"
+    }
+  },
+  "C2004A03485": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs Tariff (Miscellaneous Amendments) Act 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Customs Legislation (Tariff Concessions and Anti-Dumping) Amendment Act 1992",
+            "number": 89,
+            "optionalSeriesNumber": null,
+            "provisions": "s 22",
+            "seriesType": "Act",
+            "titleId": "C2004A04380",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 22 of the [Customs Legislation (Tariff Concessions and Anti-Dumping) Amendment Act 1992](/C2004A04380)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-06-30T00:00:00",
+      "start": "1992-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03485"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs Tariff (Miscellaneous Amendments) Act 1987",
+      "reasons": [],
+      "registerId": "C2004A03485",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-06-05T00:00:00",
+      "start": "1987-06-05T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03485"
+    }
+  },
+  "C2004A03513": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Sea Installations (Miscellaneous Amendments) Act 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Community Services and Health Legislation Amendment Act (No. 2) 1988",
+            "number": 155,
+            "optionalSeriesNumber": null,
+            "provisions": "s 41(3), sch pt III",
+            "seriesType": "Act",
+            "titleId": "C2004A03748",
+            "year": 1988
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 41(3), sch pt III of the [Community Services and Health Legislation Amendment Act (No. 2) 1988](/C2004A03748)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-11-06T00:00:00",
+      "start": "1987-11-06T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03513"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-11-06T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Sea Installations (Miscellaneous Amendments) Act 1987",
+      "reasons": [],
+      "registerId": "C2004A03513",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-10-15T00:00:00",
+      "start": "1987-10-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03513"
+    }
+  }
+}

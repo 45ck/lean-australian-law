@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 45009,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3051,
+            "path": "OEBPS/document.ncx",
+            "sha256": "94a8e1955733cedb421e86761e45a8395a84d26fb8f99852ac9704116866d458"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "fe0d6c794351f341024df0ad5624f0f5e6b26abdfde1b1ca20959efafeec9aa6"
+          },
+          {
+            "bytes": 52171,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ec941ded4245873ef214651a8167d6bc5526b82aba6487b06263b0fcbd1e6518"
+          },
+          {
+            "bytes": 17581,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "88978b7cb8da4e599b1b6f8b077fa89f6abe2a0ed8c331b40efb8c06daa2d9a8"
+          },
+          {
+            "bytes": 18071,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "de46eab790316d570edadf46e15db08aa92259e1fbbddc52435d50154f961175"
+          },
+          {
+            "bytes": 28853,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8277a17a9a6e2c7f31fa5ecd5d0a534c4bb741ea2533502ee612075bcc72b0e5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "28f100a74baf414bf7e72dff4ec3661f5a6b13e4bf731434e6114c468d7709f6",
+        "spine": [
+          {
+            "bytes": 52171,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ec941ded4245873ef214651a8167d6bc5526b82aba6487b06263b0fcbd1e6518"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00059',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:05:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-07T15:58:12.4771064",
+        "registerId": "C2025A00059",
+        "retrospectiveStart": "2025-11-06T00:00:00",
+        "sizeInBytes": 45009,
+        "start": "2025-11-06T00:00:00",
+        "titleId": "C2025A00059",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Competition and Consumer Amendment (Australian Energy Regulator Separation) Act 2025",
+    "registerId": "C2025A00059",
+    "registeredAt": "2025-11-07T15:58:12.4771064",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-06T00:00:00",
+    "start": "2025-11-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00059"
+  }
+}

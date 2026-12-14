@@ -1,5 +1,5 @@
 {
-  "answers": "2bf9c756fa2b6624ed3b2f7c89312b5e58ce09f3dbb76414a292350c97c988dd",
+  "answers": "8cf35b3560d716ede9ad359a6dc57ac89ad4692ed75b5638d2cedfe9aa8f9411",
   "axioms": {
     "Coal.before_assent": [
       "propext"
@@ -7,11 +7,18 @@
     "Coal.concurrent_possible": [
       "propext"
     ],
+    "Coal.earlier_act_reached": [
+      "Quot.sound",
+      "propext"
+    ],
     "Coal.earlier_section": [
       "Quot.sound",
       "propext"
     ],
-    "Coal.later_section": [
+    "Coal.future_event_not_observed": [
+      "propext"
+    ],
+    "Coal.knowledge_before_validation": [
       "propext"
     ],
     "Coal.no_cure_for_other_defect": [
@@ -20,12 +27,15 @@
     "Coal.no_presumed_state_power": [
       "propext"
     ],
+    "Coal.review_before_validation": [
+      "propext"
+    ],
     "Coal.unsupported_power": [
       "propext"
     ]
   },
-  "lean": "3918bcfc41cabb769a562e5bc16471925e14c158f048bb4ba5ac26e6a24f0e0c",
-  "rows": 4544,
+  "lean": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6",
+  "rows": 13292,
   "sources": {
     "32526:1184": {
       "chars": 122,

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 125970,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 84214,
+            "path": "OEBPS/document.ncx",
+            "sha256": "09c3fca62d0b7fff7e15ad883cb02235d6cce5f962b45018d7a0f59313c3fcf4"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "7c5ddf9b5346d54e194dc03cd564c3e3ecfaa68a0dfb7db33fded5c7ad6fa711"
+          },
+          {
+            "bytes": 1126753,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ae8923db5d484d8751d6839a45a030ed9b79d6dda47619f3089f086c7e132f8e"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 3692,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "8e2772e0fd308605aa093fa876a89ce25c76f688ea4cd875cb188ece477bcb25"
+          },
+          {
+            "bytes": 29259,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "3daedf361c55a2eede781fbffd4bad7d3fe0636276f74e03b3621c9574718b78"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ee07964d2acae825b366ce1532475fbeb9e0c21cd1d531594da7a7117a1c9583",
+        "spine": [
+          {
+            "bytes": 1126753,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ae8923db5d484d8751d6839a45a030ed9b79d6dda47619f3089f086c7e132f8e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00474',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-22T12:45:27.2731950",
+        "registerId": "C2026C00474",
+        "retrospectiveStart": "2026-10-17T00:00:00",
+        "sizeInBytes": 125970,
+        "start": "2026-10-17T00:00:00",
+        "titleId": "C2004A00757",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Education Services for Overseas Students Act 2000",
+    "registerId": "C2026C00474",
+    "registeredAt": "2026-10-22T12:45:27.2731950",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-17T00:00:00",
+    "start": "2026-10-17T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00757"
+  }
+}

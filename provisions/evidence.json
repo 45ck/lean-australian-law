@@ -1,0 +1,90 @@
+{
+  "attempts_sha256": "8dca62b8710496ac9a94a0cc62d6d0de8af34c6fd95b661fdbc4418143753419",
+  "axioms": {
+    "LexAustralis.Provisions.agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.before_commencement": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.collected_member": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.commencement_boundary": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.conflict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.exclusion_unknown": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.exclusion_wins": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.heading_withheld": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.later_origin": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.missing_domain": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.never_commenced": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.no_origin": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.original_required": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.result_supported": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.returned_rule": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.unknown_field": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.unknown_withholds": [
+      "propext"
+    ]
+  },
+  "comparisons": 103031,
+  "coverage": {
+    "all_original_partitions": 161,
+    "baseline_portions": 298,
+    "delegated_existing_handler": 1,
+    "profiles": 175,
+    "rules": 266,
+    "selected_original_partitions": 14,
+    "sources": 176,
+    "without_handler": 122,
+    "without_profile": 123
+  },
+  "data_sha256": "6fb98a31bccc83a485542ee0aede1f8d884545d1447102a33fe9f3c27d774694",
+  "program_sha256": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79",
+  "result_sha256": "ff885553209cbba5bf29e12239537847582640c58929e9a7cc61b83c801f4eff",
+  "retrospective_route": {
+    "adapter_checks": 6,
+    "handler": "retrospective.Coal.validate",
+    "id": "C2004A00800",
+    "ordinal": 765,
+    "receipt_sha256": "c22bf7fe663d90b56f60c79304e8210cc1d9b5aae30ca78fa3a53519cf715a1a",
+    "replay": "13292 validation outputs and 10 declarations checked",
+    "source_sha256": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6"
+  },
+  "source_boundary_fixtures": 96
+}

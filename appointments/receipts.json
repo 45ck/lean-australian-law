@@ -1,0 +1,492 @@
+{
+  "receipts": [
+    {
+      "appointed": "1990-10-05",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        280,
+        359
+      ],
+      "archive_sha256": "9a561fae63ec8cf719b526551ea54be93b676bab90068e58d376eab9d71c0426",
+      "clause": "in pursuance of section 2 of the Jurisdiction of Courts (Foreign Land) Act 1989, do, by this my Proclamation, appoint 5 October 1990 as the day on which that Act commences.",
+      "clause_sha256": "c684747aab49038071c83018af6685232b4078a1b7ad8c282d75690342df675e",
+      "clause_span": [
+        311,
+        483
+      ],
+      "edition": "nsw_legislation:1989-12-19/act-1989-190",
+      "extraction_lines": [
+        0,
+        15
+      ],
+      "gazette": 120,
+      "id": "act-1989-190",
+      "instrument": "sl-1990-632",
+      "notice": "Gazette 120, 28 September 1990; NSW statutory instrument 1990 No 632",
+      "ordinal": 32848,
+      "pdf_page": 1,
+      "published": "1990-09-28",
+      "retrieval": "official_pdf_web_extraction",
+      "text_file": "sl-1990-632.txt",
+      "text_sha256": "df66490489783a8dd98455a071b671e93e2c66885c4375ad86a7c7b860c878db",
+      "title": "Jurisdiction of Courts (Foreign Land) Act 1989",
+      "url": "https://legislation.nsw.gov.au/view/pdf/asmade/sl-1990-632#page=1",
+      "web_reference": "turn457611319view0"
+    },
+    {
+      "appointed": "2001-12-01",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        1112,
+        1191
+      ],
+      "archive_sha256": "57dcbe9a0227e15b345449140290a201c045bd23dbd6270cb74e5d8b2900e0e4",
+      "clause": "in pursuance of section 2 of the Marine Safety Legislation (Lakes Hume and Mulwala) Act 2001, do, by this my Proclamation, appoint 1 December 2001 as the day on which that Act commences.",
+      "clause_sha256": "9bdd26d24de945d8a34db87c7a37ec5f4bcf0724e7f511531a24e56243eccad3",
+      "clause_span": [
+        264,
+        450
+      ],
+      "edition": "nsw_legislation:2021-01-22/act-2001-078",
+      "gazette": 184,
+      "id": "act-2001-078",
+      "notice": "Gazette 184, 30 November 2001, page 9491",
+      "ordinal": 33505,
+      "pdf_file": "2001-184.pdf",
+      "pdf_page": 5,
+      "pdf_sha256": "b0222070f5aa5fa886c15e49a5c6219e51eaf018ef5dd181d3d812ade2ae2b66",
+      "printed_page": 9491,
+      "published": "2001-11-30",
+      "retrieval": "downloaded_pdf",
+      "text_file": "2001-184.txt",
+      "text_sha256": "f0e72b6c16a2e72cd15b3939cfbf28d800456c09ee90c69f3657fdbd738121e1",
+      "title": "Marine Safety Legislation (Lakes Hume and Mulwala) Act 2001",
+      "url": "https://gazette.nsw.gov.au/gazette/2001/11/2001-184.pdf#page=5"
+    },
+    {
+      "appointed": "2005-12-16",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        434,
+        513
+      ],
+      "archive_sha256": "3e476ddc9dcc7682084289dc2efc91e1d1ef9be80e339b6ce596dc08128cefeb",
+      "clause": "in pursuance of section 2 of the Royal Blind Society (Merger) Act 2005, do, by this my Proclamation, appoint 16 December 2005 as the day on which that Act commences.",
+      "clause_sha256": "6b43f30721b9cbeb796714b7e7b40e939d71ce836b602e3a67271bab55108526",
+      "clause_span": [
+        315,
+        480
+      ],
+      "edition": "nsw_legislation:2011-07-08/act-2005-087",
+      "gazette": 157,
+      "id": "act-2005-087",
+      "notice": "Gazette 157, 16 December 2005, page 10881",
+      "ordinal": 33291,
+      "pdf_file": "2005-157.pdf",
+      "pdf_page": 9,
+      "pdf_sha256": "fff526ca28421616b6cd9a9e7c53883f6d731421c01a76b7f3a4925a6bc9c42f",
+      "printed_page": 10881,
+      "published": "2005-12-16",
+      "retrieval": "downloaded_pdf",
+      "text_file": "2005-157.txt",
+      "text_sha256": "63c94e3255633a6f47cda1248cbdb23fa56e3342c6dda704924b613362c18656",
+      "title": "Royal Blind Society (Merger) Act 2005",
+      "url": "https://gazette.nsw.gov.au/gazette/2005/12/2005-157.pdf#page=9"
+    },
+    {
+      "appointed": "1996-03-15",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        233,
+        312
+      ],
+      "archive_sha256": "23f1b77e3e04afd0a2a3a4486ac94af1c3d25315102064f0332d31ae0ee2bdf6",
+      "article": "231951944",
+      "clause": "in pursuance of section 2 of the Uncollected Goods Act 1995, do, by this my Proclamation, appoint 15 March 1996 as the day on which that Act commences.",
+      "clause_sha256": "8f1db9eb60cf612580e66b341ea2d89c669ea5af84b32f8c9be26396b826911a",
+      "clause_span": [
+        269,
+        420
+      ],
+      "edition": "nsw_legislation:2024-05-31/act-1995-068",
+      "gazette": 33,
+      "id": "act-1995-068",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 15 Mar 1996 [Issue No.33]  Page 1083",
+      "notice": "Gazette 33, 1996-03-15, page 1083; NLA Trove article 231951944",
+      "ocr_edits": [],
+      "ordinal": 33525,
+      "printed_page": 1083,
+      "published": "1996-03-15",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231951944.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "9190ba4397b8f137c6f6197c159270490b12e15bfb9cae2b39c53762d09b091e",
+      "title": "Uncollected Goods Act 1995",
+      "url": "https://trove.nla.gov.au/newspaper/article/231951944"
+    },
+    {
+      "appointed": "1999-07-02",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        426,
+        505
+      ],
+      "archive_sha256": "225a6066887026ac1773afa743ed34e99ead42a50ecc981b8a5c5f5f5a0f6b07",
+      "article": "231988398",
+      "clause": "in pursuance of section 2 of the Hawkesbury Racecourse Act 1996, do, by this my Proclamation, appoint 2 July 1999 as the day on which that Act commences.",
+      "clause_sha256": "22c5dd429c5bf13525e80e2df31b6aeb6dae59a6923cb25853e0bc6bc2d760da",
+      "clause_span": [
+        273,
+        426
+      ],
+      "edition": "nsw_legislation:2018-07-01/act-1996-074",
+      "gazette": 76,
+      "id": "act-1996-074",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 2 Jul 1999 [Issue No.76]  Page 4607",
+      "notice": "Gazette 76, 1999-07-02, page 4607; NLA Trove article 231988398",
+      "ocr_edits": [],
+      "ordinal": 32282,
+      "printed_page": 4607,
+      "published": "1999-07-02",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231988398.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "0150bc1c78534e21f1fc58eb27b02763342bcab2474a7081b77822c0d07923cf",
+      "title": "Hawkesbury Racecourse Act 1996",
+      "url": "https://trove.nla.gov.au/newspaper/article/231988398"
+    },
+    {
+      "appointed": "1993-12-03",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        211,
+        290
+      ],
+      "archive_sha256": "fdb31913078b020eb3cd51506fd0ba8cdd8ac01a87909403a46a0005a4fcd370",
+      "article": "231948080",
+      "clause": "in pursuance of section 2 of the Choice of Law (Limitation Periods) Act 1993, do, by this my Proclamation, appoint 3 December 1993 as the day on which that Act commences.",
+      "clause_sha256": "1da0b71d5c84b336aa8db78d76275cfb261e455fd6a00023eae171503754aac1",
+      "clause_span": [
+        254,
+        424
+      ],
+      "edition": "nsw_legislation:2010-01-08/act-1993-094",
+      "gazette": 134,
+      "id": "act-1993-094",
+      "identity_crosswalk": {
+        "extraction_lines": [
+          0,
+          0
+        ],
+        "pdf_page": 1,
+        "retrieval": "official_pdf_web_extraction",
+        "scope": "Identity only: Gazette title lacks Act number.",
+        "text": "CHOICE OF LAW (LIMITATION PERIODS) ACT 1993 No. 94",
+        "text_sha256": "3c13cad53fd0d7afcb90ea01c7c62f69ecbd9b96f71c260c70c9130e1250fdb6",
+        "url": "https://legislation.nsw.gov.au/view/pdf/asmade/act-1993-94",
+        "web_reference": "turn834716779view0"
+      },
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 3 Dec 1993 [Issue No.134]  Page 7067",
+      "notice": "Gazette 134, 1993-12-03, page 7067; NLA Trove article 231948080",
+      "ocr_edits": [],
+      "ordinal": 32693,
+      "printed_page": 7067,
+      "published": "1993-12-03",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231948080.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "9e99591d7681683043be1b75c908eba6c819bb22f81d057e474c0541b24bebb6",
+      "title": "Choice of Law (Limitation Periods) Act 1993",
+      "url": "https://trove.nla.gov.au/newspaper/article/231948080"
+    },
+    {
+      "appointed": "1993-02-01",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        208,
+        287
+      ],
+      "archive_sha256": "c014704881e76c3d1db47c62a0c1b3397baa627b5adbd49e6e72f430f9830ff6",
+      "article": "231923114",
+      "clause": "in pursuance of section 2 of the Bank Integration Act 1992, do, by this my Proclamation, appoint 1 February 1993 as the day on which that Act commences.",
+      "clause_sha256": "04f12f2ad9fa5ecab20aaf1605b20b7bdb398180d2f88379534ecdc7d9c6b211",
+      "clause_span": [
+        276,
+        428
+      ],
+      "edition": "nsw_legislation:2015-07-15/act-1992-080",
+      "gazette": 9,
+      "id": "act-1992-080",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 29 Jan 1993 [Issue No.9]  Page 265",
+      "notice": "Gazette 9, 1993-01-29, page 265; NLA Trove article 231923114",
+      "ocr_edits": [
+        {
+          "image_reading": "section 2 of the Bank",
+          "ocr": "section 2 of die Bank",
+          "span": [
+            292,
+            313
+          ]
+        }
+      ],
+      "ordinal": 32831,
+      "printed_page": 265,
+      "published": "1993-01-29",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231923114.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "28b575b418276e34e9b8c685c4b0f0d2d69decf4cc667424990ee74dca26a91a",
+      "title": "Bank Integration Act 1992",
+      "url": "https://trove.nla.gov.au/newspaper/article/231923114"
+    },
+    {
+      "appointed": "1993-01-11",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        250,
+        329
+      ],
+      "archive_sha256": "ae21e54274a21b72d2b2b79d7ffac65232ff309bccd60dcc90707921c19a4e88",
+      "article": "231922499",
+      "clause": "in pursuance of section 2 of the Commonwealth Powers (State Banking) Act 1992, do, by this my Proclamation, appoint 11th January, 1993 as the day on which that Act commences.",
+      "clause_sha256": "091fd1f63674450b0925f7e54fb47714966de330a70664f11704ce0bd8e9dd21",
+      "clause_span": [
+        279,
+        453
+      ],
+      "edition": "nsw_legislation:2010-01-08/act-1992-104",
+      "gazette": 1,
+      "id": "act-1992-104",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 8 Jan 1993 [Issue No.1]  Page 1",
+      "notice": "Gazette 1, 1993-01-08, page 1; NLA Trove article 231922499",
+      "ocr_edits": [],
+      "ordinal": 33451,
+      "printed_page": 1,
+      "published": "1993-01-08",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231922499.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "9fcae52053914171134ec006dd22b2467a8a8c129fced1aa381196a836636841",
+      "title": "Commonwealth Powers (State Banking) Act 1992",
+      "url": "https://trove.nla.gov.au/newspaper/article/231922499"
+    },
+    {
+      "appointed": "1994-04-22",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        450,
+        529
+      ],
+      "archive_sha256": "fcdb7911fe42c946796befe8a9af3f16436b61bf64a17c3bfe1ab70ad96fb37b",
+      "article": "231948982",
+      "clause": "in pursuance of section 2 of the Wagga Wagga Racecourse Act 1993, do, by this my Proclamation, appoint 22 April 1994 as the day on which that Act commences.",
+      "clause_sha256": "ab7b3950baf649842d47dfb3f482fdab753713bb789b22b4a49385c662226b72",
+      "clause_span": [
+        264,
+        420
+      ],
+      "edition": "nsw_legislation:2018-07-01/act-1993-109",
+      "gazette": 65,
+      "id": "act-1993-109",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 6 May 1994 [Issue No.65]  Page 2004",
+      "notice": "Gazette 65, 1994-05-06, page 2004; NLA Trove article 231948982",
+      "ocr_edits": [
+        {
+          "image_reading": "day on which",
+          "ocr": "day (Mi which",
+          "span": [
+            388,
+            401
+          ]
+        }
+      ],
+      "ordinal": 32861,
+      "printed_page": 2004,
+      "published": "1994-05-06",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231948982.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "694d3f8914cfe41af2e8295646e0ef12a850a532b5ff5c311184ebf015aee2d8",
+      "title": "Wagga Wagga Racecourse Act 1993",
+      "url": "https://trove.nla.gov.au/newspaper/article/231948982",
+      "withheld_reason": "The observed Gazette publication is after the appointed day. Earlier publication or legal treatment must be established before binding."
+    },
+    {
+      "appointed": "1997-08-11",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        730,
+        809
+      ],
+      "archive_sha256": "c2b1fc5196ee8dfe94b38e14095c00ef930911f1354bd511b1d60365f78520e4",
+      "article": "231978029",
+      "clause": "in pursuance of section 2 of the Australian Mutual Provident Society (Demutualisation and Reconstruction) Act 1997, do, by this my Proclamation, appoint 11 August 1997 as the day on which that Act commences.",
+      "clause_sha256": "210312a3097cff508a2e7b06a5896b8813dc792ae593e3f36e49416601358410",
+      "clause_span": [
+        324,
+        531
+      ],
+      "edition": "nsw_legislation:1999-12-03/act-1997-056",
+      "gazette": 88,
+      "id": "act-1997-056",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Fri 8 Aug 1997 [Issue No.88]  Page 6087",
+      "notice": "Gazette 88, 1997-08-08, page 6087; NLA Trove article 231978029",
+      "ocr_edits": [
+        {
+          "image_reading": "Demutualisation",
+          "ocr": "Demutualisathn",
+          "span": [
+            394,
+            408
+          ]
+        }
+      ],
+      "ordinal": 32842,
+      "printed_page": 6087,
+      "published": "1997-08-08",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231978029.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "4704b72f92a89bbfcde1bbe9303a307e407bd0e2b7416b1560921ac013ff6f2e",
+      "title": "Australian Mutual Provident Society (Demutualisation and Reconstruction) Act 1997",
+      "url": "https://trove.nla.gov.au/newspaper/article/231978029"
+    },
+    {
+      "appointed": "1996-12-04",
+      "archive_clause": "2 Commencement\n    This Act commences on a day to be appointed by proclamation.",
+      "archive_clause_span": [
+        587,
+        666
+      ],
+      "archive_sha256": "be2be6175ee2a47905fcbb899be29fe5289a6714e548c98a6251aca850c87b92",
+      "article": "231976530",
+      "clause": "in pursuance of section 2 of the Trans-Tasman Mutual Recognition (New South Wales) Act 1996, do, by this my Proclamation, appoint 4 December 1996 as the day on which that Act commences.",
+      "clause_sha256": "9857827cd72b7c51c5cad4e960b21b941e1e697463bbca3c1e56c652820a215b",
+      "clause_span": [
+        294,
+        479
+      ],
+      "edition": "nsw_legislation:2010-01-08/act-1996-102",
+      "gazette": 142,
+      "id": "act-1996-102",
+      "image_observation": {
+        "checked_by": "AI visual inspection of original Gazette scan in Trove",
+        "checked_on": "2026-12-14",
+        "fields": [
+          "Act title",
+          "Act year",
+          "section 2",
+          "appointed day",
+          "Act number"
+        ],
+        "pdf_bytes_obtained": false,
+        "screenshot_bytes_pinned": false
+      },
+      "metadata": "Wed 4 Dec 1996 [Issue No.142 (SPECIAL SUPPLEMENT)]  Page 7863",
+      "notice": "Gazette 142, 1996-12-04, page 7863; NLA Trove article 231976530",
+      "ocr_edits": [],
+      "ordinal": 32315,
+      "printed_page": 7863,
+      "published": "1996-12-04",
+      "retrieval": "trove_ocr_with_image_check",
+      "text_file": "trove-231976530.txt",
+      "text_scope": "Exact visible Gazette metadata and article excerpt, joined by one blank line. Site navigation and other articles omitted.",
+      "text_sha256": "a40874a238a78cb2d7ad52721f2d0b2104f9c2a5f585c1f0c75f1aa889a2a721",
+      "title": "Trans-Tasman Mutual Recognition (New South Wales) Act 1996",
+      "url": "https://trove.nla.gov.au/newspaper/article/231976530"
+    }
+  ],
+  "retrieved_on": "2026-12-14",
+  "schema": 2,
+  "scope": "Whole-Act section 2 appointment events only. No compilation dates, general legal effect or exhaustive proclamation history established."
+}

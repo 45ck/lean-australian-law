@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 61546,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 13114,
+            "path": "OEBPS/document.ncx",
+            "sha256": "54440487a1a79ce8718b0b8a712954092cb1f090618f2fba1168be36e00a8716"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "727adbf010b8ba04cb1bd41cbd2523021851c50829e32692ad81540a195059a9"
+          },
+          {
+            "bytes": 223167,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a7ba04bc0386230231f166cd8e20a743b495a6fd1921870977b75df912fa722b"
+          },
+          {
+            "bytes": 17473,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7dd7ec7caa58a794c647d9b78d55c7c6eb5e1db2fbc924fd674dea41131162bf"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "471d59f9e99c91f8944fbd84bc86f2b8aed66600aafb5cf6c3f905322e261213"
+          },
+          {
+            "bytes": 29200,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "063fb0bc9249fad2e59c52b4eb6398794041b10c65cea5e053ef05cea6c7438e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5ff1c515ef52126e4b940ede536e293cf5418f4395cc1dfc8c72d130dcb64c3d",
+        "spine": [
+          {
+            "bytes": 223167,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a7ba04bc0386230231f166cd8e20a743b495a6fd1921870977b75df912fa722b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00002',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:25+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-01-21T15:04:26.5262147",
+        "registerId": "C2026A00002",
+        "retrospectiveStart": "2026-01-21T00:00:00",
+        "sizeInBytes": 61546,
+        "start": "2026-01-21T00:00:00",
+        "titleId": "C2026A00002",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Combatting Antisemitism, Hate and Extremism (Criminal and Migration Laws) Act 2026",
+    "registerId": "C2026A00002",
+    "registeredAt": "2026-01-21T15:04:26.5262147",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-01-21T00:00:00",
+    "start": "2026-01-21T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00002"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 52609,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6611,
+            "path": "OEBPS/document.ncx",
+            "sha256": "df917694d60d9fda7db528f8e503a98b9b1a8bc2a86de8fb76a132effb0444b5"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "d336378789e832eb4a755b4f86369d49b9115ed3ba4908880fa1928d0fb17505"
+          },
+          {
+            "bytes": 873299,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c295b06ad8e73cb05b00ad478a4fcfc2a6ef1eb5a7db638fe77e02e300abfb7b"
+          },
+          {
+            "bytes": 17656,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "962502099c89dc178ca9594a7876e0b7991ecf99627626c45bcbdcf171c64030"
+          },
+          {
+            "bytes": 29183,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "53d1cc1398cc1314d3b94adce522a79678b26bfee3c50616ddb56e17027cce9c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "21a6381dd7cfcc549e15206533aec23212b59d14bc5ec098c6a4251c6a6d697e",
+        "spine": [
+          {
+            "bytes": 873299,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c295b06ad8e73cb05b00ad478a4fcfc2a6ef1eb5a7db638fe77e02e300abfb7b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00018',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:56+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-30T12:16:01.3125575",
+        "registerId": "C2026A00018",
+        "retrospectiveStart": "2026-03-27T00:00:00",
+        "sizeInBytes": 52609,
+        "start": "2026-03-27T00:00:00",
+        "titleId": "C2026A00018",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2028-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Appropriation Act (No. 4) 2025-2026",
+    "registerId": "C2026A00018",
+    "registeredAt": "2026-03-30T12:16:01.3125575",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-27T00:00:00",
+    "start": "2026-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00018"
+  }
+}

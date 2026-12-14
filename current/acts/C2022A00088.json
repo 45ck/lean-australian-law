@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 142376,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 112049,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4322289e283e0f0bacae32ddf080773d623a7f6b1b15dcb6d467066304f93edf"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "07956d3742e8baae39f41dbae8614a689182d5ade1668a508068748730129051"
+          },
+          {
+            "bytes": 1125076,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "02e86fb5e023527da866a57f7dcac97e438ea3afb8d1a69c092733ba511c1e47"
+          },
+          {
+            "bytes": 18325,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8b99b139f1f1b543a60d762f7b5cb03752b96b9ffe122a17746f8b01aebf110c"
+          },
+          {
+            "bytes": 29174,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "eff39a04699b3af52e3f81120a61d52ddc624d7bc56ea71552205f9cbbba70c5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "21d25ca69c1db45843f52afaa334bf831a747419e40b9add86903f41338247ac",
+        "spine": [
+          {
+            "bytes": 1125076,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "02e86fb5e023527da866a57f7dcac97e438ea3afb8d1a69c092733ba511c1e47"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00278',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-11T14:28:27.0650524",
+        "registerId": "C2026C00278",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 142376,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2022A00088",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Anti-Corruption Commission Act 2022",
+    "registerId": "C2026C00278",
+    "registeredAt": "2026-07-11T14:28:27.0650524",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2022A00088"
+  }
+}

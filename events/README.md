@@ -17,6 +17,8 @@ Six legislative instrument pages returned fewer records than requested before th
 
 Of 3,469 archived compilation IDs, 3,464 linked through the Versions endpoint. A second request for the five missing records returned an empty array. For those five we separately matched each archived heading's Act name, year and number to a unique Register title in the list. This raises title-level matches to **29,447**. Another **3,124** positive IDs fell outside the mapped selection. The [supplemental matches](exceptions.json) leave the five edition links unverified. An unmatched record alone cannot establish its legal status.
 
+The later [current-version census](../current/README.md) tests a different question. It checks current registered identifiers, pending unregistered versions and selected source files. It found 28,113 current register IDs in the archive among these 32,571 titles. That result establishes identifier presence only; equal rectification and source text remain separate checks. Later observations of eight additional IDs do not resolve this earlier list's eight-row shortfall.
+
 ## Which event did the rule ask for?
 
 The [bindings](bindings.py) retain the original edition in each Lean query. The program combines these observations.
@@ -25,6 +27,10 @@ The [bindings](bindings.py) retain the original edition in each Lean query. The 
 * [Making and assent](making.tsv) cover 965 Acts and five instruments. We treat makingDate as a candidate for the underlying Act's assent date and, for instruments, its making day. Of 869 extracted assent labels, 868 agree and one conflicts. For 96 Act records the day relies on metadata alone.
 * [NSW assents](../nsw_current/README.md) cover the 78 relevant clauses. The [publication ledger](../publication/README.md) covers 159. The query marks five title-and-year matches that require stronger identification.
 * [Appointment observations](appointments.tsv) cover seven Commonwealth and twelve NSW single-day clauses. These are manual readings of published histories, including historical endnotes in the [archive](../whole/README.md). A history can identify an operative day and its Gazette reference. We have not verified every original proclamation. A separate ledger records [the unresolved cases](outcomes.json).
+
+The [original-notice package](../appointments/README.md) recovered eleven missing notices and safely binds ten to the exact captured editions. The Wagga Wagga notice is withheld because the observed Gazette publication follows the appointed day. Two numbered source copies corroborate publication dates; a third record adds an instrument-number crosswalk only. These new observations are appended to the earlier evidence, so weak matches and disagreements remain visible.
+
+The refreshed ledger supplies **5,041 candidate dates**, comprising 1,786 fixed and 3,255 relative dates. It withholds 298 portion-dependent records, the Wagga Wagga appointment and the Quorum Act conflict. The [provision model](../provisions/README.md) separately handles 175 of the portion records, plus one delegated Coal route. A returned original commencement date depends on the original unit's identity and membership; it does not establish current application.
 
 ## Why one Commonwealth record returns unknown
 

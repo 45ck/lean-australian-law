@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 67409,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 10598,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7e651bd5bfc91a37cfd53b4b5976576257641c9fb5fe2af44d19931fcaaba290"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "5bb2cfd29421935cc652243aa3bb2ca5ede48596f1ed79204628f33a2e4c3d4b"
+          },
+          {
+            "bytes": 377809,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "768d7978fc0228db53565b2b654cf006528aae67a5af8727ce8b3c6f17de5755"
+          },
+          {
+            "bytes": 17389,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "adc032167479d9dbbb7bbdb1ab8080d1189da5cb5a52eb6728d824f95b57ec7d"
+          },
+          {
+            "bytes": 17820,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "efc07a4beff28b3e66a2c24e72ad681223bac5a56f69254e1e8927d79e93cbbb"
+          },
+          {
+            "bytes": 29122,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8d7ac6f5bb0d04b2ac17c2e06f4b333a01355712f5ec7a9435e1c328b09b2f73"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a6feb8b9a7855897b60af7ebdf587141b9997a6a1209cf39b37f745805cca4b4",
+        "spine": [
+          {
+            "bytes": 377809,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "768d7978fc0228db53565b2b654cf006528aae67a5af8727ce8b3c6f17de5755"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00082',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:52+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-27T13:50:59.0922595",
+        "registerId": "C2026A00082",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 67409,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00082",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Combatting Illicit Tobacco Act 2026",
+    "registerId": "C2026A00082",
+    "registeredAt": "2026-08-27T13:50:59.0922595",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00082"
+  }
+}

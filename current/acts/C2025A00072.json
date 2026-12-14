@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 93883,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 24720,
+            "path": "OEBPS/document.ncx",
+            "sha256": "86ac28e62a4b2653727567d9e7dfc406c781a994a7d5c2fa520a2718a1b9535c"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "90681d7b8e82172461c2091c9854247ce1d2f46060f738fdf77010672352f97d"
+          },
+          {
+            "bytes": 551986,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6fbd349ad14b6c42f9789c818c9d55f58cf99fbeb353f478d0f425d5dc7b7950"
+          },
+          {
+            "bytes": 17389,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "adc032167479d9dbbb7bbdb1ab8080d1189da5cb5a52eb6728d824f95b57ec7d"
+          },
+          {
+            "bytes": 18141,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "0d58e34c8e2c9149f31f0073f443a6e8495f462c91e0f228acee2da579ed3be6"
+          },
+          {
+            "bytes": 2083,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "6040a1f31971dc5703e39fa1531e2313525dbe378e465ab1979e8c2e6d585527"
+          },
+          {
+            "bytes": 29380,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d3f5d987443c8a391113fa2ea6346193b387a257e39544daabfc8f274987c634"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "839c133a9f3cec1da8c39febd98ccf380f26d7d5a651ae3a829efc382c5ac210",
+        "spine": [
+          {
+            "bytes": 551986,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6fbd349ad14b6c42f9789c818c9d55f58cf99fbeb353f478d0f425d5dc7b7950"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00072',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:08+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-05T10:44:40.9752833",
+        "registerId": "C2025A00072",
+        "retrospectiveStart": "2024-07-01T00:00:00",
+        "sizeInBytes": 93883,
+        "start": "2024-07-01T00:00:00",
+        "titleId": "C2025A00072",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Strengthening Financial Systems and Other Measures) Act 2025",
+    "registerId": "C2025A00072",
+    "registeredAt": "2025-12-05T10:44:40.9752833",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2024-07-01T00:00:00",
+    "start": "2024-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00072"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 185834,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 111409,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fe15459c605395309e5d31e83038f74e554cfcf5f6ca7547c8aa15f4d75732fc"
+          },
+          {
+            "bytes": 1669,
+            "path": "OEBPS/document.opf",
+            "sha256": "3beae0955b426dad8ecaf3ba5740a278d4967e4c919e63310c8828843eaa33c1"
+          },
+          {
+            "bytes": 1274110,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "650c0e2713786600c6ad9bd42dd3fd37818d07c82e383a0a58d587c29500ef8d"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 2950,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "3c91d649231f4732a3012866809a1dc0d38d816cb4c267ac91de4d18a7b8d7f3"
+          },
+          {
+            "bytes": 1634,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "28459e58d1e5a0345a2d2da4a78bc263ef774ebb1bb9f4d0730bb3dba01cbbb7"
+          },
+          {
+            "bytes": 7661,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "a03839408d54b444ffb82e581324ce58bfee3d0a8ee8e728385533269816a2e3"
+          },
+          {
+            "bytes": 2207,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "b27a76f735f5d517da89c4ba70fa5fc106a668172d4b751196dfa3daed1c16ad"
+          },
+          {
+            "bytes": 1713,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "af1e3b049c3c04f3f86bf634e0bc500d8ef9598cc3a002090947e9b5b851705f"
+          },
+          {
+            "bytes": 32994,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "0db3f14dcf025b65de4e530a06ea05effddb2827130ff547d8d7c287ac38fb1b"
+          },
+          {
+            "bytes": 29172,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ea4b0346e3af4690b348acedf4ff143790392de528d5c6a8bd916452739930eb"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4a062f0b98f547db1e097241d44ac57d67cec36a6d7b4b2b9d7200b367254de5",
+        "spine": [
+          {
+            "bytes": 1274110,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "650c0e2713786600c6ad9bd42dd3fd37818d07c82e383a0a58d587c29500ef8d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00412',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:08+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-28T08:44:36.0075474",
+        "registerId": "C2026C00412",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 185834,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2007A00031",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-04-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Private Health Insurance Act 2007",
+    "registerId": "C2026C00412",
+    "registeredAt": "2026-09-28T08:44:36.0075474",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2007A00031"
+  }
+}

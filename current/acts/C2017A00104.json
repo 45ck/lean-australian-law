@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43130,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 19958,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f75e5d7bb5a51f8422369a13322a4ae07a07a5ce0d51db05174f21a2d6a42fdf"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "89e008e2ec175a4a09fa94b999b9d54b239dfda4df18bf1e5bfdd57ab9a6776e"
+          },
+          {
+            "bytes": 185852,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "85bb1ae1e966a7f25d178da9fca0c6ea2601d115c09f1d65a3db396487c92cc6"
+          },
+          {
+            "bytes": 18113,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "46cf1364e0e3b2b023f800b2d11fe836d5617298ce5b81e3963e83d21586fdfb"
+          },
+          {
+            "bytes": 29147,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "28361954ba13c0e517b8f50250c0909bba0d5be9cd9709f1f52755ec2ff74a7f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1f83e53f9b4fc024bdd4fb27f7f298020b9f273b9b93b0cfd75765cf54184b2f",
+        "spine": [
+          {
+            "bytes": 185852,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "85bb1ae1e966a7f25d178da9fca0c6ea2601d115c09f1d65a3db396487c92cc6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00251',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T11:15:05.0778724",
+        "registerId": "C2026C00251",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 43130,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2017A00104",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Product Emissions Standards Act 2017",
+    "registerId": "C2026C00251",
+    "registeredAt": "2026-07-01T11:15:05.0778724",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2017A00104"
+  }
+}

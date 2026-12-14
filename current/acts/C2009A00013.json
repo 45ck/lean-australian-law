@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 88519,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 58450,
+            "path": "OEBPS/document.ncx",
+            "sha256": "99f1d63f10c53bbc58196a68c1a9d7a3b1bf4ab3f6da5e512f6d941c7b3b1c91"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "bda143e10eb80b65df1ec3073fd11c0521cf98ee89407461636368229c5b157a"
+          },
+          {
+            "bytes": 704510,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bb9d8d777a4ccaf5418873bbde47d3aa7f0fbb28084e7ad10f668b0da3282d18"
+          },
+          {
+            "bytes": 18232,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d40155f90628f73a119cda4918c922a02c1cd05a3219a5fff5bb34d84f4f75c3"
+          },
+          {
+            "bytes": 29126,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a58dcc4bfb879f598f4653d4540f6f3ca2ade019bb1c2077772523ceb8725f08"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "25e19bccdc28edb58c79af27d9734116c14d6389211e088ef2a4fada08c9d44a",
+        "spine": [
+          {
+            "bytes": 704510,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bb9d8d777a4ccaf5418873bbde47d3aa7f0fbb28084e7ad10f668b0da3282d18"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00441',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:30+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-07T14:16:38.3941552",
+        "registerId": "C2026C00441",
+        "retrospectiveStart": "2026-10-01T00:00:00",
+        "sizeInBytes": 88519,
+        "start": "2026-10-01T00:00:00",
+        "titleId": "C2009A00013",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Tax Agent Services Act 2009",
+    "registerId": "C2026C00441",
+    "registeredAt": "2026-10-07T14:16:38.3941552",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-01T00:00:00",
+    "start": "2026-10-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2009A00013"
+  }
+}

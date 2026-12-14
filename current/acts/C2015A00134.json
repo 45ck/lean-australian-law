@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 30116,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4432,
+            "path": "OEBPS/document.ncx",
+            "sha256": "79258f9bc8d669db5a7f0c5255a765dc1c43007395d21cfb3506986921dddccd"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "658be3485d8a1a97fcb9b7d7b661b5bf2e215fcf162768e27592c31a5adbde76"
+          },
+          {
+            "bytes": 59650,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f676f5ffaf3d4a2fc48eb3da3237a4b4ca25b778c68d76f21acf223505077ec6"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 29189,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "18236d418adf9a7ece9e2d0d5857b8fed749a51907d21798c6b87468d88d5716"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f6d921c3cac3f5ae20f386a141d644c746e8616d349e5adf310199594e2a0d46",
+        "spine": [
+          {
+            "bytes": 59650,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f676f5ffaf3d4a2fc48eb3da3237a4b4ca25b778c68d76f21acf223505077ec6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00152',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:23:30+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-05-04T15:25:19.5816614",
+        "registerId": "C2026C00152",
+        "retrospectiveStart": "2026-04-09T00:00:00",
+        "sizeInBytes": 30116,
+        "start": "2026-04-09T00:00:00",
+        "titleId": "C2015A00134",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Asian Infrastructure Investment Bank Act 2015",
+    "registerId": "C2026C00152",
+    "registeredAt": "2026-04-18T13:09:11.3546737",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-09T00:00:00",
+    "start": "2026-04-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C2015A00134"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 58005,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11344,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ca7c79914eff438ef0fc3b7b3ca9a91384677e0d6af4f28b02e5040bd664331f"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "468cb356ae7e58eed5d74883238114c3bbe80b48c734e28942acf490766bef22"
+          },
+          {
+            "bytes": 338772,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1df32c4147096718b3e5211858f1109836e1a0ba8aa0dfed668779974f4d984a"
+          },
+          {
+            "bytes": 17489,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "236ffb916bada18614a3ec6398ead9a37ee8994eb7dc59b3ade9af2332d8e25b"
+          },
+          {
+            "bytes": 29405,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "941670233e66ecd58baa1cdae9904f0e80a7034aec891088a207f2d607027db4"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a5ea37ef5533104798b19adcec8ee954a1497cd0393cdc5a7edf184115adbd76",
+        "spine": [
+          {
+            "bytes": 338772,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1df32c4147096718b3e5211858f1109836e1a0ba8aa0dfed668779974f4d984a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00339',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:23:00+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2025-06-13T17:12:26.5938862",
+        "registerId": "C2025C00339",
+        "retrospectiveStart": "2012-04-05T00:00:00",
+        "sizeInBytes": 58005,
+        "start": "2012-04-05T00:00:00",
+        "titleId": "C2012A00024",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Crimes Legislation Amendment (Powers and Offences) Act 2012",
+    "registerId": "C2025C00339",
+    "registeredAt": "2025-05-13T14:06:03.0576292",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2012-04-05T00:00:00",
+    "start": "2012-04-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00024"
+  }
+}

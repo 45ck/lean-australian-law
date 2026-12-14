@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 46484,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 18159,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d4e2b1e19e0134ec95e14cc67994f28bd1bc5f72f16edd16d77f78363f215dcd"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2930bfbad1f0ffde66fb7aa508f0dec1c22d76524f1cbc21395ec4a8b4ff801f"
+          },
+          {
+            "bytes": 269905,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ee535e19cfb8e89ef88d5d5da4d4f38b7d1b6cc877164d24507a28c078143315"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 29185,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5b2f321114d30800c0eb6416c78e64217f2a45c2c4f8acecd956452035376871"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b86b44f1f7957bd1821c55190fea08ef07914e6b60fcb63d5fc85d0850e0d871",
+        "spine": [
+          {
+            "bytes": 269905,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ee535e19cfb8e89ef88d5d5da4d4f38b7d1b6cc877164d24507a28c078143315"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00263',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-04T11:56:41.7212531",
+        "registerId": "C2026C00263",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 46484,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2022A00054",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (More Competition, Better Prices) Act 2022",
+    "registerId": "C2026C00263",
+    "registeredAt": "2026-07-04T11:56:41.7212531",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2022A00054"
+  }
+}

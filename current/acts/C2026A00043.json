@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42112,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2166,
+            "path": "OEBPS/document.ncx",
+            "sha256": "25aa06528cabb39fab6357910430ac872c3117e717a18f575ff3986dcdd2c2dd"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "9075601961a24d29beb99eff30a9af088dfffa15447be4176d0a81aef903a681"
+          },
+          {
+            "bytes": 20567,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "706ddaa7bae09b9c2f43a4ab1dd6e2dbdc0d657858254c9698299eb4cf2455f3"
+          },
+          {
+            "bytes": 17419,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "269f1ae822fb7737feeba6c6ba67128b7de726d9a74655c268f0844011642a07"
+          },
+          {
+            "bytes": 18206,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "a728db53dc3dc36e1c8df24e10dcc8711ef8b6c611cd9ade217d92914232faaa"
+          },
+          {
+            "bytes": 28990,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ee90ad291430a2b18407ecf2005fdbf343c37797cf82f9975854e1f5fac5c4a2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2b774a69e90a2c28039f0990ded0ba5956a33678bb2896601924dc2e819f0098",
+        "spine": [
+          {
+            "bytes": 20567,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "706ddaa7bae09b9c2f43a4ab1dd6e2dbdc0d657858254c9698299eb4cf2455f3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00043',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:07:41+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-11-20T11:31:54.3987588",
+        "registerId": "C2026A00043",
+        "retrospectiveStart": "2026-05-20T00:00:00",
+        "sizeInBytes": 42112,
+        "start": "2026-05-20T00:00:00",
+        "titleId": "C2026A00043",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Customs Legislation Amendment (False Trade Marks Infringement Notices) Act 2026",
+    "registerId": "C2026A00043",
+    "registeredAt": "2026-05-22T14:11:01.4602264",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-05-20T00:00:00",
+    "start": "2026-05-20T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00043"
+  }
+}

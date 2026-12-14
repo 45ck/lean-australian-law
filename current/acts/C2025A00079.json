@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44947,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 10595,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9d3d0d4443380c3e38765c33e1cb54069d72a70545f32f1058a42625d01a1919"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "9bea990c502ee11fd93a7e4517c5ecf2b77d5cd77a8cbc8541a814723790f89c"
+          },
+          {
+            "bytes": 243728,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b2f1a2fda11e5ea96ba520c93377641d16886cf596a62e746e5e1bf56af8e13a"
+          },
+          {
+            "bytes": 17372,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bcd377c6dadb0a60c88832936e2e6f26e7507eb12657d9c515caa691e86c4656"
+          },
+          {
+            "bytes": 29001,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2d69e10c2e68451beaa024a1979c884d381577beee4939b594d31fa85bc5cb5e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "230b82534063712fa72d5e5639359f587e5ecc76178f83f841d68d1a8c2c38fb",
+        "spine": [
+          {
+            "bytes": 243728,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b2f1a2fda11e5ea96ba520c93377641d16886cf596a62e746e5e1bf56af8e13a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00527',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:25+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-08T16:02:51.5618625",
+        "registerId": "C2026C00527",
+        "retrospectiveStart": "2026-11-27T00:00:00",
+        "sizeInBytes": 44947,
+        "start": "2026-11-27T00:00:00",
+        "titleId": "C2025A00079",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Social Security and Other Legislation Amendment (Technical Changes No. 2) Act 2025",
+    "registerId": "C2026C00527",
+    "registeredAt": "2026-12-08T16:02:51.5618625",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-27T00:00:00",
+    "start": "2026-11-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00079"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "census_sha256": "12de7bcd11be4ce13f376d1f451ad063379570e118759553d1cb1122fb147608",
+  "rows": [
+    {
+      "asMadeRegisteredAt": "2013-01-23T20:00:47.7970000",
+      "collection": "Act",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "C1953A00095",
+      "isInForce": true,
+      "makingDate": "1953-12-18T00:00:00",
+      "name": "National Health Act 1953",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2005-03-24T09:56:11",
+      "collection": "Act",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "C2005A00021",
+      "isInForce": true,
+      "makingDate": "2005-03-21T00:00:00",
+      "name": "New International Tax Arrangements (Managed Funds and Other Measures) Act 2005",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2015-10-15T12:11:25.3600000",
+      "collection": "Act",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "C2015A00132",
+      "isInForce": true,
+      "makingDate": "2015-10-13T00:00:00",
+      "name": "Civil Law and Justice (Omnibus Amendments) Act 2015",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2026-12-14T11:09:31.3044371",
+      "collection": "LegislativeInstrument",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "F2026L01725",
+      "isInForce": true,
+      "makingDate": "2026-12-04T00:00:00",
+      "name": "Public Governance, Performance and Accountability (Financial Reporting) Amendment (2027 Measures No. 1) Rules 2027",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2026-12-14T11:02:56.9570706",
+      "collection": "LegislativeInstrument",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "F2026L01735",
+      "isInForce": true,
+      "makingDate": "2026-12-10T00:00:00",
+      "name": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Nicorandil) Instrument 2026",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2026-12-14T11:05:38.2648887",
+      "collection": "LegislativeInstrument",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "F2026L01738",
+      "isInForce": true,
+      "makingDate": "2026-12-10T00:00:00",
+      "name": "National Health (Pharmaceutical Benefits) (Pharmacist Substitution of Medicines without Prescription during Shortages) Amendment (No.3) Determination 2026",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2026-12-14T12:29:22.9361658",
+      "collection": "LegislativeInstrument",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "F2026L01740",
+      "isInForce": true,
+      "makingDate": "2026-12-09T00:00:00",
+      "name": "Major Sporting Events (Indicia and Images) Protection Rules 2026",
+      "status": "InForce"
+    },
+    {
+      "asMadeRegisteredAt": "2026-12-14T12:47:27.1120756",
+      "collection": "LegislativeInstrument",
+      "hasCommencedUnincorporatedAmendments": false,
+      "id": "F2026L01744",
+      "isInForce": true,
+      "makingDate": "2026-12-10T00:00:00",
+      "name": "Migration (Migration Agents Code of Conduct) Amendment Regulations 2026",
+      "status": "InForce"
+    }
+  ],
+  "sources": {
+    "outside_candidate_titles": {
+      "query": "aafe90585caf61d550ddc87cbb9a09bf0dcbb12492b79e6a4a4742ae5a8ec36b",
+      "response": "7421fceb00fa5c9744da41d9bf701880b9dc16d39844c84a9b89be6529237570",
+      "when": "2026-12-14T02:10:40+00:00"
+    }
+  }
+}

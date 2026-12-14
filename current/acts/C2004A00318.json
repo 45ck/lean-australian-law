@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 49542,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 20796,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4e85a887e0428e8097126b704e4bba9a8861456a6589076ca0b7c032b5fd1e10"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2ba312fe1d00aa671461164e9bd630cf37177af05c0e860d8d83d32f3ada6187"
+          },
+          {
+            "bytes": 272263,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "927cb339ebaad51adb0118c675584e89ef03124ac93f9e5ad9f8526a7e7a6f41"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29082,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "456e122b4170d9160b924ea414a4b944aebe011e82b458fa13955eff1abe61c8"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3769134d88731b3c896b44d707c6a1c5a9b7e60d6bbb49ee028594aa5e52a144",
+        "spine": [
+          {
+            "bytes": 272263,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "927cb339ebaad51adb0118c675584e89ef03124ac93f9e5ad9f8526a7e7a6f41"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00677',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:18+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-19T18:53:35.8629310",
+        "registerId": "C2025C00677",
+        "retrospectiveStart": "2025-12-19T00:00:00",
+        "sizeInBytes": 49542,
+        "start": "2025-12-19T00:00:00",
+        "titleId": "C2004A00318",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Payment Systems (Regulation) Act 1998",
+    "registerId": "C2025C00677",
+    "registeredAt": "2025-12-19T18:53:35.8629310",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-19T00:00:00",
+    "start": "2025-12-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00318"
+  }
+}

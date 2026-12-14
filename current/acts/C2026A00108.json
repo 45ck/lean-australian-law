@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 40648,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1929,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c5615682b3d6d2532319ff4a26e5194112538a53fc68bdf820daba834d45e479"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "82111947e4c6277a802de7c4334241d868b08f58121ca0bece675f9b1d454c4d"
+          },
+          {
+            "bytes": 12525,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ae132d158a8d53438ebcd22ad46ed4a8804f2993fbe989cc2679acbc5fd238e7"
+          },
+          {
+            "bytes": 17297,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "00f5cf947cb77ae8db1b75d1ccbbf883b85b4af08f1209fa65b8967ec492a7e5"
+          },
+          {
+            "bytes": 18061,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "6ff68096e888f4b6300bad1915336844480d7e7a84f65a9002e086769a7d2072"
+          },
+          {
+            "bytes": 28939,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "55a59711a45b6ce8fa3237da03a7a2136f9813373f001c6c5795b32cad2b12c1"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9f4cc94a14b7afc9920d111c3c877b156582aa199f307961f08b40d74a298848",
+        "spine": [
+          {
+            "bytes": 12525,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ae132d158a8d53438ebcd22ad46ed4a8804f2993fbe989cc2679acbc5fd238e7"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00108',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-30T10:47:08.7835380",
+        "registerId": "C2026A00108",
+        "retrospectiveStart": "2026-11-26T00:00:00",
+        "sizeInBytes": 40648,
+        "start": "2026-11-26T00:00:00",
+        "titleId": "C2026A00108",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Private Health Insurance (National Joint Replacement Register Levy) Amendment Act 2026",
+    "registerId": "C2026A00108",
+    "registeredAt": "2026-11-30T10:47:08.7835380",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-26T00:00:00",
+    "start": "2026-11-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00108"
+  }
+}

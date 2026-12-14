@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42514,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1870,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ce4ee965892310619aff89a38012deda14c50c173a494c04e4f14220982db43c"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "1e2277117e53a4f315b9b8813c3909676357a28ab2027718148ab33c6a264fc6"
+          },
+          {
+            "bytes": 25172,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3f1a9050181d65444c2108c828bcbf9aff4c4cc568aeade98a84636d4b14dd22"
+          },
+          {
+            "bytes": 17389,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "adc032167479d9dbbb7bbdb1ab8080d1189da5cb5a52eb6728d824f95b57ec7d"
+          },
+          {
+            "bytes": 18141,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "0d58e34c8e2c9149f31f0073f443a6e8495f462c91e0f228acee2da579ed3be6"
+          },
+          {
+            "bytes": 28927,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "65122fd262256f27488175482134a4d3dbd8a4745158cb415ef6e1b1ba47d688"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ff78cbeb0ff1029dfa2c90650e20e9eb99ec8290fcfa1b6ee9ff81f1f9253cb0",
+        "spine": [
+          {
+            "bytes": 25172,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3f1a9050181d65444c2108c828bcbf9aff4c4cc568aeade98a84636d4b14dd22"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00023',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=2)",
+        "when": "2026-12-14T02:03:24+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 2,
+        "rectified": "2025-12-22T11:05:19.5870154",
+        "registerId": "C2025A00023",
+        "retrospectiveStart": "2025-03-27T00:00:00",
+        "sizeInBytes": 42514,
+        "start": "2025-03-27T00:00:00",
+        "titleId": "C2025A00023",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "AusCheck Amendment (Global Entry Program) Act 2025",
+    "registerId": "C2025A00023",
+    "registeredAt": "2025-03-28T16:35:47.1006489",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-27T00:00:00",
+    "start": "2025-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00023"
+  }
+}

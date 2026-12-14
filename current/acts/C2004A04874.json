@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 75573,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 45414,
+            "path": "OEBPS/document.ncx",
+            "sha256": "590d3915d783f6eecca0b9aac7636a18706d2d3f3e779758ccd09f270f05e8df"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "d3857d358a8893be690289d43db8fc1281857e93f20450f9a712bc150aa6e927"
+          },
+          {
+            "bytes": 470812,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2eccae7af8f496dd428126b731a3d1229556d2290fed905ee9f74c1872b825e6"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 28931,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bec4104b7f8f686cd5aca9d2169a457f5619c58f53443544dc4f791cb3b65491"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "de7f5ded8a23163959d51864cfcb462f9ce3c86f9683e3a6059781936654e336",
+        "spine": [
+          {
+            "bytes": 470812,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2eccae7af8f496dd428126b731a3d1229556d2290fed905ee9f74c1872b825e6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00383',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-07T08:57:44.8933092",
+        "registerId": "C2026C00383",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 75573,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C2004A04874",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "International War Crimes Tribunals Act 1995",
+    "registerId": "C2026C00383",
+    "registeredAt": "2026-09-07T08:57:44.8933092",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04874"
+  }
+}

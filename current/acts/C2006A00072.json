@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 69447,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 45036,
+            "path": "OEBPS/document.ncx",
+            "sha256": "39bc9fa9fb38f5c84132881cc3c702a6e8b0c2028f0ca8f69670a11c48a5bc95"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "f3a832e2f32b82a9094162727e26e7315abec25261e27e50625a7ecc097263bf"
+          },
+          {
+            "bytes": 411926,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bcb3e9cfe14ff047355edb0fd5b0200847bb6761419d49ff5f977a86db59ec6a"
+          },
+          {
+            "bytes": 17723,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "990512a30ac820d39cab9ba0ce88e7cb56116b3778bbb000227d885723d47245"
+          },
+          {
+            "bytes": 1526,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "3d33d3703c9985a83ab69c54fe741a0fa0892081c84f5f02bcf74a0b31eb1051"
+          },
+          {
+            "bytes": 3982,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "5004ca7a6a2ca27e99456e5b80d6f80bccc0510aeb01ef23095f3862a0de3515"
+          },
+          {
+            "bytes": 29151,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6908376bd9a52917cf903199ddb611ab49527fc5c9fa9c2ad970707c5e09fc28"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d5e09f17280d935c73545e0029e538b14cdc70711f2ba7f13f6cf009070f5015",
+        "spine": [
+          {
+            "bytes": 411926,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bcb3e9cfe14ff047355edb0fd5b0200847bb6761419d49ff5f977a86db59ec6a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00140',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:02+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-14T09:18:52.3808227",
+        "registerId": "C2026C00140",
+        "retrospectiveStart": "2026-04-02T00:00:00",
+        "sizeInBytes": 69447,
+        "start": "2026-04-02T00:00:00",
+        "titleId": "C2006A00072",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Fuel Tax Act 2006",
+    "registerId": "C2026C00140",
+    "registeredAt": "2026-04-14T09:18:52.3808227",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-02T00:00:00",
+    "start": "2026-04-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2006A00072"
+  }
+}

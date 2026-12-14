@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 164464,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 107041,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5dbb68937e93c7a92c4c14edb83ee0ec210ff8127a1946212c8afe347d986903"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "74b280a7110e2a6b1e34a91e465ee7aa0b28b0971d6690a77194acea3df594d6"
+          },
+          {
+            "bytes": 1638812,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6cffeb75a54dfd97c814376a2752d88e4f6d136d34225899339dc1b9184b3830"
+          },
+          {
+            "bytes": 18374,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d5ae75556f429ad383cf7897137f4922a2c8bbcb6fd66e450392c6922b21ca3a"
+          },
+          {
+            "bytes": 29379,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "210e57b95e29d6a84d8ee827e79362a7b146b4f5fc80e8d0a12b7fc413d538e8"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8119fab6f51f70c580f5310ec33aedb726027449e113b0bc6a87f8dbbc0fb064",
+        "spine": [
+          {
+            "bytes": 1638812,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6cffeb75a54dfd97c814376a2752d88e4f6d136d34225899339dc1b9184b3830"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00672',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-17T09:56:23.7052762",
+        "registerId": "C2025C00672",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 164464,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2004A01402",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Foreign Acquisitions and Takeovers Act 1975",
+    "registerId": "C2025C00672",
+    "registeredAt": "2025-12-17T09:56:23.7052762",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A01402"
+  }
+}

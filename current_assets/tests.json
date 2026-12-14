@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "defect": "ValueError not raised",
+      "failure": "missing final image accepted",
+      "fixed": "passed",
+      "test": "test_dropped_last_image_rejected"
+    },
+    {
+      "defect": "ValueError not raised",
+      "failure": "changed image bytes accepted",
+      "fixed": "passed",
+      "test": "test_changed_image_rejected"
+    },
+    {
+      "defect": "ValueError not raised",
+      "failure": "image assigned to a different edition",
+      "fixed": "passed",
+      "test": "test_wrong_source_id_rejected"
+    }
+  ],
+  "sources": {
+    "CapturedAsset.lean": "406be8c81ab6e34bbb6e560852ccda9a91cfc1548db6eb7ee26fc24445bdf7a1",
+    "ImportAssets.lean": "7720208e82649e401c010c7e150fd742fd2bc882135ea4a307eb2c3376efa06e",
+    "pack.py": "76bebe1b1001c114d42e4e030447dfe0895e9efc000e77204bcfdcd9b82af3d0",
+    "red_green.py": "09f262477d0eb36dae6e2a1390be5bc9066adab0b7b871fbc22ee1d50824fb54",
+    "test_assets.py": "688462c8c7f1e1a376d0e562347ed3311a2011dca140e41ed0e2a8665d82fd8d"
+  },
+  "tests": 12
+}

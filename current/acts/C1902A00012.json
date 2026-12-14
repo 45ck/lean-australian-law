@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 61731,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23576,
+            "path": "OEBPS/document.ncx",
+            "sha256": "36b098a29d0eb34664b836bf247a46d7f69ba2d87fa76210b2a10929b6c55c60"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "4481d9859258a3f6453e117f595a2ea25c23b37c2e428e7a873c3d2e130f716a"
+          },
+          {
+            "bytes": 410376,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0b6b8750db6ed17870648f8c623ac4202d058f352c934cf0d121969f9385e55d"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29062,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "59b5a4a8e8473b7c1ee79a742ee5e7817db8cee3b7cdb96cd14eb53ac76c3d13"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5b9616846c87eb7ea9bbd63eb452a3478d9742dec10c35696d2d3a20259288cf",
+        "spine": [
+          {
+            "bytes": 410376,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0b6b8750db6ed17870648f8c623ac4202d058f352c934cf0d121969f9385e55d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00133',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:16:00+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-11T13:51:07.0909200",
+        "registerId": "C2026C00133",
+        "retrospectiveStart": "2026-03-28T00:00:00",
+        "sizeInBytes": 61731,
+        "start": "2026-03-28T00:00:00",
+        "titleId": "C1902A00012",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Royal Commissions Act 1902",
+    "registerId": "C2026C00133",
+    "registeredAt": "2026-04-11T13:51:07.0909200",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-28T00:00:00",
+    "start": "2026-03-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C1902A00012"
+  }
+}

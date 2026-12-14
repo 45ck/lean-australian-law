@@ -1,0 +1,86 @@
+{
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "appointments.test_check",
+        "appointments.test_publications",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stderr": "test_authority (appointments.test_check.Appointments.test_authority) ... ok\ntest_authority_credentials (appointments.test_check.Appointments.test_authority_credentials) ... ok\ntest_changed_extraction (appointments.test_check.Appointments.test_changed_extraction) ... ok\ntest_crosswalk_authority (appointments.test_check.Appointments.test_crosswalk_authority) ... ok\ntest_crosswalk_is_bound_to_exact_act (appointments.test_check.Appointments.test_crosswalk_is_bound_to_exact_act) ... ok\ntest_date_conflict_is_not_silently_selected (appointments.test_check.Appointments.test_date_conflict_is_not_silently_selected) ... ok\ntest_duplicate_appoint_is_ambiguous (appointments.test_check.Appointments.test_duplicate_appoint_is_ambiguous) ... ok\ntest_exact_act_number (appointments.test_check.Appointments.test_exact_act_number) ... ok\ntest_exact_edition_binding (appointments.test_check.Appointments.test_exact_edition_binding) ... ok\ntest_image_observation_required (appointments.test_check.Appointments.test_image_observation_required) ... ok\ntest_missing_act_number_needs_crosswalk (appointments.test_check.Appointments.test_missing_act_number_needs_crosswalk) ... ok\ntest_ocr_edit_span_pinned (appointments.test_check.Appointments.test_ocr_edit_span_pinned) ... ok\ntest_ocr_edits_are_not_silent (appointments.test_check.Appointments.test_ocr_edits_are_not_silent) ... ok\ntest_portion_is_not_whole_act (appointments.test_check.Appointments.test_portion_is_not_whole_act) ... ok\ntest_primary_receipts (appointments.test_check.Appointments.test_primary_receipts) ... ok\ntest_publication_later_requires_review (appointments.test_check.Appointments.test_publication_later_requires_review) ... ok\ntest_section_six_is_not_commencement (appointments.test_check.Appointments.test_section_six_is_not_commencement) ... ok\ntest_span_is_pinned (appointments.test_check.Appointments.test_span_is_pinned) ... ok\ntest_trove_article_identity (appointments.test_check.Appointments.test_trove_article_identity) ... ok\ntest_trove_authority (appointments.test_check.Appointments.test_trove_authority) ... ok\ntest_trove_publication_is_not_appointment (appointments.test_check.Appointments.test_trove_publication_is_not_appointment) ... ok\ntest_wagga_is_held_even_without_label (appointments.test_check.Appointments.test_wagga_is_held_even_without_label) ... ok\ntest_wrong_gazette_identity (appointments.test_check.Appointments.test_wrong_gazette_identity) ... ok\ntest_changed_day (appointments.test_publications.PublicationCopies.test_changed_day) ... ok\ntest_children_footer_conflict (appointments.test_publications.PublicationCopies.test_children_footer_conflict) ... ok\ntest_exact_number_and_day (appointments.test_publications.PublicationCopies.test_exact_number_and_day) ... ok\ntest_name_required (appointments.test_publications.PublicationCopies.test_name_required) ... ok\ntest_number_required (appointments.test_publications.PublicationCopies.test_number_required) ... ok\ntest_regional_primary_number_crosswalk (appointments.test_publications.PublicationCopies.test_regional_primary_number_crosswalk) ... ok\ntest_source_authority (appointments.test_publications.PublicationCopies.test_source_authority) ... ok\ntest_two_editions_only (appointments.test_publications.PublicationCopies.test_two_editions_only) ... ok\n\n----------------------------------------------------------------------\nRan 31 tests in 0.157s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "appointments.mutations"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "RED test_exact_act_number: defect allowed invalid evidence; expected assertion failed\nGREEN test_exact_act_number: fixed parser rejected invalid evidence\nRED test_authority: defect allowed invalid evidence; expected assertion failed\nGREEN test_authority: fixed parser rejected invalid evidence\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "appointments.check",
+        "--books",
+        "../books",
+        "--pdf-cache",
+        "--lean"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"archive_editions_replayed\": 11,\n  \"checked_appointments\": 10,\n  \"compilation_dates_assigned\": 0,\n  \"complete_pdf_hashes_replayed\": 2,\n  \"events\": {\n    \"act-1989-190\": \"1990-10-05\",\n    \"act-1992-080\": \"1993-02-01\",\n    \"act-1992-104\": \"1993-01-11\",\n    \"act-1993-094\": \"1993-12-03\",\n    \"act-1995-068\": \"1996-03-15\",\n    \"act-1996-074\": \"1999-07-02\",\n    \"act-1996-102\": \"1996-12-04\",\n    \"act-1997-056\": \"1997-08-11\",\n    \"act-2001-078\": \"2001-12-01\",\n    \"act-2005-087\": \"2005-12-16\"\n  },\n  \"held_appointments\": {\n    \"act-1993-109\": \"1994-04-22\"\n  },\n  \"lean_queries\": 40,\n  \"observed_appointments\": 11,\n  \"queries_sha256\": \"f31214746644e7348a21996f3a0877a5afec11b4ef7bf8bd4ed5d96552880a98\",\n  \"results_sha256\": \"76b091b244f36a6fa6d58c988af6b4fb9e49bf5f13cd0c18e77cd9f207e0377c\"\n}\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "appointments.publications",
+        "--books",
+        "../books",
+        "--pdf-cache",
+        "--lean"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{\n  \"additional_primary_identity_crosswalks\": 1,\n  \"archive_editions_replayed\": 2,\n  \"compilation_dates_assigned\": 0,\n  \"complete_pdf_hashes_replayed\": 2,\n  \"events\": {\n    \"sl-2016-0499\": [\n      \"2016-08-12\",\n      \"https://faolex.fao.org/docs/pdf/nsw153408.pdf\",\n      \"NSW_PCO_copy_FAO\"\n    ],\n    \"sl-2020-0122\": [\n      \"2020-04-03\",\n      \"https://www.lawsociety.com.au/sites/default/files/2020-04/Children.PDF\",\n      \"NSW_asmade_copy_Law_Society\"\n    ]\n  },\n  \"lean_queries\": 8,\n  \"publication_copies\": 2,\n  \"queries_sha256\": \"893d69c18cc84804500b43d4401a2a84f2fa6239b9cf9697aec5d42b2f54ada2\",\n  \"results_sha256\": \"87f98dc0a849cd3b6a991c91335801697e79fdda251d2432a6e59b2b6c12031a\"\n}\n"
+    }
+  ],
+  "cwd": "/workspace/scratch/a5a53e8fce7e/public",
+  "files_sha256": {
+    "README.md": "e779d559d68321bfe7f43a62936d68a0778feb170f2126cace263206429a365b",
+    "__init__.py": "c24b43c78494af8434edab1d733b197ad48b0d2007a4653efddbf53fdb7a25fa",
+    "capture.py": "8295e02f9931e9447d3097398b5da089f2924dd88067a0886a4dafe41c634f5c",
+    "check.py": "f24a921bd2a518c2d0c94ccc0798c31247fcb0f5bc90a02bcf65e9dacfa411c9",
+    "fetch.py": "9d8f7a78e1924c9fa2d7420fb767a3edd3540032f75e95d4848477dbbc2018e2",
+    "mutations.py": "b2a201edd2b20bbfa1793d33b8394081e2d6e6c487f0ae4e231872b4468cf129",
+    "publication_receipts.json": "c05102250cce3266785af4851e728fb234ecf889270a153328ab4b1b38a4ba08",
+    "publications.py": "d74eff09d970a4e9d00bc31cdb7c94a74cc8cc6d482014c5b3ac70f7533572e3",
+    "receipts.json": "91705f577d9d82428ad0a65611e1edebd92e9d5d2bdb6e6c1c1ade7b23e4ca31",
+    "regional_identity.json": "ad855023ca777e966157c4f6e6a8ffca9c3aa19b58fdbde260b46b7b1e4a6b8e",
+    "test_check.py": "024404629b396a612164e748ba5c4b31d8749e25e31548848f640f5b5f64dbf4",
+    "test_publications.py": "42265d9be584bde816a72e8335166bb69d5f0d5a7be7a9da01e4f407317544b1",
+    "text/2001-184.txt": "f0e72b6c16a2e72cd15b3939cfbf28d800456c09ee90c69f3657fdbd738121e1",
+    "text/2005-157.txt": "63c94e3255633a6f47cda1248cbdb23fa56e3342c6dda704924b613362c18656",
+    "text/Children.txt": "778384f1170cfa26a6200b480ef6ddac2124bc76b09eb6fa6d9ed95ef10e0b61",
+    "text/nsw153408.txt": "b5b36d24b44a6e48ba6fe039b6811805f39d1bb1ad1c98175a24d9d1f9409d94",
+    "text/sl-1990-632.txt": "df66490489783a8dd98455a071b671e93e2c66885c4375ad86a7c7b860c878db",
+    "text/trove-231922499.txt": "9fcae52053914171134ec006dd22b2467a8a8c129fced1aa381196a836636841",
+    "text/trove-231923114.txt": "28b575b418276e34e9b8c685c4b0f0d2d69decf4cc667424990ee74dca26a91a",
+    "text/trove-231948080.txt": "9e99591d7681683043be1b75c908eba6c819bb22f81d057e474c0541b24bebb6",
+    "text/trove-231948982.txt": "694d3f8914cfe41af2e8295646e0ef12a850a532b5ff5c311184ebf015aee2d8",
+    "text/trove-231951944.txt": "9190ba4397b8f137c6f6197c159270490b12e15bfb9cae2b39c53762d09b091e",
+    "text/trove-231976530.txt": "a40874a238a78cb2d7ad52721f2d0b2104f9c2a5f585c1f0c75f1aa889a2a721",
+    "text/trove-231978029.txt": "4704b72f92a89bbfcde1bbe9303a307e407bd0e2b7416b1560921ac013ff6f2e",
+    "text/trove-231988398.txt": "0150bc1c78534e21f1fc58eb27b02763342bcab2474a7081b77822c0d07923cf"
+  },
+  "lean_path": "/tmp/lawfull/lean-4.35.0-linux/bin",
+  "scope": "31 Python tests; 2 intentional defects rejected; 48 Lean/Python queries; 13 archive editions; 4 complete PDF hashes; zero compilation dates or independent reviews.",
+  "verified_on": "2026-12-14"
+}

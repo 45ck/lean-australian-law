@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57584,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 28901,
+            "path": "OEBPS/document.ncx",
+            "sha256": "523d66850bf2b2f5cb7c13331aa94245c276f51433e35bfe20e1820882a28ad6"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "f946fea5fd05a226bc60956754a65f3593be8a912829c3cd3619a92b7325f2f5"
+          },
+          {
+            "bytes": 300988,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cba6154019489b145e93c68663f83d8ef11e3a6e4dcea1457dde07f078e6676d"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 28671,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "c86a27550a2201bb8ab520d709592919ed76ad1f083a3f392764c44b8ad503d4"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "04b3711a81604bb74daa3f31484ddafac3180cab3adcc9e6766554e00bde0a8f",
+        "spine": [
+          {
+            "bytes": 300988,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cba6154019489b145e93c68663f83d8ef11e3a6e4dcea1457dde07f078e6676d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00465',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:44+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-15T16:32:31.3241473",
+        "registerId": "C2026C00465",
+        "retrospectiveStart": "2026-10-07T00:00:00",
+        "sizeInBytes": 57584,
+        "start": "2026-10-07T00:00:00",
+        "titleId": "C2004A05284",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Trans-Tasman Mutual Recognition Act 1997",
+    "registerId": "C2026C00465",
+    "registeredAt": "2026-10-15T16:32:31.3241473",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-07T00:00:00",
+    "start": "2026-10-07T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05284"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 86078,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 56052,
+            "path": "OEBPS/document.ncx",
+            "sha256": "303a56f49877748b87d5baf1550f7b37ec40353a842d7543d546d01d4aebaa7f"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "7bac20621573e2c91c1eb5c78c771a6c30980432864c47f4a7cd6972a3f0ab41"
+          },
+          {
+            "bytes": 769496,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3a7dad5777fd547879516bb1c25ec1218da2c25a2c5275225323d2c947d93327"
+          },
+          {
+            "bytes": 17676,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "0b4d551af1c016acd21a0d0a28061b807291a00a218fb9b8dbf74180ee3c2547"
+          },
+          {
+            "bytes": 29150,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "04c9bae8ca9ede0df5ba528ff6125fb311f74e7672452aca345a2616f0cdebe0"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5291014eea46cd093f3bb753e0485900fb79369886d15dc0482e9c5382d0ca94",
+        "spine": [
+          {
+            "bytes": 769496,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3a7dad5777fd547879516bb1c25ec1218da2c25a2c5275225323d2c947d93327"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00508',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:33+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T15:30:04.2643695",
+        "registerId": "C2026C00508",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 86078,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2004A03937",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Hazardous Waste (Regulation of Exports and Imports) Act 1989",
+    "registerId": "C2026C00508",
+    "registeredAt": "2026-12-03T15:30:04.2643695",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03937"
+  }
+}

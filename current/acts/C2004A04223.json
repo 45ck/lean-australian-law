@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 69669,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 33662,
+            "path": "OEBPS/document.ncx",
+            "sha256": "609bb9191be3f309111e0d84d20975938f9dccc3e73e5e58c3a26a8e850e351e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "c5c2f47ec6f48c261c15db225d360da26f7df260ab721017610cd7558ff3dc85"
+          },
+          {
+            "bytes": 431374,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b0cb49745661c144816f3b6609ed070414594d87eb99c56e740f686100da4505"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29086,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1bb583b3803d08a097e5455232806e79fe60fce2eb81ab083f130b8c46b8828b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "dbac95594dac6f3ac99112ef027796a5beba8905a9df49460604acfd8722956e",
+        "spine": [
+          {
+            "bytes": 431374,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b0cb49745661c144816f3b6609ed070414594d87eb99c56e740f686100da4505"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00166',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-24T14:00:20.6778938",
+        "registerId": "C2026C00166",
+        "retrospectiveStart": "2026-04-02T00:00:00",
+        "sizeInBytes": 69669,
+        "start": "2026-04-02T00:00:00",
+        "titleId": "C2004A04223",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Export Finance and Insurance Corporation Act 1991",
+    "registerId": "C2026C00166",
+    "registeredAt": "2026-04-24T14:00:20.6778938",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-02T00:00:00",
+    "start": "2026-04-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04223"
+  }
+}

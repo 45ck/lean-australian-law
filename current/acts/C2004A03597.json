@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 68317,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 24051,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1face28fd82ef6a8c8a4e4719fc8cd30b4c662542e65e10bceb9014db1a32433"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "8d008bb37a0dbed38838d61858527aa3bd59c54e92d7acaabe1b9deb1b2684fa"
+          },
+          {
+            "bytes": 433099,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d620d45e424f7a03baa904a9a6d8a527aceb9832f16d838ef659edb26ff990ee"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29086,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1bb583b3803d08a097e5455232806e79fe60fce2eb81ab083f130b8c46b8828b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "798730b101bfdc5d650685a5fb07b30dd44ed313cee77ecb5c70c474ea756952",
+        "spine": [
+          {
+            "bytes": 433099,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d620d45e424f7a03baa904a9a6d8a527aceb9832f16d838ef659edb26ff990ee"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00379',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:24+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-05T13:07:12.4180127",
+        "registerId": "C2026C00379",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 68317,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C2004A03597",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Extradition Act 1988",
+    "registerId": "C2026C00379",
+    "registeredAt": "2026-09-05T13:07:12.4180127",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03597"
+  }
+}

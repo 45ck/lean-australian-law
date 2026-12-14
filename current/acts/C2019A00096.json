@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57262,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.jpeg"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6256,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fbc88f25abba4bb41a26d3373a212bcb5b4354a81df6fcdefbefe81f704b1b86"
+          },
+          {
+            "bytes": 1177,
+            "path": "OEBPS/document.opf",
+            "sha256": "c2f672bfdeb7a8022a6fc128a069a8172b4827f1c1d621a7357f4ef2de3fc75c"
+          },
+          {
+            "bytes": 48859,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d98abc119c9cc344d68fdec26568d6efd87e5685c1f7156ba07094ab3c77b28f"
+          },
+          {
+            "bytes": 17371,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "096354fb16475eaa47f49afd744ec16e330fdac0cd87b9c0806f487d507f9fbd"
+          },
+          {
+            "bytes": 29258,
+            "path": "OEBPS/document_1/image.002.jpeg",
+            "sha256": "431d585a7dd89b1249573183161317ea84a2a92291e659ec54d0d7a49a8f73b9"
+          },
+          {
+            "bytes": 29011,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4cea20056559c9f7edebcb8a74ff4f06253ea784237c8303ac9a6bad0f36212f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3d76869bf2363eaae0fc2249857707265a8216cce2b30d80cffa4ef6ab8093df",
+        "spine": [
+          {
+            "bytes": 48859,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d98abc119c9cc344d68fdec26568d6efd87e5685c1f7156ba07094ab3c77b28f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00253',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:57+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-02T08:09:17.0116316",
+        "registerId": "C2026C00253",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 57262,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2019A00096",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Veterans\u2019 Recognition (Putting Veterans and Their Families First) Act 2019",
+    "registerId": "C2026C00253",
+    "registeredAt": "2026-07-02T08:09:17.0116316",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2019A00096"
+  }
+}

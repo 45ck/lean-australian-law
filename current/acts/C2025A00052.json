@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 58377,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 20275,
+            "path": "OEBPS/document.ncx",
+            "sha256": "3fa4534896bf04c0576461fad49827b0de76c51e7d99b71ab79594165129dfd1"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "5801842d85d46a88de21dcfb62a024424457f3b728e59291fa64cffd926ea9b8"
+          },
+          {
+            "bytes": 164921,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "03a07253edba55aef1119f79630feeaf42c55e9338ec1f2d9e3c67d5ee219213"
+          },
+          {
+            "bytes": 17473,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7dd7ec7caa58a794c647d9b78d55c7c6eb5e1db2fbc924fd674dea41131162bf"
+          },
+          {
+            "bytes": 18195,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "cb7e3d3bd3a618bfae1d81ea82b95a464b33a495c5ec83e7c335622cf684aef9"
+          },
+          {
+            "bytes": 29092,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "3d455208efd62fd2431f6443ad67f2626c93d3380444970b58b450893ecafeec"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f51ee58d52b00f12a9923c0a4b09e2bf5c71fae8de7b506fec4d40a8f99bf623",
+        "spine": [
+          {
+            "bytes": 164921,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "03a07253edba55aef1119f79630feeaf42c55e9338ec1f2d9e3c67d5ee219213"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00052',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:05:35+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-07-13T16:46:29.8099351",
+        "registerId": "C2025A00052",
+        "retrospectiveStart": "2025-11-04T00:00:00",
+        "sizeInBytes": 58377,
+        "start": "2025-11-04T00:00:00",
+        "titleId": "C2025A00052",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Commonwealth Workplace Protection Orders Act 2025",
+    "registerId": "C2025A00052",
+    "registeredAt": "2025-11-06T12:05:03.0345611",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-04T00:00:00",
+    "start": "2025-11-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00052"
+  }
+}

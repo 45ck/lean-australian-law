@@ -1,0 +1,105 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 53853,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 10979,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6eddb3962ee99464f2d1751342aa7f3fe274e6d98e6e7ceb7732e3d91f8fcb19"
+          },
+          {
+            "bytes": 1372,
+            "path": "OEBPS/document.opf",
+            "sha256": "49841039a0003eddaf420493316543aceea10a67d1c9cbf8812474b37e10a760"
+          },
+          {
+            "bytes": 237108,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5047be1c2ad931c7d3ee0ad8ec626ede01ffa652c16f354a236b505719c51819"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 3113,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "b3238bb49b723b0e560e038ed5a08c30d92a9632f21bdd30b58ddbd4b1b02e0f"
+          },
+          {
+            "bytes": 3488,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "e4a3001e723c3aaf83849027f2aa5f419839c0aaf3c91e82223e45b81b2a97d4"
+          },
+          {
+            "bytes": 2562,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "53d235d4176124bcd292d859867e461f1745f35556733efb48ddffb899d58667"
+          },
+          {
+            "bytes": 29040,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bca5bd949bada3e5913e0eaf6ca1d5c4f057605ae52b32f3b3a6c15e0c54520e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "adce38a656de3c57d437fe10c93a22960cfc66fa1379779f51ec3d8027ac67fc",
+        "spine": [
+          {
+            "bytes": 237108,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5047be1c2ad931c7d3ee0ad8ec626ede01ffa652c16f354a236b505719c51819"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00257',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-02T10:36:46.7189511",
+        "registerId": "C2026C00257",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 53853,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A00075",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Governor-General Act 1974",
+    "registerId": "C2026C00257",
+    "registeredAt": "2026-07-02T10:36:46.7189511",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00075"
+  }
+}

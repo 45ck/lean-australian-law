@@ -32,7 +32,14 @@ def expected():
             usable = knowledge>=assent and day>=deemed and identified and otherwise_effective
             yield str(start) if usable else "?"
         for past,cp,np,state,hyp in product(YESNO,repeat=5):
-            f=all_values(min(knowledge,day)>=assent,past,cp)
+            f=all_values(knowledge>=assent,day<=knowledge,past,cp)
+            n=all_values(state,past,np)
+            yield "".join(CODES[x] for x in (f,n,hyp if f else None,hyp if n else None))
+    for knowledge,review,day in product(DAYS[-3:],DAYS[-3:],DAYS):
+        if review==knowledge:
+            continue
+        for past,cp,np,state,hyp in product(YESNO,repeat=5):
+            f=all_values(knowledge>=assent,review>=assent,day<=min(knowledge,review),past,cp)
             n=all_values(state,past,np)
             yield "".join(CODES[x] for x in (f,n,hyp if f else None,hyp if n else None))
 

@@ -4,14 +4,17 @@ This project uses Lean 4 and Python to check references in Australian legislatio
 
 ## Coverage on 14 December 2026
 
-Lean can import all **34,359 historical legislative texts** from 245 generated modules. The [commencement model](starts/README.md) recognises 5,341 candidate expressions. It supplies 5,031 conditional dates. **No claim of complete current coverage or legal correctness follows from a successful build.**
+Lean can import all **34,359 historical legislative texts** from 245 generated modules. A separate current-source capture adds **448 Act editions**, represented by 504 XHTML parts and 1,788 typed image assets. Every captured text and image byte survived compilation and import. The [commencement model](starts/README.md) recognises 5,341 candidate expressions and supplies 5,041 conditional dates before provision selection. **Current statewide coverage, full executable legal meaning and independent professional validation remain incomplete.**
 
 | Question | Verified result | Inspect or reproduce |
 | --- | --- | --- |
 | Which texts are available? | 32,143 Commonwealth and 2,216 NSW records. Every body and version key survived import. | [Build the archive](whole/README.md) · [Object receipt](whole/objects.json) |
-| Which Commonwealth titles matched? | 29,447 of 32,571 observed positive IDs at title level, including five supplemental heading matches. The API reported eight more records. | [Register reconciliation](events/README.md) |
-| How broad is the NSW index? | 12,821 candidate keys across dates and stages. The 1,892-item December menu is a separate observation. Four official in-force tables remain unverified. | [12,275 assented bill records](nsw_current/README.md) · [Tabling and unproclaimed reports](statewide/README.md) · [Menu](register/README.md) |
-| What makes a date uncertain? | 298 clauses need a portion, 11 lack an appointment date and one has conflicting assent evidence. Another 29,018 texts have no supported expression. | [Query a date](starts/README.md) · [All withheld candidates](events/outcomes.json) |
+| Which Commonwealth versions matched? | Of 32,571 earlier positive title IDs, 28,113 current register IDs occur in the archive, 4,178 do not, and 280 current versions are unregistered. An ID match does not prove equal rectifications or text. | [51,712-record census](current/README.md) · [Earlier title reconciliation](events/README.md) |
+| Which new Act sources were imported? | 448 missing registered Act editions: 504 XHTML parts in 200 modules and 1,788 images in 12 modules. | [Text capture and readback](current/README.md) · [Binary assets](current_assets/README.md) |
+| Which amendments remain pending? | 281 unregistered current records across the full census have 323 recorded amendment reasons from 191 amending titles. Their current text has not been reconstructed. | [Pending ledger](current/pending.json) |
+| How broad is the NSW index? | 12,834 candidate keys across dates and stages. Two December inventories have a 1,927-ID union and 327 membership differences. Four official statewide in-force tables remain inaccessible. | [Inventory comparison](nsw_inventory/README.md) · [Assented bills](nsw_current/README.md) · [Tabling records](statewide/README.md) |
+| What makes a date uncertain? | Before provision selection, 298 clauses need a portion, one lacks a safe appointment binding and one has conflicting assent evidence. Another 29,018 texts have no supported expression. | [Query a date](starts/README.md) · [Original notices](appointments/README.md) · [Withheld candidates](events/outcomes.json) |
+| Which original provisions have a handler? | 175 source-grounded profiles: 161 complete original partitions and 14 partial. One further record uses the Coal handler. Of the 298 portion records, 122 remain unsupported. Unit identity and membership are required inputs. | [Original provision model](provisions/README.md) · [All research attempts](provisions/attempts.json) |
 | What about the undated NSW PDFs? | 71 published edition dates cover 50 identifiers. None fixes the date of the exact text captured for any of the 70. | [Edition evidence](editions/README.md) · [Duration counterexample](provenance/README.md) |
 | Which amendments can we replay? | Three Commonwealth s 15AA changes matched. Of 31 NSW Board comparisons, 24 matched, two differ in spacing or punctuation and five require review. | [Commonwealth](amendments/README.md) · [Five NSW editions, rule 67 and fees](chronology/README.md) |
 | What can the rules do? | Test all 24 start dates in one NSW tenancy amendment schedule, selected savings, later validation of past acts and 102 paired start and repeal boundaries. | [Tenancies](savings/README.md) · [Coal industry](retrospective/README.md) · [Repeals](repeals/README.md) · [Earlier examples](transitions/README.md) |
@@ -64,6 +67,9 @@ For an existing checkout run `git submodule update --init` first. The default Py
 | `make research` | Run the inventory, authority and time tests, audit 15 more Lean declarations and compare 10,033 rows |
 | `make expanded` | Check NSW source metadata, dates, text changes, savings, admission rules and the compiled catalogue |
 | `make extensions` | Run event, edition, proclamation, savings, repeal and retrospective validation comparisons |
+| `make continuation` | Check current-version metadata, captured source receipts, NSW inventory differences, original notices and provision selectors |
+| `make current-sources` | Replay the captured Commonwealth responses and EPUBs from the local cache |
+| `make current-objects` | Compile and read back all captured current XHTML and image assets from the local cache |
 | `make rebuild-objects` | Generate, compile and re-import 245 volumes using local source data |
 | `make archive-rules` | Repeat full-text scans and historical source comparisons with the local archive and Gazette cache |
 | `make archive` | Check every historical definition using [local source data](whole/README.md) |
@@ -78,6 +84,7 @@ For an existing checkout run `git submodule update --init` first. The default Py
 
 * [chaitanyarahalkar’s australia-lean](https://github.com/chaitanyarahalkar/australia-lean/tree/82e5af1d5fd1c55c742222e23c77df9c91d45eeb) supplies the CC0 kernel, the generated Commonwealth data and one comparison export.
 * [l0cka’s lean-aus-law](https://github.com/l0cka/lean-aus-law/tree/d203d72efe5a38d7e363e1699e230690b8cf1ee3) supplies a second Commonwealth audit for comparison. The source stays in its own repository.
+* The [Federal Register](current/README.md#attribution), [NSW Parliamentary Counsel and Parliament](nsw_inventory/README.md), and [Gazette notices preserved by Trove](appointments/README.md) supply the additional primary-source observations. The external Cut The Red Tape inventory is a discovery comparison, not an authority on legal force.
 
 [Attribution and rights](THIRD_PARTY.md) · [Source hashes](sources.lock.json) · [Verification record](evidence/README.md)
 

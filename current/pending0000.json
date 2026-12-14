@@ -1,0 +1,1050 @@
+{
+  "C1915A00004": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Judiciary Act 1915",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Judiciary Act 1920",
+            "number": 38,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3",
+            "seriesType": "Act",
+            "titleId": "C1920A00038",
+            "year": 1920
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3 of the [Judiciary Act 1920](/C1920A00038)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1920-10-30T00:00:00",
+      "start": "1920-10-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C1915A00004"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1920-10-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Judiciary Act 1915",
+      "reasons": [],
+      "registerId": "C1915A00004",
+      "registeredAt": "2013-01-23T15:35:29.6130000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1915-05-01T00:00:00",
+      "start": "1915-05-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1915A00004"
+    }
+  },
+  "C1915A00006": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Crimes Act 1915",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Protection of Word \"Anzac\" Act 1920",
+            "number": 54,
+            "optionalSeriesNumber": null,
+            "provisions": "s 13",
+            "seriesType": "Act",
+            "titleId": "C1920A00054",
+            "year": 1920
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 13 of the [Protection of Word \"Anzac\" Act 1920](/C1920A00054)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1920-12-02T00:00:00",
+      "start": "1920-12-02T00:00:00",
+      "status": "InForce",
+      "titleId": "C1915A00006"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1920-12-02T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Crimes Act 1915",
+      "reasons": [],
+      "registerId": "C1915A00006",
+      "registeredAt": "2013-01-22T23:37:39.7670000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1914-10-29T00:00:00",
+      "start": "1914-10-29T00:00:00",
+      "status": "InForce",
+      "titleId": "C1915A00006"
+    }
+  },
+  "C1932A00006": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "War Service Homes Act 1932",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "War Service Homes Act (No. 2) 1932",
+            "number": 68,
+            "optionalSeriesNumber": null,
+            "provisions": "s 1(3)",
+            "seriesType": "Act",
+            "titleId": "C1932A00068",
+            "year": 1932
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 1(3) of the [War Service Homes Act (No. 2) 1932](/C1932A00068)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1932-08-01T00:00:00",
+      "start": "1932-08-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1932A00006"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1932-08-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "War Service Homes Act 1932",
+      "reasons": [],
+      "registerId": "C1932A00006",
+      "registeredAt": "2013-01-23T21:53:33.6070000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1932-03-26T00:00:00",
+      "start": "1932-03-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C1932A00006"
+    }
+  },
+  "C1933A00034": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Supreme Court Act 1933",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "A.C.T. Supreme Court (Transfer) Act 1992",
+            "number": 49,
+            "optionalSeriesNumber": null,
+            "provisions": "s 13, 14, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A04340",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 13, 14, sch 1 of the [A.C.T. Supreme Court (Transfer) Act 1992](/C2004A04340)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-07-01T00:00:00",
+      "start": "1992-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1933A00034"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1990-12-21T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Australian Capital Territory Supreme Court Act 1933",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "A.C.T. Self-Government (Consequential Provisions) Act 1988",
+            "number": 109,
+            "optionalSeriesNumber": null,
+            "provisions": "s 32, sch 5",
+            "seriesType": "Act",
+            "titleId": "C2004A03702",
+            "year": 1988
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 32, sch 5 of the [A.C.T. Self-Government (Consequential Provisions) Act 1988](/C2004A03702)"
+        }
+      ],
+      "registerId": "C2004C02023",
+      "registeredAt": "2009-11-24T09:04:06",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-05-11T00:00:00",
+      "start": "1989-05-11T00:00:00",
+      "status": "InForce",
+      "titleId": "C1933A00034"
+    }
+  },
+  "C1948A00019": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1948",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Act 1950",
+            "number": 76,
+            "optionalSeriesNumber": null,
+            "provisions": "s 14",
+            "seriesType": "Act",
+            "titleId": "C1950A00076",
+            "year": 1950
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 14 of the [Superannuation Act 1950](/C1950A00076)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1950-12-15T00:00:00",
+      "start": "1950-12-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C1948A00019"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1950-12-15T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1948",
+      "reasons": [],
+      "registerId": "C1948A00019",
+      "registeredAt": "2013-01-23T21:23:23.0800000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1947-06-12T00:00:00",
+      "start": "1947-06-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C1948A00019"
+    }
+  },
+  "C1950A00076": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1950",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Act 1951",
+            "number": 49,
+            "optionalSeriesNumber": null,
+            "provisions": "s 27",
+            "seriesType": "Act",
+            "titleId": "C1951A00049",
+            "year": 1951
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 27 of the [Superannuation Act 1951](/C1951A00049)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1951-12-11T00:00:00",
+      "start": "1951-12-11T00:00:00",
+      "status": "InForce",
+      "titleId": "C1950A00076"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1951-12-11T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1950",
+      "reasons": [],
+      "registerId": "C1950A00076",
+      "registeredAt": "2013-01-23T21:23:24.3130000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1950-12-15T00:00:00",
+      "start": "1950-12-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C1950A00076"
+    }
+  },
+  "C1951A00049": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1951",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Act 1954",
+            "number": 11,
+            "optionalSeriesNumber": null,
+            "provisions": "s 29(6)",
+            "seriesType": "Act",
+            "titleId": "C1954A00011",
+            "year": 1954
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 29(6) of the [Superannuation Act 1954](/C1954A00011)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1954-01-01T00:00:00",
+      "start": "1954-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1951A00049"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1951-12-11T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1951",
+      "reasons": [],
+      "registerId": "C1951A00049",
+      "registeredAt": "2013-01-23T21:23:25.4230000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1951-11-01T00:00:00",
+      "start": "1951-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1951A00049"
+    }
+  },
+  "C1957A00094": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1957",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation (Pension Increases) Act 1961",
+            "number": 86,
+            "optionalSeriesNumber": null,
+            "provisions": "s 5(5)",
+            "seriesType": "Act",
+            "titleId": "C1961A00086",
+            "year": 1961
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 5(5) of the [Superannuation (Pension Increases) Act 1961](/C1961A00086)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1961-10-27T00:00:00",
+      "start": "1961-10-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C1957A00094"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1961-10-27T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1957",
+      "reasons": [],
+      "registerId": "C1957A00094",
+      "registeredAt": "2013-01-23T21:24:34.4570000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1957-12-12T00:00:00",
+      "start": "1957-12-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C1957A00094"
+    }
+  },
+  "C1959A00102": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1959",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1959A00102"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1961-10-27T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1959",
+      "reasons": [],
+      "registerId": "C1959A00102",
+      "registeredAt": "2013-01-23T21:24:37.7530000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1959-12-04T00:00:00",
+      "start": "1959-12-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C1959A00102"
+    }
+  },
+  "C1963A00102": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1963",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1963A00102"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1966-02-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1963",
+      "reasons": [],
+      "registerId": "C1963A00102",
+      "registeredAt": "2013-01-23T21:24:38.8170000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1963-11-01T00:00:00",
+      "start": "1963-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1963A00102"
+    }
+  },
+  "C1965A00035": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Parliamentary Retiring Allowances Act 1965",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Parliamentary Retiring Allowances (Decimal Currency) Act 1965",
+            "number": 147,
+            "optionalSeriesNumber": null,
+            "provisions": "s 1(3)",
+            "seriesType": "Act",
+            "titleId": "C1965A00147",
+            "year": 1965
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 1(3) of the [Parliamentary Retiring Allowances (Decimal Currency) Act 1965](/C1965A00147)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1966-02-14T00:00:00",
+      "start": "1966-02-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00035"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1966-02-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Parliamentary Retiring Allowances Act 1965",
+      "reasons": [],
+      "registerId": "C1965A00035",
+      "registeredAt": "2013-01-23T20:23:49.0570000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1964-11-01T00:00:00",
+      "start": "1964-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00035"
+    }
+  },
+  "C1965A00066": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Stevedoring Industry Act 1965",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Stevedoring Industry Acts (Termination) Act 1977",
+            "number": 119,
+            "optionalSeriesNumber": null,
+            "provisions": "s 4(2)",
+            "seriesType": "Act",
+            "titleId": "C2004A01757",
+            "year": 1977
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 4(2) of the [Stevedoring Industry Acts (Termination) Act 1977](/C2004A01757)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1977-12-05T00:00:00",
+      "start": "1977-12-05T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00066"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1977-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Stevedoring Industry Act 1965",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": "C2004C07091",
+      "registeredAt": "2009-12-07T14:45:11",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00066"
+    }
+  },
+  "C1965A00097": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1965",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00097"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1966-02-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1965",
+      "reasons": [],
+      "registerId": "C1965A00097",
+      "registeredAt": "2013-01-23T21:24:40.1900000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1965-12-10T00:00:00",
+      "start": "1965-12-10T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00097"
+    }
+  },
+  "C1965A00154": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act (No. 2) 1965",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00154"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act (No. 2) 1965",
+      "reasons": [],
+      "registerId": "C1965A00154",
+      "registeredAt": "2013-01-23T21:23:03.0170000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1965-12-18T00:00:00",
+      "start": "1965-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C1965A00154"
+    }
+  },
+  "C1966A00069": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1966",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Act (No. 2) 1966",
+            "number": 86,
+            "optionalSeriesNumber": null,
+            "provisions": "s 1(3)",
+            "seriesType": "Act",
+            "titleId": "C1966A00086",
+            "year": 1966
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 1(3) of the [Superannuation Act (No. 2) 1966](/C1966A00086)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1966-11-18T00:00:00",
+      "start": "1966-11-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C1966A00069"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1966-11-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1966",
+      "reasons": [],
+      "registerId": "C1966A00069",
+      "registeredAt": "2013-01-23T21:24:41.7070000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1966-10-29T00:00:00",
+      "start": "1966-10-29T00:00:00",
+      "status": "InForce",
+      "titleId": "C1966A00069"
+    }
+  },
+  "C1968A00049": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act 1968",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Act (No. 2) 1968",
+            "number": 57,
+            "optionalSeriesNumber": null,
+            "provisions": "s 12, 13",
+            "seriesType": "Act",
+            "titleId": "C1968A00057",
+            "year": 1968
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 12, 13 of the [Superannuation Act (No. 2) 1968](/C1968A00057)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1968-07-19T00:00:00",
+      "start": "1968-07-19T00:00:00",
+      "status": "InForce",
+      "titleId": "C1968A00049"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1968-07-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act 1968",
+      "reasons": [],
+      "registerId": "C1968A00049",
+      "registeredAt": "2013-01-23T21:24:44.0330000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1968-06-21T00:00:00",
+      "start": "1968-06-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C1968A00049"
+    }
+  },
+  "C1968A00057": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act (No. 2) 1968",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1968A00057"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act (No. 2) 1968",
+      "reasons": [],
+      "registerId": "C1968A00057",
+      "registeredAt": "2013-01-23T21:23:06.1870000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1967-09-01T00:00:00",
+      "start": "1967-09-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1968A00057"
+    }
+  },
+  "C1968A00082": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Removal of Prisoners (Australian Capital Territory) Act 1968",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Crimes Legislation Amendment Act 1987",
+            "number": 120,
+            "optionalSeriesNumber": null,
+            "provisions": "s 74(2), sch 6",
+            "seriesType": "Act",
+            "titleId": "C2004A03529",
+            "year": 1987
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 74(2), sch 6 of the [Crimes Legislation Amendment Act 1987](/C2004A03529)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-03-01T00:00:00",
+      "start": "1989-03-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1968A00082"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-08-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Removal of Prisoners (Australian Capital Territory) Act 1968",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Federal Police (Consequential Amendments) Act 1980",
+            "number": 70,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A02271",
+            "year": 1980
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, the sch of the [Australian Federal Police (Consequential Amendments) Act 1980](/C2004A02271)"
+        }
+      ],
+      "registerId": "C2004C06403",
+      "registeredAt": "2009-12-07T09:55:03",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1980-05-28T00:00:00",
+      "start": "1980-05-28T00:00:00",
+      "status": "InForce",
+      "titleId": "C1968A00082"
+    }
+  },
+  "C1969A00026": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Act (No. 2) 1969",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1969A00026"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Act (No. 2) 1969",
+      "reasons": [],
+      "registerId": "C1969A00026",
+      "registeredAt": "2013-01-23T21:23:07.4530000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1969-06-04T00:00:00",
+      "start": "1969-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C1969A00026"
+    }
+  },
+  "C1972A00058": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "States Grants (Advanced Education) Amendment Act 1972",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Companies (Miscellaneous Amendments) Act 1981",
+            "number": 92,
+            "optionalSeriesNumber": null,
+            "provisions": "s 45, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A02469",
+            "year": 1981
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 45, the sch of the [Companies (Miscellaneous Amendments) Act 1981](/C2004A02469)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-07-01T00:00:00",
+      "start": "1982-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1972A00058"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1972-01-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "States Grants (Advanced Education) Act 1972",
+      "reasons": [],
+      "registerId": "C1972A00058",
+      "registeredAt": "2013-01-23T21:09:11.1600000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1971-01-01T00:00:00",
+      "start": "1971-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1972A00058"
+    }
+  }
+}

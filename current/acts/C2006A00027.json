@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 29512,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4439,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4ceb8344bbeb9d27812b9f12a00d2b2ee9f0b4cedcd42c2ed09ac30bf8f84a93"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "a1511684862ab241c58d5a11e140c647851a990e45631eb6233b536cfae591ce"
+          },
+          {
+            "bytes": 49975,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "36483ec178abc461d3c879c2b99d3c064884d164b0500a62ca1a3a865b9805eb"
+          },
+          {
+            "bytes": 18377,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "154911fcca780323e2367b03d8d81318f956046ed9bc79062c522edd814248b4"
+          },
+          {
+            "bytes": 28783,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4ad8cf415601ec8a5c477585eb9b8e073ce6d2f1f4c0920c2ad90b1225b9303c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "29d025cb0b29dc6f9427e69f7842db2dfdbd68d36a80877005bcdcdf54dc4233",
+        "spine": [
+          {
+            "bytes": 49975,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "36483ec178abc461d3c879c2b99d3c064884d164b0500a62ca1a3a865b9805eb"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00586',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:57+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-01T09:08:19.4373964",
+        "registerId": "C2025C00586",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 29512,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2006A00027",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Aged Care (Accommodation Payment Security) Levy Act 2006",
+    "registerId": "C2025C00586",
+    "registeredAt": "2025-11-01T09:08:19.4373964",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2006A00027"
+  }
+}

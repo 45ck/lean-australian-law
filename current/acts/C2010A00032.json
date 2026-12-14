@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44409,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 16538,
+            "path": "OEBPS/document.ncx",
+            "sha256": "85f2b84ca3c5219cfb84f2e1516c3f61b79c1ebaa272fad4fcf04e20ca639d5e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "eaca86b4cc2609b397edfdbb5303557243014bf7f207faa56609dadcb93feaba"
+          },
+          {
+            "bytes": 198095,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4629fb578ac591020c4d12eab6440ee9e47d5fdff11dfc89708e88f1ea47e37a"
+          },
+          {
+            "bytes": 18468,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "757fd16d6806e23e5d7313b2120f7a8e7465d601f7b6497f1a50d0c66b4d0b32"
+          },
+          {
+            "bytes": 29191,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b439970a87b0198b76d3aba65def9ca88941458366adab823297c9092e10b70a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b98f95f65736317138ba4ee8f87fff1c428cc662b0082941eb624bdd4e913d29",
+        "spine": [
+          {
+            "bytes": 198095,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4629fb578ac591020c4d12eab6440ee9e47d5fdff11dfc89708e88f1ea47e37a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00680',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-23T09:21:17.3390030",
+        "registerId": "C2025C00680",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 44409,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2010A00032",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Independent National Security Legislation Monitor Act 2010",
+    "registerId": "C2025C00680",
+    "registeredAt": "2025-12-23T09:21:17.3390030",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2010A00032"
+  }
+}

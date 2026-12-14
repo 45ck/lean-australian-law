@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 82577,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7380,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ff4102cdb4815ca78b83938d4bf25f442640fe776bbb9121efa55c2f4cda6658"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "629d7a83520d02e7c957d6a83a424b1fdd3bba8caaff000a6f511c327c292dd7"
+          },
+          {
+            "bytes": 1330591,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b4d2ed5b34b99972d79f3d0580171d5b1b506ca8089cf1065b70a3d0bd886746"
+          },
+          {
+            "bytes": 17433,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "4cc764bcca2b330c7a3e7bc5361882d6074b4f0a7a27b768f0199dca4fc1ac95"
+          },
+          {
+            "bytes": 18018,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "7dd4de25eb12edff24760fbe79154fdac121a8ef2be74d5a0c992c173ec290b1"
+          },
+          {
+            "bytes": 31761,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2685d8a7085ecfbf9695e9666271cbc6e2b44ca74df810f703204e98426fe8dd"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8a94c29ea3537ea8e3ad1b3f07a733ffb3dd5605856b12e6c6aa41375d1d46c9",
+        "spine": [
+          {
+            "bytes": 1330591,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b4d2ed5b34b99972d79f3d0580171d5b1b506ca8089cf1065b70a3d0bd886746"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00055',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:05+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T14:39:58.8942454",
+        "registerId": "C2026A00055",
+        "retrospectiveStart": "2026-06-30T00:00:00",
+        "sizeInBytes": 82577,
+        "start": "2026-06-30T00:00:00",
+        "titleId": "C2026A00055",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2029-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Appropriation Act (No. 2) 2026-2027",
+    "registerId": "C2026A00055",
+    "registeredAt": "2026-07-01T14:39:58.8942454",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-30T00:00:00",
+    "start": "2026-06-30T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00055"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 93639,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 53502,
+            "path": "OEBPS/document.ncx",
+            "sha256": "05bd56f1daf74256866d8b0b5a1ceb0ce70eb77ebc6ea48b3382d7a282cfb28e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "cd6b47dab9926c16bf883edd7ccc0d5c05c200e3ec6e28a0ff737ce3c78e97d0"
+          },
+          {
+            "bytes": 677492,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0562f6b4be8d4422f23e05292c03ef4e92e7ae892e21e273313037766473c3b5"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29127,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "205f68c6c556e3db9e1d2258310aec1c6e4420c6911d989ea856bf0461fb04be"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f7455e48c36e1cf0cc419cd96abb81ae253d132a3209f84e04b80dd6fce382e1",
+        "spine": [
+          {
+            "bytes": 677492,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0562f6b4be8d4422f23e05292c03ef4e92e7ae892e21e273313037766473c3b5"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00129',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:48+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-09T15:20:31.5122701",
+        "registerId": "C2026C00129",
+        "retrospectiveStart": "2026-03-28T00:00:00",
+        "sizeInBytes": 93639,
+        "start": "2026-03-28T00:00:00",
+        "titleId": "C1961A00012",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Marriage Act 1961",
+    "registerId": "C2026C00129",
+    "registeredAt": "2026-04-09T15:20:31.5122701",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-28T00:00:00",
+    "start": "2026-03-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C1961A00012"
+  }
+}

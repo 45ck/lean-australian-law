@@ -1,0 +1,147 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 87026,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png",
+          "OEBPS/document_1/image.011.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6865,
+            "path": "OEBPS/document.ncx",
+            "sha256": "8b8c226ec462220b6ef05e1f954d7c2aa51d127aa19a6d2937e0df1ee21cec4b"
+          },
+          {
+            "bytes": 2065,
+            "path": "OEBPS/document.opf",
+            "sha256": "01305f0bea4e72476101efcb422182de9b05dfde2514acacce06f8f774c1ca99"
+          },
+          {
+            "bytes": 129781,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2322b789766d72862f9ace7fc954ea419794e6cfc6334da6a8fc1a378c5a651e"
+          },
+          {
+            "bytes": 17229,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "080d7ee799988d05dfee33b4c978a4481d66598073772659a6694af3532cf7c3"
+          },
+          {
+            "bytes": 17966,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "b92aec934e00eb609259742ee57aef9803fbfa1726484755986e01b39c104a2f"
+          },
+          {
+            "bytes": 4814,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "2e6057d9dd980ab4165256de17ff59120ae58ff7a0df445c8cdba53ef9310c3e"
+          },
+          {
+            "bytes": 4839,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "b2d97bb769861bb6ba1a75653afe996389e60a125e9a4084f898f413efcbacea"
+          },
+          {
+            "bytes": 3436,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "f15cf73e869682129824e0ae8ea816464dc273b3d70c169e138624a989b90ffc"
+          },
+          {
+            "bytes": 3134,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "1c4780ce4718e65a11ad4bec43c1e7ba18ebb804ec76275d35e9afbebf31d43a"
+          },
+          {
+            "bytes": 4321,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "f94d46473b696dc47afeafd3b5fb9fb0327bc861f1be1d99ee9dcabaec6f039d"
+          },
+          {
+            "bytes": 3088,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "2affbf7a4922aa38822dfddb50086e80bd87596de3f503b19f8ddc443419babf"
+          },
+          {
+            "bytes": 3960,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "0faa0ad9fbb0036af49a12bf3f1581dd0df11e38fcfee25a15552f00ac70c39e"
+          },
+          {
+            "bytes": 2591,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "65c88fc9f598defcbe25b07f975b7ac6e56f03543f4ad2e0f2fb1144023c8720"
+          },
+          {
+            "bytes": 5210,
+            "path": "OEBPS/document_1/image.011.png",
+            "sha256": "a47bb9db8504f3475a713dfc9961df60d797f0dd8bce006599b57fa741c87d21"
+          },
+          {
+            "bytes": 29011,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bc9d8a3b8408317b1c885d1efef434537575dda1d3bae15988dc2dfd23c7e86d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "69ff8bc2901a30bfb95f265d75fdbea09c12e53b587f91f9bdf1d7008f2d148c",
+        "spine": [
+          {
+            "bytes": 129781,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2322b789766d72862f9ace7fc954ea419794e6cfc6334da6a8fc1a378c5a651e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00030',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:04:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-08-04T15:38:38.7691305",
+        "registerId": "C2025A00030",
+        "retrospectiveStart": "2025-08-02T00:00:00",
+        "sizeInBytes": 87026,
+        "start": "2025-08-02T00:00:00",
+        "titleId": "C2025A00030",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Universities Accord (Cutting Student Debt by 20 Per Cent) Act 2025",
+    "registerId": "C2025A00030",
+    "registeredAt": "2025-08-04T15:38:38.7691305",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-02T00:00:00",
+    "start": "2025-08-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00030"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41249,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1902,
+            "path": "OEBPS/document.ncx",
+            "sha256": "914c2e983121b438b988f843413dcc666a1e3dee2fbc8163687fbe6e3b4cc43f"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "612a0e12093ad87d2a43ac7336133f04736218724381d91456672587644081d8"
+          },
+          {
+            "bytes": 16434,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1b02d6ddc75008af6fa086199f830a009025afb72211932cf4173fc4050cec10"
+          },
+          {
+            "bytes": 17236,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c889216e5e95096a69a50b04f3393bd08e22e0369ff1d277fbbe082841d0cb6e"
+          },
+          {
+            "bytes": 18109,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "ca77f6f26661e2163efa71b86ddf8ef1b42e5da50b9207f6233d9703ede25b9b"
+          },
+          {
+            "bytes": 28911,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "17bd284e48274642ec0967163a08422e5d4af8e52ccdc620dad6b3acaf6c7f71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0326ea69be1805dab1f0f4a1970b491674386d053effdde9f9e1785293868385",
+        "spine": [
+          {
+            "bytes": 16434,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1b02d6ddc75008af6fa086199f830a009025afb72211932cf4173fc4050cec10"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00018',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:02:54+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-31T09:35:56.6973906",
+        "registerId": "C2025A00018",
+        "retrospectiveStart": "2025-03-27T00:00:00",
+        "sizeInBytes": 41249,
+        "start": "2025-03-27T00:00:00",
+        "titleId": "C2025A00018",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Environment Protection and Biodiversity Conservation Amendment (Reconsiderations) Act 2025",
+    "registerId": "C2025A00018",
+    "registeredAt": "2025-03-31T09:35:56.6973906",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-27T00:00:00",
+    "start": "2025-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00018"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 58612,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 22295,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ca8d5a3acf4914a58e10e239c10839f8cd1f372208cda3a0439ae3d1770a39ec"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "08545acc32a55c4a80179c29ea15e4862561df7552decf778da0ceae4660fa02"
+          },
+          {
+            "bytes": 376132,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "dfec3050015181eb74fdd0763266b346f661b7c600fd80b2c6241ac2a6a02278"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 28953,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1579d4ef14e732fcd83181b925afb711e8a0d6e60e316a5eed0bcf4db31ba3ca"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a81c9c2557371c4f8e660750719477cc9757c32047d6a00e2d136e3b8784ba6b",
+        "spine": [
+          {
+            "bytes": 376132,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "dfec3050015181eb74fdd0763266b346f661b7c600fd80b2c6241ac2a6a02278"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00120',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:38+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-02T14:19:36.1329613",
+        "registerId": "C2026C00120",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 58612,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2004A03969",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Superannuation Act 1990",
+    "registerId": "C2026C00120",
+    "registeredAt": "2026-04-02T14:19:36.1329613",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03969"
+  }
+}

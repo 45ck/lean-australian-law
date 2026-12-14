@@ -1,0 +1,126 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 431419,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_2/image.001.png",
+          "OEBPS/document_2/image.002.png",
+          "OEBPS/document_2/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 355709,
+            "path": "OEBPS/document.ncx",
+            "sha256": "cc936d768f79412eaff794745bc087f14447797246ccd2144776fb31aa8f7b44"
+          },
+          {
+            "bytes": 1730,
+            "path": "OEBPS/document.opf",
+            "sha256": "03566b2639d50b431c5852e37aed467cda69e2d5ba1a72192b122b9ac23cc5f7"
+          },
+          {
+            "bytes": 2080280,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1b67bd4a148132880cfc029f1a400ff65056636ab86bcc23133832f0ffbbefb0"
+          },
+          {
+            "bytes": 17906,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "0c5f9ee5cfa1cf43d40d7b29e1571ea07150dfee4f394c56769211247fce327b"
+          },
+          {
+            "bytes": 2003,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "898ca157325c8f7e7e7d4dcc31234e2d3973fb2a2d38855f5605b5fe2f3e98e8"
+          },
+          {
+            "bytes": 29807,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6bd6c168978426688adeddde927e306fef0ea696db07cae7d735ae00850f6d0f"
+          },
+          {
+            "bytes": 1671620,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "25c0e9333748a5c0a8318dc97464990ac8e28b28c51231ecd0cb1cda57c5eb37"
+          },
+          {
+            "bytes": 18740,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "d25819b73fecb5d09a0373839a7d09b7286bfea3633a6322f145390c16c22a51"
+          },
+          {
+            "bytes": 626,
+            "path": "OEBPS/document_2/image.002.png",
+            "sha256": "7963e83ef7f4791deb76a449494c7979463ea254c2676ef2089a7cbe7ecbc542"
+          },
+          {
+            "bytes": 1831,
+            "path": "OEBPS/document_2/image.003.png",
+            "sha256": "3031727a523e459985c0edf5fbd83c3cfb14f2912648eea16a703041593cf057"
+          },
+          {
+            "bytes": 29460,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "a5c5c5e4693c0362a4a520757ede325493f2477903fe70c9ac511c00e3e1aa59"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e5c797000a83bf83682e34ca67a7212e6e81619788a525272ce9355d98534587",
+        "spine": [
+          {
+            "bytes": 2080280,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1b67bd4a148132880cfc029f1a400ff65056636ab86bcc23133832f0ffbbefb0"
+          },
+          {
+            "bytes": 1671620,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "25c0e9333748a5c0a8318dc97464990ac8e28b28c51231ecd0cb1cda57c5eb37"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00340',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:35+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-28T16:07:38.6943805",
+        "registerId": "C2026C00340",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 431419,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2009A00134",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Consumer Credit Protection Act 2009",
+    "registerId": "C2026C00340",
+    "registeredAt": "2026-07-28T16:07:38.6943805",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2009A00134"
+  }
+}

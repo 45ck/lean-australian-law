@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 96370,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 48020,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9cabaec48a00eb9a437487fbc86a2cd9c20f3a075fa238f0ffc4677241b47a12"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "37de5023e373b58649aeb3494a21a1044ff19844fd34a169f9f79f7fb5184111"
+          },
+          {
+            "bytes": 798581,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "00abd0bd05fa901268eadd866e99e079c016968c8cc3804b690112466fad5c21"
+          },
+          {
+            "bytes": 17929,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "05e1a430a0a474ca5ba92f4bd65f55247b5eb1bf297febaf7d973123013aacae"
+          },
+          {
+            "bytes": 29086,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1bb583b3803d08a097e5455232806e79fe60fce2eb81ab083f130b8c46b8828b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4fa552e0616a50dc38771cde1edf2c651f39656ea7c87776830dce7540a84857",
+        "spine": [
+          {
+            "bytes": 798581,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "00abd0bd05fa901268eadd866e99e079c016968c8cc3804b690112466fad5c21"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00377',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-05T09:41:15.6169478",
+        "registerId": "C2026C00377",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 96370,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C2004A00928",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Intelligence Services Act 2001",
+    "registerId": "C2026C00377",
+    "registeredAt": "2026-09-05T09:41:15.6169478",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00928"
+  }
+}

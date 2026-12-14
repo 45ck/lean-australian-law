@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 59025,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11602,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ec748e259e4300b3c7107646417e6cd4ea18eec7494d960d4d17213c24ba04d5"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "c1779c14f41b69dd4729fea4cc5568c84792b2760dfbede814a288a5b7a1ab26"
+          },
+          {
+            "bytes": 145271,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c5f098d867c30facd7ea7d833daa631d28b094ca6b3c4483bff9e223829f572d"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 2681,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "18096b94d6088e5fca499aa4d4a7e2815f5b31e78fb5f9d870511b6e896233c2"
+          },
+          {
+            "bytes": 29315,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "11a8ec4677550736528a5cce3750699623e456f3b48c7120834ca63b58e774b3"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "558d723e4c6fec1f7ddbd7279ff82d845f5f27550e3cec028cf4ec254f9abda3",
+        "spine": [
+          {
+            "bytes": 145271,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c5f098d867c30facd7ea7d833daa631d28b094ca6b3c4483bff9e223829f572d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00077',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:42+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-28T16:29:30.7473925",
+        "registerId": "C2026A00077",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 59025,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00077",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "News Media Bargaining (Administration) Act 2026",
+    "registerId": "C2026A00077",
+    "registeredAt": "2026-08-28T16:29:30.7473925",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00077"
+  }
+}

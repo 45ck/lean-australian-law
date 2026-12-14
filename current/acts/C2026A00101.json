@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 58779,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6994,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a926b9a983a93475f4179bf4b11d1dc00321dd182b546cbd45363282b3afd5cf"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "7090ad45186db60535ef70cd6ec4029e0014b93f3790d87d86eefc04698605e2"
+          },
+          {
+            "bytes": 210645,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "529758e150a70dee4fbaabf1d11a9fc38aa3153c0e8b277def7607c3dfbb6b6c"
+          },
+          {
+            "bytes": 17406,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "22e7626bfe8d3507a3731acacaffcf54be84a46af351365e1f6a3a448ee21ceb"
+          },
+          {
+            "bytes": 17993,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "bb0679c1357ecd3cc46401391db325070722ccad3fee904578e4372a20e0807a"
+          },
+          {
+            "bytes": 28858,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b56aa505aeb8293f313bb2feab27db9131d41565121037307d625e68a7307f71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "bff897478fb61a2aa6bd6eb1a2cd3275d31ab739f04fc0dc43a0e6b6bbcbf6ba",
+        "spine": [
+          {
+            "bytes": 210645,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "529758e150a70dee4fbaabf1d11a9fc38aa3153c0e8b277def7607c3dfbb6b6c"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00101',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:09:24+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-11-02T15:41:53.4933854",
+        "registerId": "C2026A00101",
+        "retrospectiveStart": "2026-10-26T00:00:00",
+        "sizeInBytes": 58779,
+        "start": "2026-10-26T00:00:00",
+        "titleId": "C2026A00101",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Customs and Other Legislation Amendment (Illicit Tobacco Enforcement Modernisation and Other Measures) Act 2026",
+    "registerId": "C2026A00101",
+    "registeredAt": "2026-10-27T10:52:58.7581482",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-26T00:00:00",
+    "start": "2026-10-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00101"
+  }
+}

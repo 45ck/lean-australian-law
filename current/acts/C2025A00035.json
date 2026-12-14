@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41110,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1886,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9dbb927e9bfb2ab93ab2a290fe09db1e148318a376282a0d45b13992b529c4bf"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "918e61330ec01d4456127b33b196aca686fce3ab152c76a7317430788c0f2f76"
+          },
+          {
+            "bytes": 14182,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3ffadb0127187f5434c1b06366ab77a2ec67178a550c13c6bef5ff7b67466850"
+          },
+          {
+            "bytes": 17600,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d23b3abb654a58f3b18458feb56e4f4534fdf73c8c80d47d65f42bc1e9216ca8"
+          },
+          {
+            "bytes": 18331,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "f39d67a2cdb9347e2262485688bc58609ce1d9128e416d69063f3b32a4b81ec8"
+          },
+          {
+            "bytes": 28853,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8277a17a9a6e2c7f31fa5ecd5d0a534c4bb741ea2533502ee612075bcc72b0e5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1275968719a4d0087583e1a3d298f09f63e81428593e5f1d703701e3d5ad688a",
+        "spine": [
+          {
+            "bytes": 14182,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3ffadb0127187f5434c1b06366ab77a2ec67178a550c13c6bef5ff7b67466850"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00035',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:04:36+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-08-29T18:07:41.6056458",
+        "registerId": "C2025A00035",
+        "retrospectiveStart": "2025-08-28T00:00:00",
+        "sizeInBytes": 41110,
+        "start": "2025-08-28T00:00:00",
+        "titleId": "C2025A00035",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Universities Accord (National Higher Education Code to Prevent and Respond to Gender-based Violence) (Consequential Amendments) Act 2025",
+    "registerId": "C2025A00035",
+    "registeredAt": "2025-08-29T18:07:41.6056458",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-28T00:00:00",
+    "start": "2025-08-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00035"
+  }
+}

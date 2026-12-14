@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 29156,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3674,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d9683c4560286016fb28a3751042a2b6c1c5592e45eff0e1227a0b0e4bb8159e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "3b8b7ace15ee8dec13357efbfcf92794d3544b5a2093e2aa160e9a2d35ebe601"
+          },
+          {
+            "bytes": 47878,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "388c06747bdc77a5bc422704c863a2364f6f894a02195d36c457c1c07360d730"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29041,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6eba9f78a9395f9a025d0cff03e179d43b8b9a586213796abd6001d40c10cd71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "7fc981a868b0f1f8833be71a9343fd14ed1a9f2c96dca988fa6eb2e3bcbe22b8",
+        "spine": [
+          {
+            "bytes": 47878,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "388c06747bdc77a5bc422704c863a2364f6f894a02195d36c457c1c07360d730"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00174',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:38+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-30T11:27:41.6307391",
+        "registerId": "C2026C00174",
+        "retrospectiveStart": "2026-04-09T00:00:00",
+        "sizeInBytes": 29156,
+        "start": "2026-04-09T00:00:00",
+        "titleId": "C2004A05219",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Multilateral Investment Guarantee Agency Act 1997",
+    "registerId": "C2026C00174",
+    "registeredAt": "2026-04-30T11:27:41.6307391",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-09T00:00:00",
+    "start": "2026-04-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05219"
+  }
+}

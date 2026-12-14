@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 46409,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2158,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e55fee9f5fee00485137edba4ba5d48f2550d0c82b25941771f4975f7e02fa4b"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "576b85e4a8f2dcbaff92b07a0a0e5012a28f265163f8ba1c30fd039a495dcc80"
+          },
+          {
+            "bytes": 71860,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b146eb18b6051629b16c65c9547c93a807ed7a86c870f966b80e1c9ec2ee07c1"
+          },
+          {
+            "bytes": 17346,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bf72f49f1768d9f0fb697159b474af90b618726e142e8035388b83930f4602de"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "471d59f9e99c91f8944fbd84bc86f2b8aed66600aafb5cf6c3f905322e261213"
+          },
+          {
+            "bytes": 28901,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "73658fb9617180a384e887aa222b317ccd953cc021b31857416cec554e7e5d2a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5b968047be326ff5e781902342a713aad6712a014b9e9be7c15b85414f97c62f",
+        "spine": [
+          {
+            "bytes": 71860,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b146eb18b6051629b16c65c9547c93a807ed7a86c870f966b80e1c9ec2ee07c1"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00033',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:25+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-10T15:55:56.8336143",
+        "registerId": "C2026A00033",
+        "retrospectiveStart": "2026-04-08T00:00:00",
+        "sizeInBytes": 46409,
+        "start": "2026-04-08T00:00:00",
+        "titleId": "C2026A00033",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Commonwealth Parole Board (Consequential and Transitional Provisions) Act 2026",
+    "registerId": "C2026A00033",
+    "registeredAt": "2026-04-10T15:55:56.8336143",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-08T00:00:00",
+    "start": "2026-04-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00033"
+  }
+}

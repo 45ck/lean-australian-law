@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 63550,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 31810,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a30830212d627dca0a1aebc666e6bb4aba6834c68e55869a11b4629f29037e5b"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "ce15da1b03b356715a56beab2c360b3236d1d11cbc2e49933aa2ae1200f49c2a"
+          },
+          {
+            "bytes": 367555,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0860221b1043758c84ede43ed51bcda4d765aa4756f7387dc96abd1e66a6c299"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 1073,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "d8d32ffb4a9cd4dbd5742debfe09d4bcb3cf929d35fd64baa4b3cfb56e6c7376"
+          },
+          {
+            "bytes": 1231,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "bfc27d774d509af8590ffa648fb8d2060b7474a2afa5adc76d542d55a73f7f14"
+          },
+          {
+            "bytes": 29143,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7ff2df2a3dded85dcc22285e0f8a9fd4c8bc41e57effa8210502c66685572f4a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9f4902455338ee355e09aa8d316b7af4af319b2d726217f2cf079fe34db2ae53",
+        "spine": [
+          {
+            "bytes": 367555,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0860221b1043758c84ede43ed51bcda4d765aa4756f7387dc96abd1e66a6c299"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00370',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-02T17:45:56.0706919",
+        "registerId": "C2026C00370",
+        "retrospectiveStart": "2026-09-01T00:00:00",
+        "sizeInBytes": 63550,
+        "start": "2026-09-01T00:00:00",
+        "titleId": "C2004A04351",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Coal Mining Industry (Long Service Leave) Administration Act 1992",
+    "registerId": "C2026C00370",
+    "registeredAt": "2026-09-02T17:45:56.0706919",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-01T00:00:00",
+    "start": "2026-09-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04351"
+  }
+}

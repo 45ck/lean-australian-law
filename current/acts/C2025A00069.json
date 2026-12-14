@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57539,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 24960,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1ec03d00e15b2278171d565f1a5e5246ee6e09dd2298615da5128f559516e497"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "b69682c4b1b655f250207d324ffb157c007a885c66b1c18023cf437c159a5309"
+          },
+          {
+            "bytes": 141629,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f6613022b460ccd7109fa42c110cf220601c121628c89787e15f336fa31076ef"
+          },
+          {
+            "bytes": 17335,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "fbe33186ebff16ba3e6f22ccb6d80d64bd9a3b174ea0af528b88ec9c28d97d99"
+          },
+          {
+            "bytes": 18009,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "28c97c10736e0f10fb89f081912678f7a7bea523bef1462105fbdc87628189fd"
+          },
+          {
+            "bytes": 29137,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4f2bc8e7139b5a25d1d79b7775e4a7c8973b3dd96a1c53df8f519a1f4ce17ebb"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "63aeabe65a02a28ad53dad242668840bf5bb3c9acd9bea34e15a2e96db4a839c",
+        "spine": [
+          {
+            "bytes": 141629,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f6613022b460ccd7109fa42c110cf220601c121628c89787e15f336fa31076ef"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00069',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:03+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-02T13:39:38.5213167",
+        "registerId": "C2025A00069",
+        "retrospectiveStart": "2025-12-01T00:00:00",
+        "sizeInBytes": 57539,
+        "start": "2025-12-01T00:00:00",
+        "titleId": "C2025A00069",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Environmental Protection Agency Act 2025",
+    "registerId": "C2025A00069",
+    "registeredAt": "2025-12-02T13:39:38.5213167",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-01T00:00:00",
+    "start": "2025-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00069"
+  }
+}

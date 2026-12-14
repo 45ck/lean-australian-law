@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 40943,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1877,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f6d94d62a3cd2119997ee4e71c4a4d0badb5b5206b71cd19b8e30cc7ca6245a2"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "91129d60083f4cbda4b7789b03cd1884f302f355b61cbd78e5929942f6515f2d"
+          },
+          {
+            "bytes": 13535,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1c2ef267da14046d0857c5bdd33e9ae7c255b3412a1026cb7ce5f6be467e984f"
+          },
+          {
+            "bytes": 17432,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "6d0438e5b34533437d15caba4e54e48a785cf2ff75d09e0d3aa5d9d7c1707f9c"
+          },
+          {
+            "bytes": 18165,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "26b733a13d606f463b273ce86f780d0282e7c3c4dcfeb177b2c56116ee3fc31a"
+          },
+          {
+            "bytes": 28818,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0d26724d98d29fe04a14da89ff82b92fb47754feb263ecccab9ea12e08b426de"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9e1db0f8d0265304ec3c9e941410617e4e1f0fd479e8e9a5f32fed741aec47ee",
+        "spine": [
+          {
+            "bytes": 13535,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1c2ef267da14046d0857c5bdd33e9ae7c255b3412a1026cb7ce5f6be467e984f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00115',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T14:35:44.8533811",
+        "registerId": "C2026A00115",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 40943,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00115",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Health Amendment (Cheaper Medicines) Act 2026",
+    "registerId": "C2026A00115",
+    "registeredAt": "2026-12-03T14:35:44.8533811",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00115"
+  }
+}

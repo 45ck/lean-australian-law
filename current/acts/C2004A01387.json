@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 130969,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 47473,
+            "path": "OEBPS/document.ncx",
+            "sha256": "bc6437c4c14235f369ea09a5ed54a89962a2660a6ff4232d20c9c9345ada89ba"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "90e93f2df68a0519257f3c73875288dab1571cf0966cbc8f1c3d269f64a46f93"
+          },
+          {
+            "bytes": 1344794,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c800690d430606fb3b85cf02b398daed71ef3d2817e1e04e72cd0b3e57270c43"
+          },
+          {
+            "bytes": 18681,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "506e171dbc264fba80e6f732cd82f9d4c2818e5d10f8ae162beb71be376918ef"
+          },
+          {
+            "bytes": 29217,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "936ed3417fdb4f35890be32445fb8f9f43cd637bd826f51fa32952cbad8c1d17"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "dd51a98a304c2de2a160502f187cf77cafbbda5ae2ea9c935b0e481390c72f6c",
+        "spine": [
+          {
+            "bytes": 1344794,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c800690d430606fb3b85cf02b398daed71ef3d2817e1e04e72cd0b3e57270c43"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00543',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T22:29:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-10T15:01:48.0505916",
+        "registerId": "C2026C00543",
+        "retrospectiveStart": "2026-12-06T00:00:00",
+        "sizeInBytes": 130969,
+        "start": "2026-12-06T00:00:00",
+        "titleId": "C2004A01387",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Surveillance Devices Act 2004",
+    "registerId": "C2026C00543",
+    "registeredAt": "2026-12-10T15:01:48.0505916",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-06T00:00:00",
+    "start": "2026-12-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A01387"
+  }
+}

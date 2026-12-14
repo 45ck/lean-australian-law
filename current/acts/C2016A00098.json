@@ -1,0 +1,123 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 108728,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 66931,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f3ec839a35ac6d829bc5f7f5409bbc7fa7ec6e9c1565defed0dbe5964f8de7ab"
+          },
+          {
+            "bytes": 1669,
+            "path": "OEBPS/document.opf",
+            "sha256": "d72256ba384406f88835760981fb75882ff938bf44487a29c091ca7d3bda4f85"
+          },
+          {
+            "bytes": 703273,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "89ca1d95e67026a47b2bd6ca55a4eefad2a0c7e7e3d7aec420431d9b909a70ed"
+          },
+          {
+            "bytes": 17925,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9483ae532f3fd05deec66b0494e93d5afe2b7681ca91b69b151d2a352dc92df9"
+          },
+          {
+            "bytes": 2480,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e208784217e0c09b64b95adb89af3c903fa294a2996d06683dc6c100cec93176"
+          },
+          {
+            "bytes": 1304,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "4054e57c1b93096470a69009f9bc9d1de1d5932d2109b356f749d3e93a62c9dc"
+          },
+          {
+            "bytes": 3421,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "9f651f1a531d054ef3244cdd793f9058218fe7c5861bd67e821057a8da87edd0"
+          },
+          {
+            "bytes": 1293,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "bd894ead74a0066a0e41967f3c69f2867fffaca880b7d964d316151196ca5565"
+          },
+          {
+            "bytes": 4221,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "9414eec0d38626a2df29bf6fd29640eac58688c544b391462beeba49c882a806"
+          },
+          {
+            "bytes": 2533,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "b44391a60d589af0fafc17f447ea4e64a0ca3c34f00a077c5fbe00e9f7a82640"
+          },
+          {
+            "bytes": 29327,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bee390be5895363ad85efb2a03f9d65e9d5faca430756985848b72806df3d9f9"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "08651d182535b29276e1fb392da74281055c062a85adb2de812b1a0f3c92fb0e",
+        "spine": [
+          {
+            "bytes": 703273,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "89ca1d95e67026a47b2bd6ca55a4eefad2a0c7e7e3d7aec420431d9b909a70ed"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00474',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-08-08T12:00:37.6952642",
+        "registerId": "C2025C00474",
+        "retrospectiveStart": "2025-08-03T00:00:00",
+        "sizeInBytes": 108728,
+        "start": "2025-08-03T00:00:00",
+        "titleId": "C2016A00098",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "VET Student Loans Act 2016",
+    "registerId": "C2025C00474",
+    "registeredAt": "2025-08-08T12:00:37.6952642",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-03T00:00:00",
+    "start": "2025-08-03T00:00:00",
+    "status": "InForce",
+    "titleId": "C2016A00098"
+  }
+}

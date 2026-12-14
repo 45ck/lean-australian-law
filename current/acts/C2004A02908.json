@@ -1,0 +1,105 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 148683,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 75699,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7c646b55077782ce00449ce695831b24850219e4bde55c4c7a19cbdc5891db06"
+          },
+          {
+            "bytes": 1372,
+            "path": "OEBPS/document.opf",
+            "sha256": "cbcc78d50262e092bae588638eab447255a5c1bacc14e379d1fe44482b4df747"
+          },
+          {
+            "bytes": 1185908,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "21da5d4304e002713d0ec23f8d9b210f56b1aeb0dfd033db09042e33ddb0d69a"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 5689,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "c87db9b0db1c8de69423a36b972d7a23c6da07fc09a930c7389ebc566a4d53db"
+          },
+          {
+            "bytes": 386,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "6cb212e53282253a2a64aad37d721336300d20015d1ab948e510bcca2512d6e4"
+          },
+          {
+            "bytes": 372,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "4364a7a83403f7f9b0766b759ed53072eee8eeac71c1431e3a8a0f8ba5531056"
+          },
+          {
+            "bytes": 29092,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d331d4181e01a1932805b4d6f4c6665d8b83abb08153e15aa92ecd8dbd0d0591"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b640376c8311db21c3ad4e125491cac0acfcdfe874e76f8ac18463b23505750f",
+        "spine": [
+          {
+            "bytes": 1185908,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "21da5d4304e002713d0ec23f8d9b210f56b1aeb0dfd033db09042e33ddb0d69a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00258',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:58+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-02T10:55:40.8946699",
+        "registerId": "C2026C00258",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 148683,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A02908",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Referendum (Machinery Provisions) Act 1984",
+    "registerId": "C2026C00258",
+    "registeredAt": "2026-07-02T10:55:40.8946699",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02908"
+  }
+}

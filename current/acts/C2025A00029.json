@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43384,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3626,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f910c1c81848bbb8252e9bb2af293605049265151202004af245c39eeeab5a9b"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c7cd5ee5aa1c56305b09785487cac54dc4cb6650b1ecdb0e599c67697e0a3154"
+          },
+          {
+            "bytes": 29842,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4aee69d9b174722fc63c85f188ed54c195e308e1abe2dc0ab97c94c0c61f3abb"
+          },
+          {
+            "bytes": 17600,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d23b3abb654a58f3b18458feb56e4f4534fdf73c8c80d47d65f42bc1e9216ca8"
+          },
+          {
+            "bytes": 18109,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "ca77f6f26661e2163efa71b86ddf8ef1b42e5da50b9207f6233d9703ede25b9b"
+          },
+          {
+            "bytes": 29087,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d8b6b35330ddb2b5be083194040cbc000bf8d7770af3de7cb9016171b56339df"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d73b9b6d248f25a765377b7dee4439bd45f94dacb3d0a2725b95af117f65d248",
+        "spine": [
+          {
+            "bytes": 29842,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4aee69d9b174722fc63c85f188ed54c195e308e1abe2dc0ab97c94c0c61f3abb"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00029',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:04:01+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-31T17:39:49.0047057",
+        "registerId": "C2025A00029",
+        "retrospectiveStart": "2025-03-27T00:00:00",
+        "sizeInBytes": 43384,
+        "start": "2025-03-27T00:00:00",
+        "titleId": "C2025A00029",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Tax Incentives and Integrity) Act 2025",
+    "registerId": "C2025A00029",
+    "registeredAt": "2025-03-31T17:39:49.0047057",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-27T00:00:00",
+    "start": "2025-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00029"
+  }
+}

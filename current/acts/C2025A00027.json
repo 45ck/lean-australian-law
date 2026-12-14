@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42370,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2152,
+            "path": "OEBPS/document.ncx",
+            "sha256": "8b874d9566f97da5d8a3a32deb3323a5ba3428812cc950026172d304fb567a7a"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "2c6651f4052331dc70f0c507a63cbec4eb0189d4a742a9c4178b2e1381cfc678"
+          },
+          {
+            "bytes": 26001,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ce94204b648ff20e97b7476e1a2e49e3c521c6d37a9de7900654110f47f61d91"
+          },
+          {
+            "bytes": 17600,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d23b3abb654a58f3b18458feb56e4f4534fdf73c8c80d47d65f42bc1e9216ca8"
+          },
+          {
+            "bytes": 18331,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "f39d67a2cdb9347e2262485688bc58609ce1d9128e416d69063f3b32a4b81ec8"
+          },
+          {
+            "bytes": 28814,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5bacd1f1bfc0e06ea0d7267d15551dc3eb7c13e3cac9bb98bf64b9a79837e89d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1c1d0cd612e66cf19401df5bd121c1691b9f43299e06a417ff3871b2ee032049",
+        "spine": [
+          {
+            "bytes": 26001,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ce94204b648ff20e97b7476e1a2e49e3c521c6d37a9de7900654110f47f61d91"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00027',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:03:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-31T17:50:51.3727305",
+        "registerId": "C2025A00027",
+        "retrospectiveStart": "2025-03-27T00:00:00",
+        "sizeInBytes": 42370,
+        "start": "2025-03-27T00:00:00",
+        "titleId": "C2025A00027",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Broadband Network Companies Amendment (Commitment to Public Ownership) Act 2025",
+    "registerId": "C2025A00027",
+    "registeredAt": "2025-03-31T17:50:51.3727305",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-27T00:00:00",
+    "start": "2025-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00027"
+  }
+}

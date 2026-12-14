@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 64007,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6408,
+            "path": "OEBPS/document.ncx",
+            "sha256": "51d6ba13e1eb164c9bda7bb5b0d0fc3fb13fe4b0874f6b9476fc3809b2d42ec2"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "3ed9945e3264daf0c34a5655e1bdb8f45ca613878f0deef46218a56b795ff188"
+          },
+          {
+            "bytes": 432363,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "27eff5bfe6588925bf0825fa68edf58823c52c12f21e8ee398eba970e66f2723"
+          },
+          {
+            "bytes": 17390,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ddc83c570f38d2b4f1a2938b904836130eb58a140546a33c8ac88bae7c20ca68"
+          },
+          {
+            "bytes": 29458,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9816c3837719eb60a7a8bf9484cde662ae04a551192a5542cc9d1b594826a4e1"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "00e3593742a59e9fde5f9b655f436e84826eb159a811831d9cf0742f6c87aa1a",
+        "spine": [
+          {
+            "bytes": 432363,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "27eff5bfe6588925bf0825fa68edf58823c52c12f21e8ee398eba970e66f2723"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00373',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-03T17:20:31.5202513",
+        "registerId": "C2026C00373",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 64007,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C2024A00081",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Disability Insurance Scheme Amendment (Getting the NDIS Back on Track No. 1) Act 2024",
+    "registerId": "C2026C00373",
+    "registeredAt": "2026-09-03T17:20:31.5202513",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2024A00081"
+  }
+}

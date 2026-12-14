@@ -9,7 +9,10 @@ def extractText (e : Expr) : IO String := do
 
 /-- Read the compiled values themselves. Do not pass the source strings to the importer. -/
 def main (args : List String) : IO Unit := do
-  let [plan] := args | throw (IO.userError "expected module plan")
+  let (plan, nsName) ← match args with
+    | [plan] => pure (plan, "LocalLaw")
+    | [plan, nsName] => pure (plan, nsName)
+    | _ => throw (IO.userError "expected module plan and optional declaration namespace")
   initSearchPath (← findSysroot)
   let lines := (← IO.FS.readFile plan).trimAscii.toString.splitOn "\n"
   let imports := lines.toArray.map fun s =>
@@ -21,7 +24,7 @@ def main (args : List String) : IO Unit := do
     let m :: names := line.splitOn " " | throw (IO.userError "no module")
     let some idx := env.getModuleIdx? (Name.mkSimple m) | throw (IO.userError "missing module")
     for n in names do
-      let name := Name.str `LocalLaw n
+      let name := Name.str (Name.mkSimple nsName) n
       unless env.getModuleIdxFor? name == some idx do
         throw (IO.userError s!"wrong module for {name}")
       let some (.defnInfo d) := env.find? name | throw (IO.userError s!"missing {name}")

@@ -1,0 +1,157 @@
+python3 -m starts.extract "../books"
+0
+5000
+10000
+15000
+20000
+25000
+30000
+{'corroboration': Counter({'assent': 869, 'agree': 316}), 'checked': 34359, 'candidates': 5341, 'classifications': defaultdict(<class 'collections.Counter'>, {'CS': Counter({'no_body': 22066, 'candidate': 3398, 'unsupported': 1998, 'multiple': 19, 'unbounded': 1}), 'CP': Counter({'unsupported': 2878, 'candidate': 1148, 'no_body': 535, 'multiple': 52, 'unbounded': 48}), 'NP': Counter({'no_body': 761, 'candidate': 420, 'unsupported': 221, 'unbounded': 11, 'multiple': 5}), 'NS': Counter({'candidate': 375, 'no_body': 281, 'unsupported': 139, 'multiple': 2, 'unbounded': 1})}), 'rules': defaultdict(<class 'collections.Counter'>, {'CP': Counter({'assent': 531, 'assent1': 434, 'fixed': 174, 'appointment': 7, 'portions': 2}), 'CS': Counter({'registration1': 1784, 'fixed': 1373, 'registration': 236, 'making': 5}), 'NP': Counter({'portions': 296, 'assent': 78, 'appointment': 23, 'fixed': 23}), 'NS': Counter({'publication': 159, 'fixedPublication': 113, 'fixed': 103})}), 'source_audit_sha256': '6d67e4564e5e1c6066ac9856a814402433c49119c142618e9fea37ce19607e14', 'records_sha256': '5f83374bb8bfbabeb671dd84fa525e7d235122a2ecf3055d25739a6cc3328e8a', 'pages': 4}
+python3 -m editions.check --books "../books"
+{'originals': 49, 'anchors': 147, 'with_clause': 64, 'clauses': 75, 'external': 71, 'corrected_records': 35, 'with_external': 50, 'inputs': 70}
+python3 -m events.reconcile --books "../books"
+{'direct': 29442, 'supplemental': 5, 'after_join': 29447, 'additional': 3124}
+python3 -m savings.check --books "../books"
+10160 tenancy outputs agreed, 10 proofs audited
+Archive spans verified
+python3 -m provenance.check --books "../books"
+70 archived texts and 5 Gazette comparisons checked
+5 declarations checked, 10080 duration queries agreed
+python3 -m repeals.check --books "../books"
+{'start': 131, 'on': 29, 'end': 21} 102 paired, 3054 comparisons
+python3 -m retrospective.check --books "../books"
+13292 validation outputs and 10 declarations checked
+python3 -m appointments.check --books "../books" --pdf-cache
+{
+  "archive_editions_replayed": 11,
+  "checked_appointments": 10,
+  "compilation_dates_assigned": 0,
+  "complete_pdf_hashes_replayed": 2,
+  "events": {
+    "act-1989-190": "1990-10-05",
+    "act-1992-080": "1993-02-01",
+    "act-1992-104": "1993-01-11",
+    "act-1993-094": "1993-12-03",
+    "act-1995-068": "1996-03-15",
+    "act-1996-074": "1999-07-02",
+    "act-1996-102": "1996-12-04",
+    "act-1997-056": "1997-08-11",
+    "act-2001-078": "2001-12-01",
+    "act-2005-087": "2005-12-16"
+  },
+  "held_appointments": {
+    "act-1993-109": "1994-04-22"
+  },
+  "observed_appointments": 11
+}
+python3 -m appointments.publications --books "../books" --pdf-cache
+{
+  "additional_primary_identity_crosswalks": 1,
+  "archive_editions_replayed": 2,
+  "compilation_dates_assigned": 0,
+  "complete_pdf_hashes_replayed": 2,
+  "events": {
+    "sl-2016-0499": [
+      "2016-08-12",
+      "https://faolex.fao.org/docs/pdf/nsw153408.pdf",
+      "NSW_PCO_copy_FAO"
+    ],
+    "sl-2020-0122": [
+      "2020-04-03",
+      "https://www.lawsociety.com.au/sites/default/files/2020-04/Children.PDF",
+      "NSW_asmade_copy_Law_Society"
+    ]
+  },
+  "publication_copies": 2
+}
+python3 -m provisions.check --books "../books" --captures
+{
+  "attempts_sha256": "8dca62b8710496ac9a94a0cc62d6d0de8af34c6fd95b661fdbc4418143753419",
+  "axioms": {
+    "LexAustralis.Provisions.agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.before_commencement": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.collected_member": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.commencement_boundary": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.conflict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.exclusion_unknown": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.exclusion_wins": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.heading_withheld": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.later_origin": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.missing_domain": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.never_commenced": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.no_origin": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.original_required": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.result_supported": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.returned_rule": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.unknown_field": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.unknown_withholds": [
+      "propext"
+    ]
+  },
+  "comparisons": 103031,
+  "coverage": {
+    "all_original_partitions": 161,
+    "baseline_portions": 298,
+    "delegated_existing_handler": 1,
+    "profiles": 175,
+    "rules": 266,
+    "selected_original_partitions": 14,
+    "sources": 176,
+    "without_handler": 122,
+    "without_profile": 123
+  },
+  "data_sha256": "6fb98a31bccc83a485542ee0aede1f8d884545d1447102a33fe9f3c27d774694",
+  "program_sha256": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79",
+  "result_sha256": "ff885553209cbba5bf29e12239537847582640c58929e9a7cc61b83c801f4eff",
+  "retrospective_route": {
+    "adapter_checks": 6,
+    "handler": "retrospective.Coal.validate",
+    "id": "C2004A00800",
+    "ordinal": 765,
+    "receipt_sha256": "c22bf7fe663d90b56f60c79304e8210cc1d9b5aae30ca78fa3a53519cf715a1a",
+    "replay": "13292 validation outputs and 10 declarations checked",
+    "source_sha256": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6"
+  },
+  "source_boundary_fixtures": 96
+}

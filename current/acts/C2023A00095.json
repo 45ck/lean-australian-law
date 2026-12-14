@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42025,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 14554,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5ac5d25df5833fc96ec344dad07e7d48060ea701d91386ea6e7ff0b7957a36fd"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "ea197b7e855a4d7d58416f7f0b18893a71d740b8b6c0c0db5c87adf749cf59fa"
+          },
+          {
+            "bytes": 179537,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fb3c5d835e450d1246589cf772d9e33e11b0c63785d483af848075f3a3d123d1"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 29441,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9fe1cc163f738a45b602caf1abc63ad4d7ba43c5e8d7e993a8258bd6444d39da"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "75dc35d955b912220de7c240d46db7a2e56a6fb31f4debd83d9198e3e3c96cc6",
+        "spine": [
+          {
+            "bytes": 179537,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fb3c5d835e450d1246589cf772d9e33e11b0c63785d483af848075f3a3d123d1"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00030',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-01-14T13:02:25.8393828",
+        "registerId": "C2026C00030",
+        "retrospectiveStart": "2026-01-01T00:00:00",
+        "sizeInBytes": 42025,
+        "start": "2026-01-01T00:00:00",
+        "titleId": "C2023A00095",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Occupational Respiratory Disease Registry Act 2023",
+    "registerId": "C2026C00030",
+    "registeredAt": "2026-01-14T13:02:25.8393828",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-01-01T00:00:00",
+    "start": "2026-01-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2023A00095"
+  }
+}

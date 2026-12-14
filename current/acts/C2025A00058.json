@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 40533,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1893,
+            "path": "OEBPS/document.ncx",
+            "sha256": "56089ad64c2c4305a3d15181237c24492ab22b6b9e16d77931877565238b4d0e"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "5c9e46ebc43ec49f28f96547e3d954e76a0f7bb8c0b9cf667b1f70c77c056ba6"
+          },
+          {
+            "bytes": 12464,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "06539110681ce76c968eb3d60c506cf4b508b35258230084012f20a7c22a8902"
+          },
+          {
+            "bytes": 17251,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "e4c8403a7dc217a2dc210cac2568b0a6655184d461b7d7ae4a7b35552b95fdb8"
+          },
+          {
+            "bytes": 17966,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "c14c6c20ba86ddcff69650de75b961791d3f9b3949e60bc2456fcfb33a7c427d"
+          },
+          {
+            "bytes": 28814,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5bacd1f1bfc0e06ea0d7267d15551dc3eb7c13e3cac9bb98bf64b9a79837e89d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "faba5620a6ac89474a6ecadf276a5e796de683e3ec9c282087be1a1060119bbc",
+        "spine": [
+          {
+            "bytes": 12464,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "06539110681ce76c968eb3d60c506cf4b508b35258230084012f20a7c22a8902"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00058',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:05:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-07T15:29:48.4997830",
+        "registerId": "C2025A00058",
+        "retrospectiveStart": "2025-11-06T00:00:00",
+        "sizeInBytes": 40533,
+        "start": "2025-11-06T00:00:00",
+        "titleId": "C2025A00058",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Superannuation Guarantee Charge Amendment Act 2025",
+    "registerId": "C2025A00058",
+    "registeredAt": "2025-11-07T15:29:48.4997830",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-06T00:00:00",
+    "start": "2025-11-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00058"
+  }
+}

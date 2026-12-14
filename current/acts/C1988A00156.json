@@ -1,0 +1,147 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 105828,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png",
+          "OEBPS/document_1/image.011.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 37596,
+            "path": "OEBPS/document.ncx",
+            "sha256": "020a94d23588749bb50763a9a4769655d3642c08b98dec295b38cd375d269854"
+          },
+          {
+            "bytes": 2065,
+            "path": "OEBPS/document.opf",
+            "sha256": "db4c51249c074b51706b9695314fc153400f1813367a7e1a79e55a69d4a18e4c"
+          },
+          {
+            "bytes": 699979,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3636382bb674df3f99366b42ae3b4391afb5100424358c6689b56028e34c69ea"
+          },
+          {
+            "bytes": 18355,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "91941b39dabadb8fe2c6a3d63b9e8cdab5dd87090760e73b23e12a4eeca48cbc"
+          },
+          {
+            "bytes": 638,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "2989c41e0e1ebf4c5d34d26fe3fabd74db6a2b30ae5ae8ad4634589f7982ca6d"
+          },
+          {
+            "bytes": 444,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "4167b653490201f7e4715d67917c9af5c1871b4d46f1e8503c54e297be1850c9"
+          },
+          {
+            "bytes": 1592,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "0440f1955f31db9589a623b9624e707302be3de2acc519a22c866ff0e56bc624"
+          },
+          {
+            "bytes": 932,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "74932c43ba16df2825d6c6ffba5789946138b4372f7a90257644e4d316c89977"
+          },
+          {
+            "bytes": 563,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "a68a11b4951b217cff977ed4c2732388653a9bcee6fb3d82ad391459d56d3a50"
+          },
+          {
+            "bytes": 3350,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "8f344c789cd7dd261915c9c0b0cb1783aed2b6f7b398f6b054b1e9d0f21486e1"
+          },
+          {
+            "bytes": 2359,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "b0eee8d9280f7d3c77a49d65c9dac2e83525a12b2a413a3b312a06270433d1e2"
+          },
+          {
+            "bytes": 2555,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "5c9eb101ffd37f006628c1033ceec214853e641dbfb44c2f28065ec07734f746"
+          },
+          {
+            "bytes": 770,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "3a74fb3053a94d052c64490c74c1401ffc2cabba421d743b616b3df53c6a84fb"
+          },
+          {
+            "bytes": 996,
+            "path": "OEBPS/document_1/image.011.png",
+            "sha256": "ea33fd50c950799314dcd772aca8dec41bae1def3a4cb601a27dc2f0ce694e4e"
+          },
+          {
+            "bytes": 29078,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b6647f99909ef71da3fe9723a939b1831c180cc971ddddd62c67ba3198141b07"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ea893d7a9474a7fd581f7521fd71286f8784475801320d4fc9df5f25b1a4a60f",
+        "spine": [
+          {
+            "bytes": 699979,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3636382bb674df3f99366b42ae3b4391afb5100424358c6689b56028e34c69ea"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00265',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:01+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-04T14:21:00.2274918",
+        "registerId": "C2026C00265",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 105828,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C1988A00156",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Safety, Rehabilitation and Compensation (Defence-related Claims) Act 1988",
+    "registerId": "C2026C00265",
+    "registeredAt": "2026-07-04T14:21:00.2274918",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C1988A00156"
+  }
+}

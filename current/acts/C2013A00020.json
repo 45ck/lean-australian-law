@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 228228,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 145979,
+            "path": "OEBPS/document.ncx",
+            "sha256": "74171b03099bac5d453d07574eb79e83e09bb0372c1cf989c30d08a46b1970e0"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c785701aa9a64d761f7e3f1935a9fb412c5711e8949d08dbaf11759fb336ef06"
+          },
+          {
+            "bytes": 2168675,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "160495ecb5817ea55ec19adbcacb85f48e056f5afc4b3fecf0aad9ebfaa9f7c1"
+          },
+          {
+            "bytes": 17730,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "02b5b3f36473760dbb0fa6186f055800ba3b36634a45f6ae2bd12fbfddadb3f2"
+          },
+          {
+            "bytes": 1165,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "c4955fe059dd604945db71ce3c45bf950d3ad53d46ebfd8085ff8aabbf9f1d86"
+          },
+          {
+            "bytes": 29038,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "57404c7edb1caf7bb545dc0fb9881583314aa4444982bda4c45c7911aacd9226"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e041a25c38a38a4009c3203ca5e5ced83316dfc538dc7f5ba3133bb479076def",
+        "spine": [
+          {
+            "bytes": 2168675,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "160495ecb5817ea55ec19adbcacb85f48e056f5afc4b3fecf0aad9ebfaa9f7c1"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00517',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T22:30:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-07T11:21:47.4711936",
+        "registerId": "C2026C00517",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 228228,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2013A00020",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-02-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Disability Insurance Scheme Act 2013",
+    "registerId": "C2026C00517",
+    "registeredAt": "2026-12-07T11:21:47.4711936",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2013A00020"
+  }
+}

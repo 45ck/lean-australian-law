@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 53405,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 27946,
+            "path": "OEBPS/document.ncx",
+            "sha256": "045718f21475cb4d7ea4acccb515a20cb7cb8c72abd0d8186c2ead4c4cf94cfe"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "8e84ffc034e03160fd53d07a29d07d2d17ccee57e9bf149a69d7cea541b0db3b"
+          },
+          {
+            "bytes": 299281,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "82389dce8f870f15c30a6f60d6a7da1d9747b90c71b68c6e62f46471595c2cd9"
+          },
+          {
+            "bytes": 17646,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "200b104218df31596090f82d23b7ede647c7d32e7ad82e49645e2dbe26349ad2"
+          },
+          {
+            "bytes": 29045,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ff5c3d15675cdf268edb4819a8391af3a46e961a026b071e38991cb8ee21ef76"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "bb5e999d07f0f23b97c5be327ccc2e8b27ff3646eacfc2be61d52c6000435807",
+        "spine": [
+          {
+            "bytes": 299281,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "82389dce8f870f15c30a6f60d6a7da1d9747b90c71b68c6e62f46471595c2cd9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00643',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-25T15:16:56.0390016",
+        "registerId": "C2025C00643",
+        "retrospectiveStart": "2025-11-08T00:00:00",
+        "sizeInBytes": 53405,
+        "start": "2025-11-08T00:00:00",
+        "titleId": "C2005A00005",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Passports Act 2005",
+    "registerId": "C2025C00643",
+    "registeredAt": "2025-11-25T15:16:56.0390016",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-08T00:00:00",
+    "start": "2025-11-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2005A00005"
+  }
+}

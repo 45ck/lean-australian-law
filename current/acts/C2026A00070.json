@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 58074,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 12460,
+            "path": "OEBPS/document.ncx",
+            "sha256": "b79c6e95d83ab58bfa1bf6d40996211eb6a0de4b1eb606b95e05eb25775aac84"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "cb31fbf7e7ac1448853a184514c708b672c26c769c5d6c57f30e820074ec5abc"
+          },
+          {
+            "bytes": 189290,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "84fc539880a7ea4e14fa95d5e7026c85ee11e004d40c44f635800ce5f8893bc9"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29031,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1b71937ec6726e9546983749479fbda40143544d257614e1fa4e517183a669d8"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b7e49c39d898abdc8d075ecbfe6df1f5571a083d1d84d959107c36e7d5c855c8",
+        "spine": [
+          {
+            "bytes": 189290,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "84fc539880a7ea4e14fa95d5e7026c85ee11e004d40c44f635800ce5f8893bc9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00070',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:32+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-26T17:51:00.5540802",
+        "registerId": "C2026A00070",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 58074,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00070",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Crimes and Other Legislation Amendment (Omnibus No. 1) Act 2026",
+    "registerId": "C2026A00070",
+    "registeredAt": "2026-08-26T17:51:00.5540802",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00070"
+  }
+}

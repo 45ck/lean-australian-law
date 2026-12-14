@@ -1,0 +1,43 @@
+{
+  "answers": "b555160f559ed06370324e24740ca45cfd6a955a83728eefe2dc4250b00498c2",
+  "assessments": {
+    "register_id_absent": 23176,
+    "register_id_present": 28255,
+    "unregistered_current": 281
+  },
+  "axioms": {
+    "CurrentEdition.exact_identifier_observation": [],
+    "CurrentEdition.id_match_requires_all": [
+      "propext"
+    ],
+    "CurrentEdition.latest_alone_insufficient": [],
+    "CurrentEdition.pending_blocks": [],
+    "CurrentEdition.unrelated_edition": []
+  },
+  "corpus": "12de7bcd11be4ce13f376d1f451ad063379570e118759553d1cb1122fb147608",
+  "finite_cases": 64,
+  "lean": "91457dddbb8260af4ad379a9d651577755e8be41b9833d98f8537a6790d5af62",
+  "observed_rows": 51712,
+  "regressions": [
+    {
+      "defect": "assertion_failed",
+      "fixed": "passed",
+      "test": "test_existing_title_does_not_cover_new_compilation"
+    },
+    {
+      "defect": "assertion_failed",
+      "fixed": "passed",
+      "test": "test_pending_amendments_block_complete_text_claim"
+    },
+    {
+      "defect": "assertion_failed",
+      "fixed": "passed",
+      "test": "test_latest_registered_is_not_necessarily_current"
+    },
+    {
+      "defect": "assertion_failed",
+      "fixed": "passed",
+      "test": "test_second_schedule_is_not_lost"
+    }
+  ]
+}

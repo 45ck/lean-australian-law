@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 60597,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 27670,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e1619cd4ec82a9fac994c57f342284ad2dcf8eba2acd88684d8b0614b8c219d2"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "9182c6eeb1011dac37fa3d36aa592ef4dade030ebe278debd66c973bbe2e0b34"
+          },
+          {
+            "bytes": 295366,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8a5aded602f9f1c5b85ff4e41f3eef3f1334627d97d4acb3a6f2e95d260f9206"
+          },
+          {
+            "bytes": 18240,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "81150a80da77d257c194fc11980e997edce8801aa85c6a6a5db23008a4ca3da0"
+          },
+          {
+            "bytes": 2933,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "f2823e9022dc41cdbe4904eec9403c3f53a55638cb937441153e7a0afdc78966"
+          },
+          {
+            "bytes": 29107,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "c9c090eb65e2abcf1a5e32241e19aaa589d80cd489c864d6e1c652bd50de4e91"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8925b420594556f54ef3648ba3944adab9d64c801071c1cd0d2d067f0ced9915",
+        "spine": [
+          {
+            "bytes": 295366,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8a5aded602f9f1c5b85ff4e41f3eef3f1334627d97d4acb3a6f2e95d260f9206"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00248',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T10:10:47.8614756",
+        "registerId": "C2026C00248",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 60597,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2017A00037",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Parliamentary Business Resources Act 2017",
+    "registerId": "C2026C00248",
+    "registeredAt": "2026-07-01T10:10:47.8614756",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2017A00037"
+  }
+}

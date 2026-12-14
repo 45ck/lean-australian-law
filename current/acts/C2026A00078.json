@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 40274,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1350,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0af655f87db1c07e910fad5f44a4f36dba0e0dcf3cb9a1f1f9fc105f201e8a5f"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "00d0c8906bd258d4e673a854b02f652169e52881ae0eaa842d0faba4c1049155"
+          },
+          {
+            "bytes": 11689,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6c583d50fc32d6e62321107ff4768379ed174e99e108add5ee1c0a74426c3c3a"
+          },
+          {
+            "bytes": 17451,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ab04b7f27eb8703803ff4267b2a09bbe09c0d0bddab706a74dd23b4d555ff892"
+          },
+          {
+            "bytes": 17807,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e1697ec59bd3e34e16e795bc0cb056a58084e52c8d0a405eef52832af61bc857"
+          },
+          {
+            "bytes": 29134,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "01b2578fe432bc826814200bb5c60e8b73743f7f7bc7751bc7f95fd937d14003"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f4fbf90fa8ef61dc4ef31bfe0a13009e3e5878b9762f3c5502f35c4db0a97611",
+        "spine": [
+          {
+            "bytes": 11689,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6c583d50fc32d6e62321107ff4768379ed174e99e108add5ee1c0a74426c3c3a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00078',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-27T11:25:34.6078937",
+        "registerId": "C2026A00078",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 40274,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00078",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "News Media Bargaining Charge Act 2026",
+    "registerId": "C2026A00078",
+    "registeredAt": "2026-08-27T11:25:34.6078937",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00078"
+  }
+}

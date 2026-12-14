@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48968,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 21349,
+            "path": "OEBPS/document.ncx",
+            "sha256": "179d95392eff3f3845d2e39c9508c0aa89cd3f819ac1f91c00303a52dd0110d8"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "e3839014acaa5b076b160239823f9cad3701dd5fb0d5e99c5bf3e8a3a874eeca"
+          },
+          {
+            "bytes": 219063,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9f6e2438af8309679ae450d01f0cc031dc23705574c105f13186cd11e18a7799"
+          },
+          {
+            "bytes": 18260,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9dc7cea12b77e63af91433acac88ae40d0344ffd8c279af32d4ebf26cb6b8240"
+          },
+          {
+            "bytes": 29108,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "810e0a85adde7f6486751b5b45263c5baaf1d66cf07147eacf9cbe6f55d6c854"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "898f6344b84c4ed480361e89ea2be0baf70aed29d5deb44d81ebb37277394756",
+        "spine": [
+          {
+            "bytes": 219063,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9f6e2438af8309679ae450d01f0cc031dc23705574c105f13186cd11e18a7799"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00629',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:05+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-18T13:54:33.4681709",
+        "registerId": "C2025C00629",
+        "retrospectiveStart": "2025-11-08T00:00:00",
+        "sizeInBytes": 48968,
+        "start": "2025-11-08T00:00:00",
+        "titleId": "C2012A00029",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Radioactive Waste Management Act 2012",
+    "registerId": "C2025C00629",
+    "registeredAt": "2025-11-18T13:54:33.4681709",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-08T00:00:00",
+    "start": "2025-11-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00029"
+  }
+}

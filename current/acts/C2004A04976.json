@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 36058,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3918,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1805411f298cef89ede6dbed7e385665e73524e903af0a97d2a1ddd4e2f0f69b"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "9ab1f21ced532b74ee4f390ff4ef7c636cfdea84d96f4581c608957149c79a32"
+          },
+          {
+            "bytes": 75607,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "12f0371a24c8b8f3d4b3361df8e81ef72eaa3be216677efe5df7b112eacd7cbb"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 2032,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e3ce2a7863fa9cd2f70f123b1a7588a57edd9bcc6b292bb5732b46e2978378ef"
+          },
+          {
+            "bytes": 3073,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "195fc879a5672742ff7209b4a2a1f277c93f045e7f90fc3b1b479dc48e879cdc"
+          },
+          {
+            "bytes": 28943,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "dfa30dabdcef7cc84f2fbecad4c32c3c9b77f609a53e32f0a53263d7542f5dc3"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8fe4450236eb60d541fcff549c3f567f919e4e4a3d73bbb25cb09a40b4eda25e",
+        "spine": [
+          {
+            "bytes": 75607,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "12f0371a24c8b8f3d4b3361df8e81ef72eaa3be216677efe5df7b112eacd7cbb"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00306',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:23+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-17T17:01:39.7442740",
+        "registerId": "C2026C00306",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 36058,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A04976",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Ozone Protection and Synthetic Greenhouse Gas (Import Levy) Act 1995",
+    "registerId": "C2026C00306",
+    "registeredAt": "2026-07-17T17:01:39.7442740",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04976"
+  }
+}

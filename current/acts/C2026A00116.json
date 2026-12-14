@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41669,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2174,
+            "path": "OEBPS/document.ncx",
+            "sha256": "04d36e5856b32b72fb36306933a8d8f7f0ca851c0f4bd5cc22fc73c537270c84"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "37eaded0facde26f9b9d931ef866a17e88f4523b36176dc178b5566dfa8ecf90"
+          },
+          {
+            "bytes": 18754,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3825d419aa35928cc0ca3b9d8de32f6a9eab63cce098ba79140be180994b044b"
+          },
+          {
+            "bytes": 17500,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b224c9aec32dc67c620a0630546891003bef281f6809cd5c48691337d45524c9"
+          },
+          {
+            "bytes": 18075,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "dca53e89e4e1a2118c8531ee85143c138816939cc5b656100da4358e70a32859"
+          },
+          {
+            "bytes": 29021,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a490053f81917ea9b32594a41f6700b3e91210a784c5578141651d8f66893f43"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "236b1fb036e5b761b4f03463c39f21667ac0f1d2873527ad444086774352c641",
+        "spine": [
+          {
+            "bytes": 18754,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3825d419aa35928cc0ca3b9d8de32f6a9eab63cce098ba79140be180994b044b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00116',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T12:05:41.4468460",
+        "registerId": "C2026A00116",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 41669,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00116",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Private Health Insurance Amendment (Modernising the Private Health Insurance Rebate) Act 2026",
+    "registerId": "C2026A00116",
+    "registeredAt": "2026-12-03T12:05:41.4468460",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00116"
+  }
+}

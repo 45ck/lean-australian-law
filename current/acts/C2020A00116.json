@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 64024,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 44058,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ddac608d378df99e3284dec10a20bd0b08028218326d0b953ea301d28c7dfe71"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "15d06fea4e9d99dea09c12bb73d4fa46fd38626f8df822897998da87e29d8bc6"
+          },
+          {
+            "bytes": 470974,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ad7bea1b06e10956a0bb5a5e4a197813ac802c61e5b5b0584f3fec63ea4a277b"
+          },
+          {
+            "bytes": 17321,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "3ab88669d14592c2106eaf09853d087c815d949ec24d38fead89ebc07534b2ed"
+          },
+          {
+            "bytes": 28899,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "199af9f5c4a01fd693095a8ae467f1e29588be6ff672200866d409f7b4f3674d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d4c78ccc068b3b8c7055bdf27165cc6a82d71594fe208626d0deed0eed5c8857",
+        "spine": [
+          {
+            "bytes": 470974,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ad7bea1b06e10956a0bb5a5e4a197813ac802c61e5b5b0584f3fec63ea4a277b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00489',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-16T09:27:53.6635845",
+        "registerId": "C2026C00489",
+        "retrospectiveStart": "2026-11-16T00:00:00",
+        "sizeInBytes": 64024,
+        "start": "2026-11-16T00:00:00",
+        "titleId": "C2020A00116",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australia\u2019s Foreign Relations (State and Territory Arrangements) Act 2020",
+    "registerId": "C2026C00489",
+    "registeredAt": "2026-11-16T09:27:53.6635845",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-16T00:00:00",
+    "start": "2026-11-16T00:00:00",
+    "status": "InForce",
+    "titleId": "C2020A00116"
+  }
+}

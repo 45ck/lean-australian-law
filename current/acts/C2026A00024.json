@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 36476,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6611,
+            "path": "OEBPS/document.ncx",
+            "sha256": "963836f941e38329b64b717682dc67d29a01722eb9ce91fdb4d6fc44c06ff1bf"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "84e3fc580785d647adc5045e80170f4aff2814cb4ceddcc1b0e83c87bf73f4af"
+          },
+          {
+            "bytes": 288611,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c7689525f5868cb1e14e711d7218d61d37f22972abbd3df80c1df6441ec170b9"
+          },
+          {
+            "bytes": 17656,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "962502099c89dc178ca9594a7876e0b7991ecf99627626c45bcbdcf171c64030"
+          },
+          {
+            "bytes": 29090,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "fa6ff2c937bc9c3b52fe11f5b5a5e2aca96ad8ba9484431a935e87f51bd7b934"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "50253b1b71a2e66020a68feaccbf20cf1ce0985756427c201563d4e5aed0cbd4",
+        "spine": [
+          {
+            "bytes": 288611,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c7689525f5868cb1e14e711d7218d61d37f22972abbd3df80c1df6441ec170b9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00024',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:10+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-02T10:48:54.2149913",
+        "registerId": "C2026A00024",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 36476,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2026A00024",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2028-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Appropriation (Fuel Security Response) Act (No. 2) 2025-2026",
+    "registerId": "C2026A00024",
+    "registeredAt": "2026-04-02T10:48:54.2149913",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00024"
+  }
+}

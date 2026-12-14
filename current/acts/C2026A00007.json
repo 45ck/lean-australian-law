@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 45362,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3069,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6152335c38fa4ac65cbe4e0c19e56fe16c39018569a280b753e0859bf7746eca"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c6d419bc22adc2a330246ca05f737cb1e896b4a07872f9c9a64e7e0dd678801e"
+          },
+          {
+            "bytes": 51710,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "636f50fbacbe539b8153e2396622ea3ede0f7c1562b7ffe405db3e775abc4f7c"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29093,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2862cbc72fac0212c5e5a37837e05453fb98bce52d35cb1b632bef85f71f7cf0"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b02cf46a671bbdacda968570df10a2f2ae6de36a6fa6dc01a7a270033df45c6e",
+        "spine": [
+          {
+            "bytes": 51710,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "636f50fbacbe539b8153e2396622ea3ede0f7c1562b7ffe405db3e775abc4f7c"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00007',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:36+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-13T16:52:30.2572278",
+        "registerId": "C2026A00007",
+        "retrospectiveStart": "2026-03-13T00:00:00",
+        "sizeInBytes": 45362,
+        "start": "2026-03-13T00:00:00",
+        "titleId": "C2026A00007",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Royal Commissions Legislation Amendment (Protections for Providing Information) Act 2026",
+    "registerId": "C2026A00007",
+    "registeredAt": "2026-03-13T16:52:30.2572278",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-13T00:00:00",
+    "start": "2026-03-13T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00007"
+  }
+}

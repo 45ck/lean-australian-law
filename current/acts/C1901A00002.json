@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 72215,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 28314,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e1f8d65ba6c6a9cf2f9d363033a1bb3db63e258efdfea09bb371611376edb0dc"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "52dcb3b61d2bafc930c806a15493b337ed8869acafd9c40d06d5c60d219d252f"
+          },
+          {
+            "bytes": 548751,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4dc22546514f0e7247b5a7517b5cd5a41dfe3eaed295905db2a8c4791fa06d7e"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29141,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7109df742968b68d8830c64cc8d7d36ee03567ecafc341c8f031ebd4e9125ac6"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0a539017208dede8d9607aba17e53c20ea1a80f087ba83800ee3086d82499f9d",
+        "spine": [
+          {
+            "bytes": 548751,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4dc22546514f0e7247b5a7517b5cd5a41dfe3eaed295905db2a8c4791fa06d7e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00117',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:15:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-01T15:00:04.7906432",
+        "registerId": "C2026C00117",
+        "retrospectiveStart": "2026-03-28T00:00:00",
+        "sizeInBytes": 72215,
+        "start": "2026-03-28T00:00:00",
+        "titleId": "C1901A00002",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Acts Interpretation Act 1901",
+    "registerId": "C2026C00117",
+    "registeredAt": "2026-04-01T15:00:04.7906432",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-28T00:00:00",
+    "start": "2026-03-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C1901A00002"
+  }
+}

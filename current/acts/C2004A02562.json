@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 142959,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 81463,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fdc1b4682bbbfe60b551009b4d3817379d2ca33482e19db1c93235f2bbf6030f"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2503a57427d6b4967cd8a691daa4ceba9c786379a92b0646b83d65bc303897f9"
+          },
+          {
+            "bytes": 1334219,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4f00f6cadadcb80065cee5b941def76f4682069808d10116daa26c23a97424ce"
+          },
+          {
+            "bytes": 17746,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d1eda7d7c9e6e1bd05d13e4ca34a8545e661a6eeb7b4aa84bdb5577f79bef714"
+          },
+          {
+            "bytes": 29066,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bd86c27e6ec3ef0aa2244f0eea981b6e34c273393c0613a65bb75050564874f7"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0048e3b66d60bb380191bd714eb8dfa5c92aa31b894f35f0ec782b4497e4f32e",
+        "spine": [
+          {
+            "bytes": 1334219,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4f00f6cadadcb80065cee5b941def76f4682069808d10116daa26c23a97424ce"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00433',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-02T08:22:37.2525751",
+        "registerId": "C2026C00433",
+        "retrospectiveStart": "2026-09-29T00:00:00",
+        "sizeInBytes": 142959,
+        "start": "2026-09-29T00:00:00",
+        "titleId": "C2004A02562",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Freedom of Information Act 1982",
+    "registerId": "C2026C00433",
+    "registeredAt": "2026-10-02T08:22:37.2525751",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-29T00:00:00",
+    "start": "2026-09-29T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02562"
+  }
+}

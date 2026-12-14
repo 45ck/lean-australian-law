@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 50557,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 19949,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fad27a7061594555c7069f5986e8dce845631d5e578df9d0fb59266de76a379f"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "67d780500340cd82cf80b95a085daba9946650dd6bcf3b1e852dddabf5c5d3cc"
+          },
+          {
+            "bytes": 253717,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0612c4b7924462b924d81482ec9f2102b8e0a6adb6982369858ba47363f8f967"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 28767,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6ee0de8c7bffef6b5fc64afc94115375a01cc43d3d1b3a92e407e625c46f4ad1"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "fd2dcf497f4f6e6f1910919c2865d51e5a4079702ca6b7b56fe711e7350c77a4",
+        "spine": [
+          {
+            "bytes": 253717,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0612c4b7924462b924d81482ec9f2102b8e0a6adb6982369858ba47363f8f967"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00444',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:38+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-09T16:13:46.6467984",
+        "registerId": "C2026C00444",
+        "retrospectiveStart": "2026-09-29T00:00:00",
+        "sizeInBytes": 50557,
+        "start": "2026-09-29T00:00:00",
+        "titleId": "C1955A00016",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Defence Force Discipline Appeals Act 1955",
+    "registerId": "C2026C00444",
+    "registeredAt": "2026-10-09T16:13:46.6467984",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-29T00:00:00",
+    "start": "2026-09-29T00:00:00",
+    "status": "InForce",
+    "titleId": "C1955A00016"
+  }
+}

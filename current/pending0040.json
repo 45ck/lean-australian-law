@@ -1,0 +1,1017 @@
+{
+  "C2004A02376": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration Amendment Act (No. 2) 1980",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Legislation Amendment Act 1989",
+            "number": 59,
+            "optionalSeriesNumber": null,
+            "provisions": "s 36, 37",
+            "seriesType": "Act",
+            "titleId": "C2004A03807",
+            "year": 1989
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 36, 37 of the [Migration Legislation Amendment Act 1989](/C2004A03807)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-06-19T00:00:00",
+      "start": "1990-06-19T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02376"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1990-06-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration Amendment Act (No. 2) 1980",
+      "reasons": [],
+      "registerId": "C2004A02376",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1980-12-17T00:00:00",
+      "start": "1980-12-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02376"
+    }
+  },
+  "C2004A02378": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Public Service and Statutory Authorities Amendment Act 1980",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Prime Minister and Cabinet (Miscellaneous Provisions) Act 1994",
+            "number": 33,
+            "optionalSeriesNumber": null,
+            "provisions": "s 28-52, 65, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A04709",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 28-52, 65, the sch of the [Prime Minister and Cabinet (Miscellaneous Provisions) Act 1994](/C2004A04709)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-03-15T00:00:00",
+      "start": "1994-03-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02378"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-06-25T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Public Service and Statutory Authorities Amendment Act 1980",
+      "reasons": [],
+      "registerId": "C2004A02378",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1980-12-17T00:00:00",
+      "start": "1980-12-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02378"
+    }
+  },
+  "C2004A02415": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Parliamentary Contributory Superannuation Amendment Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Laws Amendment Act 1994",
+            "number": 96,
+            "optionalSeriesNumber": null,
+            "provisions": "s 36-41",
+            "seriesType": "Act",
+            "titleId": "C2004A04769",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 36-41 of the [Superannuation Laws Amendment Act 1994](/C2004A04769)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-07-01T00:00:00",
+      "start": "1994-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02415"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Parliamentary Contributory Superannuation Amendment Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02415",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1980-07-01T00:00:00",
+      "start": "1980-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02415"
+    }
+  },
+  "C2004A02420": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Designs Amendment Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Amendments) Act 1981",
+            "number": 176,
+            "optionalSeriesNumber": null,
+            "provisions": "s 38-43",
+            "seriesType": "Act",
+            "titleId": "C2004A02553",
+            "year": 1981
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 38-43 of the [Statute Law (Miscellaneous Amendments) Act 1981](/C2004A02553)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-04-01T00:00:00",
+      "start": "1982-04-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02420"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1982-04-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Designs Amendment Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02420",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-05-13T00:00:00",
+      "start": "1981-05-13T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02420"
+    }
+  },
+  "C2004A02439": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law Revision Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Amendments) Act (No. 1) 1982",
+            "number": 26,
+            "optionalSeriesNumber": null,
+            "provisions": "s 216",
+            "seriesType": "Act",
+            "titleId": "C2004A02585",
+            "year": 1982
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 216 of the [Statute Law (Miscellaneous Amendments) Act (No. 1) 1982](/C2004A02585)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-06-04T00:00:00",
+      "start": "1982-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02439"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1981-06-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law Revision Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02439",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1977-02-01T00:00:00",
+      "start": "1977-02-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02439"
+    }
+  },
+  "C2004A02469": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Companies (Miscellaneous Amendments) Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Companies and Securities Legislation (Miscellaneous Amendments) Act 1981",
+            "number": 153,
+            "optionalSeriesNumber": null,
+            "provisions": "s 97-99",
+            "seriesType": "Act",
+            "titleId": "C2004A02530",
+            "year": 1981
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 97-99 of the [Companies and Securities Legislation (Miscellaneous Amendments) Act 1981](/C2004A02530)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Amendments) Act (No. 2) 1982",
+            "number": 80,
+            "optionalSeriesNumber": null,
+            "provisions": "s 56, 57",
+            "seriesType": "Act",
+            "titleId": "C2004A02639",
+            "year": 1982
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 56, 57 of the [Statute Law (Miscellaneous Amendments) Act (No. 2) 1982](/C2004A02639)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-07-01T00:00:00",
+      "start": "1982-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02469"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1982-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Companies (Miscellaneous Amendments) Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02469",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-06-18T00:00:00",
+      "start": "1981-06-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02469"
+    }
+  },
+  "C2004A02490": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Broadcasting and Television Amendment Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Broadcasting and Television Amendment Act 1982",
+            "number": 154,
+            "optionalSeriesNumber": null,
+            "provisions": "s 22",
+            "seriesType": "Act",
+            "titleId": "C2004A02713",
+            "year": 1982
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 22 of the [Broadcasting and Television Amendment Act 1982](/C2004A02713)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-12-31T00:00:00",
+      "start": "1982-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02490"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1981-12-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Broadcasting and Television Amendment Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02490",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-06-24T00:00:00",
+      "start": "1981-06-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02490"
+    }
+  },
+  "C2004A02498": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Remuneration and Allowances Amendment Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1985",
+            "number": 193,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03232",
+            "year": 1985
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 2) 1985](/C2004A03232)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-12-16T00:00:00",
+      "start": "1985-12-16T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02498"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1985-12-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Remuneration and Allowances Amendment Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02498",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-01-01T00:00:00",
+      "start": "1981-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02498"
+    }
+  },
+  "C2004A02553": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Amendments) Act 1981",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Amendments) Act (No. 2) 1982",
+            "number": 80,
+            "optionalSeriesNumber": null,
+            "provisions": "s 260, 261",
+            "seriesType": "Act",
+            "titleId": "C2004A02639",
+            "year": 1982
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 260, 261 of the [Statute Law (Miscellaneous Amendments) Act (No. 2) 1982](/C2004A02639)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-12-30T00:00:00",
+      "start": "1981-12-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02553"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1981-12-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Amendments) Act 1981",
+      "reasons": [],
+      "registerId": "C2004A02553",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-06-26T00:00:00",
+      "start": "1981-06-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02553"
+    }
+  },
+  "C2004A02585": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Amendments) Act (No. 1) 1982",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1983",
+            "number": 91,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A02808",
+            "year": 1983
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 2) 1983](/C2004A02808)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1983-12-20T00:00:00",
+      "start": "1983-12-20T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02585"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1982-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Amendments) Act (No. 1) 1982",
+      "reasons": [],
+      "registerId": "C2004A02585",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1979-07-01T00:00:00",
+      "start": "1979-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02585"
+    }
+  },
+  "C2004A02639": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Amendments) Act (No. 2) 1982",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1983",
+            "number": 39,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A02756",
+            "year": 1983
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 1) 1983](/C2004A02756)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-10-20T00:00:00",
+      "start": "1982-10-20T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02639"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1982-10-20T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Amendments) Act (No. 2) 1982",
+      "reasons": [],
+      "registerId": "C2004A02639",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1972-06-02T00:00:00",
+      "start": "1972-06-02T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02639"
+    }
+  },
+  "C2004A02670": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Public Service Acts Amendment Act 1982",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Public Service Reform Act 1984",
+            "number": 63,
+            "optionalSeriesNumber": null,
+            "provisions": "s 113-124",
+            "seriesType": "Act",
+            "titleId": "C2004A02927",
+            "year": 1984
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 113-124 of the [Public Service Reform Act 1984](/C2004A02927)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-06-25T00:00:00",
+      "start": "1984-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02670"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1982-11-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Public Service Acts Amendment Act 1982",
+      "reasons": [],
+      "registerId": "C2004A02670",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1981-03-15T00:00:00",
+      "start": "1981-03-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02670"
+    }
+  },
+  "C2004A02756": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Federal Police Amendment Act 1984",
+            "number": 117,
+            "optionalSeriesNumber": null,
+            "provisions": "s 19(10)",
+            "seriesType": "Act",
+            "titleId": "C2004A02981",
+            "year": 1984
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 19(10) of the [Australian Federal Police Amendment Act 1984](/C2004A02981)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-10-20T00:00:00",
+      "start": "1984-10-20T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02756"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1982-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1983",
+      "reasons": [],
+      "registerId": "C2004A02756",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1978-07-01T00:00:00",
+      "start": "1978-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02756"
+    }
+  },
+  "C2004A02787": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Repatriation Legislation Amendment Act 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Entitlements Act 1986",
+            "number": 27,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03268",
+            "year": 1986
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Veterans' Entitlements Act 1986](/C2004A03268)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-22T00:00:00",
+      "start": "1986-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02787"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1986-05-22T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Repatriation Legislation Amendment Act 1983",
+      "reasons": [],
+      "registerId": "C2004A02787",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1983-10-24T00:00:00",
+      "start": "1983-10-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02787"
+    }
+  },
+  "C2004A02791": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Parliamentary Contributory Superannuation Amendment Act 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Laws Amendment Act 1994",
+            "number": 96,
+            "optionalSeriesNumber": null,
+            "provisions": "s 42-45",
+            "seriesType": "Act",
+            "titleId": "C2004A04769",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 42-45 of the [Superannuation Laws Amendment Act 1994](/C2004A04769)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-07-01T00:00:00",
+      "start": "1994-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02791"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Parliamentary Contributory Superannuation Amendment Act 1983",
+      "reasons": [],
+      "registerId": "C2004A02791",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1982-06-04T00:00:00",
+      "start": "1982-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02791"
+    }
+  },
+  "C2004A02808": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Industry, Technology and Commerce Legislation Amendment Act 1989",
+            "number": 91,
+            "optionalSeriesNumber": null,
+            "provisions": "s 28, sch 2",
+            "seriesType": "Act",
+            "titleId": "C2004A03839",
+            "year": 1989
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 28, sch 2 of the [Industry, Technology and Commerce Legislation Amendment Act 1989](/C2004A03839)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-06-27T00:00:00",
+      "start": "1989-06-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02808"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-10-20T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1983",
+      "reasons": [],
+      "registerId": "C2004A02808",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1934-01-01T00:00:00",
+      "start": "1934-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02808"
+    }
+  },
+  "C2004A02825": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Companies and Securities Legislation (Miscellaneous Amendments) Act 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Companies and Securities Legislation (Miscellaneous Amendments) Act 1985",
+            "number": 192,
+            "optionalSeriesNumber": null,
+            "provisions": "s 152, 153",
+            "seriesType": "Act",
+            "titleId": "C2004A03231",
+            "year": 1985
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 152, 153 of the [Companies and Securities Legislation (Miscellaneous Amendments) Act 1985](/C2004A03231)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-01-01T00:00:00",
+      "start": "1984-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02825"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-01-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Companies and Securities Legislation (Miscellaneous Amendments) Act 1983",
+      "reasons": [],
+      "registerId": "C2004A02825",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1983-12-08T00:00:00",
+      "start": "1983-12-08T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02825"
+    }
+  },
+  "C2004A02846": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Insurance Amendment Act 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Insurance Legislation Amendment Act 1989",
+            "number": 16,
+            "optionalSeriesNumber": null,
+            "provisions": "s 7, 8",
+            "seriesType": "Act",
+            "titleId": "C2004A03764",
+            "year": 1989
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 7, 8 of the [Insurance Legislation Amendment Act 1989](/C2004A03764)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-05-18T00:00:00",
+      "start": "1989-05-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02846"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-01-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Insurance Amendment Act 1983",
+      "reasons": [],
+      "registerId": "C2004A02846",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1983-12-22T00:00:00",
+      "start": "1983-12-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02846"
+    }
+  },
+  "C2004A02864": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Postal and Telecommunications Amendment Act 1983",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 1) 1984",
+            "number": 72,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, the sch (insofar as it applies to the amendment of the Postal and Telecommunications Amendment Act 1983)",
+            "seriesType": "Act",
+            "titleId": "C2004A02936",
+            "year": 1984
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, the sch (insofar as it applies to the amendment of the Postal and Telecommunications Amendment Act 1983) of the [Statute Law (Miscellaneous Provisions) Act (No. 1) 1984](/C2004A02936)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-01-19T00:00:00",
+      "start": "1984-01-19T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02864"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-01-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Postal and Telecommunications Amendment Act 1983",
+      "reasons": [],
+      "registerId": "C2004A02864",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1983-12-22T00:00:00",
+      "start": "1983-12-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02864"
+    }
+  },
+  "C2004A02883": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Quarantine Amendment Act 1984",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1984",
+            "number": 165,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, 4, sch 1, 2 (insofar as they apply to amendments of the Quarantine Amendment Act 1984)",
+            "seriesType": "Act",
+            "titleId": "C2004A03029",
+            "year": 1984
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, 4, sch 1, 2 (insofar as they apply to amendments of the Quarantine Amendment Act 1984) of the [Statute Law (Miscellaneous Provisions) Act (No. 2) 1984](/C2004A03029)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-04-26T00:00:00",
+      "start": "1984-04-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02883"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1984-04-26T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Quarantine Amendment Act 1984",
+      "reasons": [],
+      "registerId": "C2004A02883",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-04-26T00:00:00",
+      "start": "1984-04-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02883"
+    }
+  }
+}

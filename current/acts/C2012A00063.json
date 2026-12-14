@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 99611,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 65441,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a7744698a582ff7284c8b40ad94155e6a3e17b183963313cc6e2094cb5a8bdf6"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "9832abc845c81f14c534e5eae1b93264fb6c7d1cefe495da89a5f9484217c8cd"
+          },
+          {
+            "bytes": 788578,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fb812b4926c07f430001f16a1fadf40b93939ed8efbb8354ac03f55187f06fbd"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29268,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7aa3049526825091ee64a746151a32adcb859ae521062e627d1c81bda23a316b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "76214c773462af3871069ad877dbfa6a5fbad5d215a1c15c1258e82185fc1f7f",
+        "spine": [
+          {
+            "bytes": 788578,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fb812b4926c07f430001f16a1fadf40b93939ed8efbb8354ac03f55187f06fbd"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00277',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:05+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-11T13:41:05.1813192",
+        "registerId": "C2026C00277",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 99611,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2012A00063",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "My Health Records Act 2012",
+    "registerId": "C2026C00277",
+    "registeredAt": "2026-07-11T13:41:05.1813192",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00063"
+  }
+}

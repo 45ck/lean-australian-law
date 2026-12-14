@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 61659,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 45589,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c885db7d9f0974d67b7972ec7ccd3b62f521d0d25d2da6f3d1c20e412e8b2ddd"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "06c4bc726437d8ceea7404cbf38b82ceed942bd752cd885462f641ca3a58e169"
+          },
+          {
+            "bytes": 387391,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e8430afb007b1d4da923c45f5b8c710c21429f5859aa07bcdd27c57fb01568af"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 28874,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0abd1eb5f80fdbffc782564518d1d94dfa59c8074fe53390d70e1b630402ac59"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a0bece665fe40c57381022d8d941adaab43a08ebc32333804e49ac853dae4dbd",
+        "spine": [
+          {
+            "bytes": 387391,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e8430afb007b1d4da923c45f5b8c710c21429f5859aa07bcdd27c57fb01568af"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00422',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:28+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-30T12:26:28.2925465",
+        "registerId": "C2026C00422",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 61659,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A05062",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Airports (Transitional) Act 1996",
+    "registerId": "C2026C00422",
+    "registeredAt": "2026-09-30T12:26:28.2925465",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05062"
+  }
+}

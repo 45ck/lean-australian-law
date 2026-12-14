@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41024,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1889,
+            "path": "OEBPS/document.ncx",
+            "sha256": "617a0a4323e430ccc10306441fd926ce981ed985d7aeeb368b23c19a811ac7cd"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "1a3d577ad7f58da5b51722b61f48a19a30b6fe5f54a9ada74f1ba46cf347587a"
+          },
+          {
+            "bytes": 13197,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cba0996392a4815c04c9551af125ea34c6dda328ce5d09f8ed2d90b381aa45cd"
+          },
+          {
+            "bytes": 17381,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "492cd559ea52e5cd21fce72b3daf228bba850a766a3f5771ed52c3308c4e672e"
+          },
+          {
+            "bytes": 18132,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "3f39a431b64fd6bc07f7a988c0bda5584b8bfaae87116e8e9667ff8cbe3d1de0"
+          },
+          {
+            "bytes": 28858,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b56aa505aeb8293f313bb2feab27db9131d41565121037307d625e68a7307f71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a6ffd4449b59df288b2ff1c7d54a17ef73c93f3c813482b6016d72727388939e",
+        "spine": [
+          {
+            "bytes": 13197,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cba0996392a4815c04c9551af125ea34c6dda328ce5d09f8ed2d90b381aa45cd"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00109',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:09:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-12-07T18:29:33.7211349",
+        "registerId": "C2026A00109",
+        "retrospectiveStart": "2026-11-26T00:00:00",
+        "sizeInBytes": 41024,
+        "start": "2026-11-26T00:00:00",
+        "titleId": "C2026A00109",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Therapeutic Goods (Charges) Amendment Act 2026",
+    "registerId": "C2026A00109",
+    "registeredAt": "2026-11-30T13:45:35.7602426",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-26T00:00:00",
+    "start": "2026-11-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00109"
+  }
+}

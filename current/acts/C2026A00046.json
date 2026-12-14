@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42796,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2179,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5570febd34f3f80e4e5795dbba809c9e682022429fe9c79c02982ca9ef4c4f9d"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "e7021147fa49e8caa736e504cd5027bee25f04f1dc56c5ecf1faa5127801bc7c"
+          },
+          {
+            "bytes": 32273,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "79d7fcbd3c61b98f52abc3889b118acc8f7a253151cd3c59f22da4870cd822b3"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 28857,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b9487ba36791543d345a899d38ad4a1a89bfa6a3baa6a7432e33c7e6c48ef75b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5da878ab97e09b5155962333eb60da900b19c46eab412f44c56054e54ce748e5",
+        "spine": [
+          {
+            "bytes": 32273,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "79d7fcbd3c61b98f52abc3889b118acc8f7a253151cd3c59f22da4870cd822b3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00046',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:07:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-10-29T10:03:30.0770421",
+        "registerId": "C2026A00046",
+        "retrospectiveStart": "2026-05-20T00:00:00",
+        "sizeInBytes": 42796,
+        "start": "2026-05-20T00:00:00",
+        "titleId": "C2026A00046",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Public and Educational Lending Rights (Better Income for Authors) Consequential Amendments and Transitional Provisions Act 2026",
+    "registerId": "C2026A00046",
+    "registeredAt": "2026-05-22T12:38:50.8685832",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-05-20T00:00:00",
+    "start": "2026-05-20T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00046"
+  }
+}

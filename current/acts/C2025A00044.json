@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 40922,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1843,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e9cd0f29e44a5ac1ebd12d434bd8df5298962e53b63ce8f5a4653a271b9e9e85"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "343f1c2c948492fb9aba98fad1534839513a49dbd295417ab35d062265f04455"
+          },
+          {
+            "bytes": 14985,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9cf68f1eb404e9fc32460eac9b21c6c36a720a67b86994b3af2516ed186e4d6a"
+          },
+          {
+            "bytes": 17361,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "4585c977bbb3713e269937e6959c676ca7979ac58cb32e29cb04f695e8a12f73"
+          },
+          {
+            "bytes": 18009,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "21dd188ba5676b171bfc62a87731bb4ed42286ee3442fcbf69ff51b7225136cb"
+          },
+          {
+            "bytes": 29077,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "964c9692808169ac818af91b4afbfb582ea9077e51e3df8833c91540f7a81d61"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1ec3cc952ab1bfa46d096b20ba2994d8054bda0153d677169ede73f3a05028ee",
+        "spine": [
+          {
+            "bytes": 14985,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9cf68f1eb404e9fc32460eac9b21c6c36a720a67b86994b3af2516ed186e4d6a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00044',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:05:10+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-09-08T16:43:15.7488043",
+        "registerId": "C2025A00044",
+        "retrospectiveStart": "2025-09-05T00:00:00",
+        "sizeInBytes": 40922,
+        "start": "2025-09-05T00:00:00",
+        "titleId": "C2025A00044",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Pacific Banking Guarantee Act 2025",
+    "registerId": "C2025A00044",
+    "registeredAt": "2025-09-08T16:43:15.7488043",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-09-05T00:00:00",
+    "start": "2025-09-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00044"
+  }
+}

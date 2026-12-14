@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 234175,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 164118,
+            "path": "OEBPS/document.ncx",
+            "sha256": "dfb84f6c13d4f40df6463618d256c741afa499fe3d517f01768f616e92a1bd56"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "358b2c448201b9306fbdf18262d3137946953c0f1de21f0fcadb9c4bcfed299a"
+          },
+          {
+            "bytes": 2426160,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f5d1bedf408a786d25e8acbb6ab635350ebf9969df854af0030484811ffd4726"
+          },
+          {
+            "bytes": 18444,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "77f09d9453ba7e742d8fe6216df327fff0de7b23fbad02f755f242b94985772f"
+          },
+          {
+            "bytes": 29341,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "c886880bd386d71b52f2ef201a239505a4d721b1e732ae802ae2d6ba698d023d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "52c5ffab4d14a0c2263a5704a77569437188fa72066458e785dcd25cc63698b5",
+        "spine": [
+          {
+            "bytes": 2426160,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f5d1bedf408a786d25e8acbb6ab635350ebf9969df854af0030484811ffd4726"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00436',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:15:59+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-02T13:50:11.0277527",
+        "registerId": "C2026C00436",
+        "retrospectiveStart": "2026-09-29T00:00:00",
+        "sizeInBytes": 234175,
+        "start": "2026-09-29T00:00:00",
+        "titleId": "C1903A00020",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-01-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Defence Act 1903",
+    "registerId": "C2026C00436",
+    "registeredAt": "2026-10-02T13:50:11.0277527",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-29T00:00:00",
+    "start": "2026-09-29T00:00:00",
+    "status": "InForce",
+    "titleId": "C1903A00020"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 69434,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 34529,
+            "path": "OEBPS/document.ncx",
+            "sha256": "44b3bb56b63fe00d338fdbc0559248f028c6b4c51e0522f81aa528328aef7c1a"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "b525aea22a291737c7e71d4216539225e013d514b9f7b9b378ba085b7cf791ec"
+          },
+          {
+            "bytes": 464090,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4ae61f9264872dd7802822f4b6ee5131d8f91a50db92f2e3c8ba57a618949d48"
+          },
+          {
+            "bytes": 18325,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "2a217bc59dac6ee948257d0e89a6f5f461fc0226128855c40f5196e52da6c1fa"
+          },
+          {
+            "bytes": 29131,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e29d3b2a20249d317f21df49224a08e1c70b865d0e74a9156dfbb9eccb24888c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "173be1b65ace409259636361ca01183bdcdb9dfb0d4595ca33836b0152ce21e3",
+        "spine": [
+          {
+            "bytes": 464090,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4ae61f9264872dd7802822f4b6ee5131d8f91a50db92f2e3c8ba57a618949d48"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00334',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:55+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-24T16:42:53.6135143",
+        "registerId": "C2026C00334",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 69434,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2011A00126",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Business Names Registration Act 2011",
+    "registerId": "C2026C00334",
+    "registeredAt": "2026-07-24T16:42:53.6135143",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2011A00126"
+  }
+}

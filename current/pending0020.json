@@ -1,0 +1,1081 @@
+{
+  "C1973A00018": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Commonwealth Banks Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Commonwealth Banks Act (No. 2) 1973",
+            "number": 117,
+            "optionalSeriesNumber": null,
+            "provisions": "s 1(3)",
+            "seriesType": "Act",
+            "titleId": "C1973A00117",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 1(3) of the [Commonwealth Banks Act (No. 2) 1973](/C1973A00117)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-10-26T00:00:00",
+      "start": "1973-10-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00018"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-10-26T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Commonwealth Banks Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00018",
+      "registeredAt": "2010-09-13T15:07:54",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-04-11T00:00:00",
+      "start": "1973-04-11T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00018"
+    }
+  },
+  "C1973A00037": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Prices Justification Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Prices Justification Amendment Act 1979",
+            "number": 24,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3-14",
+            "seriesType": "Act",
+            "titleId": "C2004A02034",
+            "year": 1979
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3-14 of the [Prices Justification Amendment Act 1979](/C2004A02034)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1979-05-30T00:00:00",
+      "start": "1979-05-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00037"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Prices Justification Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00037",
+      "registeredAt": "2010-09-16T12:13:03",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-06-01T00:00:00",
+      "start": "1973-06-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00037"
+    }
+  },
+  "C1973A00092": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Australian National Airlines Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00092"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Australian National Airlines Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00092",
+      "registeredAt": "2010-09-15T09:14:24",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-08-24T00:00:00",
+      "start": "1973-08-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00092"
+    }
+  },
+  "C1973A00094": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Parliamentary Proceedings Broadcasting Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00094"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Parliamentary Proceedings Broadcasting Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00094",
+      "registeredAt": "2010-09-15T09:25:35",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-08-30T00:00:00",
+      "start": "1973-08-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00094"
+    }
+  },
+  "C1973A00116": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Banking Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Banking Act (No. 2) 1973",
+            "number": 193,
+            "optionalSeriesNumber": null,
+            "provisions": "s 1(3)",
+            "seriesType": "Act",
+            "titleId": "C1973A00193",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 1(3) of the [Banking Act (No. 2) 1973](/C1973A00193)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-17T00:00:00",
+      "start": "1973-12-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00116"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-17T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Banking Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00116",
+      "registeredAt": "2010-09-15T11:09:24",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-10-26T00:00:00",
+      "start": "1973-10-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00116"
+    }
+  },
+  "C1973A00117": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Commonwealth Banks Act (No. 2) 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00117"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Commonwealth Banks Act (No. 2) 1973",
+      "reasons": [],
+      "registerId": "C1973A00117",
+      "registeredAt": "2010-09-15T11:12:53",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-10-26T00:00:00",
+      "start": "1973-10-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00117"
+    }
+  },
+  "C1973A00118": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Reserve Bank Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00118"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Reserve Bank Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00118",
+      "registeredAt": "2010-09-15T13:37:51",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1971-03-22T00:00:00",
+      "start": "1971-03-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00118"
+    }
+  },
+  "C1973A00127": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "States Grants (Home Care) Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00127"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "States Grants (Home Care) Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00127",
+      "registeredAt": "2010-09-15T13:59:52",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-08-14T00:00:00",
+      "start": "1973-08-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00127"
+    }
+  },
+  "C1973A00129": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Delivered Meals Subsidy Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1973",
+            "number": 216,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C1973A00216",
+            "year": 1973
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law Revision Act 1973](/C1973A00216)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-12-31T00:00:00",
+      "start": "1973-12-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00129"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Delivered Meals Subsidy Act 1973",
+      "reasons": [],
+      "registerId": "C1973A00129",
+      "registeredAt": "2010-09-15T14:04:37",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-11-13T00:00:00",
+      "start": "1973-11-13T00:00:00",
+      "status": "InForce",
+      "titleId": "C1973A00129"
+    }
+  },
+  "C2004A00035": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Parliamentary and Judicial Retiring Allowances Act 1973",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Commonwealth Superannuation Schemes Amendment Act 1992",
+            "number": 185,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A04476",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, the sch of the [Commonwealth Superannuation Schemes Amendment Act 1992](/C2004A04476)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1993-06-25T00:00:00",
+      "start": "1993-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00035"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1973-12-31T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Parliamentary and Judicial Retiring Allowances Act 1973",
+      "reasons": [],
+      "registerId": "C2004A00035",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1973-06-08T00:00:00",
+      "start": "1973-06-08T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00035"
+    }
+  },
+  "C2004A00148": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Repatriation Acts Amendment Act 1974",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Entitlements Act 1986",
+            "number": 27,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03268",
+            "year": 1986
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Veterans' Entitlements Act 1986](/C2004A03268)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-22T00:00:00",
+      "start": "1986-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00148"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1986-05-22T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Repatriation Acts Amendment Act 1974",
+      "reasons": [],
+      "registerId": "C2004A00148",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1974-10-31T00:00:00",
+      "start": "1974-10-31T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00148"
+    }
+  },
+  "C2004A00485": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection Reform Act 2025",
+            "number": 68,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 3, 4, 6, 7, 9, 10, 12, 13, 15, 16, 18, 19, 21, 22, 24, 25, 27-31, 33-39, 41, 42, 44, 45, 47, 48, 50, 51, 53, 54, 56, 57, 59, 60, 62, 63, 65, 67, 69, 70, 72, 73, 75-77, 115, 134, 136, 153, 154, 161, 162, 170-173, 189, 190, 191 [partial], 192, 193, 193A, 194, 196-200, 202, 203, 203A-203G, 204-215, 217-224, 224A, 225-235, 235A, 236-239, 241-244, 246-252, 254, 255, 283-286, 287 [partial], 291, 299-301, 301A, 302, 304, 306-314, 316, 318-322, 323 [partial], 449-474, 553, 573, 574 [partial], 577-582, 587, 589 [partial], 591 [partial], 594, 595, 596 [partial], 604 [partial], 605, 608 [partial], 612 [partial], 614 [partial], 615, 616 [partial], 618 [partial])",
+            "seriesType": "Act",
+            "titleId": "C2025A00068",
+            "year": 2025
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 3, 4, 6, 7, 9, 10, 12, 13, 15, 16, 18, 19, 21, 22, 24, 25, 27-31, 33-39, 41, 42, 44, 45, 47, 48, 50, 51, 53, 54, 56, 57, 59, 60, 62, 63, 65, 67, 69, 70, 72, 73, 75-77, 115, 134, 136, 153, 154, 161, 162, 170-173, 189, 190, 191 [partial], 192, 193, 193A, 194, 196-200, 202, 203, 203A-203G, 204-215, 217-224, 224A, 225-235, 235A, 236-239, 241-244, 246-252, 254, 255, 283-286, 287 [partial], 291, 299-301, 301A, 302, 304, 306-314, 316, 318-322, 323 [partial], 449-474, 553, 573, 574 [partial], 577-582, 587, 589 [partial], 591 [partial], 594, 595, 596 [partial], 604 [partial], 605, 608 [partial], 612 [partial], 614 [partial], 615, 616 [partial], 618 [partial]) of the [Environment Protection Reform Act 2025](/C2025A00068)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00485"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection Reform Act 2025",
+            "number": 68,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 2A, 78-114, 115A-115G, 116-118, 118A, 119-133, 135, 137-152, 155, 158-160, 163, 165-169, 169A, 174-177, 179-186, 188, 191 [partial], 195, 201, 216, 253, 294, 305, 323 [partial], 324-431, 446, 475-552, 567, 568, 572, 585, 586, 587A, 588, 589 [partial], 590, 591 [partial] 592, 593, 596 [partial], 604 [partial], 606, 607, 608 [partial], 609-611, 612 [partial], 614 [partial], 616 [partial], 617, 618 [partial], 638-674)",
+            "seriesType": "Act",
+            "titleId": "C2025A00068",
+            "year": 2025
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 2A, 78-114, 115A-115G, 116-118, 118A, 119-133, 135, 137-152, 155, 158-160, 163, 165-169, 169A, 174-177, 179-186, 188, 191 [partial], 195, 201, 216, 253, 294, 305, 323 [partial], 324-431, 446, 475-552, 567, 568, 572, 585, 586, 587A, 588, 589 [partial], 590, 591 [partial] 592, 593, 596 [partial], 604 [partial], 606, 607, 608 [partial], 609-611, 612 [partial], 614 [partial], 616 [partial], 617, 618 [partial], 638-674) of the [Environment Protection Reform Act 2025](/C2025A00068)"
+        }
+      ],
+      "registerId": "C2026C00369",
+      "registeredAt": "2026-09-02T15:37:49.3325843",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-08-24T00:00:00",
+      "start": "2026-08-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00485"
+    }
+  },
+  "C2004A00818": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-04-08T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Corporations Act 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Strengthening Financial Systems and Other Measures) Act 2025",
+            "number": 72,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-75)",
+            "seriesType": "Act",
+            "titleId": "C2025A00072",
+            "year": 2025
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-75) of the [Treasury Laws Amendment (Strengthening Financial Systems and Other Measures) Act 2025](/C2025A00072)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-04T00:00:00",
+      "start": "2026-12-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00818"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Corporations Act 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Financial Reporting System Reform) Act 2026",
+            "number": 61,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 24-38)",
+            "seriesType": "Act",
+            "titleId": "C2026A00061",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 24-38) of the [Treasury Laws Amendment (Financial Reporting System Reform) Act 2026](/C2026A00061)"
+        }
+      ],
+      "registerId": "C2026C00545",
+      "registeredAt": "2026-12-11T09:47:24.0932839",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00818"
+    }
+  },
+  "C2004A00884": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Treasury Legislation Amendment (Application of Criminal Code) Act (No. 3) 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Legislation Amendment (Application of Criminal Code) Act (No. 2) 2001",
+            "number": 146,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 10)",
+            "seriesType": "Act",
+            "titleId": "C2004A00922",
+            "year": 2001
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 10) of the [Treasury Legislation Amendment (Application of Criminal Code) Act (No. 2) 2001](/C2004A00922)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2001-12-15T00:00:00",
+      "start": "2001-12-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00884"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2001-12-15T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Treasury Legislation Amendment (Application of Criminal Code) Act (No. 3) 2001",
+      "reasons": [],
+      "registerId": "C2004A00884",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2001-09-18T00:00:00",
+      "start": "2001-09-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A00884"
+    }
+  },
+  "C2004A01122": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 1) 2003",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 2) 2004",
+            "number": 139,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 3 (item 7)",
+            "seriesType": "Act",
+            "titleId": "C2004A01374",
+            "year": 2004
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 3 (item 7) of the [Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 2) 2004](/C2004A01374)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2004-04-28T00:00:00",
+      "start": "2004-04-28T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01122"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2004-04-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 1) 2003",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 2) 2004",
+            "number": 139,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 3 (items 1-6)",
+            "seriesType": "Act",
+            "titleId": "C2004A01374",
+            "year": 2004
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 3 (items 1-6) of the [Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 2) 2004](/C2004A01374)"
+        }
+      ],
+      "registerId": "C2004C01404",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2003-05-02T00:00:00",
+      "start": "2003-05-02T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01122"
+    }
+  },
+  "C2004A01463": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Amendment Act 1976",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Acts Amendment Act 1978",
+            "number": 17,
+            "optionalSeriesNumber": null,
+            "provisions": "s 82",
+            "seriesType": "Act",
+            "titleId": "C2004A01816",
+            "year": 1978
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 82 of the [Superannuation Acts Amendment Act 1978](/C2004A01816)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1976-07-01T00:00:00",
+      "start": "1976-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01463"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1976-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Amendment Act 1976",
+      "reasons": [],
+      "registerId": "C2004A01463",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1974-06-29T00:00:00",
+      "start": "1974-06-29T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01463"
+    }
+  },
+  "C2004A01500": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Papua New Guinea (Staffing Assistance) Termination Act 1976",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Administrative Changes (Consequential Provisions) Act 1978",
+            "number": 36,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(2), sch 2",
+            "seriesType": "Act",
+            "titleId": "C2004A01835",
+            "year": 1978
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(2), sch 2 of the [Administrative Changes (Consequential Provisions) Act 1978](/C2004A01835)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1978-06-12T00:00:00",
+      "start": "1978-06-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01500"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1978-06-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Papua New Guinea (Staffing Assistance) Termination Act 1976",
+      "reasons": [],
+      "registerId": "C2004A01500",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1976-06-09T00:00:00",
+      "start": "1976-06-09T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01500"
+    }
+  },
+  "C2004A01749": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Remuneration and Allowances Amendment Act 1977",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law (Miscellaneous Provisions) Act (No. 2) 1985",
+            "number": 193,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03232",
+            "year": 1985
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Statute Law (Miscellaneous Provisions) Act (No. 2) 1985](/C2004A03232)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1985-12-16T00:00:00",
+      "start": "1985-12-16T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01749"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1985-12-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Remuneration and Allowances Amendment Act 1977",
+      "reasons": [],
+      "registerId": "C2004A01749",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1977-06-01T00:00:00",
+      "start": "1977-06-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A01749"
+    }
+  },
+  "C2004A02028": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Repatriation Acts Amendment Act 1979",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Entitlements Act 1986",
+            "number": 27,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A03268",
+            "year": 1986
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Veterans' Entitlements Act 1986](/C2004A03268)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-22T00:00:00",
+      "start": "1986-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02028"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1981-10-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Repatriation Acts Amendment Act 1979",
+      "reasons": [],
+      "registerId": "C2004A02028",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1979-03-28T00:00:00",
+      "start": "1979-03-28T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02028"
+    }
+  },
+  "C2004A02124": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Telecommunications (Interception and Access) Act 1979",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Counter-Terrorism Legislation Amendment Act 2026",
+            "number": 105,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 50, 51, 58, 59), sch 4 (items 5-8, 35-56)",
+            "seriesType": "Act",
+            "titleId": "C2026A00105",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 50, 51, 58, 59), sch 4 (items 5-8, 35-56) of the [Counter-Terrorism Legislation Amendment Act 2026](/C2026A00105)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-06T00:00:00",
+      "start": "2026-12-06T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02124"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-06T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Telecommunications (Interception and Access) Act 1979",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Crimes and Other Legislation Amendment (Omnibus No. 1) Act 2026",
+            "number": 70,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 5 (items 1-18)",
+            "seriesType": "Act",
+            "titleId": "C2026A00070",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 5 (items 1-18) of the [Crimes and Other Legislation Amendment (Omnibus No. 1) Act 2026](/C2026A00070)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Combatting Illicit Tobacco Act 2026",
+            "number": 82,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (item 1)",
+            "seriesType": "Act",
+            "titleId": "C2026A00082",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (item 1) of the [Combatting Illicit Tobacco Act 2026](/C2026A00082)"
+        }
+      ],
+      "registerId": "C2026C00372",
+      "registeredAt": "2026-09-03T14:47:48.9498962",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-08-27T00:00:00",
+      "start": "2026-08-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A02124"
+    }
+  }
+}

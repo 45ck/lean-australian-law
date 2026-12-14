@@ -1,0 +1,105 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 81440,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 43910,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5ba0ff1cf13c8e06947d34ea88790f0d675d85d20e6138a3b814eb02c256fbb9"
+          },
+          {
+            "bytes": 1372,
+            "path": "OEBPS/document.opf",
+            "sha256": "3225aa5ba7b08b64d2bc11891dd094ccb308d96b3f508134baff1d07be1b97ca"
+          },
+          {
+            "bytes": 523842,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "160ab9c7b6ec293fec115aa88b7c82bef9ae28897cc19efc64f0fcaab42fbf59"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 1590,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "822e456898669c1e1ca02b62ae9230b5628e09f79c2341e55e4212dde759d518"
+          },
+          {
+            "bytes": 1486,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "ae8f1fb980b9c223e68b8f66ad0c8dc59e51935870dab7f5d34dca51cfc6e721"
+          },
+          {
+            "bytes": 3593,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "be10e6c4142304d4c5b92bd910dfd010ff0e4cdc64daf79d8716f695d2080356"
+          },
+          {
+            "bytes": 28868,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e46c3719bde3e8b38d9c5ae28e9419eae74d036b8af9c661096c165e94d3820d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2e02d6f8fbcdea09d10d2007c11aafb29a8280b15930840e28b4107f9865ea26",
+        "spine": [
+          {
+            "bytes": 523842,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "160ab9c7b6ec293fec115aa88b7c82bef9ae28897cc19efc64f0fcaab42fbf59"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00149',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-17T16:11:39.7483170",
+        "registerId": "C2026C00149",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 81440,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2004A00452",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "A New Tax System (Wine Equalisation Tax) Act 1999",
+    "registerId": "C2026C00149",
+    "registeredAt": "2026-04-17T16:11:39.7483170",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00452"
+  }
+}

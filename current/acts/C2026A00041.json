@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 55905,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11303,
+            "path": "OEBPS/document.ncx",
+            "sha256": "68c66ca107913a66ad2f912efd4b801423e30960d9eb814b59c9c8ec0baceb41"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "a4f7535c54b85e73a6eb16fefb33357df8f61e9d44482d58254c255591727cd0"
+          },
+          {
+            "bytes": 160100,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7d7f9a3ef3313908b2617c9c60cc370d825f46123ffe9cf199dd526e0f6a8b0f"
+          },
+          {
+            "bytes": 17313,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "1b65fff8f5edd5def1682400c31ac859150cd06dad676bed7f46375864a63455"
+          },
+          {
+            "bytes": 18069,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "7d0b6d0815a834a8bc03ad1ee81c09b5fd0b837a7eca794da30c4df5c878caff"
+          },
+          {
+            "bytes": 29063,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "704b8aa7e89521ee089cc1b6b5a9f9208fc5f178485d621c3d36279f452f7be4"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "293e7673359de70b766846109fd8de8a8f46ae23333646ad728b59207dd1ac91",
+        "spine": [
+          {
+            "bytes": 160100,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7d7f9a3ef3313908b2617c9c60cc370d825f46123ffe9cf199dd526e0f6a8b0f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00041',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:07:36+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-04-20T13:35:34.1182902",
+        "registerId": "C2026A00041",
+        "retrospectiveStart": "2026-04-08T00:00:00",
+        "sizeInBytes": 55905,
+        "start": "2026-04-08T00:00:00",
+        "titleId": "C2026A00041",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Disability Insurance Scheme Amendment (Integrity and Safeguarding) Act 2026",
+    "registerId": "C2026A00041",
+    "registeredAt": "2026-04-10T15:04:53.1701679",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-08T00:00:00",
+    "start": "2026-04-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00041"
+  }
+}

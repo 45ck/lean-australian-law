@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 56539,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 22908,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0a3a825d939e385012c3b2d8c39b3628954527e52111f1fcf50795485c124e39"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "539b78d1ec39c0528876d4faa9ce01d3da7241292566727a65065200de28b888"
+          },
+          {
+            "bytes": 354275,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "40f0dcc9ccf48f1e351062cdc02d0f897e1f2511fffb11e2ecc320fb6ea90770"
+          },
+          {
+            "bytes": 17880,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "87478032be82dcaf2b6d5f235d9df0c736e81bcbc30eb1b5e750c2e1fd79a06f"
+          },
+          {
+            "bytes": 29049,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d99c4b214f7e85933be8f633367588ca1385c118ff31848d6b35b63a25a6c60e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "849dbbd2504a0b64fbf67bcf7f7a9216c74b14f2fd388f4fd1158022a8d04c54",
+        "spine": [
+          {
+            "bytes": 354275,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "40f0dcc9ccf48f1e351062cdc02d0f897e1f2511fffb11e2ecc320fb6ea90770"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00628',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:23+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-13T15:27:04.8892925",
+        "registerId": "C2025C00628",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 56539,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2004A04980",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Health and Other Services (Compensation) Act 1995",
+    "registerId": "C2025C00628",
+    "registeredAt": "2025-11-13T15:27:04.8892925",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04980"
+  }
+}

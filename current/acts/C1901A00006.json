@@ -1,0 +1,189 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 862283,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_2/image.001.png",
+          "OEBPS/document_3/image.001.png",
+          "OEBPS/document_4/image.001.png",
+          "OEBPS/document_4/image.002.png",
+          "OEBPS/document_4/image.003.png",
+          "OEBPS/document_5/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 490136,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f6c9b54561ee17b0a07e5ecbfd40d503de74b07d14303906300c272716377722"
+          },
+          {
+            "bytes": 2804,
+            "path": "OEBPS/document.opf",
+            "sha256": "d57a4a11c655ef303291863a739bc6a150eecddeecd38a4561fc79c376bd4cb0"
+          },
+          {
+            "bytes": 1808458,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "170f90f88d6bde5f929c8f8aa268f6dabaa488e7fa42681b47cb74bdcd563d74"
+          },
+          {
+            "bytes": 17949,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "3b8ac2fc36e851c66b3a5f8b4e536d66afe96bf67f8af41d1bbb9fe283425619"
+          },
+          {
+            "bytes": 2353,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "75d987c7ec4da1c3cc45df16919e731ec32b57210a19ee005528fe54e685e7b5"
+          },
+          {
+            "bytes": 29003,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "495abd2a7c61d2ddbf62c6a3c31cf891cca2e99c1dc7d36536a57c3188489c8d"
+          },
+          {
+            "bytes": 1644470,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "04a0ae7ef68717d319f20daccb812dcc979c7372e9c2e89aa076f4dd8281363e"
+          },
+          {
+            "bytes": 18142,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "c80954c9bab2cddeafe3ae446534ef3501f5432f23abfcaf81d9675d3885ab56"
+          },
+          {
+            "bytes": 29003,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "495abd2a7c61d2ddbf62c6a3c31cf891cca2e99c1dc7d36536a57c3188489c8d"
+          },
+          {
+            "bytes": 1524965,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "e468cc3b3238b587d964562748a110c4b45ac4c9b8f1ca3064d71a241a81671c"
+          },
+          {
+            "bytes": 18700,
+            "path": "OEBPS/document_3/image.001.png",
+            "sha256": "0e74161396f2b1cb3df631f255d24799877db32fd69f7dbb76aa18e6f7935653"
+          },
+          {
+            "bytes": 28848,
+            "path": "OEBPS/document_3/styles.css",
+            "sha256": "f90c6c5a87fc9db65c23c3cabd46fff7ed3fa315980068a4f2dc8fcfd57461af"
+          },
+          {
+            "bytes": 1080035,
+            "path": "OEBPS/document_4/document_4.html",
+            "sha256": "5afb3fcb9a074c57ffa8102087fadfd4de4d6783d1e10dd8e282eb10d6fe1147"
+          },
+          {
+            "bytes": 18216,
+            "path": "OEBPS/document_4/image.001.png",
+            "sha256": "689b60817703cf229fce1a01cf4bfe37071cc2562a58ad854eb175e45f9e6f72"
+          },
+          {
+            "bytes": 956,
+            "path": "OEBPS/document_4/image.002.png",
+            "sha256": "5bcaf4871c3f69af617354ae77953a48768979787d06328a26eda5fc26cd0afa"
+          },
+          {
+            "bytes": 35082,
+            "path": "OEBPS/document_4/image.003.png",
+            "sha256": "0d0feb899279e203c297d6050da9650e0144144c0f6efaf68faf495991346de1"
+          },
+          {
+            "bytes": 29059,
+            "path": "OEBPS/document_4/styles.css",
+            "sha256": "f1d7c861cc2212f3512f05bfceda13c41b23eb243d8db45980e22329a722f570"
+          },
+          {
+            "bytes": 1956112,
+            "path": "OEBPS/document_5/document_5.html",
+            "sha256": "b2b78dd93b06c75f85caeda313688ed735af67653e21237b06f2431149d9ed10"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_5/image.001.png",
+            "sha256": "f38688728490234bf974ffb96f371e58d40d83f1f126a54687030336f1ad57f1"
+          },
+          {
+            "bytes": 29040,
+            "path": "OEBPS/document_5/styles.css",
+            "sha256": "caa7815538f99cebee25b1ab0bd0184af586a1db9b841c16770c517349ca1c6f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "25a09889ccacae5695c81defe3490eabc8583302ee565625068a17ff8a67ae78",
+        "spine": [
+          {
+            "bytes": 1808458,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "170f90f88d6bde5f929c8f8aa268f6dabaa488e7fa42681b47cb74bdcd563d74"
+          },
+          {
+            "bytes": 1644470,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "04a0ae7ef68717d319f20daccb812dcc979c7372e9c2e89aa076f4dd8281363e"
+          },
+          {
+            "bytes": 1524965,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "e468cc3b3238b587d964562748a110c4b45ac4c9b8f1ca3064d71a241a81671c"
+          },
+          {
+            "bytes": 1080035,
+            "path": "OEBPS/document_4/document_4.html",
+            "sha256": "5afb3fcb9a074c57ffa8102087fadfd4de4d6783d1e10dd8e282eb10d6fe1147"
+          },
+          {
+            "bytes": 1956112,
+            "path": "OEBPS/document_5/document_5.html",
+            "sha256": "b2b78dd93b06c75f85caeda313688ed735af67653e21237b06f2431149d9ed10"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00484',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:15:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-04T12:19:52.3414117",
+        "registerId": "C2026C00484",
+        "retrospectiveStart": "2026-10-27T00:00:00",
+        "sizeInBytes": 862283,
+        "start": "2026-10-27T00:00:00",
+        "titleId": "C1901A00006",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Customs Act 1901",
+    "registerId": "C2026C00484",
+    "registeredAt": "2026-11-04T12:19:52.3414117",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-27T00:00:00",
+    "start": "2026-10-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C1901A00006"
+  }
+}

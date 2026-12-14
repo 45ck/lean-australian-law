@@ -1,0 +1,220 @@
+{
+  "catalogue_sha256": "96772de67519660f59bb9a05029dc9474831b735fa0c5cc6ccb623cfe7b9cb1b",
+  "comparison": {
+    "both": 1600,
+    "by_family": {
+      "act": {
+        "both": 861,
+        "outside": 882,
+        "outside_only": 21,
+        "twin": 904,
+        "twin_only": 43
+      },
+      "epi": {
+        "both": 189,
+        "outside": 191,
+        "outside_only": 2,
+        "twin": 195,
+        "twin_only": 6
+      },
+      "sl": {
+        "both": 550,
+        "outside": 562,
+        "outside_only": 12,
+        "twin": 793,
+        "twin_only": 243
+      }
+    },
+    "outside": 1635,
+    "outside_only": 35,
+    "twin": 1892,
+    "twin_only": 292,
+    "union": 1927
+  },
+  "departments": {
+    "department-of-climate-change-energy-the-environment-and-water": {
+      "act": 74,
+      "instruments": 71,
+      "title": "Department of Climate Change, Energy, the Environment and Water",
+      "total": 145
+    },
+    "department-of-communities-and-justice": {
+      "act": 257,
+      "instruments": 127,
+      "title": "Department of Communities and Justice",
+      "total": 384
+    },
+    "department-of-creative-industries-tourism-hospitality-and-sport": {
+      "act": 41,
+      "instruments": 27,
+      "title": "Department of Creative Industries, Tourism, Hospitality and Sport",
+      "total": 68
+    },
+    "department-of-customer-service": {
+      "act": 88,
+      "instruments": 105,
+      "title": "Department of Customer Service",
+      "total": 193
+    },
+    "department-of-education": {
+      "act": 33,
+      "instruments": 22,
+      "title": "Department of Education",
+      "total": 55
+    },
+    "department-of-planning-housing-and-infrastructure": {
+      "act": 48,
+      "instruments": 213,
+      "title": "Department of Planning, Housing and Infrastructure",
+      "total": 261
+    },
+    "department-of-primary-industries-and-regional-development": {
+      "act": 52,
+      "instruments": 43,
+      "title": "Department of Primary Industries and Regional Development",
+      "total": 95
+    },
+    "department-of-transport": {
+      "act": 27,
+      "instruments": 28,
+      "title": "Department of Transport",
+      "total": 55
+    },
+    "ministry-of-health": {
+      "act": 34,
+      "instruments": 25,
+      "title": "Ministry of Health",
+      "total": 59
+    },
+    "premiers-department": {
+      "act": 59,
+      "instruments": 38,
+      "title": "Premier’s Department",
+      "total": 97
+    },
+    "the-cabinet-office": {
+      "act": 1,
+      "instruments": 0,
+      "title": "The Cabinet Office",
+      "total": 1
+    },
+    "treasury": {
+      "act": 103,
+      "instruments": 52,
+      "title": "Treasury",
+      "total": 155
+    },
+    "unallocated": {
+      "act": 115,
+      "instruments": 2,
+      "title": "Unallocated (no administering Minister)",
+      "total": 117
+    }
+  },
+  "gazette_options_excluded": 7075,
+  "inputs": {
+    "ctr-end.html": {
+      "bytes": 10297,
+      "sha256": "c7978d7f268a031f0306bb15047799e89964c98ae4bbc6496e9802d45032c265",
+      "url": "https://cuttheredtape.au/nsw/"
+    },
+    "ctr.html": {
+      "bytes": 10297,
+      "sha256": "648e253e669702afa2373e94fd17db249eb7cd219282ce50b2292b2bd5159492",
+      "url": "https://cuttheredtape.au/nsw/"
+    },
+    "department-of-climate-change-energy-the-environment-and-water.html": {
+      "bytes": 27021,
+      "sha256": "064be30dbea96d6d9f04d75331934ebf22d0dda3f9ff5b4270a1d8b4838b77a7",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-climate-change-energy-the-environment-and-water/"
+    },
+    "department-of-communities-and-justice.html": {
+      "bytes": 57715,
+      "sha256": "33a504fb9570aa234e2368c87f29cf164f462889f65b4adcedc7b621796dcfa8",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-communities-and-justice/"
+    },
+    "department-of-creative-industries-tourism-hospitality-and-sport.html": {
+      "bytes": 15499,
+      "sha256": "f0022101799f85215e9bd173a59b877ee8d43d4f1f27760163c2d46d086355d4",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-creative-industries-tourism-hospitality-and-sport/"
+    },
+    "department-of-customer-service.html": {
+      "bytes": 32718,
+      "sha256": "f12410ddf9ac7e8e3636f6ffa6cad9cf702df7e4001f97ec88a949723a7a9b3a",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-customer-service/"
+    },
+    "department-of-education.html": {
+      "bytes": 13921,
+      "sha256": "6de12f2e2f438d58108436eba7c7dccf5b04eb481a8282a604c0b8bec663e407",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-education/"
+    },
+    "department-of-planning-housing-and-infrastructure.html": {
+      "bytes": 42765,
+      "sha256": "0db0daa42d38a83b53e6b5f6d468c19ed27d3d3a082ecf4b2290845837b20d47",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-planning-housing-and-infrastructure/"
+    },
+    "department-of-primary-industries-and-regional-development.html": {
+      "bytes": 19845,
+      "sha256": "c33827835b82641baee69ddc333ad6e9084c838619d08e1e973eba1e8f5fa828",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-primary-industries-and-regional-development/"
+    },
+    "department-of-transport.html": {
+      "bytes": 13921,
+      "sha256": "64c83cbaf328944c716e8fc0cc46cc5a8d0f27bc7b7a75b21bc60beea2bd1de1",
+      "url": "https://cuttheredtape.au/nsw/department/department-of-transport/"
+    },
+    "layout": {
+      "bytes": 1986891,
+      "sha256": "41f5a3fcb1a7a3a502b27ce99e05a67a68cdc48cb7a936220a94856dd8f381d1",
+      "url": "https://legislationtwin.dac.nsw.gov.au/_dash-layout"
+    },
+    "layout-end": {
+      "bytes": 1986891,
+      "sha256": "41f5a3fcb1a7a3a502b27ce99e05a67a68cdc48cb7a936220a94856dd8f381d1",
+      "url": "https://legislationtwin.dac.nsw.gov.au/_dash-layout"
+    },
+    "ministry-of-health.html": {
+      "bytes": 14638,
+      "sha256": "e43839ccae4e27fb208eacf6c514dbd5c7933744802b5275916801c1f36ccfbb",
+      "url": "https://cuttheredtape.au/nsw/department/ministry-of-health/"
+    },
+    "premiers-department.html": {
+      "bytes": 19902,
+      "sha256": "88338a735fe8088618d82074791a668385cc10013449275daa5ec9fad9cc0834",
+      "url": "https://cuttheredtape.au/nsw/department/premiers-department/"
+    },
+    "the-cabinet-office.html": {
+      "bytes": 6482,
+      "sha256": "f305b44ffdbca28cde872aa710a56d6c2dbc368351591dbe14f15ec91ef922aa",
+      "url": "https://cuttheredtape.au/nsw/department/the-cabinet-office/"
+    },
+    "treasury.html": {
+      "bytes": 28636,
+      "sha256": "eaab0207451344bdef45f4d8d54056d9cca7506211ea7ebc1c05c677f9e0b7d2",
+      "url": "https://cuttheredtape.au/nsw/department/treasury/"
+    },
+    "unallocated.html": {
+      "bytes": 22814,
+      "sha256": "f000464c08e5a517f57f6ecc6c210bb6f0045367062ed376fd4095b7447b01f3",
+      "url": "https://cuttheredtape.au/nsw/department/unallocated/"
+    }
+  },
+  "new_discovery_ids": [
+    "epi-2006-0155",
+    "epi-2006-155a",
+    "sl-2008-0010",
+    "sl-2013-0350",
+    "sl-2020-0063",
+    "sl-2020-0260",
+    "sl-2020-0454",
+    "sl-2020-0471",
+    "sl-2020-0504",
+    "sl-2020-0537",
+    "sl-2020-0623",
+    "sl-2022-0147",
+    "sl-2024-0661"
+  ],
+  "outside_as_at": "2026-12-12T04:46+11:00",
+  "prior_discovery_ids": 12821,
+  "twin_updated": "2026-12-12"
+}

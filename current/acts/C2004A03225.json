@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43390,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 13010,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2dc296a728a18e4dfb6f4ea7daca9d72d4117fb8fdf022ac7aaf994805a0b986"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "f0f97fca80e2615c45a8f62e6d92f752186a90dece13dcc73a32015fc4370e8d"
+          },
+          {
+            "bytes": 232948,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9da815be5702bb0bed03bf7412ea44b00c83e1caeb9122ef83b5f91e84970e4a"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 28959,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0f441427fc34e59586b042fb9ed414881430432258dd40b344b03749e045d600"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8494003262dbeabd9ce0913cf9282a78a5dee3426b8061f629f1de4aa6310562",
+        "spine": [
+          {
+            "bytes": 232948,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9da815be5702bb0bed03bf7412ea44b00c83e1caeb9122ef83b5f91e84970e4a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00130',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:04+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-11T11:49:29.8145225",
+        "registerId": "C2026C00130",
+        "retrospectiveStart": "2026-03-27T00:00:00",
+        "sizeInBytes": 43390,
+        "start": "2026-03-27T00:00:00",
+        "titleId": "C2004A03225",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Trade and Investment Commission Act 1985",
+    "registerId": "C2026C00130",
+    "registeredAt": "2026-04-11T11:49:29.8145225",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-27T00:00:00",
+    "start": "2026-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03225"
+  }
+}

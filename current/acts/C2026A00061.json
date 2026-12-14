@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 66214,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5538,
+            "path": "OEBPS/document.ncx",
+            "sha256": "3ae230119c22388830f63a834cdf6b0f2df0942ca248871101e75fe9a29da3f0"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "4f97e81c395473b4b5e4599c728095b86a3c2b13ffa003cff1fce395a02ffca1"
+          },
+          {
+            "bytes": 276344,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1979675e04489a016e71acf7026975a4c8f4ab5739992c3997138e359f4d4631"
+          },
+          {
+            "bytes": 17449,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b05ea38805a6c539df63a3012cef544aefbeebe714c0521d10a9a464de3f5d7b"
+          },
+          {
+            "bytes": 18055,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "cff9c522aa0f26e2284af639fa101654161ce1a72d5df138bee955acb56a8f57"
+          },
+          {
+            "bytes": 29193,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "49c2c9b0028540f9067bd34f983cc1912708c1964bb2aa02b07e613bcd789f86"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8269818a335dabf4ead1bdb70bcc40def6913821159bd01fdf50bc04fee5833b",
+        "spine": [
+          {
+            "bytes": 276344,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1979675e04489a016e71acf7026975a4c8f4ab5739992c3997138e359f4d4631"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00061',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=2)",
+        "when": "2026-12-14T02:08:15+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 2,
+        "rectified": "2026-07-29T12:32:47.9021452",
+        "registerId": "C2026A00061",
+        "retrospectiveStart": "2026-07-06T00:00:00",
+        "sizeInBytes": 66214,
+        "start": "2026-07-06T00:00:00",
+        "titleId": "C2026A00061",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Financial Reporting System Reform) Act 2026",
+    "registerId": "C2026A00061",
+    "registeredAt": "2026-07-08T16:37:03.4608951",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-06T00:00:00",
+    "start": "2026-07-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00061"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 36568,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8568,
+            "path": "OEBPS/document.ncx",
+            "sha256": "017be33fdd56e56403c61a31114ff5367547e17117aab24e7da4aaf615388c5e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "f65618677766ceff65a0340ea5116a673db1548b3c484b3fbd0825d7a009d595"
+          },
+          {
+            "bytes": 167666,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cbeb7380728f937251eebf6e289063acb5bb328b46520b9d10776646cddded8b"
+          },
+          {
+            "bytes": 17253,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "e25e3d30ac7b778e7dcb13f2997b819ea22fb06a3965624530ccb6ce4d5ecba6"
+          },
+          {
+            "bytes": 20821,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "688d426c8462f3cd8f622b0b22bdddaa634236cb8069ea291a08f0f7aad5e90a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "7a0199e0724f462a74f549380012b22921a23d0f5d3f2dda7568e6b071aef05c",
+        "spine": [
+          {
+            "bytes": 167666,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cbeb7380728f937251eebf6e289063acb5bb328b46520b9d10776646cddded8b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2011A00003',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:45+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2011-03-04T15:31:34.5130000",
+        "registerId": "C2011A00003",
+        "retrospectiveStart": "2011-03-02T00:00:00",
+        "sizeInBytes": 36568,
+        "start": "2011-03-02T00:00:00",
+        "titleId": "C2011A00003",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Law and Justice Legislation Amendment (Identity Crimes and Other Measures) Act 2011",
+    "registerId": "C2011A00003",
+    "registeredAt": "2011-03-04T15:31:34.5130000",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2011-03-02T00:00:00",
+    "start": "2011-03-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2011A00003"
+  }
+}

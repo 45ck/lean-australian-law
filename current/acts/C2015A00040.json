@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 52433,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23191,
+            "path": "OEBPS/document.ncx",
+            "sha256": "b26e1e5d344e9bb2dfb7b774a227534e12b18a94f879db31c0e3f9a70506e356"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "27bf20c405163bfe7534709dc9567a9bb87f17e742fde0c66ad7ecfd5cec9322"
+          },
+          {
+            "bytes": 267383,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "288f18e7bfdae1c3dccdb72f77d28cc7ce35f908d9b286239c925e65a9e6b08f"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29202,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "270ba0ca792d0ea8233a5122247c853500f2a87b2e25cf06d72cb7f17ce7adbb"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "65aa2db4bd911cda2536e895ceebe766836607a007836b1c446c5fde90f7985b",
+        "spine": [
+          {
+            "bytes": 267383,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "288f18e7bfdae1c3dccdb72f77d28cc7ce35f908d9b286239c925e65a9e6b08f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00234',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:23+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-19T15:41:33.7508981",
+        "registerId": "C2026C00234",
+        "retrospectiveStart": "2026-06-04T00:00:00",
+        "sizeInBytes": 52433,
+        "start": "2026-06-04T00:00:00",
+        "titleId": "C2015A00040",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Border Force Act 2015",
+    "registerId": "C2026C00234",
+    "registeredAt": "2026-06-19T15:41:33.7508981",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-04T00:00:00",
+    "start": "2026-06-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2015A00040"
+  }
+}

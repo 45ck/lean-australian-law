@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41988,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 21165,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0ab1b10a6e80e1032e666fdc0ffeb2a0e7ff508259267404db2faa871bd3b92e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "c1ca44c8d352e7c0c2debde2e487e4ebfe374fe38831b50c75cb9ea99bd2426e"
+          },
+          {
+            "bytes": 152668,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ba6c4add2d0d0313b33bbee10faf9363659bb66c59257e8a64f54776fc2e31f3"
+          },
+          {
+            "bytes": 17679,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8a6ea5d466a4d83ff7e7a57c1f79ca79f6f3fb1c527639ced17b2673c57346fc"
+          },
+          {
+            "bytes": 28999,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "65d7abfc940d09dbc53020bc545ceedde3b3aa90eb45b02a5558513370a79f7f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "6cc6d55f3e85212fe46389a2bc10abd63d579d55f0c1698c257a4b4fa2613af6",
+        "spine": [
+          {
+            "bytes": 152668,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ba6c4add2d0d0313b33bbee10faf9363659bb66c59257e8a64f54776fc2e31f3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00660',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-15T10:25:39.0928070",
+        "registerId": "C2025C00660",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 41988,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2021A00063",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Financial Regulator Assessment Authority Act 2021",
+    "registerId": "C2025C00660",
+    "registeredAt": "2025-12-15T10:25:39.0928070",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2021A00063"
+  }
+}

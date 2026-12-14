@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48024,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 18041,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a237a2fbfae48a616514e9962f3a01211df3f12f4e497818d50dc722f14644e4"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "308929c82c3742073fd4e305573aca0dd3fc305a160e54715f4e6926a31831dc"
+          },
+          {
+            "bytes": 266408,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9bc28944af55471be6f5306e4573b78d1372cfcd6294c910ed1957cfbcada21b"
+          },
+          {
+            "bytes": 18547,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "cc57719bed71273fdabbf6c9b1557fce59b24c59d76a041eb06c38391528556b"
+          },
+          {
+            "bytes": 28999,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "65d7abfc940d09dbc53020bc545ceedde3b3aa90eb45b02a5558513370a79f7f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "db2802659d6afa44552de990ae4a1d7b55b4b0c8111ee07e7fb31220b8a88dac",
+        "spine": [
+          {
+            "bytes": 266408,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9bc28944af55471be6f5306e4573b78d1372cfcd6294c910ed1957cfbcada21b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00290',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-14T15:44:31.0377770",
+        "registerId": "C2026C00290",
+        "retrospectiveStart": "2026-06-30T00:00:00",
+        "sizeInBytes": 48024,
+        "start": "2026-06-30T00:00:00",
+        "titleId": "C2004A00467",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "A New Tax System (Australian Business Number) Act 1999",
+    "registerId": "C2026C00290",
+    "registeredAt": "2026-07-14T15:44:31.0377770",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-30T00:00:00",
+    "start": "2026-06-30T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00467"
+  }
+}

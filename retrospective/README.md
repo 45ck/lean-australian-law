@@ -15,6 +15,14 @@ The [federal Validation Act, s 2](https://www.legislation.gov.au/C2004A00957/asm
 
 The output reports whether each route reaches the past act and, if so, preserves validity under the stated counterfactual. It does not adjudicate legislative power, the separate corporations power reading, property compensation, the actual proclamation, the history of the NSW insertion, conflict under s 109 or any party's rights.
 
+## A past event and a later review
+
+The first implementation used one day argument for two different questions. A January 2002 event reviewed after assent returned a negative Commonwealth route because the event preceded 4 April. That was inconsistent with the earlier-validity effect stated in section 6(2). Agreement with a Python model containing the same assumption did not expose the error.
+
+`cthAt known reviewed eventDay` now separates the information cutoff, the review date and the event date. The federal route is available only when the review and information cutoff have reached assent. The event must already have occurred by both dates. Within that scope, the caller must establish that the event meets the statutory past-act definition and lies within Commonwealth power. An earlier event is not rejected merely because it predates assent. `cth known eventDay` is the ordinary case with review date equal to the information cutoff.
+
+The regression `test_validation_reaches_earlier_act_after_assent` asks about the 1 January event using information at assent. It returned `N` against the earlier implementation and `Y` after the fix, with the same input and expected result. A separate review-before-assent query remains negative through this route. Unknown past-act or power predicates still withhold a positive result. The NSW route continues to require its own clause-applicability and power evidence.
+
 ## Reproduce
 
 Run from the repository root.
@@ -25,6 +33,6 @@ python3 -m retrospective.check
 python3 -m retrospective.check --books local/books
 ```
 
-The [comparison](check.py) checked eight section numbers including two invalid ones, 162 combinations for retrospective commencement and 4,374 paired jurisdiction scenarios against all Boolean completions of missing evidence. [Seven proof audits and source hashes](results.json) bind the results. Removing the knowledge cutoff exposed a premature date at row 268. The corrected code passed the same test. The last command also checks four passages in three historical records, using zero-based character offsets. The NSW online cross-checks are separate editions.
+The [comparison](check.py) checks eight section numbers including two invalid ones, 162 combinations for retrospective commencement and 13,122 paired jurisdiction scenarios against all Boolean completions of missing evidence. [Ten proof audits and source hashes](results.json) bind the 13,292 results. Removing the knowledge cutoff exposes a premature date at row 268. The corrected code passes the same test. The last command also checks four passages in three historical records, using zero-based character offsets. The NSW online cross-checks are separate editions.
 
 Sources © Commonwealth of Australia and State of New South Wales. See [source licences and modifications](../THIRD_PARTY.md).

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 35760,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4383,
+            "path": "OEBPS/document.ncx",
+            "sha256": "dacba605d136288d9506adb520c168352d0c4251e15ea86285ec9687f308df65"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "79c2235bc22eb7310f90fd2516570dc59a2f9a13e72ac4f785293885846b0df9"
+          },
+          {
+            "bytes": 51640,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0a3f64d71b5e8a26936cb8e9005630ddcb7f12cb3ad111622295304217456caf"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 6368,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "4bddf463e62674b37e1a76b84db3282efc2ff735613cb8c995484bcf9d9dea21"
+          },
+          {
+            "bytes": 29037,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "032c2c7638e0159136f3055c884285e02a0c7b426132de79dfcc369266815f5b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "abc1b7728e748292e94b0948d247550176405032edeae3a7760b07124412b857",
+        "spine": [
+          {
+            "bytes": 51640,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0a3f64d71b5e8a26936cb8e9005630ddcb7f12cb3ad111622295304217456caf"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00328',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:30+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-23T17:25:24.2574888",
+        "registerId": "C2026C00328",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 35760,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2015A00053",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Tax and Superannuation Laws Amendment (Norfolk Island Reforms) Act 2015",
+    "registerId": "C2026C00328",
+    "registeredAt": "2026-07-23T17:25:24.2574888",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2015A00053"
+  }
+}

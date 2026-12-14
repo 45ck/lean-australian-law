@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48808,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 22617,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1bb2717db295dfb9acc1e7b207f2c7b83e89bc352b8758d96f6c7a41e546c638"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "742ea3820b3d89ed958c2419eeafc878248105d5e15473787ab9b46db1a50260"
+          },
+          {
+            "bytes": 225129,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1ec728b792eb641c81b413b595b9d1c20d66af989afef9a5ab224a2161208d9d"
+          },
+          {
+            "bytes": 17712,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "1a2ccf30a3cb0a3ef8badf072b787f0d57eab45ff0eef93cde6cea2c3295ae90"
+          },
+          {
+            "bytes": 28959,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0f441427fc34e59586b042fb9ed414881430432258dd40b344b03749e045d600"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "36bb1d703a5d1a6408d7d8ccf089c6c16c7ffb60976544e87f236a7b0f64c5d3",
+        "spine": [
+          {
+            "bytes": 225129,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1ec728b792eb641c81b413b595b9d1c20d66af989afef9a5ab224a2161208d9d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00406',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:44+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-24T17:24:04.3676328",
+        "registerId": "C2026C00406",
+        "retrospectiveStart": "2026-09-16T00:00:00",
+        "sizeInBytes": 48808,
+        "start": "2026-09-16T00:00:00",
+        "titleId": "C2004A05326",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Productivity Commission Act 1998",
+    "registerId": "C2026C00406",
+    "registeredAt": "2026-09-24T17:24:04.3676328",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-16T00:00:00",
+    "start": "2026-09-16T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05326"
+  }
+}

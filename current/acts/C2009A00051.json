@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 29783,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4826,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2d0c132e2864744ef15a95603b6d2f15ac3f432346801c7a336642e84fbc5c73"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "24c7421d8e2fb6fd88703c4813b9ec61153e1f62a5a340b176c80874e2138f8b"
+          },
+          {
+            "bytes": 55593,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bd22d48a3803e0a2f32cd4484dd7803b5172781017534d3b12cb46db3b14dbc3"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 28935,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "30c8fc2accf3837051d10b3aa2a0dd37ded01d2846431faf3692808ba2f974e6"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "88e99db4c19c609d6ba8458fa053e2472d3aaae3fd9ab09bf806af6cd6e2cf17",
+        "spine": [
+          {
+            "bytes": 55593,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bd22d48a3803e0a2f32cd4484dd7803b5172781017534d3b12cb46db3b14dbc3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00637',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:35+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-20T12:13:35.0247044",
+        "registerId": "C2025C00637",
+        "retrospectiveStart": "2025-11-18T00:00:00",
+        "sizeInBytes": 29783,
+        "start": "2025-11-18T00:00:00",
+        "titleId": "C2009A00051",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2026-12-24T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Private Health Insurance (National Joint Replacement Register Levy) Act 2009",
+    "registerId": "C2025C00637",
+    "registeredAt": "2025-11-20T12:13:35.0247044",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-18T00:00:00",
+    "start": "2025-11-18T00:00:00",
+    "status": "InForce",
+    "titleId": "C2009A00051"
+  }
+}

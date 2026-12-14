@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41947,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1904,
+            "path": "OEBPS/document.ncx",
+            "sha256": "80c3951a4844102b76328f60c114cbe9e23ba9e21cae9dea41150754a90b8ecf"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "aee16a82cc212aa9ffa55ade9fc80a389d5e3e358c7981c227958a7cdb1869c7"
+          },
+          {
+            "bytes": 21865,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1c69a8c1029010d01767a425d379499dc9b3b86995daec7ab5e683d20bc36a2a"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 28897,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8a1cd77b5d599680bc4421409f11d9b60858d5bf989e834d286e4f2fe4aebe6e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "599e5bf3ab07285cc49c3f825995536aa69f5553bd83f0c6c1b023f552d2f7d1",
+        "spine": [
+          {
+            "bytes": 21865,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1c69a8c1029010d01767a425d379499dc9b3b86995daec7ab5e683d20bc36a2a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00060',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:15+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T13:53:09.4934088",
+        "registerId": "C2026A00060",
+        "retrospectiveStart": "2026-06-30T00:00:00",
+        "sizeInBytes": 41947,
+        "start": "2026-06-30T00:00:00",
+        "titleId": "C2026A00060",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Northern Australia Infrastructure Facility Amendment Act 2026",
+    "registerId": "C2026A00060",
+    "registeredAt": "2026-07-01T13:53:09.4934088",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-30T00:00:00",
+    "start": "2026-06-30T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00060"
+  }
+}

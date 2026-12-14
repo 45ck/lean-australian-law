@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 54080,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 15269,
+            "path": "OEBPS/document.ncx",
+            "sha256": "783cd36f062b57e3d4c473f9bac8ac7167c8db94a522fb2e64a1b46a2a4e7fae"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "74da1edb3cc50241ec27436999c28be5a7babeea690e0ab2e28bfac6a0111486"
+          },
+          {
+            "bytes": 141258,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "922b3f6c01a53df85065d4f87dfab18b5d5d4dcefaabbad2ca0f63f7803a2fb5"
+          },
+          {
+            "bytes": 17296,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9cc27fed68bf992fda6a9dd96a7a8fadaf170f4b00cf326e98d30c29ee0bd8cf"
+          },
+          {
+            "bytes": 18168,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e3d1bc4073778dd30adbca02cf43ec4b303f5927fbb5f0537b3ea8567b2d6175"
+          },
+          {
+            "bytes": 29060,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d1217ea755d87f85f2c13c6e62fbf2bec90d9df82964f49779d6bcfd7df8fd93"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c519b8b199a837e1d153a8706fe1f3ae1a7fdedfd604293f3092f6443893030f",
+        "spine": [
+          {
+            "bytes": 141258,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "922b3f6c01a53df85065d4f87dfab18b5d5d4dcefaabbad2ca0f63f7803a2fb5"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00080',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:08:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-11-11T11:23:37.8707746",
+        "registerId": "C2026A00080",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 54080,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00080",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australia\u2019s Foreign Relations (State and Territory Arrangements) Amendment Act 2026",
+    "registerId": "C2026A00080",
+    "registeredAt": "2026-08-27T10:30:19.6725044",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00080"
+  }
+}

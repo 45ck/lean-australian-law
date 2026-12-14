@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 39736,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 12308,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f5747d05e5854c6c8dc8cf555504d9971cefd2328cea23a09648514138f808ce"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "59304246bea1d687d5f00d70233f3769047eb7e0107a9440ba5b61b5c9988e58"
+          },
+          {
+            "bytes": 152945,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "08c08fbdbd6190ff33cf75754a739ca786c7bd7b3fdba4421015fc8a77405854"
+          },
+          {
+            "bytes": 17411,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7d81de1e21e967ad0047e05e98c8c86efb2af6b1c171d803af53645c912a8682"
+          },
+          {
+            "bytes": 29113,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e5ece49ff7e2711a25a584a6f9c63874bed706dc971cf7b09f049527d7746d87"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ee7e8a63c21d5ef3b065700a51770ab782b752abf11e76b390dc2bdf7dc012f2",
+        "spine": [
+          {
+            "bytes": 152945,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "08c08fbdbd6190ff33cf75754a739ca786c7bd7b3fdba4421015fc8a77405854"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00011',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:33+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-01-08T14:37:48.9941491",
+        "registerId": "C2026C00011",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 39736,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2004A00553",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Electronic Transactions Act 1999",
+    "registerId": "C2026C00011",
+    "registeredAt": "2026-01-08T14:37:48.9941491",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00553"
+  }
+}

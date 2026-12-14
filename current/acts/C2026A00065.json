@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44357,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2153,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6c401df4f24ac68f7973fc55ac0885aebae6cd0eb11576c3579c7280e24240d6"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "5cc5d0dbbba21bdffa145164775d228cdb869ba3eaf721d6b5dbb7c1462fbfba"
+          },
+          {
+            "bytes": 47967,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e1afed6196e3804018aee79145aca40008bd3c71c40085cc8988c4ad3b5b4526"
+          },
+          {
+            "bytes": 17389,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "adc032167479d9dbbb7bbdb1ab8080d1189da5cb5a52eb6728d824f95b57ec7d"
+          },
+          {
+            "bytes": 17933,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "8dfa906830e2929e869e538bb67c97fe709ec50fbd8b830a3c2a38eab3fe8ef0"
+          },
+          {
+            "bytes": 29030,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e13f2470221a958021b1bd24d5e788a8f876ec902c396190ed7c5ee4d8334d64"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3b7df460461d6e705905f240291cc2fe1245d317df303721517a7728977a2529",
+        "spine": [
+          {
+            "bytes": 47967,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e1afed6196e3804018aee79145aca40008bd3c71c40085cc8988c4ad3b5b4526"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00065',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:21+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-08T14:58:41.8829992",
+        "registerId": "C2026A00065",
+        "retrospectiveStart": "2026-07-06T00:00:00",
+        "sizeInBytes": 44357,
+        "start": "2026-07-06T00:00:00",
+        "titleId": "C2026A00065",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Health Legislation Amendment (Prescribing of Pharmaceutical Benefits) Act 2026",
+    "registerId": "C2026A00065",
+    "registeredAt": "2026-07-08T14:58:41.8829992",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-06T00:00:00",
+    "start": "2026-07-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00065"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44541,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 6606,
+            "path": "OEBPS/document.ncx",
+            "sha256": "364e55fe36c9e0578f0e38478eb50bcf787e652f0962ff4d28d0e6ed72390899"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "0d18b4246c0005daf8e5197061538f70b3aef43b552ad8e20b05c7710191b7cd"
+          },
+          {
+            "bytes": 42463,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "614473d70649c8161ef73b1afd18a32e117ed0158b53c507f5d265905f0c5b6b"
+          },
+          {
+            "bytes": 17543,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "af57b8d91db0dd002c1f9a87477f24e4f469701ff23100e120cbbe7f266c2164"
+          },
+          {
+            "bytes": 18196,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "a72960c448c3ab793953e75ab089803180d75aee38ca6e913db8d46361890228"
+          },
+          {
+            "bytes": 29137,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4f2bc8e7139b5a25d1d79b7775e4a7c8973b3dd96a1c53df8f519a1f4ce17ebb"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3effc5df85b1183ab2f770ecf674107d8044b3e4c2f324f4a8b04919def6c6ca",
+        "spine": [
+          {
+            "bytes": 42463,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "614473d70649c8161ef73b1afd18a32e117ed0158b53c507f5d265905f0c5b6b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00067',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:03+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-02T16:25:05.8868714",
+        "registerId": "C2025A00067",
+        "retrospectiveStart": "2025-12-01T00:00:00",
+        "sizeInBytes": 44541,
+        "start": "2025-12-01T00:00:00",
+        "titleId": "C2025A00067",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Environment Protection and Biodiversity Conservation (Restoration Charge Imposition) Act 2025",
+    "registerId": "C2025A00067",
+    "registeredAt": "2025-12-02T16:25:05.8868714",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-01T00:00:00",
+    "start": "2025-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00067"
+  }
+}

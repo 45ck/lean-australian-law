@@ -1,0 +1,183 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 98465,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png",
+          "OEBPS/document_1/image.011.png",
+          "OEBPS/document_1/image.012.png",
+          "OEBPS/document_1/image.013.png",
+          "OEBPS/document_1/image.014.png",
+          "OEBPS/document_1/image.015.png",
+          "OEBPS/document_1/image.016.png",
+          "OEBPS/document_1/image.017.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 18257,
+            "path": "OEBPS/document.ncx",
+            "sha256": "636460671a6e84e68c898c530e64c3fd4617b24e65fb3bf33349c47257376356"
+          },
+          {
+            "bytes": 2659,
+            "path": "OEBPS/document.opf",
+            "sha256": "44cb82c5593ddc143113d3cea8ac8b2cc2aa397ebf8f994df3fca0f73457073a"
+          },
+          {
+            "bytes": 380726,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d1f6f5dcd9525556c6d95788773e93d388c4d651ff87e2b3683bffbd511e3a75"
+          },
+          {
+            "bytes": 18197,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8ed88fa5a52557c87561d2b7fffcdd87f1e3390a8c2b1b5b738a4bd5b783955f"
+          },
+          {
+            "bytes": 3233,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "5d42388e3970729fcb5dda3903a2eb9962951f89ac7ab123663aa61cb0ef39e4"
+          },
+          {
+            "bytes": 1067,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "6ddc8ac9b994173be9f87cab494864b744a5fc21e530a73b54efa407e283cd7c"
+          },
+          {
+            "bytes": 1070,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "fb5a666974fcb2bde5b7bb5787abca81f3b58ec00e050aeb7e1f0ec91dcbaf7f"
+          },
+          {
+            "bytes": 2162,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "d926f422013c74e68f32b409285e0a03edaf5bf22ef8232d745242fa506562d8"
+          },
+          {
+            "bytes": 428,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "b4330fbc9ab68d6d1e92ee095b65c764232280a72b04026182c9991fe1386bbd"
+          },
+          {
+            "bytes": 2020,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "85a03ca2dbfed4a118440a69c43193f94bc1c38e1a9ab04debaf3a10cdf2ed22"
+          },
+          {
+            "bytes": 3895,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "dcafab6bf96d5b39ee0fe24baef23153d858410ad8ff74eadf027957db4d9c84"
+          },
+          {
+            "bytes": 3077,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "881db5d8ab4de77d5fe11f756479c1a3dc2b3c7932d3790425f1a6551fc5ce0a"
+          },
+          {
+            "bytes": 2189,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "c4d9bcbd99cf1184a3f1e79464a0566ea2fb293bde9b9040b5c431826bd23de1"
+          },
+          {
+            "bytes": 1728,
+            "path": "OEBPS/document_1/image.011.png",
+            "sha256": "a26df4e974dc19598e7ad8a58b9877166d46f23c70c6d2c3d2c62330bf7d4aea"
+          },
+          {
+            "bytes": 1809,
+            "path": "OEBPS/document_1/image.012.png",
+            "sha256": "70ec91c4a9891bf5655ffacfe86613b36fe98946e3173b64ef160402b70267f9"
+          },
+          {
+            "bytes": 3633,
+            "path": "OEBPS/document_1/image.013.png",
+            "sha256": "114ebb3236260ffbf440a6375e7dd89e2be10978ac316a5ff4bcecf8a303ba17"
+          },
+          {
+            "bytes": 1824,
+            "path": "OEBPS/document_1/image.014.png",
+            "sha256": "9e6da0781f41d90133ee3c65e4f7157a2be0b3f0bcd3c69ef28d148a75551457"
+          },
+          {
+            "bytes": 3241,
+            "path": "OEBPS/document_1/image.015.png",
+            "sha256": "494a2d4dfd472f6c116a65008304cd53748d11e6681f222b4ac1cd1fb105a08b"
+          },
+          {
+            "bytes": 2461,
+            "path": "OEBPS/document_1/image.016.png",
+            "sha256": "b698a3b5a34876e3fc76448638e7437d311a359ab6f754165ce22094ff3108fb"
+          },
+          {
+            "bytes": 2045,
+            "path": "OEBPS/document_1/image.017.png",
+            "sha256": "955a964e6c8aadca1ed0960fb5e4ac9d86cb2dcb3cd0adb7c9e96632799587ca"
+          },
+          {
+            "bytes": 29223,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2e362f7bab8b7c60513ae73a83bae5de0e6233779b2c2c0d7e8bb53cc337b7c7"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9a0d1f5307f33c8e22279918bfd3c348599464a190a0dd5f30e81dd81615154d",
+        "spine": [
+          {
+            "bytes": 380726,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d1f6f5dcd9525556c6d95788773e93d388c4d651ff87e2b3683bffbd511e3a75"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00252',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-02T11:19:47.2108402",
+        "registerId": "C2026C00252",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 98465,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C1968A00151",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Judges' Pensions Act 1968",
+    "registerId": "C2026C00252",
+    "registeredAt": "2026-07-02T11:19:47.2108402",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C1968A00151"
+  }
+}

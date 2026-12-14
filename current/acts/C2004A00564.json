@@ -1,0 +1,150 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 409575,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_2/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 18869,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0e98c502556f08bbb3ee988f299a6543de80067ce5a1b9d85c67e82cb61f94ca"
+          },
+          {
+            "bytes": 2126,
+            "path": "OEBPS/document.opf",
+            "sha256": "7bc218e0e51537fe4da4fd33cc689519f3dacfd46eff96fd2cb3e183ae5f7a64"
+          },
+          {
+            "bytes": 1468016,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0a9452911c8aa7104754730c8de02f768b4723a5e9a7f80fd53a84b7c5409757"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 2348,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "586ceefd577f5c11f6accc786e607285ab560508ff19947d07664afe26954d58"
+          },
+          {
+            "bytes": 1155,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "b7b87bce4173b6a73e2b4e28c9d924edb6b82b162cc62b04ce72e86a1d90b7f1"
+          },
+          {
+            "bytes": 796,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "3f9d8cdc02b9bdef41423ada194dffba350249b709f7e373ffef7309b04798bd"
+          },
+          {
+            "bytes": 666,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "90b406c658237372aa3fca4a2fa0a9d90eb90c39f7fd8007931680960ba8f254"
+          },
+          {
+            "bytes": 2050,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "61737af636466a22df2db64d27cfa64f1957f4f11b98c2352f40a4bd6081dc38"
+          },
+          {
+            "bytes": 856,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "4343649133fe76ec0ca85759c8f818c757a7b0a1db2d4d79f07f95a15e64d459"
+          },
+          {
+            "bytes": 1913,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "ac4f7a82442c6bb8f4c5fe2726b6e9349c075ec7b60cb55933c8e1714beef935"
+          },
+          {
+            "bytes": 31996,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7221c4d6b61e1edf2ed62ca52fe3e19ade367d9a4881c89868549d324f3a0491"
+          },
+          {
+            "bytes": 1535346,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "501f9c1aa96d33f845f18f8d8ade9f20b96129700cb3fec559e1c6cf3adbe0d7"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29741,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "7eede87667319ba1bcb47b5eee97f97a2d73697bbe7a734da3b6cb083b0877e2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2668cb821ef619e4a621d30ba24c7f3e19f46a13d21d2baf5239432cc21ac0c1",
+        "spine": [
+          {
+            "bytes": 1468016,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "0a9452911c8aa7104754730c8de02f768b4723a5e9a7f80fd53a84b7c5409757"
+          },
+          {
+            "bytes": 1535346,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "501f9c1aa96d33f845f18f8d8ade9f20b96129700cb3fec559e1c6cf3adbe0d7"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00397',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-15T17:04:26.9893104",
+        "registerId": "C2026C00397",
+        "retrospectiveStart": "2026-09-09T00:00:00",
+        "sizeInBytes": 409575,
+        "start": "2026-09-09T00:00:00",
+        "titleId": "C2004A00564",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Social Security (International Agreements) Act 1999",
+    "registerId": "C2026C00397",
+    "registeredAt": "2026-09-15T17:04:26.9893104",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-09T00:00:00",
+    "start": "2026-09-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00564"
+  }
+}

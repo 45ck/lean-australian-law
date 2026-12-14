@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 62479,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23124,
+            "path": "OEBPS/document.ncx",
+            "sha256": "16a3a096ed2228ef03dc1f5109ddcd697f10689e2e9f67c1e4328b7f4472c9b3"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "66a0b92f74dda46d4f1a5418aef59a070dc0ce9586f154ed08475931638dbaf8"
+          },
+          {
+            "bytes": 494029,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2d0c34e5ada3d1df948fc142e28d5bbcc4aea9e59cdb08c300dbcd1787463831"
+          },
+          {
+            "bytes": 17925,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9483ae532f3fd05deec66b0494e93d5afe2b7681ca91b69b151d2a352dc92df9"
+          },
+          {
+            "bytes": 29115,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a5ae57f8085e3ce24e4e0628008761b844208f1b7d6c7a3d72e7f222124ab910"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0ea5444b0d31b372bac948805c910b123d366c3e9883701541ddf683a7a9c70c",
+        "spine": [
+          {
+            "bytes": 494029,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2d0c34e5ada3d1df948fc142e28d5bbcc4aea9e59cdb08c300dbcd1787463831"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00609',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-03T10:45:32.3161528",
+        "registerId": "C2025C00609",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 62479,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2004A00100",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Human Services (Medicare) Act 1973",
+    "registerId": "C2025C00609",
+    "registeredAt": "2025-11-03T10:45:32.3161528",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00100"
+  }
+}

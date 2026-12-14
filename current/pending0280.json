@@ -1,0 +1,52 @@
+{
+  "F2026N00763": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2030-06-30T23:59:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Health Insurance (Medicare Benefits Payable in Respect of Professional Services \u2013 Services Rendered under the Commonwealth Medicare Urgent Care Clinics Program) Direction (No. 6) 2026",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Health Insurance Legislation (Medicare Benefits Payable in Respect of Professional Services \u2013 Services Rendered under the Commonwealth Medicare Urgent Care Clinics Program) Amendment (Approved Clinic Locations) Direction 2026 (No. 2)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-7)",
+            "seriesType": null,
+            "titleId": "F2026N00863",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-7) of the [Health Insurance Legislation (Medicare Benefits Payable in Respect of Professional Services \u2013 Services Rendered under the Commonwealth Medicare Urgent Care Clinics Program) Amendment (Approved Clinic Locations) Direction 2026 (No. 2)](/F2026N00863)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-25T00:00:00",
+      "start": "2026-11-25T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026N00763"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-10-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Health Insurance (Medicare Benefits Payable in Respect of Professional Services \u2013 Services Rendered under the Commonwealth Medicare Urgent Care Clinics Program) Direction (No. 6) 2026",
+      "reasons": [],
+      "registerId": "F2026N00763",
+      "registeredAt": "2026-10-14T11:17:51.8006410",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-10-14T00:00:00",
+      "start": "2026-10-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026N00763"
+    }
+  }
+}

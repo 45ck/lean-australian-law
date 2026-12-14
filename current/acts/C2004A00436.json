@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 62399,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 29424,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1ccfd23d634273f074b4b27070a075a5ea4b6ead33a91b8c903f0b3b0ae044dc"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "c9e8899913ba1161fea1c92d51063ec14cd3fcb609b22d7ebe044b21faa7b2e1"
+          },
+          {
+            "bytes": 413759,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f4e7f55fc6b66f63d36c5ae73f2a193c1dd3ee44fc6aae21d81588532cdaf939"
+          },
+          {
+            "bytes": 18267,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "6833f2f2743696fb7b9b2aa430d10a70b9ea69e570d1dbfb0f02f3605049346a"
+          },
+          {
+            "bytes": 28997,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "48cee382e3c4fb4a3bc82c4a7743105de00fdc626cb0f12d32b2e5cb3c2157a4"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "94d2e16851c97230befcf312a05e16381948a33ffb43a2b9b4c7c123d0fe4a68",
+        "spine": [
+          {
+            "bytes": 413759,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f4e7f55fc6b66f63d36c5ae73f2a193c1dd3ee44fc6aae21d81588532cdaf939"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00407',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:22+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-07-01T10:19:47.0456981",
+        "registerId": "C2025C00407",
+        "retrospectiveStart": "2025-07-01T00:00:00",
+        "sizeInBytes": 62399,
+        "start": "2025-07-01T00:00:00",
+        "titleId": "C2004A00436",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Financial Sector (Transfer and Restructure) Act 1999",
+    "registerId": "C2025C00407",
+    "registeredAt": "2025-07-01T10:19:47.0456981",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-07-01T00:00:00",
+    "start": "2025-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00436"
+  }
+}

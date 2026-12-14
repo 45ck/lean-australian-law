@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 47026,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7174,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0d193a993f67ecde8370eb4afefa936027edccdb252267549a7fd987d9b7098f"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "a55cd5a2f8fed6bd23bc845b9382a0bec265dedc9742803ea4903964202b9f0f"
+          },
+          {
+            "bytes": 58469,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1414d5be82fdaeba6e51144f69cc5c2e61fe51425ce0461be24a1528b9a83e89"
+          },
+          {
+            "bytes": 17600,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d23b3abb654a58f3b18458feb56e4f4534fdf73c8c80d47d65f42bc1e9216ca8"
+          },
+          {
+            "bytes": 18109,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "ca77f6f26661e2163efa71b86ddf8ef1b42e5da50b9207f6233d9703ede25b9b"
+          },
+          {
+            "bytes": 28893,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d13da1f0214f54b1358f78bc96b4b72c63b1b49e310be495139e0981fade9338"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "43f539bd43732b37f460cfcc8ee0435be221d534cc08e966f5337dbb38489baf",
+        "spine": [
+          {
+            "bytes": 58469,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1414d5be82fdaeba6e51144f69cc5c2e61fe51425ce0461be24a1528b9a83e89"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00031',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:04:12+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-08-04T17:37:12.1272761",
+        "registerId": "C2025A00031",
+        "retrospectiveStart": "2025-08-02T00:00:00",
+        "sizeInBytes": 47026,
+        "start": "2025-08-02T00:00:00",
+        "titleId": "C2025A00031",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Early Childhood Education and Care (Strengthening Regulation of Early Education) Act 2025",
+    "registerId": "C2025A00031",
+    "registeredAt": "2025-08-04T17:37:12.1272761",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-02T00:00:00",
+    "start": "2025-08-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00031"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48561,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3006,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e11aa99f2912ab7e1b0923f2eea9b0da6f17ebbe24ad12e9d5556bd2f4a6e580"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "de0785d0d7877483e105865bb7a291ee80fecaf5f7d59affe62172a9c2d22232"
+          },
+          {
+            "bytes": 76541,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "712bba68ccfe735c58e908b444472ea6e5ff1297de6203de8890e1d8a1c59e7b"
+          },
+          {
+            "bytes": 17725,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "f39061c28bbd8e9970209ac56ca4a5eff73a373157ae526c5849514fd48c102b"
+          },
+          {
+            "bytes": 18268,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "8411d1279eb133c31a8da1f028d6501fa3f7e9dd1a9c07837beb8c4500479e20"
+          },
+          {
+            "bytes": 29026,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b01b6124e05d4d12b446a6f9b308444bf5cea57c2724fda470521677e1514306"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "56160c7fe1f1734f3a9461ee52763872e5266fdd09d78db3a7abbf815fab325c",
+        "spine": [
+          {
+            "bytes": 76541,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "712bba68ccfe735c58e908b444472ea6e5ff1297de6203de8890e1d8a1c59e7b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00032',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:04:17+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2025-10-09T14:11:35.7355045",
+        "registerId": "C2025A00032",
+        "retrospectiveStart": "2025-08-02T00:00:00",
+        "sizeInBytes": 48561,
+        "start": "2025-08-02T00:00:00",
+        "titleId": "C2025A00032",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Customs Amendment (Australia-United Arab Emirates Comprehensive Economic Partnership Agreement Implementation) Act 2025",
+    "registerId": "C2025A00032",
+    "registeredAt": "2025-08-04T16:09:00.2735039",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-02T00:00:00",
+    "start": "2025-08-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00032"
+  }
+}

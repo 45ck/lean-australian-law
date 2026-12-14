@@ -26,7 +26,7 @@ research: checks
 inventory-replay:
 	$(PYTHON) inventory/check.py
 	$(PYTHON) inventory/ids.py
-verify: test compare proofs research expanded extensions replay
+verify: test compare proofs research expanded extensions continuation replay
 
 BOOKS ?= local/books
 .PHONY: expanded archive
@@ -93,3 +93,34 @@ archive-rules:
 	$(PYTHON) -m provenance.check --books "$(BOOKS)"
 	$(PYTHON) -m repeals.check --books "$(BOOKS)"
 	$(PYTHON) -m retrospective.check --books "$(BOOKS)"
+	$(PYTHON) -m appointments.check --books "$(BOOKS)" --pdf-cache
+	$(PYTHON) -m appointments.publications --books "$(BOOKS)" --pdf-cache
+	$(PYTHON) -m provisions.check --books "$(BOOKS)" --captures
+
+.PHONY: continuation current-sources current-objects
+continuation:
+	$(PYTHON) -m unittest nsw_inventory.test_catalogue appointments.test_check appointments.test_publications current.test_census current.test_acquire current.test_pending current_assets.test_assets provisions.test_check -v
+	$(PYTHON) -m nsw_inventory.catalogue
+	$(PYTHON) -m nsw_inventory.evidence
+	$(PYTHON) -m nsw_inventory.red_green
+	$(PYTHON) -m appointments.mutations
+	$(PYTHON) -m appointments.check --lean
+	$(PYTHON) -m appointments.publications --lean
+	$(PYTHON) -m current.census
+	$(PYTHON) -m current.additions
+	$(PYTHON) -m current.pending
+	$(PYTHON) -m current.acquire
+	$(PYTHON) -m current.check
+	$(PYTHON) -m current_assets.red_green
+	$(PYTHON) -m provisions.check
+	$(PYTHON) -m provisions.defect
+current-sources:
+	$(PYTHON) -m current.census --cache current/.cache
+	$(PYTHON) -m current.additions --cache current/.cache
+	$(PYTHON) -m current.pending --cache current/.cache
+	$(PYTHON) -m current.acquire --cache current/.cache
+current-objects:
+	lake build LexAustralis.Library
+	lake env lean ObjectCheck.lean
+	lake env $(PYTHON) -m current.pack current/.cache current/.cache/lean --compile
+	lake env $(PYTHON) -m current_assets.pack current/.cache current_assets/.cache/build --compile

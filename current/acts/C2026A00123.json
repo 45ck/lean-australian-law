@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 53166,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3355,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7bc9d206e33d694eedfd12959d0a4bcd70f53459c11e686eb6b934812cb300a4"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "da4264ac23e46bd8e5a5068979039f785fdac501af4a5afaaaa7a3f778d8a3bd"
+          },
+          {
+            "bytes": 135967,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cf6d91b5c47c74bea6f92b109a508899838d4720950c385c30577d59e05494ba"
+          },
+          {
+            "bytes": 17298,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "137b059ac1dc19893d7a443ffae47b43f440e397f245e3a63c327522b837f2fc"
+          },
+          {
+            "bytes": 18055,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "b9c98b5d665bd51ed3f9cb5f5f1aa9207476854e247eb1608b993444eab389e4"
+          },
+          {
+            "bytes": 29096,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "97575583ec18fad809e7111e08c12170bd5dfb257d7a0a9ced64723f89d76db5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a5ae1bede6ac44c10c795f41a7e196bbdf6f84bc36c86813581e2e6dc9ebbfe7",
+        "spine": [
+          {
+            "bytes": 135967,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cf6d91b5c47c74bea6f92b109a508899838d4720950c385c30577d59e05494ba"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00123',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T22:28:58+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T15:02:24.1610030",
+        "registerId": "C2026A00123",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 53166,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00123",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Commonwealth Electoral Amendment Act 2026",
+    "registerId": "C2026A00123",
+    "registeredAt": "2026-12-03T15:02:24.1610030",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00123"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 136444,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 82446,
+            "path": "OEBPS/document.ncx",
+            "sha256": "072fa9681d47b2ecd70858fcf02e0dee2735283d13cb7685fe4eee89c0ebb8c6"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "0cd7f4a18940cd4887f6e4c6b40cebc4d1e11b6d7b4b5659a5a9aca9924fdada"
+          },
+          {
+            "bytes": 1012908,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9a2934ae6128514c1945d6e13f53701c3d169d2a966005f858201dffb70582a0"
+          },
+          {
+            "bytes": 17112,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "4d3515163ca6beea29ae6c3b54efa257f09d52af68d7e8529cdd3cf7faabb351"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "471d59f9e99c91f8944fbd84bc86f2b8aed66600aafb5cf6c3f905322e261213"
+          },
+          {
+            "bytes": 29807,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "c8f3c433b916a03a28021216ad34ff8555bb7409a32b0655bd042de226dc656a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ecdf9320406964fcff2f6cf19928fd36ea888cec085825c124eb9040b84ae9a1",
+        "spine": [
+          {
+            "bytes": 1012908,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9a2934ae6128514c1945d6e13f53701c3d169d2a966005f858201dffb70582a0"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00068',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-26T16:54:31.4137052",
+        "registerId": "C2026A00068",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 136444,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00068",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Cash Distribution Framework Act 2026",
+    "registerId": "C2026A00068",
+    "registeredAt": "2026-08-26T16:54:31.4137052",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00068"
+  }
+}

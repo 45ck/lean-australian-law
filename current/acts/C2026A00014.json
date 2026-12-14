@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 62420,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23973,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9586d0b0467d1f0de79034b71da9d3c87a69f21e9a71f8f503b69f60910e76ef"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "1cbd100ef613aeec8d4b7d67430b563d10a54bb782b97c8c38deb9e5f38f1b3d"
+          },
+          {
+            "bytes": 182947,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "95ebe98a4ee04618476d1b62793e11167f8608b3abd6d629a02c221a511a02b0"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29178,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "21138479bafb56e05651e79ce37e2b78c2400b6b7d106a4cb4a834143d29aa64"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "86cc6be0a45d888082f7a2a6dfb728db1273326757f586a8b65436e0a7a11636",
+        "spine": [
+          {
+            "bytes": 182947,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "95ebe98a4ee04618476d1b62793e11167f8608b3abd6d629a02c221a511a02b0"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00014',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-30T12:15:45.9792510",
+        "registerId": "C2026A00014",
+        "retrospectiveStart": "2026-03-26T00:00:00",
+        "sizeInBytes": 62420,
+        "start": "2026-03-26T00:00:00",
+        "titleId": "C2026A00014",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Commission for Aboriginal and Torres Strait Islander Children and Young People Act 2026",
+    "registerId": "C2026A00014",
+    "registeredAt": "2026-03-30T12:15:45.9792510",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-26T00:00:00",
+    "start": "2026-03-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00014"
+  }
+}

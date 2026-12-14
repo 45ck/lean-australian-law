@@ -1,0 +1,141 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 107353,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 10027,
+            "path": "OEBPS/document.ncx",
+            "sha256": "8e3e2d4f35c1e1013e8286cdd209f24e68a2e863c768169a31c3a5fce0504656"
+          },
+          {
+            "bytes": 1966,
+            "path": "OEBPS/document.opf",
+            "sha256": "727700ca9d854c3a7e6043f7dad30231c1640e0cf4b00f76990a21fcd6fe11f4"
+          },
+          {
+            "bytes": 300579,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "73931bbce6774b35fb519c4e9fc159b58182ae54a0b9f4b50fb47e7abb125c91"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 2407,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "54d4e4f40c708b030126a3d3daff397326210a17ceab9637e1a17d324e048c39"
+          },
+          {
+            "bytes": 2636,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "5907ae82dfb410d0228a2c597b5e16f5ceda8c5cf5f503a002aa5382600734cf"
+          },
+          {
+            "bytes": 2922,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "9abc61983babf382004733bec0f4c6ce293d531006162f63226b1fe582348542"
+          },
+          {
+            "bytes": 4270,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "085d50053960e43a9cbe15b84b562e15037eb2b6b2d804bcfb21737c084435fe"
+          },
+          {
+            "bytes": 4395,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "f8e366b4f8677de5a8e0a02d6c2c05a5e1da27d4c04833e0c004f4eca593d324"
+          },
+          {
+            "bytes": 1716,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "402e04db9b399f6bd2a166f23aaa9f7d945ae9a35683c5e48960494dfa605042"
+          },
+          {
+            "bytes": 13683,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "0a116e1032bb9c5d52134d128ac1615e65a68553b85629da751fd46732ae7d9b"
+          },
+          {
+            "bytes": 3825,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "fc83a5df687c6b16c2ed769cae431595445c5086156ec834a3690f4a8fd39c71"
+          },
+          {
+            "bytes": 29110,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "67ce41756cdc3fe6590817bb9312935cce6d963d50a48dbd4d4bd02138c52f2a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0993b3971228b4f9fea1c6738e5b099401d51e5fcf5ab2e0188d365d4bf2c752",
+        "spine": [
+          {
+            "bytes": 300579,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "73931bbce6774b35fb519c4e9fc159b58182ae54a0b9f4b50fb47e7abb125c91"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00057',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:05:41+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2025-11-17T16:02:03.6616833",
+        "registerId": "C2025A00057",
+        "retrospectiveStart": "2025-11-06T00:00:00",
+        "sizeInBytes": 107353,
+        "start": "2025-11-06T00:00:00",
+        "titleId": "C2025A00057",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Payday Superannuation) Act 2025",
+    "registerId": "C2025A00057",
+    "registeredAt": "2025-11-07T16:44:45.1053930",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-06T00:00:00",
+    "start": "2025-11-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00057"
+  }
+}

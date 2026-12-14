@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 66419,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 32174,
+            "path": "OEBPS/document.ncx",
+            "sha256": "bb76a022b20b875ab1d3548fa68d984eaf84ea880c73b9a6e17188536d7de4e5"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "b49b99d72dad984fa24fe1da39221953cbd4fa8b03f4ed0936f1314284e2acc2"
+          },
+          {
+            "bytes": 491352,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "80e988fca213276b86b8c146c6ce67c65ad8092a25722038eec82ffa4045026e"
+          },
+          {
+            "bytes": 18197,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8ed88fa5a52557c87561d2b7fffcdd87f1e3390a8c2b1b5b738a4bd5b783955f"
+          },
+          {
+            "bytes": 29309,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b509656737fa87859fcbf94f7113b3022fec75188002f59315f20c6ca9e023e3"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9e189aff2549dfece48a00d813db69f637f3de506268b4392643a1e0ad2530aa",
+        "spine": [
+          {
+            "bytes": 491352,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "80e988fca213276b86b8c146c6ce67c65ad8092a25722038eec82ffa4045026e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00415',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-30T08:10:51.3130334",
+        "registerId": "C2026C00415",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 66419,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2010A00072",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-02-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Healthcare Identifiers Act 2010",
+    "registerId": "C2026C00415",
+    "registeredAt": "2026-09-30T08:10:51.3130334",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2010A00072"
+  }
+}

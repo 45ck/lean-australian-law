@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 101699,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 14717,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5a9489f1553de45083be077fbcfe214f20cf68f298379cf648a80af02912da31"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "b8b01a914424cac47b3841758eeb152d32b919981e1e32638c45efeee852eb68"
+          },
+          {
+            "bytes": 651237,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "685f0e20206e6684fdb4e6e72c9c834d210bacc30d89a8623d11746db851cde7"
+          },
+          {
+            "bytes": 17725,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "f39061c28bbd8e9970209ac56ca4a5eff73a373157ae526c5849514fd48c102b"
+          },
+          {
+            "bytes": 17939,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "88ed5021aaacfbe82e51b3a1ba3fe452495c2576f6a62b0ece77e40b628d4317"
+          },
+          {
+            "bytes": 30660,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bb5883ddfcbaa249d667694f8dfd75a575742ecde317732792f800dd8a6c190d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "fd44ac675af9f24745db2d7bc99ef687a6fdeb7424120ef28d6f0822b7755563",
+        "spine": [
+          {
+            "bytes": 651237,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "685f0e20206e6684fdb4e6e72c9c834d210bacc30d89a8623d11746db851cde7"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00045',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:05:10+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-09-22T10:05:33.5546696",
+        "registerId": "C2025A00045",
+        "retrospectiveStart": "2025-09-19T00:00:00",
+        "sizeInBytes": 101699,
+        "start": "2025-09-19T00:00:00",
+        "titleId": "C2025A00045",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Aged Care and Other Legislation Amendment Act 2025",
+    "registerId": "C2025A00045",
+    "registeredAt": "2025-09-22T10:05:33.5546696",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-09-19T00:00:00",
+    "start": "2025-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00045"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 126734,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 57571,
+            "path": "OEBPS/document.ncx",
+            "sha256": "60d0ef9a7b35c0ba4c309a854a5bc4f09a0464c4b6b7d53eb73fe9e37b9cad28"
+          },
+          {
+            "bytes": 1570,
+            "path": "OEBPS/document.opf",
+            "sha256": "e4cb58193a9daa103c6026ff10142806606379c100e8bb27105b20dc09f89cb1"
+          },
+          {
+            "bytes": 899831,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a82085fa8b9145fe59a1eda2b3642d3d0698d22a0abf5addb626a24d09cda3b8"
+          },
+          {
+            "bytes": 18610,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "94f4d71923163eb85b9710c05b6988bcca8ff992a88380aea0c66861726ed2c2"
+          },
+          {
+            "bytes": 4103,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "d9a1eeb991fd02949accb52a5054a2030616432a53a761776a30598665a16e20"
+          },
+          {
+            "bytes": 3763,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "199c9038590f060f9c44cd02c22bf7ea784691a1a5e896c77e32133315d5e74c"
+          },
+          {
+            "bytes": 7596,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "df1d7ee1c3bedb4bdc03f296a73701daeefdfeeb2a6a507f599d0cd5100ed5ef"
+          },
+          {
+            "bytes": 4129,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "b2c8670d7454bc5c9bba481442e7fa5ab9e0beee8c97965abcd8c38af6cb9a2e"
+          },
+          {
+            "bytes": 3609,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "cfd875ef7a4918bc4183471ef4acce711c4f2543877afa6c8a5cf22e250ffa67"
+          },
+          {
+            "bytes": 29179,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "529b08d8ff22838a271e5008f4db9034cba47b7bbbac9a13482e1f1822894c91"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "af63ee3b0e988d20253376aef6d698e7b297407761dcf543bef4a627c5e671ce",
+        "spine": [
+          {
+            "bytes": 899831,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a82085fa8b9145fe59a1eda2b3642d3d0698d22a0abf5addb626a24d09cda3b8"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00621',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:25+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-04T17:26:55.9590505",
+        "registerId": "C2025C00621",
+        "retrospectiveStart": "2025-11-03T00:00:00",
+        "sizeInBytes": 126734,
+        "start": "2025-11-03T00:00:00",
+        "titleId": "C2007A00175",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Greenhouse and Energy Reporting Act 2007",
+    "registerId": "C2025C00621",
+    "registeredAt": "2025-11-04T17:26:55.9590505",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-03T00:00:00",
+    "start": "2025-11-03T00:00:00",
+    "status": "InForce",
+    "titleId": "C2007A00175"
+  }
+}

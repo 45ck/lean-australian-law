@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 146048,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 85425,
+            "path": "OEBPS/document.ncx",
+            "sha256": "32ce84363060d7ec30ba8efa6c1fd84131230fc080368c55cfcc56f39b64f3d9"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2a43691a5499c8aac457da904d079824b67bc31991d7868e53060fb12e1db65e"
+          },
+          {
+            "bytes": 1375828,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "803222ad80174183de4ba66c6deeff510c445cfc25933b50446bcf6ff6f89a13"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 28939,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6854b412fed858a9e16dbba4872ed1cad487f09fb02ca307a6139ba20f9e19e7"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e6e648c7227e970312e16263714e8f5b847bc426ba60d298c1f13e1239697066",
+        "spine": [
+          {
+            "bytes": 1375828,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "803222ad80174183de4ba66c6deeff510c445cfc25933b50446bcf6ff6f89a13"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00380',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:15:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-05T13:27:44.8839644",
+        "registerId": "C2026C00380",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 146048,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C1901A00009",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Excise Act 1901",
+    "registerId": "C2026C00380",
+    "registeredAt": "2026-09-05T13:27:44.8839644",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C1901A00009"
+  }
+}

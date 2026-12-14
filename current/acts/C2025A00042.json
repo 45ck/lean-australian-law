@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44526,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3139,
+            "path": "OEBPS/document.ncx",
+            "sha256": "004af17974cf4618f0ade67aeb3c670f0b3468c2aa22cfe436bc9e705f78da41"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "b0ee80a35a8dde90e5ffe6d66f633753eb1a2d6fc489c8d9be3911186c426aee"
+          },
+          {
+            "bytes": 50278,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "68ae37346f30615b53ad971033588a15bd96deed307130b1a0397f5de73b6c39"
+          },
+          {
+            "bytes": 17505,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "67c935dd86ee0399e3ab67c107a49a0e1b9da4bafd6beccb1646c29bfab2fc8f"
+          },
+          {
+            "bytes": 17966,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "c14c6c20ba86ddcff69650de75b961791d3f9b3949e60bc2456fcfb33a7c427d"
+          },
+          {
+            "bytes": 28814,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5bacd1f1bfc0e06ea0d7267d15551dc3eb7c13e3cac9bb98bf64b9a79837e89d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9575aeb7a362fc6831c6b4ad2127d1287df57dd96996c9aff72b42815d040b46",
+        "spine": [
+          {
+            "bytes": 50278,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "68ae37346f30615b53ad971033588a15bd96deed307130b1a0397f5de73b6c39"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00042',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:05:04+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-09-05T17:39:40.3872456",
+        "registerId": "C2025A00042",
+        "retrospectiveStart": "2025-09-05T00:00:00",
+        "sizeInBytes": 44526,
+        "start": "2025-09-05T00:00:00",
+        "titleId": "C2025A00042",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Home Affairs Legislation Amendment (2025 Measures No. 1) Act 2025",
+    "registerId": "C2025A00042",
+    "registeredAt": "2025-09-05T17:39:40.3872456",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-09-05T00:00:00",
+    "start": "2025-09-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00042"
+  }
+}

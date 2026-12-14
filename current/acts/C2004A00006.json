@@ -1,0 +1,165 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 157221,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png",
+          "OEBPS/document_1/image.011.png",
+          "OEBPS/document_1/image.012.png",
+          "OEBPS/document_1/image.013.png",
+          "OEBPS/document_1/image.014.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 61179,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4ef0abdb964e33ff1fb28b1814fd9c6b668bb7b6fa8a4f4e3609f5777724814c"
+          },
+          {
+            "bytes": 2362,
+            "path": "OEBPS/document.opf",
+            "sha256": "810c08b9d7671a5b518a6e9f70994bbfc14f7866fca39c27b53e5da6aa94ee75"
+          },
+          {
+            "bytes": 1066516,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e7a3f9bb7d151799f326f34b26408e1d7702c7983e22d7e3475cf6bff9799eb4"
+          },
+          {
+            "bytes": 18444,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "77f09d9453ba7e742d8fe6216df327fff0de7b23fbad02f755f242b94985772f"
+          },
+          {
+            "bytes": 614,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "a238bf04385dafa4baea934137620999230d65253e80f2bd3b5dc72f0ed6f862"
+          },
+          {
+            "bytes": 4962,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "198cefa614f4f4becdaa0adbc0f385cfd4644cab8bf4a2aa6e927cedccd60c3b"
+          },
+          {
+            "bytes": 2490,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "fcd60093022f05d6eeb5eb1f56628990f79cbf47226a891f4e0b517e2c39f3f4"
+          },
+          {
+            "bytes": 670,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "7c4f8af65189f717df38dfbde3b96d7c8dc62750d18130c9599620ef4ff002d8"
+          },
+          {
+            "bytes": 1760,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "1cf3f0f7c39e1040d53651789cbac632e751d1b35fb30154c0903dafaf396641"
+          },
+          {
+            "bytes": 1016,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "abc6d82cae42e0b1eb34d8f87c1b17fa30883f82294f28803008f7996c3644e3"
+          },
+          {
+            "bytes": 3124,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "09710af674cf52f188d90f2886eabb45abba1aeeae7a49faad7225f4190b4af5"
+          },
+          {
+            "bytes": 2627,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "1f449d4eca3ecf494f0e1d66f839ee64458ec479fbcbc4c1852919d0f67b68a0"
+          },
+          {
+            "bytes": 632,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "171cd1a6cb3a45ed8b8c20077011cd81c9d9e6e0c83ebc57ecd736436178826e"
+          },
+          {
+            "bytes": 446,
+            "path": "OEBPS/document_1/image.011.png",
+            "sha256": "86c0d3afcf98a3888052057471f0b64993872fc37f9c6cf06ed31760eb7c47db"
+          },
+          {
+            "bytes": 2894,
+            "path": "OEBPS/document_1/image.012.png",
+            "sha256": "9ebf9f1c08d7f776ad6757eacc79fdc17a237d47eb21ee7aa2f6097fbd8e4b0a"
+          },
+          {
+            "bytes": 3009,
+            "path": "OEBPS/document_1/image.013.png",
+            "sha256": "e491bb895ec6cc0c596a4c003fcfc4375b2e887850b1af70b39b0f9c0c34243b"
+          },
+          {
+            "bytes": 3245,
+            "path": "OEBPS/document_1/image.014.png",
+            "sha256": "3ddba678912819c1289885b18e785a45a082ed5eaad09ea65103027a0949e2f2"
+          },
+          {
+            "bytes": 29000,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d29550da2bd727e7d52a94215c0a345311be3536380c09618bdb0d8c272ffe49"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9c31468cb1b5edf0ac14c5dd5dfcb9bcc2065560fab71b74e94c33dd79faf76d",
+        "spine": [
+          {
+            "bytes": 1066516,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e7a3f9bb7d151799f326f34b26408e1d7702c7983e22d7e3475cf6bff9799eb4"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00113',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:01+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-02T15:03:12.7502638",
+        "registerId": "C2026C00113",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 157221,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2004A00006",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Defence Force Retirement and Death Benefits Act 1973",
+    "registerId": "C2026C00113",
+    "registeredAt": "2026-04-02T15:03:12.7502638",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00006"
+  }
+}

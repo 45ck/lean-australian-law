@@ -26,8 +26,15 @@ def both : Evidence → Evidence → Evidence
 def reach (operative past power : Evidence) : Evidence :=
   both (both operative past) power
 
-def cth (known day : Nat) (past power : Evidence) : Evidence :=
-  reach (some (decide (known ≥ assent ∧ day ≥ assent))) past power
+-- The review occurs after s 6 becomes available. Its effect can reach an earlier
+-- event. Keep review time distinct from the event whose validity is considered.
+def cthAt (known reviewed eventDay : Nat) (past power : Evidence) : Evidence :=
+  reach (some (decide (known ≥ assent ∧ reviewed ≥ assent ∧
+    eventDay ≤ known ∧ eventDay ≤ reviewed))) past power
+
+-- Ordinary post-event query: review using evidence available on the known day.
+def cth (known eventDay : Nat) (past power : Evidence) : Evidence :=
+  cthAt known known eventDay past power
 
 def nsw (clauseApplicable past power : Evidence) : Evidence :=
   reach clauseApplicable past power
@@ -42,8 +49,17 @@ theorem before_assent (k d : Nat) (hk : k < assent) (x y : Evidence) :
 theorem earlier_section (d : Nat) (h : deemed ≤ d) :
     validate assent d (some true) (some true) = some dissolution := by simp [validate,h]
 
-theorem later_section (k d : Nat) (h : d < assent) (x y : Evidence) :
-    cth k d x y = some false := by simp [cth,Nat.not_le.mpr h,reach,both]
+theorem review_before_validation (k r d : Nat) (h : r < assent) (x y : Evidence) :
+    cthAt k r d x y = some false := by simp [cthAt,Nat.not_le.mpr h,reach,both]
+
+theorem knowledge_before_validation (k r d : Nat) (h : k < assent) (x y : Evidence) :
+    cthAt k r d x y = some false := by simp [cthAt,Nat.not_le.mpr h,reach,both]
+
+theorem earlier_act_reached (d : Nat) (h : d ≤ assent) :
+    cth assent d (some true) (some true) = some true := by simp [cth,cthAt,h,reach,both]
+
+theorem future_event_not_observed (k r d : Nat) (h : k < d) (x y : Evidence) :
+    cthAt k r d x y = some false := by simp [cthAt,Nat.not_le.mpr h,reach,both]
 
 theorem unsupported_power (a b : Evidence) : reach a b (some false) = some false := by
   unfold reach
@@ -85,3 +101,17 @@ def main : IO Unit := do
                 let f := cth k d past federalPower
                 let s := nsw applies past statePower
                 IO.println (code f ++ code s ++ code (consequence f otherwise) ++ code (consequence s otherwise))
+  -- Review and knowledge dates may differ. These cases are separate from the
+  -- ordinary queries above so the original knowledge-leak regression remains stable.
+  for k in [assent-1,assent,assent+1] do
+    for r in [assent-1,assent,assent+1] do
+      if r != k then
+        for d in [deemed-1,deemed,dissolution,assent-1,assent,assent+1] do
+          for past in inputs do
+            for federalPower in inputs do
+              for statePower in inputs do
+                for applies in inputs do
+                  for otherwise in inputs do
+                    let f := cthAt k r d past federalPower
+                    let s := nsw applies past statePower
+                    IO.println (code f ++ code s ++ code (consequence f otherwise) ++ code (consequence s otherwise))

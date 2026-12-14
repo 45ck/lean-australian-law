@@ -1,0 +1,1049 @@
+{
+  "F2005B01222": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Narrogin (Radio) - October 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Narrogin (Radio) - Variation - June 1998",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B01223",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Narrogin (Radio) - Variation - June 1998](/F2005B01223)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-06-25T00:00:00",
+      "start": "1998-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01222"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1998-06-25T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Narrogin (Radio) - October 1996",
+      "reasons": [],
+      "registerId": "F2005B01222",
+      "registeredAt": "2005-04-21T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-10-04T00:00:00",
+      "start": "1996-10-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01222"
+    }
+  },
+  "F2005B01236": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Bridgetown (Radio) - October 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Bridgetown (Radio) - Variation - May 2001",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B01237",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Bridgetown (Radio) - Variation - May 2001](/F2005B01237)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2001-05-24T00:00:00",
+      "start": "2001-05-24T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01236"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2001-05-24T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Bridgetown (Radio) - October 1996",
+      "reasons": [],
+      "registerId": "F2005B01236",
+      "registeredAt": "2005-05-11T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-11-05T00:00:00",
+      "start": "1996-11-05T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01236"
+    }
+  },
+  "F2005B02138": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "List of Exempt Native Specimens Instrument 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "List of Exempt Native Specimens Amendment (Western Australian Pilbara Trap Managed Fishery) Instrument, December 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01710",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [List of Exempt Native Specimens Amendment (Western Australian Pilbara Trap Managed Fishery) Instrument, December 2026](/F2026L01710)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-09T00:00:00",
+      "start": "2026-12-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02138"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "List of Exempt Native Specimens Instrument 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "List of Exempt Native Specimens Amendment (South Australian Marine Scalefish Fishery) Instrument, December 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01659",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [List of Exempt Native Specimens Amendment (South Australian Marine Scalefish Fishery) Instrument, December 2026](/F2026L01659)"
+        }
+      ],
+      "registerId": "F2026C01316",
+      "registeredAt": "2026-12-12T17:18:25.8660887",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-04T00:00:00",
+      "start": "2026-12-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02138"
+    }
+  },
+  "F2005B02653": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Declaration under s178, s181, and s183 of the Environment Protection and Biodiversity Conservation Act 1999 - List of threatened species, List of threatened ecological communities and List of threatening processes",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation List of Threatened Species Amendment (438) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01730",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [Environment Protection and Biodiversity Conservation List of Threatened Species Amendment (438) Instrument 2026](/F2026L01730)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation List of Threatened Species Amendment (437) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01729",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [Environment Protection and Biodiversity Conservation List of Threatened Species Amendment (437) Instrument 2026](/F2026L01729)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-12T00:00:00",
+      "start": "2026-12-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02653"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Declaration under s178, s181, and s183 of the Environment Protection and Biodiversity Conservation Act 1999 - List of threatened species, List of threatened ecological communities and List of threatening processes",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation List of Threatened Species Amendment (441) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01460",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Environment Protection and Biodiversity Conservation List of Threatened Species Amendment (441) Instrument 2026](/F2026L01460)"
+        }
+      ],
+      "registerId": "F2026C01156",
+      "registeredAt": "2026-11-10T14:25:03.8969519",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-10-31T00:00:00",
+      "start": "2026-10-31T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02653"
+    }
+  },
+  "F2005B02823": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency Determination No. 3 of 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency (Royal Australian Mint) Determination 2000 (No. 4)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2",
+            "seriesType": null,
+            "titleId": "F2005B02834",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 of the [Currency (Royal Australian Mint) Determination 2000 (No. 4)](/F2005B02834)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2000-04-26T00:00:00",
+      "start": "2000-04-26T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02823"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2000-04-26T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency Determination No. 3 of 1995",
+      "reasons": [],
+      "registerId": "F2005B02823",
+      "registeredAt": "2005-12-05T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-09-13T00:00:00",
+      "start": "1994-09-13T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02823"
+    }
+  },
+  "F2005B02908": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency (Royal Australian Mint) Determination 2002 (No. 2)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency (Royal Australian Mint) Determination 2002 (No. 4)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2",
+            "seriesType": null,
+            "titleId": "F2005B02911",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 of the [Currency (Royal Australian Mint) Determination 2002 (No. 4)](/F2005B02911)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-08-14T00:00:00",
+      "start": "2002-08-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02908"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2002-08-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency (Royal Australian Mint) Determination 2002 (No. 2)",
+      "reasons": [],
+      "registerId": "F2005B02908",
+      "registeredAt": "2005-12-06T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-04-10T00:00:00",
+      "start": "2002-04-10T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02908"
+    }
+  },
+  "F2005B02910": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency (Royal Australian Mint) Determination 2002 (No. 3)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency (Royal Australian Mint) Determination 2002 (No. 4)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 3",
+            "seriesType": null,
+            "titleId": "F2005B02911",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 3 of the [Currency (Royal Australian Mint) Determination 2002 (No. 4)](/F2005B02911)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-08-14T00:00:00",
+      "start": "2002-08-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02910"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2002-08-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency (Royal Australian Mint) Determination 2002 (No. 3)",
+      "reasons": [],
+      "registerId": "F2005B02910",
+      "registeredAt": "2005-12-06T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-05-02T00:00:00",
+      "start": "2002-05-02T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02910"
+    }
+  },
+  "F2005B02912": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency (Royal Australian Mint) Determination 2002 (No. 5)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency (Royal Australian Mint) Determination 2003 (No. 2)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2",
+            "seriesType": null,
+            "titleId": "F2005B02913",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 of the [Currency (Royal Australian Mint) Determination 2003 (No. 2)](/F2005B02913)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-10-23T00:00:00",
+      "start": "2002-10-23T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02912"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2002-10-23T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency (Royal Australian Mint) Determination 2002 (No. 5)",
+      "reasons": [],
+      "registerId": "F2005B02912",
+      "registeredAt": "2005-12-06T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-10-03T00:00:00",
+      "start": "2002-10-03T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B02912"
+    }
+  },
+  "F2005B03051": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency Determination 1999 (No. 2)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency (Perth Mint) Determination 2000 (No. 2)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2",
+            "seriesType": null,
+            "titleId": "F2005B02936",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 of the [Currency (Perth Mint) Determination 2000 (No. 2)](/F2005B02936)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2000-06-14T00:00:00",
+      "start": "2000-06-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B03051"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2000-06-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency Determination 1999 (No. 2)",
+      "reasons": [],
+      "registerId": "F2005B03051",
+      "registeredAt": "2005-12-06T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1999-08-11T00:00:00",
+      "start": "1999-08-11T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B03051"
+    }
+  },
+  "F2005L01289": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (11/04/2005)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2024L00602",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024](/F2024L00602)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-06-04T00:00:00",
+      "start": "2024-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01289"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2024-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (11/04/2005)",
+      "reasons": [],
+      "registerId": "F2005L01289",
+      "registeredAt": "2005-06-03T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-04-11T00:00:00",
+      "start": "2005-04-11T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01289"
+    }
+  },
+  "F2005L01883": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation (PSSAP) Public Sector Employees Declaration 2005",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation (PSSAP) Public Sector Employees (Amendment) Declaration 2011 (No. 1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": null,
+            "titleId": "F2011L00663",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Superannuation (PSSAP) Public Sector Employees (Amendment) Declaration 2011 (No. 1)](/F2011L00663)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2011-05-10T00:00:00",
+      "start": "2011-05-10T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01883"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2011-05-10T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation (PSSAP) Public Sector Employees Declaration 2005",
+      "reasons": [],
+      "registerId": "F2005L01883",
+      "registeredAt": "2005-06-30T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-06-30T00:00:00",
+      "start": "2005-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01883"
+    }
+  },
+  "F2005L01892": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Blue, Fin and Sei Whale Recovery Plan 2005-2010",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2024L00602",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024](/F2024L00602)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-06-04T00:00:00",
+      "start": "2024-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01892"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2024-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Blue, Fin and Sei Whale Recovery Plan 2005-2010",
+      "reasons": [],
+      "registerId": "F2005L01892",
+      "registeredAt": "2005-07-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-07-01T00:00:00",
+      "start": "2005-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01892"
+    }
+  },
+  "F2005L01896": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (10/06/2005)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2024L00602",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024](/F2024L00602)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-06-04T00:00:00",
+      "start": "2024-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01896"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2024-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (10/06/2005)",
+      "reasons": [],
+      "registerId": "F2005L01896",
+      "registeredAt": "2005-07-05T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-06-10T00:00:00",
+      "start": "2005-06-10T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L01896"
+    }
+  },
+  "F2005L02074": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation (PSSAP) Unit Pricing Determination 2005",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation (PSSAP) Unit Pricing Amendment Determination 2005 (No. 8)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2005L02347",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Superannuation (PSSAP) Unit Pricing Amendment Determination 2005 (No. 8)](/F2005L02347)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-08-19T00:00:00",
+      "start": "2005-08-19T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L02074"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2005-07-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation (PSSAP) Unit Pricing Determination 2005",
+      "reasons": [],
+      "registerId": "F2005L02074",
+      "registeredAt": "2005-07-27T18:05:20",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-07-27T00:00:00",
+      "start": "2005-07-27T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L02074"
+    }
+  },
+  "F2005L02519": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (18/08/2005)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2024L00602",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024](/F2024L00602)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-06-04T00:00:00",
+      "start": "2024-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L02519"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2024-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (18/08/2005)",
+      "reasons": [],
+      "registerId": "F2005L02519",
+      "registeredAt": "2005-09-09T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-08-18T00:00:00",
+      "start": "2005-08-18T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L02519"
+    }
+  },
+  "F2005L03453": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (21/10/2005)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2024L00602",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024](/F2024L00602)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-06-04T00:00:00",
+      "start": "2024-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L03453"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2024-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Adoption of State Plans as Recovery Plans (21/10/2005)",
+      "reasons": [],
+      "registerId": "F2005L03453",
+      "registeredAt": "2005-11-09T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2005-10-21T00:00:00",
+      "start": "2005-10-21T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005L03453"
+    }
+  },
+  "F2006B00480": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency Determination 1999 (No. 5)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency (Royal Australian Mint) Determination 2000 (No. 2)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2",
+            "seriesType": null,
+            "titleId": "F2006B00481",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 of the [Currency (Royal Australian Mint) Determination 2000 (No. 2)](/F2006B00481)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2000-02-16T00:00:00",
+      "start": "2000-02-16T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B00480"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2000-02-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency Determination 1999 (No. 5)",
+      "reasons": [],
+      "registerId": "F2006B00480",
+      "registeredAt": "2006-03-06T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1999-09-28T00:00:00",
+      "start": "1999-09-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B00480"
+    }
+  },
+  "F2006B00525": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Land Legislation Amendment Ordinance 1992 (CI)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Land Laws Amendment Ordinance 1998 (CI)",
+            "number": null,
+            "optionalSeriesNumber": "No. 2 of 1998",
+            "provisions": "sch 2",
+            "seriesType": null,
+            "titleId": "F2006B00518",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 of the [Land Laws Amendment Ordinance 1998 (CI)](/F2006B00518)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-03-30T00:00:00",
+      "start": "1998-03-30T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B00525"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1998-03-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Land Legislation Amendment Ordinance 1992 (CI)",
+      "reasons": [],
+      "registerId": "F2006B00525",
+      "registeredAt": "2006-03-09T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-11-02T00:00:00",
+      "start": "1992-11-02T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B00525"
+    }
+  },
+  "F2006B00607": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Currency Determination 1999 (No. 1)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Currency Amendment Determination 1999 (No. 1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2006B00608",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Currency Amendment Determination 1999 (No. 1)](/F2006B00608)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1999-02-17T00:00:00",
+      "start": "1999-02-17T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B00607"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1999-02-17T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Currency Determination 1999 (No. 1)",
+      "reasons": [],
+      "registerId": "F2006B00607",
+      "registeredAt": "2006-03-28T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1999-02-04T00:00:00",
+      "start": "1999-02-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B00607"
+    }
+  },
+  "F2006B07691": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Commonwealth Places (Mirror Taxes) Modification of Applied Laws (Queensland) Notice 2002",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Commonwealth Places (Mirror Taxes) Modification of Applied Laws (Queensland) Amendment Notice 2002 (No. 1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 4",
+            "seriesType": null,
+            "titleId": "F2006B07689",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 4 of the [Commonwealth Places (Mirror Taxes) Modification of Applied Laws (Queensland) Amendment Notice 2002 (No. 1)](/F2006B07689)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-03-01T00:00:00",
+      "start": "2002-03-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B07691"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2002-03-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Commonwealth Places (Mirror Taxes) Modification of Applied Laws (Queensland) Notice 2002",
+      "reasons": [],
+      "registerId": "F2006B07691",
+      "registeredAt": "2006-12-07T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-10-06T00:00:00",
+      "start": "1997-10-06T00:00:00",
+      "status": "InForce",
+      "titleId": "F2006B07691"
+    }
+  }
+}

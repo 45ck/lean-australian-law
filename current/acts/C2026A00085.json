@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 46984,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4342,
+            "path": "OEBPS/document.ncx",
+            "sha256": "64605e204fadd40de53aab5d09f5b1837b0fd8b66dc125006c6cb4c5d5538b2c"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "4469ee3ac7b87190c787d1dfa221d72bb84b9ac62812b77661f606ab1aa8b30e"
+          },
+          {
+            "bytes": 75066,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f037d44b98e4d3c9233873e8a3bff79d97a5923a0e1151480912c153b5aea323"
+          },
+          {
+            "bytes": 17317,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "823ff22c89c0130e7590958c9064b7b8ed381bb8f9d8b21fb349b19b8a4bfad1"
+          },
+          {
+            "bytes": 17946,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "59d93e2e2c59bbacf8ee0e733357510e2e65f7a15f50af881bc84c0fc51a7b29"
+          },
+          {
+            "bytes": 29142,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "3a14bd520d9c1aea928373c9ae4f1ea2ce194aca8b04b5527ed2dd40ba5998cd"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "fb6bae78409c0fb9753da8ea5fe6c96fe26ee7476399dd809ec30a787c0cede5",
+        "spine": [
+          {
+            "bytes": 75066,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f037d44b98e4d3c9233873e8a3bff79d97a5923a0e1151480912c153b5aea323"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00085',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:57+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-17T16:55:01.0740595",
+        "registerId": "C2026A00085",
+        "retrospectiveStart": "2026-09-15T00:00:00",
+        "sizeInBytes": 46984,
+        "start": "2026-09-15T00:00:00",
+        "titleId": "C2026A00085",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Wine and Other Legislation Amendment Act 2026",
+    "registerId": "C2026A00085",
+    "registeredAt": "2026-09-17T16:55:01.0740595",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-15T00:00:00",
+    "start": "2026-09-15T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00085"
+  }
+}

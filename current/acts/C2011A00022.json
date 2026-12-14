@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 59157,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 31829,
+            "path": "OEBPS/document.ncx",
+            "sha256": "af3d9c36ed3f125a995b2f57d8fffbf1c9040a3708cf3a6b89925adaf52d71f6"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "ad1537e1be223cba42c175b1c968d4e486dfdeeb2de7a97bf738fb5e130266e7"
+          },
+          {
+            "bytes": 393663,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fe36b990f13a26e905bd2f9246ad05d3447c24b737cb574dfab5875fc60ba4a3"
+          },
+          {
+            "bytes": 18195,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "cb7e3d3bd3a618bfae1d81ea82b95a464b33a495c5ec83e7c335622cf684aef9"
+          },
+          {
+            "bytes": 29147,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "28361954ba13c0e517b8f50250c0909bba0d5be9cd9709f1f52755ec2ff74a7f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "036bec66eb0208a83375e25e022e1f845b9f4dfb204f6b7530bbe80bc83b4348",
+        "spine": [
+          {
+            "bytes": 393663,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fe36b990f13a26e905bd2f9246ad05d3447c24b737cb574dfab5875fc60ba4a3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00661',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-15T10:53:41.2664384",
+        "registerId": "C2025C00661",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 59157,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2011A00022",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Broadband Network Companies Act 2011",
+    "registerId": "C2025C00661",
+    "registeredAt": "2025-12-15T10:53:41.2664384",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2011A00022"
+  }
+}

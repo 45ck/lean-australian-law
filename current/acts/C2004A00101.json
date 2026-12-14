@@ -1,0 +1,126 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 372330,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_2/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 194020,
+            "path": "OEBPS/document.ncx",
+            "sha256": "01c3b8cff4bd2f65bb5420177ebdd7ec4b7e7f9fcab63a417fd83d1b8e9b1f72"
+          },
+          {
+            "bytes": 1730,
+            "path": "OEBPS/document.opf",
+            "sha256": "16b8e30abf6c38b0ec2c97f198a9e34d5be710e1dd5a3a0576504b2fc6de8296"
+          },
+          {
+            "bytes": 1948916,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a76febada28d2ccddca89e373a526074a2f21389cb599030f797c7f4c10e5713"
+          },
+          {
+            "bytes": 18355,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b302978f2b708e5a8a99e357597bccf586d962764052252fa047ab9db33dc639"
+          },
+          {
+            "bytes": 4218,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "799a6c76ea5453fcfaa2ad5e86118b00f6d09db8a3e1fc42caa8f331c750f2cf"
+          },
+          {
+            "bytes": 2612,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "11d487491ce608f9197e4ca04fcff26a537dc4348424b0de4ead93648b31385a"
+          },
+          {
+            "bytes": 4260,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "25f203a0858be390c441b211dd69e59055a6181f5c18eeaf33c0c0f82be66075"
+          },
+          {
+            "bytes": 29173,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b4f6fc10028866fce217c35ff6b8e58918bd428d0c84db80b731b565003ea6b6"
+          },
+          {
+            "bytes": 2031824,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "7e2ad38513c82f45ca8bb75fa331e477512b44bf57f54f1719d7275372ad8443"
+          },
+          {
+            "bytes": 17448,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "b25fdba86aa6805a7b248782dc25d0ae8fe8c8bc5601439ab8062468200b32b4"
+          },
+          {
+            "bytes": 29018,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "905f991d869affaa7c38db10d31f3a3057c8561920dd9da60ee0b0adfefa8119"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "7d4f873d3036b24284aecab5fe2cef058073994dd601faaa48f2a93731c884be",
+        "spine": [
+          {
+            "bytes": 1948916,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a76febada28d2ccddca89e373a526074a2f21389cb599030f797c7f4c10e5713"
+          },
+          {
+            "bytes": 2031824,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "7e2ad38513c82f45ca8bb75fa331e477512b44bf57f54f1719d7275372ad8443"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00491',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:06+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-16T16:22:03.9661953",
+        "registerId": "C2026C00491",
+        "retrospectiveStart": "2026-11-04T00:00:00",
+        "sizeInBytes": 372330,
+        "start": "2026-11-04T00:00:00",
+        "titleId": "C2004A00101",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Health Insurance Act 1973",
+    "registerId": "C2026C00491",
+    "registeredAt": "2026-11-16T16:22:03.9661953",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-04T00:00:00",
+    "start": "2026-11-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00101"
+  }
+}

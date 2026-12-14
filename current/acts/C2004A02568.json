@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43353,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 21219,
+            "path": "OEBPS/document.ncx",
+            "sha256": "be9c67e503412b8f949d6286ad680fdb3ed34d9abbe67e3709d01d6ca4c7169f"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "3dda14e7dbbf9f41868d7b44052fb7269f5168a148160cdcc959ac53226bd2b8"
+          },
+          {
+            "bytes": 210517,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ca2afd12e386fd5c22cbaf47b820ec1b9f447011d60891e726c2b9fcfa9b2b8b"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 29065,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a67cf7b605307e616eabe96533da9d4ed25243eefbd280e100068c899f163090"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "6e6542918b6193fabb0e7ee60256725094419428f267782fe722e3ada395d5b7",
+        "spine": [
+          {
+            "bytes": 210517,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ca2afd12e386fd5c22cbaf47b820ec1b9f447011d60891e726c2b9fcfa9b2b8b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00143',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-15T14:01:48.3770181",
+        "registerId": "C2026C00143",
+        "retrospectiveStart": "2026-03-27T00:00:00",
+        "sizeInBytes": 43353,
+        "start": "2026-03-27T00:00:00",
+        "titleId": "C2004A02568",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Centre for International Agricultural Research Act 1982",
+    "registerId": "C2026C00143",
+    "registeredAt": "2026-04-15T14:01:48.3770181",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-27T00:00:00",
+    "start": "2026-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02568"
+  }
+}

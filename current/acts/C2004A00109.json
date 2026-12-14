@@ -1,0 +1,168 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 1106227,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_2/image.001.png",
+          "OEBPS/document_2/image.002.png",
+          "OEBPS/document_2/image.003.png",
+          "OEBPS/document_2/image.004.png",
+          "OEBPS/document_3/image.001.png",
+          "OEBPS/document_4/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 833585,
+            "path": "OEBPS/document.ncx",
+            "sha256": "8d0889822745dfcedeb2c8b04abff3727df37d635c8563fc1b53bcf9719106a4"
+          },
+          {
+            "bytes": 2446,
+            "path": "OEBPS/document.opf",
+            "sha256": "774c7a4b467e43ddf335fed7322b18303c7eae97041dc468f4804f605400676c"
+          },
+          {
+            "bytes": 2371980,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3a72991b92b09ca19b0c44890ac4c8bf5fc7ea5a505a928475ab369620c3a167"
+          },
+          {
+            "bytes": 17826,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "601e27d4cc1c16ad8c8653663e615e38bb78cf60a115caf6d3f953862d3c0e72"
+          },
+          {
+            "bytes": 29389,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8fcc13d2a172ee87587754f701ed6eb8041c1b0e37fa8e405f06d2fc161470d7"
+          },
+          {
+            "bytes": 2346243,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "4449ee6a89573301525fa92919ff8b75616e553893548c9fd34d5669a13e76e6"
+          },
+          {
+            "bytes": 17717,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "75e78aea90dc5d614946d52ef6a80159519ec3017e18ca1edc4f2a2f2ef6569b"
+          },
+          {
+            "bytes": 16461,
+            "path": "OEBPS/document_2/image.002.png",
+            "sha256": "947f7ffba4251a2bc5447b1dabfa5026faf469cd486f11b4078b845f7631e5b0"
+          },
+          {
+            "bytes": 3440,
+            "path": "OEBPS/document_2/image.003.png",
+            "sha256": "cff52ff66ec4d776d4cee01a0e59836f903f5c2a09991783dd00eafc0e434516"
+          },
+          {
+            "bytes": 2074,
+            "path": "OEBPS/document_2/image.004.png",
+            "sha256": "c5b2866e0d7c5ee30f0f722d781c51e7a89fd861eb2d25f69f638c51891978dc"
+          },
+          {
+            "bytes": 29383,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "567a93ab230615d9aa480009abcbb13abb928e4fa95afc3f7347ce386f27ee93"
+          },
+          {
+            "bytes": 2499102,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "1ee9218050e58f15c32983e999a5faa32a5cd961e5c49681244312a16ba07569"
+          },
+          {
+            "bytes": 17622,
+            "path": "OEBPS/document_3/image.001.png",
+            "sha256": "e6fd6b147f137332ab047c9627e55a804f1233dcb9c0115014a2b4614dd79ca5"
+          },
+          {
+            "bytes": 29398,
+            "path": "OEBPS/document_3/styles.css",
+            "sha256": "e754e9b82727d80e94f509d6abf08bf82867a61d92b578ef7804b909f15425e1"
+          },
+          {
+            "bytes": 4271981,
+            "path": "OEBPS/document_4/document_4.html",
+            "sha256": "4c3059ebb348f3eeb5ff8fc0974161611abd2c1ddc71a6f89a637a160660c8c2"
+          },
+          {
+            "bytes": 17647,
+            "path": "OEBPS/document_4/image.001.png",
+            "sha256": "2f1dfd48d2d33d2b932660f39d4782e70e607621d22a266ff73ef8c17efa3640"
+          },
+          {
+            "bytes": 30224,
+            "path": "OEBPS/document_4/styles.css",
+            "sha256": "53a53be2a809af485df03e270045ccae77194888a35e5fc3249e4a6d1373c5e5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2548458863849c1def3f882db1d5d31ff5d2c4c23dcc288b946a52e027a64d68",
+        "spine": [
+          {
+            "bytes": 2371980,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3a72991b92b09ca19b0c44890ac4c8bf5fc7ea5a505a928475ab369620c3a167"
+          },
+          {
+            "bytes": 2346243,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "4449ee6a89573301525fa92919ff8b75616e553893548c9fd34d5669a13e76e6"
+          },
+          {
+            "bytes": 2499102,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "1ee9218050e58f15c32983e999a5faa32a5cd961e5c49681244312a16ba07569"
+          },
+          {
+            "bytes": 4271981,
+            "path": "OEBPS/document_4/document_4.html",
+            "sha256": "4c3059ebb348f3eeb5ff8fc0974161611abd2c1ddc71a6f89a637a160660c8c2"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00486',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-09T16:01:17.6286298",
+        "registerId": "C2026C00486",
+        "retrospectiveStart": "2026-10-27T00:00:00",
+        "sizeInBytes": 1106227,
+        "start": "2026-10-27T00:00:00",
+        "titleId": "C2004A00109",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Competition and Consumer Act 2010",
+    "registerId": "C2026C00486",
+    "registeredAt": "2026-11-09T16:01:17.6286298",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-27T00:00:00",
+    "start": "2026-10-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00109"
+  }
+}

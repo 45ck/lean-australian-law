@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 49962,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 15023,
+            "path": "OEBPS/document.ncx",
+            "sha256": "91bf82a6347ec16678005cc3d15a1ca242c7d4f1bfcec62ca1d690605f4faf01"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "9631d2826d8b8ed7ed53edba366d5b975bbff77f5e6f9ece2a066bd141a3ff5c"
+          },
+          {
+            "bytes": 221762,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7cbde0163cbd9adf948fca398e2159738fece14f19124e3b08d3d7d0d14c2424"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 1633,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "817f76617fc592fdb01808202560c5812ca8133a2b62be74ea44cd1a81b5f53d"
+          },
+          {
+            "bytes": 1621,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "23c107e3cc9c6953af24764f9f7bffd2e50d87b92ca4f73e87610455877aa025"
+          },
+          {
+            "bytes": 28719,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b44c9ea48dd7eb4510a015c116c64b133c66db94ae5570272957ce4f4b11937a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d9c3891f7ddb3c0292cb3c4b797f2ae9311773ab7e435311baf79cdb32a80dfa",
+        "spine": [
+          {
+            "bytes": 221762,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7cbde0163cbd9adf948fca398e2159738fece14f19124e3b08d3d7d0d14c2424"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00417',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:03+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-30T09:06:07.7733886",
+        "registerId": "C2026C00417",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 49962,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A04487",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Qantas Sale Act 1992",
+    "registerId": "C2026C00417",
+    "registeredAt": "2026-09-30T09:06:07.7733886",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04487"
+  }
+}

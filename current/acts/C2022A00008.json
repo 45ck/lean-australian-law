@@ -1,0 +1,105 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 157805,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 16802,
+            "path": "OEBPS/document.ncx",
+            "sha256": "dcb6d526ae290e2ae1aa78ff4a4f76dc9eca0b3f01df830e40571c1d156f34ee"
+          },
+          {
+            "bytes": 1372,
+            "path": "OEBPS/document.opf",
+            "sha256": "e07772e4ab524c6388c383806576afc6f3aaf6f410f91b9602eb690718d32424"
+          },
+          {
+            "bytes": 1365238,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "626dfccd283e0fcbb85cfd78811eb6bf7d6098a633fc99a8d012977db89f606f"
+          },
+          {
+            "bytes": 17710,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "aad1db654a6fe93072d51c02e5f55479d1253f50297f97a39453d2cc9fe40150"
+          },
+          {
+            "bytes": 4165,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "bfc3aa7ec4d85f78167adf709e725d36c65cab085479ca507e90ba577c0c2734"
+          },
+          {
+            "bytes": 2061,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "c38a65c5bd06620e3265d7fe7824f022ef59edb405e46f11b493db04ab367924"
+          },
+          {
+            "bytes": 2602,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "87d050e31df1f626a9cad8f9120e29a9f515e8c2f4c4b4a15e9f9772d96fbaa5"
+          },
+          {
+            "bytes": 29934,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "99dd9500c1699256a7cc4800e0cb268ba3585cc92c2e5ec1fec8fe2fa84b27d2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "cf184544713d286ea1c528b861e99498964b49aad8b45fb18f5f598ee19bcdfc",
+        "spine": [
+          {
+            "bytes": 1365238,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "626dfccd283e0fcbb85cfd78811eb6bf7d6098a633fc99a8d012977db89f606f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00256',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-02T11:02:48.6583270",
+        "registerId": "C2026C00256",
+        "retrospectiveStart": "2026-06-30T00:00:00",
+        "sizeInBytes": 157805,
+        "start": "2026-06-30T00:00:00",
+        "titleId": "C2022A00008",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Corporate Collective Investment Vehicle Framework and Other Measures Act 2022",
+    "registerId": "C2026C00256",
+    "registeredAt": "2026-07-02T11:02:48.6583270",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-30T00:00:00",
+    "start": "2026-06-30T00:00:00",
+    "status": "InForce",
+    "titleId": "C2022A00008"
+  }
+}

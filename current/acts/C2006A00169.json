@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 206136,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 130049,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e691de1ee2b780c21da8fd6898cf5a34cbd2e4da36969b8d44cb8fd0f86be9cd"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "54cdcc75b41aded9b89bea7422901c46e51ca892cffd9c1b1114f8df68752a77"
+          },
+          {
+            "bytes": 1986371,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d3de44611cfc5c10da87e160ab87169c4cd42ae43e5f67f54d93aa7e60906bb6"
+          },
+          {
+            "bytes": 17914,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "4404877d8306a9f98f725ba6c20b7df86b397ce283c024a9c1bc5c331cc88caf"
+          },
+          {
+            "bytes": 29169,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ac484e942bfb75857b836b333c8bf19e4b98058f81fe7073ae5fda182eb6a101"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "546cfbc6b121f1a73822462b69a6361d23e27b1411da2853a4042038021dd93f",
+        "spine": [
+          {
+            "bytes": 1986371,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d3de44611cfc5c10da87e160ab87169c4cd42ae43e5f67f54d93aa7e60906bb6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00520',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:08+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-07T15:31:57.4501881",
+        "registerId": "C2026C00520",
+        "retrospectiveStart": "2026-11-27T00:00:00",
+        "sizeInBytes": 206136,
+        "start": "2026-11-27T00:00:00",
+        "titleId": "C2006A00169",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2026-12-24T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Anti-Money Laundering and Counter-Terrorism Financing Act 2006",
+    "registerId": "C2026C00520",
+    "registeredAt": "2026-12-07T15:31:57.4501881",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-27T00:00:00",
+    "start": "2026-11-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2006A00169"
+  }
+}

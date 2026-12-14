@@ -1,0 +1,105 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 134679,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 82251,
+            "path": "OEBPS/document.ncx",
+            "sha256": "4a79cac17af5646b552e228dc8c5d3351ce6fa14aac0d51b602f4a9732f96ee3"
+          },
+          {
+            "bytes": 1372,
+            "path": "OEBPS/document.opf",
+            "sha256": "f232ce0a263dcc20bf42ecb6c8a23448afa27466378f1af18d5aa76a7c8ebd9a"
+          },
+          {
+            "bytes": 1151186,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "79abde33d491876ee9af7994311c1a24bc19a714c7cc5b7309de430f34fe4066"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 655,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "60adf8a56af4e96afe2c8b1a82841d814711f4c373934ed65ce2eccb458da024"
+          },
+          {
+            "bytes": 500,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "d45e2ac238c2234f8005e468facae12a832d25c755147ac903477ccff7880134"
+          },
+          {
+            "bytes": 505,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "81fcc09e5c817d1270fdbb4f674b30bcdd298a4584913efed21fc1eaa40a5125"
+          },
+          {
+            "bytes": 29040,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bca5bd949bada3e5913e0eaf6ca1d5c4f057605ae52b32f3b3a6c15e0c54520e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "731c3b4619726d1004f86b7d34e3a2ddb7d9002881629ef0f1651d144629066d",
+        "spine": [
+          {
+            "bytes": 1151186,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "79abde33d491876ee9af7994311c1a24bc19a714c7cc5b7309de430f34fe4066"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00647',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:31+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-26T08:52:26.6964507",
+        "registerId": "C2025C00647",
+        "retrospectiveStart": "2025-11-08T00:00:00",
+        "sizeInBytes": 134679,
+        "start": "2025-11-08T00:00:00",
+        "titleId": "C2004A02068",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Federal Police Act 1979",
+    "registerId": "C2025C00647",
+    "registeredAt": "2025-11-26T08:52:26.6964507",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-08T00:00:00",
+    "start": "2025-11-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02068"
+  }
+}

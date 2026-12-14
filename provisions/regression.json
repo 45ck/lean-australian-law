@@ -1,0 +1,40 @@
+{
+  "cases": [
+    {
+      "expected": "2017-12-01",
+      "green_exit": 0,
+      "mutation": "drop-exclusion",
+      "red_exit": 1,
+      "red_result": "2017-09-08",
+      "test": "test_schedule4_clause2_exclusion"
+    },
+    {
+      "expected": "unknown",
+      "green_exit": 0,
+      "mutation": "allow-heading",
+      "red_exit": 1,
+      "red_result": "heading treated as remainder",
+      "test": "test_heading_does_not_fall_into_remainder"
+    },
+    {
+      "expected": "source-specific early dates",
+      "green_exit": 0,
+      "mutation": "composite-division",
+      "red_exit": 1,
+      "red_result": "literal Division 1 missed by invented composite alias",
+      "test": "test_literal_divisions"
+    },
+    {
+      "expected": "unknown",
+      "green_exit": 0,
+      "mutation": "ignore-boundary",
+      "red_exit": 1,
+      "red_result": "date returned from a truncated source block",
+      "test": "test_truncated_original_block_withheld"
+    }
+  ],
+  "data_sha256": "6fb98a31bccc83a485542ee0aede1f8d884545d1447102a33fe9f3c27d774694",
+  "model_sha256": "ccc9b1f1c9596b11db673db444850a4eaa05ff2172783dc84e3808b74d5edfa4",
+  "mutation_location": "isolated generated Lean or parser source; checked source unchanged",
+  "program_sha256": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79"
+}

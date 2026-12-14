@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 37199,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 9337,
+            "path": "OEBPS/document.ncx",
+            "sha256": "65c4217f67beebde37b01287149484d263175d05f5ac976e9989a8507d46c697"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "4453e97dc89375c97c962ab10b42fa72659625ca130e59287cd705c8151ca11c"
+          },
+          {
+            "bytes": 123049,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e342c203eb0372ff281c28856b86aaec71d9988915aaee3989c86cef822be86e"
+          },
+          {
+            "bytes": 18317,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08290d415b3fc18bd5554e34a3b5c941b7dca289b601bd534e43d898c7d59af0"
+          },
+          {
+            "bytes": 28958,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "abeee2735f585a588ab25ea32f36b1a9ffd9aa94f7777141ca4b9068b7d3119c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3eb0a7186a02f8040cbdda8d5e1b034a77117dcbe30405f0f558180452f4c430",
+        "spine": [
+          {
+            "bytes": 123049,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e342c203eb0372ff281c28856b86aaec71d9988915aaee3989c86cef822be86e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00205',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-05-27T12:15:10.3588130",
+        "registerId": "C2026C00205",
+        "retrospectiveStart": "2026-05-27T00:00:00",
+        "sizeInBytes": 37199,
+        "start": "2026-05-27T00:00:00",
+        "titleId": "C2020A00128",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Emergency Declaration Act 2020",
+    "registerId": "C2026C00205",
+    "registeredAt": "2026-05-27T12:15:10.3588130",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-05-27T00:00:00",
+    "start": "2026-05-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2020A00128"
+  }
+}

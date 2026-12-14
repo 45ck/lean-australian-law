@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 52195,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23938,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7224fda23ad78db497cc2f1ada7ed39fe25a001a4d12b5d7141ff67fb5f28d25"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "182c5b732f19cd6f93c27c5652c3844b38db0576839a4493bdfc83711569dc05"
+          },
+          {
+            "bytes": 288918,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ffc27349ade69e5f41190f8e8b77ac22afeb9836a4eda05cd5c2eca4c8366526"
+          },
+          {
+            "bytes": 18103,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8f0d1af36ce8a716d9d788a86c92e3c48128da181c3bed5f43f7b5f2eaa630a4"
+          },
+          {
+            "bytes": 29187,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "12c2dc06ec9c97c85b5e6f737b993947c9eb133f466cc5a66a14c58f6740f346"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c922db88315aad7a84b5db9e7a69992958a8f884554848b9d49bd13978a7e68b",
+        "spine": [
+          {
+            "bytes": 288918,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ffc27349ade69e5f41190f8e8b77ac22afeb9836a4eda05cd5c2eca4c8366526"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00239',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:50+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T15:02:05.7243967",
+        "registerId": "C2026C00239",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 52195,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2018A00085",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Underwater Cultural Heritage Act 2018",
+    "registerId": "C2026C00239",
+    "registeredAt": "2026-07-01T15:02:05.7243967",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2018A00085"
+  }
+}

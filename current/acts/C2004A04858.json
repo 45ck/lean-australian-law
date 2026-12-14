@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 166237,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 83344,
+            "path": "OEBPS/document.ncx",
+            "sha256": "3061d124c97bee55ab528ca94f02011df7ff303288df7b8e223205d1ff0e83c0"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "6703e5012698b6cf81c005748ace9220df942b6bfdc806c39bad21f5047c0d58"
+          },
+          {
+            "bytes": 879242,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "846778df3e9d429460a3e3fe57d27db1053f3e5c465d8031aec00531604b1732"
+          },
+          {
+            "bytes": 18317,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08290d415b3fc18bd5554e34a3b5c941b7dca289b601bd534e43d898c7d59af0"
+          },
+          {
+            "bytes": 45126,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "efd9379931d74d3bb68d86e3fd7e0d6367a962d2156d639a58a70c4f8ac7e75c"
+          },
+          {
+            "bytes": 28990,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2df7f7aca385127693782f9cf9f5d01fab3aa5dd24ada6f44f0e8e44c04aefb9"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9064554bc4fe9f90d1a071840eef2f2e13899a91790ce54e147d101f0855203e",
+        "spine": [
+          {
+            "bytes": 879242,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "846778df3e9d429460a3e3fe57d27db1053f3e5c465d8031aec00531604b1732"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00340',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:21:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2025-11-20T07:53:36.5978206",
+        "registerId": "C2025C00340",
+        "retrospectiveStart": "2025-06-10T00:00:00",
+        "sizeInBytes": 166237,
+        "start": "2025-06-10T00:00:00",
+        "titleId": "C2004A04858",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Evidence Act 1995",
+    "registerId": "C2025C00340",
+    "registeredAt": "2025-06-10T11:15:18.7830677",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-06-10T00:00:00",
+    "start": "2025-06-10T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04858"
+  }
+}

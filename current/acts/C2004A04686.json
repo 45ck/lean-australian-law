@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 68375,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 45496,
+            "path": "OEBPS/document.ncx",
+            "sha256": "70b57fe9a28a1ff162d622388f0f2f54d00a9b66841f36a716985e66a8db240d"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "f3a0c390f3a91ac7cb2d6969337a0dfd610a61d18e3d2711484300de8522bb8d"
+          },
+          {
+            "bytes": 391968,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c4ea70f85d2e77e6eca5c0f2f136c2a30e774fb01be5a37b91e11de53885dbaa"
+          },
+          {
+            "bytes": 17751,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "25ac2afeb1c875ae28f24be04017f365fb25d2013da2269a6475c6c684bead87"
+          },
+          {
+            "bytes": 29009,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2115ff7d6fa24258db890837bedb67b3d46a94675211fc23bd463747bf8e9354"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "50fbe01259d79d78c3f619c7a7d30c0a02c55e52ca7d0e32e806af4db0adbc98",
+        "spine": [
+          {
+            "bytes": 391968,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c4ea70f85d2e77e6eca5c0f2f136c2a30e774fb01be5a37b91e11de53885dbaa"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00382',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:09+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-06-12T12:07:30.5803805",
+        "registerId": "C2025C00382",
+        "retrospectiveStart": "2025-06-11T00:00:00",
+        "sizeInBytes": 68375,
+        "start": "2025-06-11T00:00:00",
+        "titleId": "C2004A04686",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Occupational Health and Safety (Maritime Industry) Act 1993",
+    "registerId": "C2025C00382",
+    "registeredAt": "2025-06-12T12:07:30.5803805",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-06-11T00:00:00",
+    "start": "2025-06-11T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04686"
+  }
+}

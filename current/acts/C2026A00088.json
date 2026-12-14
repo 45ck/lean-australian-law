@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41668,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1939,
+            "path": "OEBPS/document.ncx",
+            "sha256": "54cd867c8b92f82bf4bc841b0f6e1f71f67ea01fd85e34a164cc926acd839f9b"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "894b3c0d71e368abb147fe5491142c36119ee6e253956ed44c8dbc38820acdef"
+          },
+          {
+            "bytes": 20308,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "77be22d3005ff97cbbf40cd63b2a6aa02d3f780832137335a1abefa14a62129e"
+          },
+          {
+            "bytes": 17309,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "806045ae093af017d928dc87e6e0e14374a336c7ad7062420318dbcf3d2500c9"
+          },
+          {
+            "bytes": 17891,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "487b98d2a4352b41985ddc91b61c895d87886d4c1c123c3ddbb1228e352c9797"
+          },
+          {
+            "bytes": 28818,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0d26724d98d29fe04a14da89ff82b92fb47754feb263ecccab9ea12e08b426de"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3eb7309eb22500bf02d888d5745c407bae73d66ad87229e322c5d2a325cdba79",
+        "spine": [
+          {
+            "bytes": 20308,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "77be22d3005ff97cbbf40cd63b2a6aa02d3f780832137335a1abefa14a62129e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00088',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:02+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-21T16:46:24.7570885",
+        "registerId": "C2026A00088",
+        "retrospectiveStart": "2026-09-18T00:00:00",
+        "sizeInBytes": 41668,
+        "start": "2026-09-18T00:00:00",
+        "titleId": "C2026A00088",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Wage Justice for Early Childhood Education and Care Workers (Special Account) (Extending Support and Strengthening Safety) Act 2026",
+    "registerId": "C2026A00088",
+    "registeredAt": "2026-09-21T16:46:24.7570885",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-18T00:00:00",
+    "start": "2026-09-18T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00088"
+  }
+}

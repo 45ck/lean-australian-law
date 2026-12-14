@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 152182,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 106336,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c93e070520a9ed3e324ea60749d7545e3cf69abdbbb2f639a478f41fdbcb5c40"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "92b6ecc4898e9b162c1e5efe0008f62d37b3e3dff79da7473898c18702e216bc"
+          },
+          {
+            "bytes": 1561379,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "64b1bb25dd0355aa5404429af7b195bff47f38791208986e93ee6b611bc16ce4"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 1833,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "572c270724e7b731774929a1e12b7773e557924ff41dca12850427e93591c56c"
+          },
+          {
+            "bytes": 2140,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "3421605e7e3c414a896eddeb5fd436994fc45ba757ca5524a3efc6f2ac225cfa"
+          },
+          {
+            "bytes": 29259,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4f24cb44043159fbabf0759224ee78e45beceef93d3511b8ee4b6b3805c72f37"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4e792fada1a34b8776d854d14ba6d4c33202dfc022271f5e0c9346c29282a5e2",
+        "spine": [
+          {
+            "bytes": 1561379,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "64b1bb25dd0355aa5404429af7b195bff47f38791208986e93ee6b611bc16ce4"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00488',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:22+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-11-11T13:05:18.7192904",
+        "registerId": "C2026C00488",
+        "retrospectiveStart": "2026-10-27T00:00:00",
+        "sizeInBytes": 152182,
+        "start": "2026-10-27T00:00:00",
+        "titleId": "C2004A00441",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Telecommunications (Consumer Protection and Service Standards) Act 1999",
+    "registerId": "C2026C00488",
+    "registeredAt": "2026-11-11T13:05:18.7192904",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-27T00:00:00",
+    "start": "2026-10-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00441"
+  }
+}

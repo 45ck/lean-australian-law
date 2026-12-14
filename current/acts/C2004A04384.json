@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 26708,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3692,
+            "path": "OEBPS/document.ncx",
+            "sha256": "084a731dba66df3829a7893b8aa1181b3b035f635ccb257f6736ecc653ade49d"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "d57143d60c6a92889cab9b27a8510ca792c57113eea7e5773fd44c519bcfcfd5"
+          },
+          {
+            "bytes": 34622,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "468ba00077a97a89d104744acb42acef726e92b2d0f52b05ceb2916d11490883"
+          },
+          {
+            "bytes": 17314,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7b499d85eb681a8c1b1c612b99c5b05429ebc7342d84611c8a4f311f37d815aa"
+          },
+          {
+            "bytes": 28688,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9139b414dcfe522d5e40bce998dda446a80ad2f71e91fa9c8bd8ad40bdc5a071"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c203d205bf473afcad6c64fa7a233affe28dd6e5a12eb53e602a6bcf637fe92b",
+        "spine": [
+          {
+            "bytes": 34622,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "468ba00077a97a89d104744acb42acef726e92b2d0f52b05ceb2916d11490883"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00330',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-24T13:13:03.1697931",
+        "registerId": "C2026C00330",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 26708,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A04384",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Superannuation Guarantee Charge Act 1992",
+    "registerId": "C2026C00330",
+    "registeredAt": "2026-07-24T13:13:03.1697931",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04384"
+  }
+}

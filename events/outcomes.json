@@ -4,40 +4,33 @@
   "expressions": 5341,
   "outcomes": {
     "conflict": 1,
-    "event_missing": 11,
+    "event_missing": 1,
     "fixed": 1786,
     "no_expression": 29018,
     "portion_required": 298,
-    "relative": 3245
+    "relative": 3255
   },
-  "queries": "c900ed6d5beaa3c10a6a388158676f870daf057cd9f332d3bfbcaa0a3078a6ce",
-  "results": "8a0b32f6a4882d14f818db2bb1d27b64691390592bf4a9b93924863ba57b1744",
+  "queries": "1a7e50b4c179270b89bfa712bff490bb49e0e7aa695320ba662f1334e98776aa",
+  "results": "2e0848eb19f5892355cabbd0287ce05ca415d20bf92bf14a1f440dce879ceecb",
   "sources": {
     "Federal_Register_made": 970,
     "Federal_Register_registered": 2020,
+    "NSW_PCO_copy_FAO": 1,
+    "NSW_asmade_copy_Law_Society": 1,
+    "NSW_original_proclamation": 10,
     "NSW_publication": 154,
     "NSW_title_year_only": 5,
     "archive": 869,
     "legislative_history": 19,
     "printed_or_indexed_NSW": 78
   },
-  "with_day": 5031,
+  "with_day": 5041,
   "withheld": {
     "conflict": [
       "federal_register_of_legislation:C2004A03790"
     ],
     "event_missing": [
-      "nsw_legislation:2018-07-01/act-1996-074",
-      "nsw_legislation:2010-01-08/act-1996-102",
-      "nsw_legislation:2010-01-08/act-1993-094",
-      "nsw_legislation:2015-07-15/act-1992-080",
-      "nsw_legislation:1999-12-03/act-1997-056",
-      "nsw_legislation:1989-12-19/act-1989-190",
-      "nsw_legislation:2018-07-01/act-1993-109",
-      "nsw_legislation:2011-07-08/act-2005-087",
-      "nsw_legislation:2010-01-08/act-1992-104",
-      "nsw_legislation:2021-01-22/act-2001-078",
-      "nsw_legislation:2024-05-31/act-1995-068"
+      "nsw_legislation:2018-07-01/act-1993-109"
     ],
     "portion_required": [
       "federal_register_of_legislation:C2004A00800",

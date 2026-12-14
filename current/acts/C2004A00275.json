@@ -1,0 +1,108 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 447888,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_2/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 282717,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f08fec2376ef491412e9b951832e2b381febb31147c92fdab93a7010347ad3ee"
+          },
+          {
+            "bytes": 1433,
+            "path": "OEBPS/document.opf",
+            "sha256": "6f3bd72d6686eee6e1ae2f8a77aa1c85a240a08e7bcbed41da53dd2564bf8cf0"
+          },
+          {
+            "bytes": 1626888,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "424357a28da870dbe0f02dceae15c3eef254874293edb3a9fccc49b976529942"
+          },
+          {
+            "bytes": 18184,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "36ea78c6bd27c26ec0858663c82aa365c84e9b017bad6cbdb3af3f64a0143217"
+          },
+          {
+            "bytes": 29127,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b3193527f2d071b49c3a6af5dbcaf70d8bd59f178a753eaf7b6209e90ee9f1c0"
+          },
+          {
+            "bytes": 2789343,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "14864bdc7ea915e7c8865b96ca4f57762854596ee9b928329ef90ccc541e147b"
+          },
+          {
+            "bytes": 18067,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "f31daef7bb2364107c5cee948796278ba3a0e9162fa35611e612bb9d3184d424"
+          },
+          {
+            "bytes": 29127,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "b3193527f2d071b49c3a6af5dbcaf70d8bd59f178a753eaf7b6209e90ee9f1c0"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e714b58bd56011c72a64e823dbd9208e969525b9522d5b75ad34f922d72debff",
+        "spine": [
+          {
+            "bytes": 1626888,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "424357a28da870dbe0f02dceae15c3eef254874293edb3a9fccc49b976529942"
+          },
+          {
+            "bytes": 2789343,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "14864bdc7ea915e7c8865b96ca4f57762854596ee9b928329ef90ccc541e147b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00341',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:13+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-06-10T11:18:37.6165092",
+        "registerId": "C2025C00341",
+        "retrospectiveStart": "2025-06-10T00:00:00",
+        "sizeInBytes": 447888,
+        "start": "2025-06-10T00:00:00",
+        "titleId": "C2004A00275",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Family Law Act 1975",
+    "registerId": "C2025C00341",
+    "registeredAt": "2025-06-10T11:18:37.6165092",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-06-10T00:00:00",
+    "start": "2025-06-10T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00275"
+  }
+}

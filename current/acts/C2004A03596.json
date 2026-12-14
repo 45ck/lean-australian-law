@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 164290,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 91651,
+            "path": "OEBPS/document.ncx",
+            "sha256": "41491e7d83e62fcfa69d7311277e0a708270c097278fe14da0627e7e0a273ba5"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "67e03dab37dbe3d117de09bf9b44f90cab3962c2b570d86d29cbd907065faf90"
+          },
+          {
+            "bytes": 1424081,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cc943952fac9c68c36ffafac2a281d95520475daacea036644357db538fc6a62"
+          },
+          {
+            "bytes": 17865,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "2d6bbc3977aee8aaaa27adebb52fd830079096ec5a033dc6e83d4361d03de896"
+          },
+          {
+            "bytes": 3925,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "a623b1e12f2a15f054f34666683dd5b4433aab37207eadc5105d436944e17074"
+          },
+          {
+            "bytes": 5074,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "4814692b2c11b985cff9b477a414dbe81cf75c49ad2afda8e56e9b57b8acdca6"
+          },
+          {
+            "bytes": 28931,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "bec4104b7f8f686cd5aca9d2169a457f5619c58f53443544dc4f791cb3b65491"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "175b2f92488ed6dc077bbb5a66b397a8291b1719bdf76ead7015fd8bb03b2fb2",
+        "spine": [
+          {
+            "bytes": 1424081,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cc943952fac9c68c36ffafac2a281d95520475daacea036644357db538fc6a62"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00521',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:24+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-07T16:23:55.7085988",
+        "registerId": "C2026C00521",
+        "retrospectiveStart": "2026-11-27T00:00:00",
+        "sizeInBytes": 164290,
+        "start": "2026-11-27T00:00:00",
+        "titleId": "C2004A03596",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Child Support (Registration and Collection) Act 1988",
+    "registerId": "C2026C00521",
+    "registeredAt": "2026-12-07T16:23:55.7085988",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-27T00:00:00",
+    "start": "2026-11-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03596"
+  }
+}

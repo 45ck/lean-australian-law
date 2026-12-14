@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44969,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4576,
+            "path": "OEBPS/document.ncx",
+            "sha256": "31b2a01c57732511dc9e69e533463ce199dca0aa7da918712f8b903ca647556f"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "d44c614d637ce74f55cc3c4734b8f1430012734f5374b2c33d98c0c8cfc9b3b5"
+          },
+          {
+            "bytes": 38435,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5ae9f5b7ab53cdf501132e730887fa554bf3867533f54199a81978ca8a605fe9"
+          },
+          {
+            "bytes": 17600,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d23b3abb654a58f3b18458feb56e4f4534fdf73c8c80d47d65f42bc1e9216ca8"
+          },
+          {
+            "bytes": 18331,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "f39d67a2cdb9347e2262485688bc58609ce1d9128e416d69063f3b32a4b81ec8"
+          },
+          {
+            "bytes": 28961,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "93faee612814e66b7b4a2bfacd1c25336c7b50399582c399dd2ff2dfe8613b12"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "537b20e2398b53fe4fdfd49f2b35a5f3725e1e66d61e2deda4982bbf3cd0790b",
+        "spine": [
+          {
+            "bytes": 38435,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5ae9f5b7ab53cdf501132e730887fa554bf3867533f54199a81978ca8a605fe9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00026',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:03:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-03-31T17:55:58.4394304",
+        "registerId": "C2025A00026",
+        "retrospectiveStart": "2025-03-27T00:00:00",
+        "sizeInBytes": 44969,
+        "start": "2025-03-27T00:00:00",
+        "titleId": "C2025A00026",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Free TAFE Act 2025",
+    "registerId": "C2025A00026",
+    "registeredAt": "2025-03-31T17:55:58.4394304",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-03-27T00:00:00",
+    "start": "2025-03-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00026"
+  }
+}

@@ -41,10 +41,16 @@ def appointed(rows,keys):
 
 
 def facts(rows,keys):
+    from appointments.check import bound
+    from appointments.publications import bound as numbered_publications
     result=defaultdict(list)
     assents,sources=verified(),links()
     published=days.checked()[0]
     result.update(appointed(rows,keys))
+    for i,observations in bound(rows,keys).items():
+        result[i].extend(observations)
+    for i,observations in numbered_publications(rows,keys).items():
+        result[i].extend(observations)
     for i,(method,k,d,a,b,r,n) in rows.items():
         if k=="publication":
             day,url,method=published[keys[i].split("/")[-1]]

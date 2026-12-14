@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 45133,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5281,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1730b2b39e2e5023669b356f52314e26e709123639e38cddc28ecd235a8de7ab"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c7d5f5ea1af4133bd8d5c6f3a02dd610fb4ea789f0ba66d88ca14feecb5c7815"
+          },
+          {
+            "bytes": 50921,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8e0601925f81f366bfe8b50cbf9e15b2b7496abd7b08359403f4c924ccff7396"
+          },
+          {
+            "bytes": 17358,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c1767957bb0d3fedfa1a05af5eefad6aa0cdef586a3e4cc351b9530d41178c2c"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "471d59f9e99c91f8944fbd84bc86f2b8aed66600aafb5cf6c3f905322e261213"
+          },
+          {
+            "bytes": 28899,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4e3be7c4b59355731b7e82c2bb433677dcac0627bab602850a97db4b73cf2c1a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "bb16d5df2b0a2d16c6bc40e40f2ae7d75bd373132639403bec3e58479c5ce8f5",
+        "spine": [
+          {
+            "bytes": 50921,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8e0601925f81f366bfe8b50cbf9e15b2b7496abd7b08359403f4c924ccff7396"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00028',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:07:15+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-05-22T15:23:39.2772784",
+        "registerId": "C2026A00028",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 45133,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2026A00028",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Defence and Veterans\u2019 Service Commissioner (Consequential and Transitional Provisions) Act 2026",
+    "registerId": "C2026A00028",
+    "registeredAt": "2026-04-07T16:47:19.3530191",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00028"
+  }
+}

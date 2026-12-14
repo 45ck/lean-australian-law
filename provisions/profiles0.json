@@ -1,0 +1,1807 @@
+[
+  {
+    "id": "act-2017-037",
+    "title": "Coal Mine Subsidence Compensation Act 2017 No 37",
+    "edition": "nsw_legislation:2024-05-31/act-2017-037",
+    "ordinal": 32150,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      308,
+      395
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2018-01-01",
+        "source": 0,
+        "anchor": "1.1.2018",
+        "span": [
+          191,
+          199
+        ],
+        "scope_span": [
+          169,
+          236
+        ],
+        "scope_sha256": "3e387249431a3e8daea35d9b6b12ba74b63222e96210a84404f15c1b782d16dc"
+      }
+    ]
+  },
+  {
+    "id": "act-1991-084",
+    "title": "Petroleum (Onshore) Act 1991 No 84",
+    "edition": "nsw_legislation:2023-03-01/act-1991-084",
+    "ordinal": 32196,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      252,
+      339
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "1992-08-21",
+        "source": 1,
+        "anchor": "21.8.1992",
+        "span": [
+          102,
+          111
+        ],
+        "scope_span": [
+          80,
+          208
+        ],
+        "scope_sha256": "650f71543f55253767b607ee8df3f281b23782fb1e5e231e2a9fafa5dd405760"
+      }
+    ]
+  },
+  {
+    "id": "act-2006-080",
+    "title": "Succession Act 2006 No 80",
+    "edition": "nsw_legislation:2023-07-14/act-2006-080",
+    "ordinal": 32317,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      432,
+      519
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2008-03-01",
+        "source": 2,
+        "anchor": "1.3.2008",
+        "span": [
+          187,
+          195
+        ],
+        "scope_span": [
+          165,
+          373
+        ],
+        "scope_sha256": "8ad75292bd12a545cdb3628591c41f72746441e8613c6601de2be4c46cd093a5"
+      }
+    ]
+  },
+  {
+    "id": "act-2009-052",
+    "title": "Government Information (Public Access) Act 2009 No 52",
+    "edition": "nsw_legislation:2023-11-28/act-2009-052",
+    "ordinal": 32732,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      222,
+      309
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2010-07-01",
+        "source": 3,
+        "anchor": "1.7.2010",
+        "span": [
+          127,
+          135
+        ],
+        "scope_span": [
+          105,
+          269
+        ],
+        "scope_sha256": "f37e1cbee2ac9b2939f0f2766dc476c7d3ba1a651eadd1e4e8c1cbd1a4f3b131"
+      }
+    ]
+  },
+  {
+    "id": "act-2010-042",
+    "title": "Residential Tenancies Act 2010 No 42",
+    "edition": "nsw_legislation:2024-12-13/act-2010-042",
+    "ordinal": 34174,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      328,
+      415
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2011-01-31",
+        "source": 4,
+        "anchor": "31.1.2011",
+        "span": [
+          185,
+          194
+        ],
+        "scope_span": [
+          163,
+          263
+        ],
+        "scope_sha256": "de3f3197a80e3e8ab77d078076325d165b9c9c1333b310350f63513fb0519f47"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-072",
+    "title": "Gaming Machine Tax Act 2001 No 72",
+    "edition": "nsw_legislation:2021-11-29/act-2001-072",
+    "ordinal": 32166,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      430,
+      517
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2001-12-01",
+        "source": 5,
+        "anchor": "1.12.2001",
+        "span": [
+          206,
+          215
+        ],
+        "scope_span": [
+          184,
+          260
+        ],
+        "scope_sha256": "822a27d5f42f520c09ac3ac318727a1a8cad3a0fc10e794c75b4654691d90399"
+      }
+    ]
+  },
+  {
+    "id": "act-2016-020",
+    "title": "Coastal Management Act 2016 No 20",
+    "edition": "nsw_legislation:2024-08-09/act-2016-020",
+    "ordinal": 32264,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      265,
+      352
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2018-04-03",
+        "source": 6,
+        "anchor": "3.4.2018",
+        "span": [
+          176,
+          184
+        ],
+        "scope_span": [
+          154,
+          221
+        ],
+        "scope_sha256": "6fa6318f430c089e6e10d2480e2cd1e205e6da016c7d3ca7988941935a737987"
+      }
+    ]
+  },
+  {
+    "id": "act-2021-007",
+    "title": "Community Land Management Act 2021 No 7",
+    "edition": "nsw_legislation:2025-03-02/act-2021-007",
+    "ordinal": 34079,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      257,
+      344
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2021-12-01",
+        "source": 7,
+        "anchor": "1.12.2021",
+        "span": [
+          187,
+          196
+        ],
+        "scope_span": [
+          165,
+          234
+        ],
+        "scope_sha256": "8a2c5f955d0baeeecef0574ef7ba270d38b3dd82aa268f0ec489f2ad5e1e57d2"
+      }
+    ]
+  },
+  {
+    "id": "act-2016-063",
+    "title": "Biodiversity Conservation Act 2016 No 63",
+    "edition": "nsw_legislation:2025-02-28/act-2016-063",
+    "ordinal": 34232,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      369,
+      458
+    ],
+    "commencement_sha256": "2275c55cc46bf2d046b2ac0eb9ce2b49f6ea9f96fc70b97b77f51b84a734af3a",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2017-08-25",
+        "source": 8,
+        "anchor": "25.8.2017",
+        "span": [
+          189,
+          198
+        ],
+        "scope_span": [
+          167,
+          286
+        ],
+        "scope_sha256": "14e22c0ea014b799b1f4141db5898f5af6f7ffda34365f95e8619e8b36c5cf82"
+      }
+    ]
+  },
+  {
+    "id": "act-2013-018",
+    "title": "Road Transport Act 2013 No 18",
+    "edition": "nsw_legislation:2025-03-02/act-2013-018",
+    "ordinal": 34208,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      218,
+      305
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2013-07-01",
+        "source": 9,
+        "anchor": "1.7.2013",
+        "span": [
+          103,
+          111
+        ],
+        "scope_span": [
+          81,
+          148
+        ],
+        "scope_sha256": "602b83d90421951e715cd9e4db783eb508ed7fc1197ae0ce53fadde6d253414c"
+      }
+    ]
+  },
+  {
+    "id": "act-1999-092",
+    "title": "Crimes (Sentencing Procedure) Act 1999 No 92",
+    "edition": "nsw_legislation:2025-03-02/act-1999-092",
+    "ordinal": 34081,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      251,
+      338
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2000-04-03",
+        "source": 10,
+        "anchor": "3.4.2000",
+        "span": [
+          118,
+          126
+        ],
+        "scope_span": [
+          96,
+          169
+        ],
+        "scope_sha256": "4b13f4c2eac328cb6b73addfa2a495baccb54be809c58e67155f26571de1ad25"
+      }
+    ]
+  },
+  {
+    "id": "act-2002-071",
+    "title": "Health Records and Information Privacy Act 2002 No 71",
+    "edition": "nsw_legislation:2024-05-27/act-2002-071",
+    "ordinal": 32962,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      263,
+      350
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2004-09-01",
+        "source": 11,
+        "anchor": "1.9.2004",
+        "span": [
+          213,
+          221
+        ],
+        "scope_span": [
+          191,
+          265
+        ],
+        "scope_sha256": "6ab95f7e677fb297e6cede1dfe606039c72c2c81681d823d12ab9c121aeb6f65"
+      }
+    ]
+  },
+  {
+    "id": "act-2003-053",
+    "title": "Powers of Attorney Act 2003 No 53",
+    "edition": "nsw_legislation:2025-03-02/act-2003-053",
+    "ordinal": 34195,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      318,
+      405
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2004-02-16",
+        "source": 12,
+        "anchor": "16.2.2004",
+        "span": [
+          194,
+          203
+        ],
+        "scope_span": [
+          172,
+          245
+        ],
+        "scope_sha256": "45d707d032d700e5ba6bb2b0226dfcaa3c11c5b31bf179e4d52501c297fe8042"
+      }
+    ]
+  },
+  {
+    "id": "act-1995-062",
+    "title": "Births, Deaths and Marriages Registration Act 1995 No 62",
+    "edition": "nsw_legislation:2025-03-02/act-1995-062",
+    "ordinal": 34042,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      261,
+      348
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "1996-01-01",
+        "source": 13,
+        "anchor": "1.1.1996",
+        "span": [
+          130,
+          138
+        ],
+        "scope_span": [
+          108,
+          183
+        ],
+        "scope_sha256": "e51ff8ad37989d8762663ff4c07e34e81b05ad6ae64739ab229b99ec7ba226fe"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-080",
+    "title": "Crimes (Domestic and Personal Violence) Act 2007 No 80",
+    "edition": "nsw_legislation:2025-02-03/act-2007-080",
+    "ordinal": 34006,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      336,
+      423
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2008-03-10",
+        "source": 14,
+        "anchor": "10.3.2008",
+        "span": [
+          128,
+          137
+        ],
+        "scope_span": [
+          106,
+          179
+        ],
+        "scope_sha256": "5bb636f197aea94f72783fa794c526dbf00a8bbf32632a92801fecbbc38e64da"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-064",
+    "title": "Surveillance Devices Act 2007 No 64",
+    "edition": "nsw_legislation:2024-12-02/act-2007-064",
+    "ordinal": 34297,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      283,
+      370
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2008-08-01",
+        "source": 15,
+        "anchor": "1.8.2008",
+        "span": [
+          109,
+          117
+        ],
+        "scope_span": [
+          87,
+          160
+        ],
+        "scope_sha256": "ea296b8a7330ab596fd9ad3f25de97c89bfac379c2787e245e4721e9beeaa25f"
+      }
+    ]
+  },
+  {
+    "id": "act-2013-026",
+    "title": "Bail Act 2013 No 26",
+    "edition": "nsw_legislation:2024-10-11/act-2013-026",
+    "ordinal": 34018,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      515,
+      602
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2014-05-20",
+        "source": 16,
+        "anchor": "20.5.2014",
+        "span": [
+          168,
+          177
+        ],
+        "scope_span": [
+          146,
+          214
+        ],
+        "scope_sha256": "9aec8d96ff0589ee838b1a81c951ff992f132115f5d5151a9fc2e2d78f8bd7e4"
+      }
+    ]
+  },
+  {
+    "id": "act-1997-154",
+    "title": "Health Services Act 1997 No 154",
+    "edition": "nsw_legislation:2025-03-02/act-1997-154",
+    "ordinal": 34127,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      460,
+      547
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "1998-07-01",
+        "source": 17,
+        "anchor": "1.7.1998",
+        "span": [
+          262,
+          270
+        ],
+        "scope_span": [
+          240,
+          364
+        ],
+        "scope_sha256": "6f4bd85e18c346d99b2acc37371ecf693750b8b1e564b3a805eeddc571bc8748"
+      }
+    ]
+  },
+  {
+    "id": "act-2013-040",
+    "title": "Government Sector Employment Act 2013 No 40",
+    "edition": "nsw_legislation:2024-10-01/act-2013-040",
+    "ordinal": 34077,
+    "coverage": "all-original-units",
+    "note": "",
+    "commencement_span": [
+      196,
+      283
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "schedule"
+            ],
+            [
+              "eq",
+              5,
+              "6.10"
+            ]
+          ]
+        ],
+        "day": "2013-09-16",
+        "source": 18,
+        "span": [
+          270,
+          279
+        ],
+        "anchor": "16.9.2013",
+        "scope_span": [
+          236,
+          328
+        ],
+        "scope_sha256": "c760a56cb5af7ff387d182604d2d02f8cb62062a0c2446f79fa822f591220cfd"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "schedule"
+              ],
+              [
+                "eq",
+                5,
+                "6.10"
+              ]
+            ]
+          ]
+        ],
+        "day": "2014-02-24",
+        "source": 18,
+        "span": [
+          190,
+          199
+        ],
+        "anchor": "24.2.2014",
+        "scope_span": [
+          149,
+          236
+        ],
+        "scope_sha256": "d7cec603176409b2dfe48f90805add65a74195e475fd9c1bfd636c13e49b3f3d"
+      }
+    ]
+  },
+  {
+    "id": "act-2015-050",
+    "title": "Strata Schemes Management Act 2015 No 50",
+    "edition": "nsw_legislation:2025-03-02/act-2015-050",
+    "ordinal": 34056,
+    "coverage": "all-original-units",
+    "note": "The 2016 proclamation was amended by 2017 No 25. Dates follow the recorded amended history, not the unamended proclamation.",
+    "commencement_span": [
+      302,
+      389
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "eq",
+                  1,
+                  "11"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "1"
+                ],
+                [
+                  "eq",
+                  6,
+                  "15"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "3"
+                ],
+                [
+                  "eq",
+                  6,
+                  "16"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "2018-01-01",
+        "source": 19,
+        "span": [
+          336,
+          344
+        ],
+        "anchor": "1.1.2018",
+        "scope_span": [
+          268,
+          578
+        ],
+        "scope_sha256": "65069f2dcaa5b4cbdfd524b86146b74e27f9ca5d7203a108677680646fea95d6"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "or",
+            [
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "eq",
+                    1,
+                    "11"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "schedule"
+                  ],
+                  [
+                    "eq",
+                    5,
+                    "1"
+                  ],
+                  [
+                    "eq",
+                    6,
+                    "15"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "schedule"
+                  ],
+                  [
+                    "eq",
+                    5,
+                    "3"
+                  ],
+                  [
+                    "eq",
+                    6,
+                    "16"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "2016-11-30",
+        "source": 19,
+        "span": [
+          221,
+          231
+        ],
+        "anchor": "30.11.2016",
+        "scope_span": [
+          146,
+          268
+        ],
+        "scope_sha256": "b6485bac66581cb78b4e57f7b0169c2e79dabaf2fd8b040af26cf95ae936f0a5"
+      }
+    ]
+  },
+  {
+    "id": "act-1998-017",
+    "title": "State Records Act 1998 No 17",
+    "edition": "nsw_legislation:2024-01-01/act-1998-017",
+    "ordinal": 33554,
+    "coverage": "all-original-units",
+    "note": "Part 4 is the original remainder inferred from the express exclusion followed by the commencement of all uncommenced provisions.",
+    "commencement_span": [
+      355,
+      442
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              1,
+              "4"
+            ]
+          ]
+        ],
+        "day": "1999-07-01",
+        "source": 20,
+        "span": [
+          197,
+          205
+        ],
+        "anchor": "1.7.1999",
+        "scope_span": [
+          145,
+          247
+        ],
+        "scope_sha256": "e4cbd4b10f82796433a1b3b966065ffde6bc9f93398f4c5f8769b43f6f5fdd57"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "body"
+              ],
+              [
+                "eq",
+                1,
+                "4"
+              ]
+            ]
+          ]
+        ],
+        "day": "1999-01-01",
+        "source": 20,
+        "span": [
+          92,
+          100
+        ],
+        "anchor": "1.1.1999",
+        "scope_span": [
+          53,
+          145
+        ],
+        "scope_sha256": "7645eb325dc040bc45ef2f71febe0fdb551bb2cc6d8e331a8cc13cddae0a1f11"
+      }
+    ]
+  },
+  {
+    "id": "act-2017-010",
+    "title": "Motor Accident Injuries Act 2017 No 10",
+    "edition": "nsw_legislation:2023-04-01/act-2017-010",
+    "ordinal": 32255,
+    "coverage": "all-original-units",
+    "note": "Direct proclamations 2017(497) and 2017(638) corroborate the scope split. Schedule 4 clause 2 is excluded from the first day.",
+    "commencement_span": [
+      373,
+      462
+    ],
+    "commencement_sha256": "2275c55cc46bf2d046b2ac0eb9ce2b49f6ea9f96fc70b97b77f51b84a734af3a",
+    "rules": [
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "eq",
+                  1,
+                  "1"
+                ]
+              ]
+            ],
+            [
+              "or",
+              [
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      2,
+                      "2.3"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      2,
+                      "9.1"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      2,
+                      "9.2"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      2,
+                      "10.2"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "eq",
+                  3,
+                  "11.12"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "schedule"
+                    ],
+                    [
+                      "eq",
+                      5,
+                      "4"
+                    ]
+                  ]
+                ],
+                [
+                  "not",
+                  [
+                    "eq",
+                    6,
+                    "2"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "2017-09-08",
+        "source": 21,
+        "span": [
+          559,
+          567
+        ],
+        "anchor": "8.9.2017",
+        "scope_span": [
+          453,
+          604
+        ],
+        "scope_sha256": "14a2a55bd64ceb270d57b7b4db70dad39de01b00d6698474b969b91233a4fa20"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "or",
+            [
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "eq",
+                    1,
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                "or",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        2,
+                        "2.3"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        2,
+                        "9.1"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        2,
+                        "9.2"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        2,
+                        "10.2"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "eq",
+                    3,
+                    "11.12"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "4"
+                      ]
+                    ]
+                  ],
+                  [
+                    "not",
+                    [
+                      "eq",
+                      6,
+                      "2"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "2017-12-01",
+        "source": 21,
+        "span": [
+          404,
+          413
+        ],
+        "anchor": "1.12.2017",
+        "scope_span": [
+          293,
+          453
+        ],
+        "scope_sha256": "262fb2b9ca7e7d675522afb75b6e7d36aa8edb9da61968d809ec5db261c34c78"
+      }
+    ]
+  },
+  {
+    "id": "act-1999-041",
+    "title": "Motor Accidents Compensation Act 1999 No 41",
+    "edition": "nsw_legislation:2022-06-16/act-1999-041",
+    "ordinal": 32718,
+    "coverage": "all-original-units",
+    "note": "Original s 61(6) was substituted before commencement. A query about the later substitute needs its own amending origin. Schedule 4.9 date is the event date reported in the official history.",
+    "commencement_span": [
+      442,
+      529
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "or",
+              [
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "1"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "2"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "3"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "4"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "228"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "232"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "eq",
+                  1,
+                  "2.3"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "5"
+                ],
+                [
+                  "eq",
+                  6,
+                  "2"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "5"
+                ],
+                [
+                  "eq",
+                  6,
+                  "4"
+                ],
+                [
+                  "eq",
+                  7,
+                  "3"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "5"
+                ],
+                [
+                  "eq",
+                  6,
+                  "13"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "5"
+                ],
+                [
+                  "eq",
+                  6,
+                  "14"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1999-09-13",
+        "source": 22,
+        "span": [
+          174,
+          183
+        ],
+        "anchor": "13.9.1999",
+        "scope_span": [
+          74,
+          290
+        ],
+        "scope_sha256": "74484e3459dd525e898a3ed3c0ac205a0840bdd2dadefc7ff76c0412c9b0afe8"
+      },
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "4.9"
+                ],
+                [
+                  "eq",
+                  8,
+                  "1"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "4.9"
+                ],
+                [
+                  "eq",
+                  8,
+                  "3"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1999-12-01",
+        "source": 22,
+        "span": [
+          442,
+          451
+        ],
+        "anchor": "1.12.1999",
+        "scope_span": [
+          290,
+          496
+        ],
+        "scope_sha256": "b02009c32b6939bc831e450c898d260104e6c733023aae67788c546d40abb4ff"
+      },
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              3,
+              "61"
+            ],
+            [
+              "eq",
+              4,
+              "6"
+            ]
+          ]
+        ],
+        "day": null,
+        "source": 22,
+        "span": [
+          617,
+          634
+        ],
+        "anchor": "was not commenced",
+        "scope_span": [
+          606,
+          770
+        ],
+        "scope_sha256": "2df180f9f243d54a3f84671b29de5f7c5e8a5325571cb74b5b52cf5dc07a14ed"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "or",
+            [
+              [
+                "or",
+                [
+                  [
+                    "or",
+                    [
+                      [
+                        "and",
+                        [
+                          [
+                            "eq",
+                            0,
+                            "body"
+                          ],
+                          [
+                            "eq",
+                            3,
+                            "1"
+                          ]
+                        ]
+                      ],
+                      [
+                        "and",
+                        [
+                          [
+                            "eq",
+                            0,
+                            "body"
+                          ],
+                          [
+                            "eq",
+                            3,
+                            "2"
+                          ]
+                        ]
+                      ],
+                      [
+                        "and",
+                        [
+                          [
+                            "eq",
+                            0,
+                            "body"
+                          ],
+                          [
+                            "eq",
+                            3,
+                            "3"
+                          ]
+                        ]
+                      ],
+                      [
+                        "and",
+                        [
+                          [
+                            "eq",
+                            0,
+                            "body"
+                          ],
+                          [
+                            "eq",
+                            3,
+                            "4"
+                          ]
+                        ]
+                      ],
+                      [
+                        "and",
+                        [
+                          [
+                            "eq",
+                            0,
+                            "body"
+                          ],
+                          [
+                            "eq",
+                            3,
+                            "228"
+                          ]
+                        ]
+                      ],
+                      [
+                        "and",
+                        [
+                          [
+                            "eq",
+                            0,
+                            "body"
+                          ],
+                          [
+                            "eq",
+                            3,
+                            "232"
+                          ]
+                        ]
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        1,
+                        "2.3"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "5"
+                      ],
+                      [
+                        "eq",
+                        6,
+                        "2"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "5"
+                      ],
+                      [
+                        "eq",
+                        6,
+                        "4"
+                      ],
+                      [
+                        "eq",
+                        7,
+                        "3"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "5"
+                      ],
+                      [
+                        "eq",
+                        6,
+                        "13"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "5"
+                      ],
+                      [
+                        "eq",
+                        6,
+                        "14"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "or",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "4.9"
+                      ],
+                      [
+                        "eq",
+                        8,
+                        "1"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "schedule"
+                      ],
+                      [
+                        "eq",
+                        5,
+                        "4.9"
+                      ],
+                      [
+                        "eq",
+                        8,
+                        "3"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "eq",
+                    3,
+                    "61"
+                  ],
+                  [
+                    "eq",
+                    4,
+                    "6"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1999-10-05",
+        "source": 22,
+        "span": [
+          553,
+          562
+        ],
+        "anchor": "5.10.1999",
+        "scope_span": [
+          496,
+          770
+        ],
+        "scope_sha256": "29bdd193fd0d341a4ecba65ba037762952ff200b6ef25847a8ec9b9ea69acdf7"
+      }
+    ]
+  }
+]

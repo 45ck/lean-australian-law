@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41988,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1887,
+            "path": "OEBPS/document.ncx",
+            "sha256": "86fac6ddedbe08237655b9a7050f5459caaa03664ed735b2d589c35bd4f016d6"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "470ec488d066a027e3e7646dc31556164ba7e5007c7add790105ca872d33ee91"
+          },
+          {
+            "bytes": 18600,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "da1c958d89ac09327ebc2b7390532d9b7d8a38ccf8cd9793ab86260735d68a47"
+          },
+          {
+            "bytes": 17608,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "dc3a7bfa4e6adfead5665d902a41f7da581f1dfd2bfabff77d21b227a3c8871a"
+          },
+          {
+            "bytes": 18221,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "26889023917758513702d3b66b44c743228e1c2bfef39b2bd5222f40865490bc"
+          },
+          {
+            "bytes": 28814,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5bacd1f1bfc0e06ea0d7267d15551dc3eb7c13e3cac9bb98bf64b9a79837e89d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "714db67129d23731baee3b623417d477bc65eabedd2ec7c25b2dd89e3fbf892c",
+        "spine": [
+          {
+            "bytes": 18600,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "da1c958d89ac09327ebc2b7390532d9b7d8a38ccf8cd9793ab86260735d68a47"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00036',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:04:43+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-08-29T13:44:15.4576644",
+        "registerId": "C2025A00036",
+        "retrospectiveStart": "2025-08-28T00:00:00",
+        "sizeInBytes": 41988,
+        "start": "2025-08-28T00:00:00",
+        "titleId": "C2025A00036",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Defence Housing Australia Amendment Act 2025",
+    "registerId": "C2025A00036",
+    "registeredAt": "2025-08-29T13:44:15.4576644",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-28T00:00:00",
+    "start": "2025-08-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00036"
+  }
+}

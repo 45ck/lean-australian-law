@@ -1,0 +1,2626 @@
+[
+  {
+    "id": "act-1998-127",
+    "title": "Weapons Prohibition Act 1998 No 127",
+    "edition": "nsw_legislation:2021-06-25/act-1998-127",
+    "ordinal": 33293,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      293,
+      380
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "1999-02-08",
+        "source": 58,
+        "anchor": "8.2.1999",
+        "span": [
+          227,
+          235
+        ],
+        "scope_span": [
+          205,
+          276
+        ],
+        "scope_sha256": "56de4f7f68a1b94f9e7a95f07244e20c77ef3e5d1d7196c9177f1f909fd58822"
+      }
+    ]
+  },
+  {
+    "id": "act-1998-139",
+    "title": "Agricultural Livestock (Disease Control Funding) Act 1998 No 139",
+    "edition": "nsw_legislation:2023-07-01/act-1998-139",
+    "ordinal": 33146,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      309,
+      396
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "1999-06-25",
+        "source": 59,
+        "anchor": "25.6.1999",
+        "span": [
+          132,
+          141
+        ],
+        "scope_span": [
+          110,
+          385
+        ],
+        "scope_sha256": "1ba6578fbd745f45f9ac4592394928c70c1418c38c744e6326b93ac577b97cbc"
+      }
+    ]
+  },
+  {
+    "id": "act-1998-173",
+    "title": "Crimes at Sea Act 1998 No 173",
+    "edition": "nsw_legislation:2011-07-08/act-1998-173",
+    "ordinal": 33245,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      1292,
+      1379
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2001-03-31",
+        "source": 60,
+        "anchor": "31.3.2001",
+        "span": [
+          97,
+          106
+        ],
+        "scope_span": [
+          75,
+          149
+        ],
+        "scope_sha256": "6aa2fd10ec7574ed28d61a49840dde34f5a97f1c98f8ddd5011f68f5e13ac9fd"
+      }
+    ]
+  },
+  {
+    "id": "act-1999-046",
+    "title": "Building and Construction Industry Security of Payment Act 1999 No 46",
+    "edition": "nsw_legislation:2024-08-20/act-1999-046",
+    "ordinal": 32868,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      354,
+      441
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2000-03-26",
+        "source": 61,
+        "anchor": "26.3.2000",
+        "span": [
+          137,
+          146
+        ],
+        "scope_span": [
+          115,
+          189
+        ],
+        "scope_sha256": "d47a454bff969d62a43ee3e09567c5e459c82a494909de54855ec4cc18c90d28"
+      }
+    ]
+  },
+  {
+    "id": "act-1999-093",
+    "title": "Crimes (Administration of Sentences) Act 1999 No 93",
+    "edition": "nsw_legislation:2024-02-19/act-1999-093",
+    "ordinal": 32376,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      471,
+      558
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2000-04-03",
+        "source": 62,
+        "anchor": "3.4.2000",
+        "span": [
+          125,
+          133
+        ],
+        "scope_span": [
+          103,
+          176
+        ],
+        "scope_sha256": "4abeb50ff9d2a40bc14229c5a94857dc5715fcaa5a48ea286cc3965ef4f9cdcb"
+      }
+    ]
+  },
+  {
+    "id": "act-2000-002",
+    "title": "Access to Neighbouring Land Act 2000 No 2",
+    "edition": "nsw_legislation:2009-07-06/act-2000-002",
+    "ordinal": 32710,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      505,
+      592
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2001-01-01",
+        "source": 63,
+        "anchor": "1.1.2001",
+        "span": [
+          109,
+          117
+        ],
+        "scope_span": [
+          87,
+          163
+        ],
+        "scope_sha256": "10c884ed6d47fe68749ed2a44a606b71ef0a61b12e17e86a9daeec6a51466ba7"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-045",
+    "title": "Co-operative Schemes (Administrative Actions) Act 2001 No 45",
+    "edition": "nsw_legislation:2023-07-14/act-2001-045",
+    "ordinal": 33576,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      417,
+      504
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2001-07-27",
+        "source": 64,
+        "anchor": "27.7.2001",
+        "span": [
+          232,
+          241
+        ],
+        "scope_span": [
+          210,
+          285
+        ],
+        "scope_sha256": "e8fffd362fed408814475b09ac77a566f631f4a6ec32c6769a54acac97e7e001"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-102",
+    "title": "Higher Education Act 2001 No 102",
+    "edition": "nsw_legislation:2017-06-08/act-2001-102",
+    "ordinal": 32367,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      473,
+      560
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-07-01",
+        "source": 65,
+        "anchor": "1.7.2003",
+        "span": [
+          205,
+          213
+        ],
+        "scope_span": [
+          183,
+          257
+        ],
+        "scope_sha256": "8d24e3ba063dbd45548e164ad53c7ba9d29d166474099372bef997ca3fc579c8"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-107",
+    "title": "Coal Industry Act 2001 No 107",
+    "edition": "nsw_legislation:2023-12-15/act-2001-107",
+    "ordinal": 32526,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      536,
+      623
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2002-01-01",
+        "source": 66,
+        "anchor": "1.1.2002",
+        "span": [
+          203,
+          211
+        ],
+        "scope_span": [
+          181,
+          257
+        ],
+        "scope_sha256": "4a9c1df0a6037faf1871462ba34fcecafa9c43734df104878ab8d1ee87a2c526"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-120",
+    "title": "Crimes (Appeal and Review) Act 2001 No 120",
+    "edition": "nsw_legislation:2025-03-02/act-2001-120",
+    "ordinal": 34005,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      274,
+      361
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-07-07",
+        "source": 67,
+        "anchor": "7.7.2003",
+        "span": [
+          283,
+          291
+        ],
+        "scope_span": [
+          261,
+          335
+        ],
+        "scope_sha256": "3a45a5a8e0c2dcdfb16bfd86b4f506a73007216628bea958556414ae3c506abb"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-129",
+    "title": "Landcom Corporation Act 2001 No 129",
+    "edition": "nsw_legislation:2016-01-15/act-2001-129",
+    "ordinal": 33092,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      317,
+      404
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2002-01-01",
+        "source": 68,
+        "anchor": "1.1.2002",
+        "span": [
+          209,
+          217
+        ],
+        "scope_span": [
+          187,
+          263
+        ],
+        "scope_sha256": "098db77e00224319b439b6b0486109532fcfe67c02dd9c5de177cd679ea87cce"
+      }
+    ]
+  },
+  {
+    "id": "act-2002-027",
+    "title": "Justices of the Peace Act 2002 No 27",
+    "edition": "nsw_legislation:2019-09-26/act-2002-027",
+    "ordinal": 32994,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      228,
+      315
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-12-08",
+        "source": 69,
+        "anchor": "8.12.2003",
+        "span": [
+          197,
+          206
+        ],
+        "scope_span": [
+          175,
+          251
+        ],
+        "scope_sha256": "fcd9dc4e25514dea37d582e871bd2d65a7c87332732928109aba4eeebb7e8c8b"
+      }
+    ]
+  },
+  {
+    "id": "act-2002-066",
+    "title": "Property and Stock Agents Act 2002 No 66",
+    "edition": "nsw_legislation:2025-02-03/act-2002-066",
+    "ordinal": 34157,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      285,
+      372
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-09-01",
+        "source": 70,
+        "anchor": "1.9.2003",
+        "span": [
+          263,
+          271
+        ],
+        "scope_span": [
+          241,
+          347
+        ],
+        "scope_sha256": "5f530a4f124378868ddb36355e02fd8b23e706d5c5ebb5d77b6c04028cab475c"
+      }
+    ]
+  },
+  {
+    "id": "act-2002-088",
+    "title": "Holiday Parks (Long-term Casual Occupation) Act 2002 No 88",
+    "edition": "nsw_legislation:2024-05-31/act-2002-088",
+    "ordinal": 32642,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      330,
+      417
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-02-28",
+        "source": 71,
+        "anchor": "28.2.2003",
+        "span": [
+          220,
+          229
+        ],
+        "scope_span": [
+          198,
+          441
+        ],
+        "scope_sha256": "e2633d73f966426ca9664c8ab72a3c43c9efe75d840b901cef431e63fd7bdb1a"
+      }
+    ]
+  },
+  {
+    "id": "act-2002-115",
+    "title": "Terrorism (Police Powers) Act 2002 No 115",
+    "edition": "nsw_legislation:2023-10-30/act-2002-115",
+    "ordinal": 33073,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      373,
+      460
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2002-12-13",
+        "source": 72,
+        "anchor": "13.12.2002",
+        "span": [
+          203,
+          213
+        ],
+        "scope_span": [
+          181,
+          259
+        ],
+        "scope_sha256": "0cfbc5d50582c07acffff4aaa8f0a3dc3d1d81de0bffb6712dac4501095d0098"
+      }
+    ]
+  },
+  {
+    "id": "act-2003-011",
+    "title": "Gene Technology (New South Wales) Act 2003 No 11",
+    "edition": "nsw_legislation:2012-01-06/act-2003-011",
+    "ordinal": 33487,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      314,
+      401
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-07-11",
+        "source": 73,
+        "anchor": "11.7.2003",
+        "span": [
+          209,
+          218
+        ],
+        "scope_span": [
+          187,
+          262
+        ],
+        "scope_sha256": "6d22484d7d7a67bff983a90351e5337330a9087252ac5292ee2d14f3d7009d51"
+      }
+    ]
+  },
+  {
+    "id": "act-2003-020",
+    "title": "Human Cloning for Reproduction and Other Prohibited Practices Act 2003 No 20",
+    "edition": "nsw_legislation:2018-06-29/act-2003-020",
+    "ordinal": 32980,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      412,
+      499
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-10-01",
+        "source": 74,
+        "anchor": "1.10.2003",
+        "span": [
+          303,
+          312
+        ],
+        "scope_span": [
+          281,
+          356
+        ],
+        "scope_sha256": "1daa9f541b9bf22c3efe7a867bfa736bed6193805b59928dab14be1cbfd78347"
+      }
+    ]
+  },
+  {
+    "id": "act-2003-021",
+    "title": "Research Involving Human Embryos (New South Wales) Act 2003 No 21",
+    "edition": "nsw_legislation:2007-07-04/act-2003-021",
+    "ordinal": 32353,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      314,
+      401
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2003-10-01",
+        "source": 75,
+        "anchor": "1.10.2003",
+        "span": [
+          232,
+          241
+        ],
+        "scope_span": [
+          210,
+          285
+        ],
+        "scope_sha256": "961ff7505ee0ee8151b8b37c26ebc65390258af53bd04629d5d612bdcd90e5f5"
+      }
+    ]
+  },
+  {
+    "id": "act-2004-019",
+    "title": "Snowy Mountains Cloud Seeding Act 2004 No 19",
+    "edition": "nsw_legislation:2013-05-31/act-2004-019",
+    "ordinal": 32269,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      243,
+      330
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2004-04-08",
+        "source": 76,
+        "anchor": "8.4.2004",
+        "span": [
+          261,
+          269
+        ],
+        "scope_span": [
+          239,
+          311
+        ],
+        "scope_sha256": "a75b3cf9e83c3af627995b344e2e435ffc505b9cf88151f10f85e5a62e29ed81"
+      }
+    ]
+  },
+  {
+    "id": "act-2004-072",
+    "title": "Crimes (Interstate Transfer of Community Based Sentences) Act 2004 No 72",
+    "edition": "nsw_legislation:2018-11-28/act-2004-072",
+    "ordinal": 33259,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      295,
+      382
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2004-11-29",
+        "source": 77,
+        "anchor": "29.11.2004",
+        "span": [
+          232,
+          242
+        ],
+        "scope_span": [
+          210,
+          287
+        ],
+        "scope_sha256": "caaa83856a31c152f06ea998707a7e25021bf4782804cba4c5168ef825542642"
+      }
+    ]
+  },
+  {
+    "id": "act-2004-106",
+    "title": "NSW Self Insurance Corporation Act 2004 No 106",
+    "edition": "nsw_legislation:2024-08-20/act-2004-106",
+    "ordinal": 33099,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      304,
+      391
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2005-04-01",
+        "source": 78,
+        "anchor": "1.4.2005",
+        "span": [
+          208,
+          216
+        ],
+        "scope_span": [
+          186,
+          257
+        ],
+        "scope_sha256": "59ebc7ab006c0cdabfd4a6a97d09f5df1f84f84f856da71003bac22ad5300600"
+      }
+    ]
+  },
+  {
+    "id": "act-2005-047",
+    "title": "Workplace Surveillance Act 2005 No 47",
+    "edition": "nsw_legislation:2024-07-01/act-2005-047",
+    "ordinal": 33343,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      206,
+      293
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2005-10-07",
+        "source": 79,
+        "anchor": "7.10.2005",
+        "span": [
+          203,
+          212
+        ],
+        "scope_span": [
+          181,
+          256
+        ],
+        "scope_sha256": "669ed4db967f8a8e1cdf8c361924e0d7fd0431e2116b8a4688abb68a536646ba"
+      }
+    ]
+  },
+  {
+    "id": "act-2006-012",
+    "title": "Child Protection (International Measures) Act 2006 No 12",
+    "edition": "nsw_legislation:2020-03-01/act-2006-012",
+    "ordinal": 32944,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      408,
+      495
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2007-01-01",
+        "source": 80,
+        "anchor": "1.1.2007",
+        "span": [
+          216,
+          224
+        ],
+        "scope_span": [
+          194,
+          270
+        ],
+        "scope_sha256": "a6488422168e89183cb851a2ef2e746ac7a8a0b57dd2e2bd371b418eeb498a06"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-007",
+    "title": "Drug and Alcohol Treatment Act 2007 No 7",
+    "edition": "nsw_legislation:2024-05-27/act-2007-007",
+    "ordinal": 32197,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      315,
+      402
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2009-02-09",
+        "source": 81,
+        "anchor": "9.2.2009",
+        "span": [
+          113,
+          121
+        ],
+        "scope_span": [
+          91,
+          314
+        ],
+        "scope_sha256": "3fa31a0923123efe6cc27d7f412495b4bd91ee68ee5296239383b28dc4e672e5"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-008",
+    "title": "Mental Health Act 2007 No 8",
+    "edition": "nsw_legislation:2024-05-27/act-2007-008",
+    "ordinal": 32623,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      302,
+      389
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2007-11-16",
+        "source": 82,
+        "anchor": "16.11.2007",
+        "span": [
+          100,
+          110
+        ],
+        "scope_span": [
+          78,
+          155
+        ],
+        "scope_sha256": "07ceb19ecad6004bd65440c2b84bd2b79a2128fac5b070ccd26dc1ca8591b89f"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-090",
+    "title": "Liquor Act 2007 No 90",
+    "edition": "nsw_legislation:2024-10-31/act-2007-090",
+    "ordinal": 34155,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      609,
+      696
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2008-07-01",
+        "source": 83,
+        "anchor": "1.7.2008",
+        "span": [
+          95,
+          103
+        ],
+        "scope_span": [
+          73,
+          146
+        ],
+        "scope_sha256": "523afc1f7e3389647faee0f38e282540029b00af11b271a831799fa6ba71517d"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-091",
+    "title": "Gaming and Liquor Administration Act 2007 No 91",
+    "edition": "nsw_legislation:2024-10-31/act-2007-091",
+    "ordinal": 34153,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      433,
+      520
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2008-07-01",
+        "source": 84,
+        "anchor": "1.7.2008",
+        "span": [
+          186,
+          194
+        ],
+        "scope_span": [
+          164,
+          237
+        ],
+        "scope_sha256": "7273416be65124ea73c54cafb3cde6e028c17080e9392fc8e78d2f5a80b1538e"
+      }
+    ]
+  },
+  {
+    "id": "act-2008-095",
+    "title": "Dangerous Goods (Road and Rail Transport) Act 2008 No 95",
+    "edition": "nsw_legislation:2024-04-03/act-2008-095",
+    "ordinal": 33076,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      356,
+      443
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2009-05-01",
+        "source": 85,
+        "anchor": "1.5.2009",
+        "span": [
+          130,
+          138
+        ],
+        "scope_span": [
+          108,
+          342
+        ],
+        "scope_sha256": "a782323bbbb29a428e8e66e6e051f6f03f4f3b478f91a0e75f85217594c6c57c"
+      }
+    ]
+  },
+  {
+    "id": "act-2009-053",
+    "title": "Government Information (Information Commissioner) Act 2009 No 53",
+    "edition": "nsw_legislation:2023-10-30/act-2009-053",
+    "ordinal": 33544,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      263,
+      350
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2009-07-17",
+        "source": 86,
+        "anchor": "17.7.2009",
+        "span": [
+          207,
+          216
+        ],
+        "scope_span": [
+          185,
+          253
+        ],
+        "scope_sha256": "b8dc763cf3901c54967451960721d7ebdff610ff8c8724fd986af32e023ce187"
+      }
+    ]
+  },
+  {
+    "id": "act-2010-131",
+    "title": "Vocational Education and Training (Commonwealth Powers) Act 2010 No 131",
+    "edition": "nsw_legislation:2017-06-08/act-2010-131",
+    "ordinal": 33070,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      414,
+      501
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2011-06-30",
+        "source": 87,
+        "anchor": "30.6.2011",
+        "span": [
+          214,
+          223
+        ],
+        "scope_span": [
+          192,
+          260
+        ],
+        "scope_sha256": "ea4f50d6d33b57ccaf4f7dda30030a2398f9ccceb872950528cf15cd2d3646a6"
+      }
+    ]
+  },
+  {
+    "id": "act-2011-023",
+    "title": "Infrastructure NSW Act 2011 No 23",
+    "edition": "nsw_legislation:2023-10-30/act-2011-023",
+    "ordinal": 32909,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      208,
+      295
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2011-07-01",
+        "source": 88,
+        "anchor": "1.7.2011",
+        "span": [
+          176,
+          184
+        ],
+        "scope_span": [
+          154,
+          220
+        ],
+        "scope_sha256": "8b183ba8a64b7d080e36a0c3a110200d54ed28804e95d0c72ea7f074c77e053a"
+      }
+    ]
+  },
+  {
+    "id": "act-2011-070",
+    "title": "Children (Education and Care Services) Supplementary Provisions Act 2011 No 70",
+    "edition": "nsw_legislation:2019-05-27/act-2011-070",
+    "ordinal": 33148,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      428,
+      515
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2012-01-01",
+        "source": 89,
+        "anchor": "1.1.2012",
+        "span": [
+          221,
+          229
+        ],
+        "scope_span": [
+          199,
+          267
+        ],
+        "scope_sha256": "d0790a80469e5bcd94819487ff514c1e546fb6d297763c59372b806a1f01ea1a"
+      }
+    ]
+  },
+  {
+    "id": "act-2012-051",
+    "title": "Child Protection (Working with Children) Act 2012 No 51",
+    "edition": "nsw_legislation:2025-02-03/act-2012-051",
+    "ordinal": 34093,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      276,
+      363
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2013-06-15",
+        "source": 90,
+        "anchor": "15.6.2013",
+        "span": [
+          198,
+          207
+        ],
+        "scope_span": [
+          176,
+          276
+        ],
+        "scope_sha256": "806ae9aa71b485c830444fceef412caafe893882a506657b5ea7c6f22f940820"
+      }
+    ]
+  },
+  {
+    "id": "act-2013-073",
+    "title": "Entertainment Industry Act 2013 No 73",
+    "edition": "nsw_legislation:2023-07-14/act-2013-073",
+    "ordinal": 33072,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      220,
+      307
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2014-03-01",
+        "source": 91,
+        "anchor": "1.3.2014",
+        "span": [
+          180,
+          188
+        ],
+        "scope_span": [
+          158,
+          224
+        ],
+        "scope_sha256": "5efaa673b00e37f3c51aeef40f7eb5c68c052b8b7de5f2dfaea7824f31f92b04"
+      }
+    ]
+  },
+  {
+    "id": "act-2013-096",
+    "title": "Combat Sports Act 2013 No 96",
+    "edition": "nsw_legislation:2024-07-01/act-2013-096",
+    "ordinal": 33246,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      309,
+      396
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2014-12-15",
+        "source": 92,
+        "anchor": "15.12.2014",
+        "span": [
+          177,
+          187
+        ],
+        "scope_span": [
+          155,
+          225
+        ],
+        "scope_sha256": "b34b3bec7d2d183a057143bda622fa9b27fc29f03d2ed8310acfa2488572f2d0"
+      }
+    ]
+  },
+  {
+    "id": "act-2013-097",
+    "title": "Residential (Land Lease) Communities Act 2013 No 97",
+    "edition": "nsw_legislation:2024-12-11/act-2013-097",
+    "ordinal": 34116,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      302,
+      389
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2015-11-01",
+        "source": 93,
+        "anchor": "1.11.2015",
+        "span": [
+          200,
+          209
+        ],
+        "scope_span": [
+          178,
+          407
+        ],
+        "scope_sha256": "b66b83861c1858b19223c44f5294be2363117b0c2d43e3acd5e132d9618fdac5"
+      }
+    ]
+  },
+  {
+    "id": "act-2014-041",
+    "title": "Disability Inclusion Act 2014 No 41",
+    "edition": "nsw_legislation:2023-07-01/act-2014-041",
+    "ordinal": 33225,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      365,
+      452
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2014-12-03",
+        "source": 94,
+        "anchor": "3.12.2014",
+        "span": [
+          193,
+          202
+        ],
+        "scope_span": [
+          171,
+          240
+        ],
+        "scope_sha256": "0e5ddbf24a70d669dc156812082c1d3ac76b04eefc14b246c4a49071d7f476af"
+      }
+    ]
+  },
+  {
+    "id": "act-2014-072",
+    "title": "Marine Estate Management Act 2014 No 72",
+    "edition": "nsw_legislation:2024-08-09/act-2014-072",
+    "ordinal": 33216,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      357,
+      444
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2014-12-19",
+        "source": 95,
+        "anchor": "19.12.2014",
+        "span": [
+          188,
+          198
+        ],
+        "scope_span": [
+          166,
+          236
+        ],
+        "scope_sha256": "a90179e3425a695aa1fe17eb40d89f57566d94b951b3652c983924f8daee9b91"
+      }
+    ]
+  },
+  {
+    "id": "act-2014-074",
+    "title": "Water NSW Act 2014 No 74",
+    "edition": "nsw_legislation:2024-11-21/act-2014-074",
+    "ordinal": 34004,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      316,
+      403
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2015-01-01",
+        "source": 96,
+        "anchor": "1.1.2015",
+        "span": [
+          167,
+          175
+        ],
+        "scope_span": [
+          145,
+          213
+        ],
+        "scope_sha256": "0a38ee5cc6520cbbdad114cf926939828553a7475640b1e7cbb12a588fbd9c3e"
+      }
+    ]
+  },
+  {
+    "id": "act-2015-051",
+    "title": "Strata Schemes Development Act 2015 No 51",
+    "edition": "nsw_legislation:2024-08-20/act-2015-051",
+    "ordinal": 33181,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      478,
+      565
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2016-11-30",
+        "source": 97,
+        "anchor": "30.11.2016",
+        "span": [
+          184,
+          194
+        ],
+        "scope_span": [
+          162,
+          231
+        ],
+        "scope_sha256": "c0d66fce42d7a026d2149e5a8501981cf2b373907320f3dc3e3f365e650cb886"
+      }
+    ]
+  },
+  {
+    "id": "act-2017-015",
+    "title": "Gas and Electricity (Consumer Safety) Act 2017 No 15",
+    "edition": "nsw_legislation:2023-01-13/act-2017-015",
+    "ordinal": 33393,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      495,
+      582
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2018-09-01",
+        "source": 98,
+        "anchor": "1.9.2018",
+        "span": [
+          195,
+          203
+        ],
+        "scope_span": [
+          173,
+          240
+        ],
+        "scope_sha256": "bbad5a320aa49aaca47b326d1f1380bf31ab01473e95ed247dc5a6d36527c246"
+      }
+    ]
+  },
+  {
+    "id": "act-2017-066",
+    "title": "Electoral Act 2017 No 66",
+    "edition": "nsw_legislation:2024-10-09/act-2017-066",
+    "ordinal": 34061,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      206,
+      293
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2018-07-01",
+        "source": 99,
+        "anchor": "1.7.2018",
+        "span": [
+          167,
+          175
+        ],
+        "scope_span": [
+          145,
+          244
+        ],
+        "scope_sha256": "cc6b3c03da41a5dbeed8808d2828fdffa4704068c416ee8db4e141d679a12e51"
+      }
+    ]
+  },
+  {
+    "id": "act-2018-044",
+    "title": "Paintball Act 2018 No 44",
+    "edition": "nsw_legislation:2024-09-01/act-2018-044",
+    "ordinal": 33167,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      325,
+      412
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2019-07-01",
+        "source": 100,
+        "anchor": "1.7.2019",
+        "span": [
+          167,
+          175
+        ],
+        "scope_span": [
+          145,
+          212
+        ],
+        "scope_sha256": "f190813920ad2cd23b7e6df939e663b5fdaf0301e7b6bebfd3aca6e592edfa2b"
+      }
+    ]
+  },
+  {
+    "id": "act-2018-060",
+    "title": "Community Gaming Act 2018 No 60",
+    "edition": "nsw_legislation:2024-05-31/act-2018-060",
+    "ordinal": 33006,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      215,
+      302
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2020-07-01",
+        "source": 101,
+        "anchor": "1.7.2020",
+        "span": [
+          174,
+          182
+        ],
+        "scope_span": [
+          152,
+          219
+        ],
+        "scope_sha256": "2c3f0def09694594adc005be79ca4ba840583d2010c76b1c6aca9c37fb86d37a"
+      }
+    ]
+  },
+  {
+    "id": "act-2020-012",
+    "title": "Mental Health and Cognitive Impairment Forensic Provisions Act 2020 No 12",
+    "edition": "nsw_legislation:2024-02-19/act-2020-012",
+    "ordinal": 33235,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      396,
+      483
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2021-03-27",
+        "source": 102,
+        "anchor": "27.3.2021",
+        "span": [
+          222,
+          231
+        ],
+        "scope_span": [
+          200,
+          268
+        ],
+        "scope_sha256": "de120c0dfa33d817248e4283c3d563b54733bc7fb109148918fc4b9cd0914fe1"
+      }
+    ]
+  },
+  {
+    "id": "act-2022-009",
+    "title": "Greater Sydney Parklands Trust Act 2022 No 9",
+    "edition": "nsw_legislation:2024-05-31/act-2022-009",
+    "ordinal": 33382,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      302,
+      389
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2022-07-01",
+        "source": 103,
+        "anchor": "1.7.2022",
+        "span": [
+          187,
+          195
+        ],
+        "scope_span": [
+          165,
+          232
+        ],
+        "scope_sha256": "bf0ff31d0d04578e8b201d3d719a06cfaf5ab933953b8d29421f479c32a5fb51"
+      }
+    ]
+  },
+  {
+    "id": "act-2022-060",
+    "title": "Property Tax (First Home Buyer Choice) Act 2022 No 60",
+    "edition": "nsw_legislation:2023-09-04/act-2022-060",
+    "ordinal": 32466,
+    "coverage": "all-original-units",
+    "note": "Single unqualified date in a closed original-legislation block. Both heading boundaries and contiguous source line numbers were captured. Later inserted units still require their own origin.",
+    "commencement_span": [
+      275,
+      362
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "true"
+        ],
+        "day": "2023-01-16",
+        "source": 104,
+        "anchor": "16.1.2023",
+        "span": [
+          202,
+          211
+        ],
+        "scope_span": [
+          180,
+          249
+        ],
+        "scope_sha256": "220a58c6c143212eb3d17fcffcfa4216e5e163e85c2f99f4ea5fe057d517bded"
+      }
+    ]
+  },
+  {
+    "id": "act-1993-068",
+    "title": "University of New England Act 1993 No 68",
+    "edition": "nsw_legislation:2024-09-30/act-1993-068",
+    "ordinal": 34053,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      274,
+      361
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              3,
+              "9"
+            ]
+          ]
+        ],
+        "day": "1994-08-16",
+        "source": 105,
+        "span": [
+          187,
+          196
+        ],
+        "anchor": "16.8.1994",
+        "scope_span": [
+          0,
+          238
+        ],
+        "scope_sha256": "3efbd37c686049fcc01ccaa5a910cbe832d633b155a21a7828580ed4dca73786"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "body"
+              ],
+              [
+                "eq",
+                3,
+                "9"
+              ]
+            ]
+          ]
+        ],
+        "day": "1994-01-01",
+        "source": 105,
+        "span": [
+          103,
+          111
+        ],
+        "anchor": "1.1.1994",
+        "scope_span": [
+          0,
+          238
+        ],
+        "scope_sha256": "3efbd37c686049fcc01ccaa5a910cbe832d633b155a21a7828580ed4dca73786"
+      }
+    ]
+  },
+  {
+    "id": "act-1993-069",
+    "title": "Southern Cross University Act 1993 No 69",
+    "edition": "nsw_legislation:2024-09-30/act-1993-069",
+    "ordinal": 34146,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      272,
+      359
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              3,
+              "10"
+            ]
+          ]
+        ],
+        "day": "1994-09-02",
+        "source": 106,
+        "span": [
+          189,
+          197
+        ],
+        "anchor": "2.9.1994",
+        "scope_span": [
+          0,
+          239
+        ],
+        "scope_sha256": "38402648869fbbef393bd148e34d740720ee3e72614ae23585bbf0a1f67b07a7"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "body"
+              ],
+              [
+                "eq",
+                3,
+                "10"
+              ]
+            ]
+          ]
+        ],
+        "day": "1994-01-01",
+        "source": 106,
+        "span": [
+          104,
+          112
+        ],
+        "anchor": "1.1.1994",
+        "scope_span": [
+          0,
+          239
+        ],
+        "scope_sha256": "38402648869fbbef393bd148e34d740720ee3e72614ae23585bbf0a1f67b07a7"
+      }
+    ]
+  },
+  {
+    "id": "act-1996-037",
+    "title": "Thoroughbred Racing Act 1996 No 37",
+    "edition": "nsw_legislation:2021-11-01/act-1996-037",
+    "ordinal": 33010,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      323,
+      410
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "schedule"
+            ],
+            [
+              "eq",
+              5,
+              "2.12"
+            ]
+          ]
+        ],
+        "day": "1998-07-01",
+        "source": 107,
+        "span": [
+          264,
+          272
+        ],
+        "anchor": "1.7.1998",
+        "scope_span": [
+          0,
+          314
+        ],
+        "scope_sha256": "986304086b03e726b18b86b57e2bd4caa9c681a854b567f6bf7fddd85e922b92"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "schedule"
+              ],
+              [
+                "eq",
+                5,
+                "2.12"
+              ]
+            ]
+          ]
+        ],
+        "day": "1996-08-01",
+        "source": 107,
+        "span": [
+          179,
+          187
+        ],
+        "anchor": "1.8.1996",
+        "scope_span": [
+          0,
+          314
+        ],
+        "scope_sha256": "986304086b03e726b18b86b57e2bd4caa9c681a854b567f6bf7fddd85e922b92"
+      }
+    ]
+  },
+  {
+    "id": "act-1997-020",
+    "title": "National Electricity (New South Wales) Act 1997 No 20",
+    "edition": "nsw_legislation:2015-06-04/act-1997-020",
+    "ordinal": 32407,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      1311,
+      1398
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "eq",
+                  3,
+                  "9"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "1.6"
+                ],
+                [
+                  "eq",
+                  8,
+                  "1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1998-08-14",
+        "source": 108,
+        "span": [
+          234,
+          243
+        ],
+        "anchor": "14.8.1998",
+        "scope_span": [
+          0,
+          286
+        ],
+        "scope_sha256": "cdeba1ed26ede8c2117dfc84e37a921958536050e8afbbb92645427c583a0d85"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "or",
+            [
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "eq",
+                    3,
+                    "9"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "schedule"
+                  ],
+                  [
+                    "eq",
+                    5,
+                    "1.6"
+                  ],
+                  [
+                    "eq",
+                    8,
+                    "1"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1998-12-13",
+        "source": 108,
+        "span": [
+          132,
+          142
+        ],
+        "anchor": "13.12.1998",
+        "scope_span": [
+          0,
+          286
+        ],
+        "scope_sha256": "cdeba1ed26ede8c2117dfc84e37a921958536050e8afbbb92645427c583a0d85"
+      }
+    ]
+  },
+  {
+    "id": "act-1997-054",
+    "title": "Young Offenders Act 1997 No 54",
+    "edition": "nsw_legislation:2020-10-27/act-1997-054",
+    "ordinal": 32958,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      321,
+      408
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "or",
+              [
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "60"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "61"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "70"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "73"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "schedule"
+                ],
+                [
+                  "eq",
+                  5,
+                  "1"
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1997-11-28",
+        "source": 109,
+        "span": [
+          228,
+          238
+        ],
+        "anchor": "28.11.1997",
+        "scope_span": [
+          0,
+          282
+        ],
+        "scope_sha256": "50202c55bafd43982aacb55958a0a727cf3ba303598b8c2af67d13a87bb5622c"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "or",
+            [
+              [
+                "or",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "60"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "61"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "70"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "73"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "schedule"
+                  ],
+                  [
+                    "eq",
+                    5,
+                    "1"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1998-04-06",
+        "source": 109,
+        "span": [
+          120,
+          128
+        ],
+        "anchor": "6.4.1998",
+        "scope_span": [
+          0,
+          282
+        ],
+        "scope_sha256": "50202c55bafd43982aacb55958a0a727cf3ba303598b8c2af67d13a87bb5622c"
+      }
+    ]
+  },
+  {
+    "id": "act-2000-069",
+    "title": "Smoke-free Environment Act 2000 No 69",
+    "edition": "nsw_legislation:2024-12-02/act-2000-069",
+    "ordinal": 34037,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      227,
+      314
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              3,
+              "10"
+            ]
+          ]
+        ],
+        "day": "2007-07-02",
+        "source": 110,
+        "span": [
+          184,
+          192
+        ],
+        "anchor": "2.7.2007",
+        "scope_span": [
+          0,
+          233
+        ],
+        "scope_sha256": "29f41e0eb3ad340007455cd746a71c0d23b46d870e2eed64fad9c5392241ad71"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "body"
+              ],
+              [
+                "eq",
+                3,
+                "10"
+              ]
+            ]
+          ]
+        ],
+        "day": "2000-09-06",
+        "source": 110,
+        "span": [
+          101,
+          109
+        ],
+        "anchor": "6.9.2000",
+        "scope_span": [
+          0,
+          233
+        ],
+        "scope_sha256": "29f41e0eb3ad340007455cd746a71c0d23b46d870e2eed64fad9c5392241ad71"
+      }
+    ]
+  },
+  {
+    "id": "act-2001-058",
+    "title": "Waste Avoidance and Resource Recovery Act 2001 No 58",
+    "edition": "nsw_legislation:2022-03-04/act-2001-058",
+    "ordinal": 33349,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      361,
+      448
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "schedule"
+            ],
+            [
+              "eq",
+              5,
+              "3.8"
+            ]
+          ]
+        ],
+        "day": "2001-07-25",
+        "source": 111,
+        "span": [
+          315,
+          324
+        ],
+        "anchor": "25.7.2001",
+        "scope_span": [
+          0,
+          507
+        ],
+        "scope_sha256": "3f17f8405685f231b3c39a0c7275f544fd4e862147d57846e8f6013271dddb31"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "schedule"
+              ],
+              [
+                "eq",
+                5,
+                "3.8"
+              ]
+            ]
+          ]
+        ],
+        "day": "2001-10-08",
+        "source": 111,
+        "span": [
+          229,
+          238
+        ],
+        "anchor": "8.10.2001",
+        "scope_span": [
+          0,
+          507
+        ],
+        "scope_sha256": "3f17f8405685f231b3c39a0c7275f544fd4e862147d57846e8f6013271dddb31"
+      }
+    ]
+  },
+  {
+    "id": "act-2007-069",
+    "title": "Assisted Reproductive Technology Act 2007 No 69",
+    "edition": "nsw_legislation:2024-05-27/act-2007-069",
+    "ordinal": 33485,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      368,
+      455
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              3,
+              "6"
+            ],
+            [
+              "eq",
+              4,
+              "1"
+            ]
+          ]
+        ],
+        "day": "2010-03-01",
+        "source": 112,
+        "span": [
+          194,
+          202
+        ],
+        "anchor": "1.3.2010",
+        "scope_span": [
+          0,
+          238
+        ],
+        "scope_sha256": "b6e37414dd586de81dd6a32258da687b4a8d69e72cc6adb24f5392831d0a9959"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "body"
+              ],
+              [
+                "eq",
+                3,
+                "6"
+              ],
+              [
+                "eq",
+                4,
+                "1"
+              ]
+            ]
+          ]
+        ],
+        "day": "2010-01-01",
+        "source": 112,
+        "span": [
+          114,
+          122
+        ],
+        "anchor": "1.1.2010",
+        "scope_span": [
+          0,
+          238
+        ],
+        "scope_sha256": "b6e37414dd586de81dd6a32258da687b4a8d69e72cc6adb24f5392831d0a9959"
+      }
+    ]
+  },
+  {
+    "id": "act-2021-038",
+    "title": "Public Spaces (Unattended Property) Act 2021 No 38",
+    "edition": "nsw_legislation:2023-01-13/act-2021-038",
+    "ordinal": 32808,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      494,
+      581
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "and",
+          [
+            [
+              "eq",
+              0,
+              "body"
+            ],
+            [
+              "eq",
+              3,
+              "19"
+            ]
+          ]
+        ],
+        "day": "2023-11-01",
+        "source": 113,
+        "span": [
+          266,
+          275
+        ],
+        "anchor": "1.11.2023",
+        "scope_span": [
+          0,
+          312
+        ],
+        "scope_sha256": "9bfc76a21e276860bde42189a90110c32f453a645d73e63f468224504143ee1e"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "and",
+            [
+              [
+                "eq",
+                0,
+                "body"
+              ],
+              [
+                "eq",
+                3,
+                "19"
+              ]
+            ]
+          ]
+        ],
+        "day": "2022-11-01",
+        "source": 113,
+        "span": [
+          187,
+          196
+        ],
+        "anchor": "1.11.2022",
+        "scope_span": [
+          0,
+          312
+        ],
+        "scope_sha256": "9bfc76a21e276860bde42189a90110c32f453a645d73e63f468224504143ee1e"
+      }
+    ]
+  },
+  {
+    "id": "act-1991-053",
+    "title": "Hunter Water Act 1991 No 53",
+    "edition": "nsw_legislation:2024-03-01/act-1991-053",
+    "ordinal": 32583,
+    "coverage": "all-original-units",
+    "note": "Explicit manual scope transcription from the originating Act original-legislation history.",
+    "commencement_span": [
+      558,
+      645
+    ],
+    "commencement_sha256": "04abf94213355ac59acd61fca1d5b78d37343a8880dfa75dead1c09d7a4e07bb",
+    "rules": [
+      {
+        "scope": [
+          "or",
+          [
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "eq",
+                  1,
+                  "1"
+                ]
+              ]
+            ],
+            [
+              "and",
+              [
+                [
+                  "eq",
+                  0,
+                  "body"
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      1,
+                      "5"
+                    ],
+                    [
+                      "eq",
+                      2,
+                      "1"
+                    ]
+                  ]
+                ]
+              ]
+            ],
+            [
+              "or",
+              [
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "35"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "39"
+                    ]
+                  ]
+                ],
+                [
+                  "and",
+                  [
+                    [
+                      "eq",
+                      0,
+                      "body"
+                    ],
+                    [
+                      "eq",
+                      3,
+                      "70"
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1991-12-13",
+        "source": 114,
+        "span": [
+          182,
+          192
+        ],
+        "anchor": "13.12.1991",
+        "scope_span": [
+          0,
+          330
+        ],
+        "scope_sha256": "47116ff3029deec117fcc8354acac5d022cc9dd391e4e36f00146376783add89"
+      },
+      {
+        "scope": [
+          "not",
+          [
+            "or",
+            [
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "eq",
+                    1,
+                    "1"
+                  ]
+                ]
+              ],
+              [
+                "and",
+                [
+                  [
+                    "eq",
+                    0,
+                    "body"
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        1,
+                        "5"
+                      ],
+                      [
+                        "eq",
+                        2,
+                        "1"
+                      ]
+                    ]
+                  ]
+                ]
+              ],
+              [
+                "or",
+                [
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "35"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "39"
+                      ]
+                    ]
+                  ],
+                  [
+                    "and",
+                    [
+                      [
+                        "eq",
+                        0,
+                        "body"
+                      ],
+                      [
+                        "eq",
+                        3,
+                        "70"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "day": "1992-01-01",
+        "source": 114,
+        "span": [
+          277,
+          285
+        ],
+        "anchor": "1.1.1992",
+        "scope_span": [
+          0,
+          330
+        ],
+        "scope_sha256": "47116ff3029deec117fcc8354acac5d022cc9dd391e4e36f00146376783add89"
+      }
+    ]
+  }
+]

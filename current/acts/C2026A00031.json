@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 46651,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8768,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7feb4e10c8e6edfcf290ccdf4209045b8d7f23ed8780e8fe1dde620cb4036db2"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "30b81e8721e21318d56b65aa2ecb7ec29011fd92f43b0263bc7ce0efd7bbe57a"
+          },
+          {
+            "bytes": 61417,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7debcd67fb939c6d8d02d1bf0c9864f539f0bb80af99da7ddc14960ae646a00d"
+          },
+          {
+            "bytes": 17239,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7bfe9877096cee3537b453769132e4be5ddaae15b4b480abcb35eba12dbbe3d7"
+          },
+          {
+            "bytes": 17950,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "752363964c25d5ec30ea41a19fbfb64c0684928893739bc91f948a02e6471304"
+          },
+          {
+            "bytes": 29049,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ae8a2fe5020c5ec0f51f4f55d33a171a38aad3244e7fc6881758adbafe8df7c5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "691355de6d7223624d4c0134247c9692eb31b5cb22e096e9268bd3bf718f5472",
+        "spine": [
+          {
+            "bytes": 61417,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "7debcd67fb939c6d8d02d1bf0c9864f539f0bb80af99da7ddc14960ae646a00d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00031',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:20+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-02T14:24:51.5027689",
+        "registerId": "C2026A00031",
+        "retrospectiveStart": "2026-04-01T00:00:00",
+        "sizeInBytes": 46651,
+        "start": "2026-04-01T00:00:00",
+        "titleId": "C2026A00031",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Veterans\u2019 Affairs Legislation Amendment (Miscellaneous Measures No. 2) Act 2026",
+    "registerId": "C2026A00031",
+    "registeredAt": "2026-04-02T14:24:51.5027689",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-01T00:00:00",
+    "start": "2026-04-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00031"
+  }
+}

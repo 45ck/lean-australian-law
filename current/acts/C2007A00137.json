@@ -1,0 +1,138 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 608839,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_2/image.001.png",
+          "OEBPS/document_2/image.002.png",
+          "OEBPS/document_2/image.003.jpeg",
+          "OEBPS/document_2/image.004.png",
+          "OEBPS/document_2/image.005.png",
+          "OEBPS/document_2/image.006.jpeg"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 209913,
+            "path": "OEBPS/document.ncx",
+            "sha256": "21cca396aee66f8680b0997f03d0f1ca4ec80786390383dfaf567806cec51fcb"
+          },
+          {
+            "bytes": 1934,
+            "path": "OEBPS/document.opf",
+            "sha256": "b5e35975297d41e4000e249c0c94b5708474cc53c405e12ffe469bf1bbc6e4a6"
+          },
+          {
+            "bytes": 1957262,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "862eb124f548d50fb6ede03458b54af202ea1ec1a3e99f5e6c0a38c543133a64"
+          },
+          {
+            "bytes": 18016,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "6247e373d45939e9a22be2ba9ba01d6df7cd5d102637fff0a880400a955f90f0"
+          },
+          {
+            "bytes": 29121,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7d18ee4ab5973cacfa5e4c269a023ea51c47bce6281ae8d5387866d47552946c"
+          },
+          {
+            "bytes": 1811112,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "d60ad6a26206d21f2c840c0fbe0dca941b413f571ffc833adf81c7d4c65bf77e"
+          },
+          {
+            "bytes": 18123,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "c57e52247109e82e0f6317c757e601500008c82fa5b0071c0a7a65d8efd7648f"
+          },
+          {
+            "bytes": 82157,
+            "path": "OEBPS/document_2/image.002.png",
+            "sha256": "e603e3137c4f7977a0085377c1983413ce8ec606f79daba2ffe613bc9efc81c3"
+          },
+          {
+            "bytes": 48406,
+            "path": "OEBPS/document_2/image.003.jpeg",
+            "sha256": "6eb821e711a74ed410c05ea56408f3fcf952bdff21a0a298a0428465e50e799b"
+          },
+          {
+            "bytes": 364,
+            "path": "OEBPS/document_2/image.004.png",
+            "sha256": "fa1f98e3f5aa50948223bb1bc8a9a10937622369885dadc8eb3c2bb75c752a3f"
+          },
+          {
+            "bytes": 351,
+            "path": "OEBPS/document_2/image.005.png",
+            "sha256": "8b4f2f2ce06946101f4fcb0817054cd56e4e9b75f3b08d3d364d7c62daa2ab96"
+          },
+          {
+            "bytes": 64742,
+            "path": "OEBPS/document_2/image.006.jpeg",
+            "sha256": "cd9eeff5ddf9570b9bef410c47c176628bd9d6e8c62e65ab35206c0369caf4b8"
+          },
+          {
+            "bytes": 31158,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "1443de155166d51414860f9eec4ed977d9aba9c348a7d38e537e089768b50bf3"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e395634aced2d3cac480250ed7ffe1b7f27bf5552bd251a7496ef6ca79948692",
+        "spine": [
+          {
+            "bytes": 1957262,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "862eb124f548d50fb6ede03458b54af202ea1ec1a3e99f5e6c0a38c543133a64"
+          },
+          {
+            "bytes": 1811112,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "d60ad6a26206d21f2c840c0fbe0dca941b413f571ffc833adf81c7d4c65bf77e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00398',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:20+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-16T16:11:46.1447723",
+        "registerId": "C2026C00398",
+        "retrospectiveStart": "2026-09-05T00:00:00",
+        "sizeInBytes": 608839,
+        "start": "2026-09-05T00:00:00",
+        "titleId": "C2007A00137",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Water Act 2007",
+    "registerId": "C2026C00398",
+    "registeredAt": "2026-09-16T16:11:46.1447723",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-05T00:00:00",
+    "start": "2026-09-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2007A00137"
+  }
+}

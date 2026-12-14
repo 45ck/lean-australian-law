@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42264,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8760,
+            "path": "OEBPS/document.ncx",
+            "sha256": "3f9b60b34aafe440b5a7c1c6b95473c4aff9817438c504d96473a30db2ab0f2e"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "6de383dc1c14902eff075ca188877af26cc8ae13ee1120780e12a89ced7bd378"
+          },
+          {
+            "bytes": 188832,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cf83429d19ee5e3028ec986734994cc5b946539adee0260b7f9a82df2ee81fbf"
+          },
+          {
+            "bytes": 17679,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8a6ea5d466a4d83ff7e7a57c1f79ca79f6f3fb1c527639ced17b2673c57346fc"
+          },
+          {
+            "bytes": 29212,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "900746fb48c54e7e1ec50fb3eac82a46ff6b6e8579611ab9df63ba84af33158a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c08bc75d4ea46ae66be7a230651f7dfb036627ab641709fb78c23155a6cdb404",
+        "spine": [
+          {
+            "bytes": 188832,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "cf83429d19ee5e3028ec986734994cc5b946539adee0260b7f9a82df2ee81fbf"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00321',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:19+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-22T08:25:29.6267249",
+        "registerId": "C2026C00321",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 42264,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A01336",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Veterans' Entitlements (Clarke Review) Act 2004",
+    "registerId": "C2026C00321",
+    "registeredAt": "2026-07-22T08:25:29.6267249",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A01336"
+  }
+}

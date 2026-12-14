@@ -1,0 +1,25 @@
+{
+  "mutations": [
+    {
+      "expected_reason": "ValueError not raised",
+      "failure": "mixed-date capture accepted",
+      "fixed_exit": 0,
+      "mutant_exit": 1,
+      "test": "test_mixed_timestamp"
+    },
+    {
+      "expected_reason": "ValueError not raised",
+      "failure": "final title section missing",
+      "fixed_exit": 0,
+      "mutant_exit": 1,
+      "test": "test_truncated_department"
+    }
+  ],
+  "sources": {
+    "catalogue.py": "3e2feba2585e20b2a9d61c13e22d34f2b33d17f363780b33d3416490457a135c",
+    "evidence.py": "07fa9620945d1da986ef6a6ad2836ce4296ed92b09471a577e5a3453aecfa0a1",
+    "red_green.py": "0d086758f409f1aab4d2742a9ecbbd3fcbb7008af3bfc6940f09d418ea73472a",
+    "test_catalogue.py": "fa8536107e5ed85fb98adbf81be1d53557561590c7068fc7a74a9df3cdd257a5"
+  },
+  "tests": 14
+}

@@ -1,0 +1,129 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 49024,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3403,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9613be1e80f295dff52d0ae454421d8d685ade2c06ec49d92faa6526a11847ea"
+          },
+          {
+            "bytes": 1768,
+            "path": "OEBPS/document.opf",
+            "sha256": "c5d7d4658691943a90ddc15c8167e29a639b1cffae2ffdfc154c4b838d3121e1"
+          },
+          {
+            "bytes": 169264,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4eacd9f1ad1d3ec9b35b0d246467ba70ca2aedd9cc3de4d428da0fbd9ccd66a4"
+          },
+          {
+            "bytes": 18009,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "21dd188ba5676b171bfc62a87731bb4ed42286ee3442fcbf69ff51b7225136cb"
+          },
+          {
+            "bytes": 1986,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "e2c59778f79a83461f651fc4c281cf5305aa7742e9acbfd60355d716dbc83522"
+          },
+          {
+            "bytes": 344,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "7fa701f3f7339f38d918ea7cf7b5a9af4eed864cf0dc772f1caf857263e76b06"
+          },
+          {
+            "bytes": 354,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "31bea554d85d5b9435fa06a00b07e4c35bc4452765f326c2c3b1b25d6e08429e"
+          },
+          {
+            "bytes": 1382,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "61909bf3351c5a9b5f0203a1056d486a89542c44524db882400ecbcce6c07104"
+          },
+          {
+            "bytes": 359,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "69854d63e7853eb1989f911fac47896b77c1292715e10360818f6028cd9368c5"
+          },
+          {
+            "bytes": 346,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "7e692e12eb4bbc75e5a600e2dd58a2a5c54fdc639550434522c7482969b14222"
+          },
+          {
+            "bytes": 348,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "9ce3a932ed3bb2058fb57eb97497149699fcd79e4a2d9ae3c7109e039f3fe3ff"
+          },
+          {
+            "bytes": 28822,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "06618c9f135c315c194861aed65eede473a2e7170f28e1ad9bedce711a7a610c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "89c1f6701db4e22798cd3c893158d58ed78cfb519850de0f052ecf9f6785e4f9",
+        "spine": [
+          {
+            "bytes": 169264,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4eacd9f1ad1d3ec9b35b0d246467ba70ca2aedd9cc3de4d428da0fbd9ccd66a4"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00614',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:04+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-03T13:15:46.7444441",
+        "registerId": "C2025C00614",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 49024,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2004A03223",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Home and Community Care Act 1985",
+    "registerId": "C2025C00614",
+    "registeredAt": "2025-11-03T13:15:46.7444441",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03223"
+  }
+}

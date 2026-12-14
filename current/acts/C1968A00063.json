@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 323851,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 251990,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fbe247de113906f58c920bca7779949ab2b7c776fff69bf6e0918d74ffe902cb"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "ea382af6283f6cbca31a922e0e0951f747cd4356f413e92d62cf465f8a58ef93"
+          },
+          {
+            "bytes": 3282537,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a5d6f425ae26edccc7fc8311ae1296e06c7e801be300df3ece2aa0de719a2937"
+          },
+          {
+            "bytes": 18203,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "e73f1390ccef5703dcfd6347c3249fcec35fddc4d7ebe0597a73e0170199e773"
+          },
+          {
+            "bytes": 29050,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0ff53bb1e2cc2426f575949c00e9fc4cd11f271999de8851f4a065409da2b569"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a23e254161017e46de3a4ae2fcd0eb855717e73eeb0aa1f3284ec0ee56fd09e0",
+        "spine": [
+          {
+            "bytes": 3282537,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a5d6f425ae26edccc7fc8311ae1296e06c7e801be300df3ece2aa0de719a2937"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00138',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-15T14:55:13.8534835",
+        "registerId": "C2026C00138",
+        "retrospectiveStart": "2026-04-02T00:00:00",
+        "sizeInBytes": 323851,
+        "start": "2026-04-02T00:00:00",
+        "titleId": "C1968A00063",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Copyright Act 1968",
+    "registerId": "C2026C00138",
+    "registeredAt": "2026-04-15T14:55:13.8534835",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-02T00:00:00",
+    "start": "2026-04-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C1968A00063"
+  }
+}

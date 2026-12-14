@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41381,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3432,
+            "path": "OEBPS/document.ncx",
+            "sha256": "827295dbcb04778f6b000676739d2885bd500c3492ada69a87646ce1f4333da3"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "ce224f2329d2721313ea66fe7d44c116b786494f1f0555e16794b1ea22202f19"
+          },
+          {
+            "bytes": 17268,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2ebdc9c80661b2ce1d46171e53ae8068139aae29ae59cfe46b2e3d564a1b4694"
+          },
+          {
+            "bytes": 17262,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7f5ce7c423f91dc2c59e42838e91dae2f943ef742ad6a913048cc8dc5df58e66"
+          },
+          {
+            "bytes": 18135,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "2c07414ede8c2790595b3ba367ac84cbebdf24d060fb079c04e08df6bbb58c78"
+          },
+          {
+            "bytes": 29081,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "839ee557c7c8ac27a58f776c072d95db268513d1b59f5983ba799f396809c53e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "50289ace251eae244e9dba4b196ed425a526a8e0af3ba97d45433e7fc19f175d",
+        "spine": [
+          {
+            "bytes": 17268,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2ebdc9c80661b2ce1d46171e53ae8068139aae29ae59cfe46b2e3d564a1b4694"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00120',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:10:02+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T14:55:48.8680261",
+        "registerId": "C2026A00120",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 41381,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00120",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Domestic Gas Reservation Levy Act 2026",
+    "registerId": "C2026A00120",
+    "registeredAt": "2026-12-03T14:55:48.8680261",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00120"
+  }
+}

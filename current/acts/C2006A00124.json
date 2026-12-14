@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 318613,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 306982,
+            "path": "OEBPS/document.ncx",
+            "sha256": "16280d04780d986b28fbb7ebc627aa21fd57317400d774bdb094636f465a0d33"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "fb6ffa5b6f5cc84756fff8b3dd29264ce019194c2be341c31540e489ec599bd4"
+          },
+          {
+            "bytes": 2919291,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4ade921a154087c872398468e98c522a25821ca7a92a1806b9891ee6e5d59795"
+          },
+          {
+            "bytes": 17929,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "05e1a430a0a474ca5ba92f4bd65f55247b5eb1bf297febaf7d973123013aacae"
+          },
+          {
+            "bytes": 29091,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d43aca5d51a52f6da552fdc19ee9810385960e0b312d99287bdbb884eb6e16ec"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "52cf2204974f35b300d61aec896f48ca6859f608ea381e8da1b929236d1a26c9",
+        "spine": [
+          {
+            "bytes": 2919291,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4ade921a154087c872398468e98c522a25821ca7a92a1806b9891ee6e5d59795"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00681',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:03+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-19T11:49:47.8384487",
+        "registerId": "C2025C00681",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 318613,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2006A00124",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Corporations (Aboriginal and Torres Strait Islander) Act 2006",
+    "registerId": "C2025C00681",
+    "registeredAt": "2025-12-19T11:49:47.8384487",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2006A00124"
+  }
+}

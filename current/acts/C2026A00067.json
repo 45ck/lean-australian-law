@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48622,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4032,
+            "path": "OEBPS/document.ncx",
+            "sha256": "014767dbb3565b94eae2533e5374678d6225666435d3fa1eb42dd4050f99470a"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "4f0c3923e16651da7ba6132b4c9ec13729a8b6aaaaba61a62f73ba76e2359eea"
+          },
+          {
+            "bytes": 342217,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2650a8f596b2b3095bc4dbbd8949f8fd82637936dbf06b8e21545f647c558f8f"
+          },
+          {
+            "bytes": 17473,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7dd7ec7caa58a794c647d9b78d55c7c6eb5e1db2fbc924fd674dea41131162bf"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "471d59f9e99c91f8944fbd84bc86f2b8aed66600aafb5cf6c3f905322e261213"
+          },
+          {
+            "bytes": 29268,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "4a61376aee55bc2bd1d28d258ce5a7757d09d5e318af6d8de3897916443d1ce6"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b4b71aecfba7177cf0ab2ad4fa3b63987ca70eec527487eb5238b069779e809b",
+        "spine": [
+          {
+            "bytes": 342217,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "2650a8f596b2b3095bc4dbbd8949f8fd82637936dbf06b8e21545f647c558f8f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00067',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:27+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-26T15:39:37.8105279",
+        "registerId": "C2026A00067",
+        "retrospectiveStart": "2025-10-25T00:00:00",
+        "sizeInBytes": 48622,
+        "start": "2025-10-25T00:00:00",
+        "titleId": "C2026A00067",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Customs Tariff Amendment (Incorporation of Proposals) Act (No. 1) 2026",
+    "registerId": "C2026A00067",
+    "registeredAt": "2026-08-26T15:39:37.8105279",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-10-25T00:00:00",
+    "start": "2025-10-25T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00067"
+  }
+}

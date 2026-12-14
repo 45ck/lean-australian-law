@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 32907,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5298,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fae8bf3c66fdc54d23aaf781b5364269dae29a8f0e7b09b190eeafe211665c9d"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "38ece5429665e3b68b359b4115e03963f1521453309f49af4496f7b4ad988aa9"
+          },
+          {
+            "bytes": 80252,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9fc517eb4bfc70eb24343c49c3c2059bdd659f8569ebf408d7213f8dcd078c04"
+          },
+          {
+            "bytes": 18061,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "565bc4226422db2a75fae1f45a73e11f9b634e7b13776d3ac34aee3399003771"
+          },
+          {
+            "bytes": 40180,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "69556e419af10bcf0cdf3d4250626f457f1d5ecbb29a6cf193f5c4e88e300bcf"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ef168a1abfa1660fda4ec58a4a1c31e0b1984b8b9f779b6d1df2d3d835870de2",
+        "spine": [
+          {
+            "bytes": 80252,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9fc517eb4bfc70eb24343c49c3c2059bdd659f8569ebf408d7213f8dcd078c04"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00388',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:55+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-09T16:41:06.6583934",
+        "registerId": "C2026C00388",
+        "retrospectiveStart": "2026-08-24T00:00:00",
+        "sizeInBytes": 32907,
+        "start": "2026-08-24T00:00:00",
+        "titleId": "C2004A00965",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Regional Forest Agreements Act 2002",
+    "registerId": "C2026C00388",
+    "registeredAt": "2026-09-09T16:41:06.6583934",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-24T00:00:00",
+    "start": "2026-08-24T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00965"
+  }
+}

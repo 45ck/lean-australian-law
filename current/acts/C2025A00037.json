@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41413,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1871,
+            "path": "OEBPS/document.ncx",
+            "sha256": "32762e49d337798c4c1c14a1da5ad0fc84617a1bab258d4f0cc08849a3085d86"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c26769922cc94ee9c995ee390dd84a8311d6e450463fb4b4dc376aa4b38e0662"
+          },
+          {
+            "bytes": 16131,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ccfbc17b2457c97d03ead75e26aee99cea2397501afcac299a90030c5d22c202"
+          },
+          {
+            "bytes": 17505,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "67c935dd86ee0399e3ab67c107a49a0e1b9da4bafd6beccb1646c29bfab2fc8f"
+          },
+          {
+            "bytes": 17966,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "c14c6c20ba86ddcff69650de75b961791d3f9b3949e60bc2456fcfb33a7c427d"
+          },
+          {
+            "bytes": 28964,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6f9ad4b35afc7b3835643f257df7d6bf455f6cfb1b59eeed4e30b8d8979d3b5c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d667a0a5aa6baaf60273ae962d20c7c5cf8874c7bd93d3df3605c02c28cb9aa7",
+        "spine": [
+          {
+            "bytes": 16131,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ccfbc17b2457c97d03ead75e26aee99cea2397501afcac299a90030c5d22c202"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00037',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:04:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2025-08-29T17:40:51.9841889",
+        "registerId": "C2025A00037",
+        "retrospectiveStart": "2025-08-29T00:00:00",
+        "sizeInBytes": 41413,
+        "start": "2025-08-29T00:00:00",
+        "titleId": "C2025A00037",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Fair Work Amendment (Protecting Penalty and Overtime Rates) Act 2025",
+    "registerId": "C2025A00037",
+    "registeredAt": "2025-08-29T16:40:00.8615631",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-29T00:00:00",
+    "start": "2025-08-29T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00037"
+  }
+}

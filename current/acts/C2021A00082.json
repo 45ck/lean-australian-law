@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42908,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7302,
+            "path": "OEBPS/document.ncx",
+            "sha256": "9ab8bed93666bc509e3d13036085edda6e08d3e2f6c64624ba54a8faa6c25079"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "47d682a675b2ee9cc98ca6e4f91d1d37a0278367827f091a5abd6d241e47ca57"
+          },
+          {
+            "bytes": 195248,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "94c9dc6f3e2bf4401e9ac6c8a6b80293eaaf30ddb43927afaa63a10441d0381a"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29232,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ccb609c263538ce285b7d3568fd66c6a6eca70bcab1a45ba9ddc91b4629cda3a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f04cb20d8504587769b3327febb8b36827532aa2f683c8c25b5a2df20f31fdb4",
+        "spine": [
+          {
+            "bytes": 195248,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "94c9dc6f3e2bf4401e9ac6c8a6b80293eaaf30ddb43927afaa63a10441d0381a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00259',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:20+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-02T13:26:03.4558149",
+        "registerId": "C2026C00259",
+        "retrospectiveStart": "2026-06-30T00:00:00",
+        "sizeInBytes": 42908,
+        "start": "2026-06-30T00:00:00",
+        "titleId": "C2021A00082",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (2021 Measures No. 1) Act 2021",
+    "registerId": "C2026C00259",
+    "registeredAt": "2026-07-02T13:26:03.4558149",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-30T00:00:00",
+    "start": "2026-06-30T00:00:00",
+    "status": "InForce",
+    "titleId": "C2021A00082"
+  }
+}

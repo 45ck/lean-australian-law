@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 34239,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7294,
+            "path": "OEBPS/document.ncx",
+            "sha256": "b055703124a5e95dbacc58fd17fc02db2ab733acbe74f9bdbe5d9a516cdc7a06"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "5fedf75737047b90e4b21328f4602dde92e89baea37833567065d73b35898a76"
+          },
+          {
+            "bytes": 112527,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ca9f948ec8e5c7917bb2b5c5d831af5542b93f39c30d7e516c6b3246f8099363"
+          },
+          {
+            "bytes": 17679,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "8a6ea5d466a4d83ff7e7a57c1f79ca79f6f3fb1c527639ced17b2673c57346fc"
+          },
+          {
+            "bytes": 28953,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1579d4ef14e732fcd83181b925afb711e8a0d6e60e316a5eed0bcf4db31ba3ca"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "08969924137d5ab2d19ec6dccf186a6638030369ec61d9d60348d8a2e889f35f",
+        "spine": [
+          {
+            "bytes": 112527,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ca9f948ec8e5c7917bb2b5c5d831af5542b93f39c30d7e516c6b3246f8099363"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00159',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:53+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-22T17:12:54.9137732",
+        "registerId": "C2026C00159",
+        "retrospectiveStart": "2026-04-09T00:00:00",
+        "sizeInBytes": 34239,
+        "start": "2026-04-09T00:00:00",
+        "titleId": "C1970A00008",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Parliamentary Counsel Act 1970",
+    "registerId": "C2026C00159",
+    "registeredAt": "2026-04-22T17:12:54.9137732",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-09T00:00:00",
+    "start": "2026-04-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C1970A00008"
+  }
+}

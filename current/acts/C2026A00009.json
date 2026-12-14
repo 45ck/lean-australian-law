@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41090,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2073,
+            "path": "OEBPS/document.ncx",
+            "sha256": "3696ab55427544d0a4f482eb2efccaadf4d2fed53f2e6f86ac216b3bcdc59ced"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "0a67b5d128b6f2ed918ae117a90f5ca5c5d905a11c9d69598963eb9fb622a9ae"
+          },
+          {
+            "bytes": 15299,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fade58cf2752ff833390a06481be4ff8e36436547a4e7453c277a528075aedd6"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29141,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5a5cd091b7441cef51e051bd7023a7197f0bdb4d60d4c5f37e675811e64dd934"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e129309f6f974b6f82e676c02bcae9bf9336054639345d94f9a3438052a24d27",
+        "spine": [
+          {
+            "bytes": 15299,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "fade58cf2752ff833390a06481be4ff8e36436547a4e7453c277a528075aedd6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00009',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:41+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-16T11:32:43.7831225",
+        "registerId": "C2026A00009",
+        "retrospectiveStart": "2026-03-13T00:00:00",
+        "sizeInBytes": 41090,
+        "start": "2026-03-13T00:00:00",
+        "titleId": "C2026A00009",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Superannuation (Building a Stronger and Fairer Super System) Imposition Act 2026",
+    "registerId": "C2026A00009",
+    "registeredAt": "2026-03-16T11:32:43.7831225",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-13T00:00:00",
+    "start": "2026-03-13T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00009"
+  }
+}

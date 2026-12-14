@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 34756,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 14730,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0985ccdc17b560c2dbfc1abb6f00f0fe00d9b94aeec817e890e3f92646923e08"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2f947acfab0d2e82972730eed12caec97943a4e503eac4ad71c20542b30e7ea3"
+          },
+          {
+            "bytes": 140603,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "395907b43234d5e04fd82fb8c15fdec471d5400d97e75055fee02184f15f47c2"
+          },
+          {
+            "bytes": 18980,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "0a5c6fc370eb4c4de0bba9eef63e67b3f43a411f7d954ea021e4935b9a6cae38"
+          },
+          {
+            "bytes": 26416,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "caab08384ecb59e27dd85911de00b203f48539e41869d9c3bc7257fd3a30977f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "44c54c710cb331f596dcb72b475b7625bdc81ca812e1269f099251760b0857b5",
+        "spine": [
+          {
+            "bytes": 140603,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "395907b43234d5e04fd82fb8c15fdec471d5400d97e75055fee02184f15f47c2"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2005C00512',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:55+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2005-07-26T15:22:11",
+        "registerId": "C2005C00512",
+        "retrospectiveStart": "2002-07-03T00:00:00",
+        "sizeInBytes": 34756,
+        "start": "1999-07-01T00:00:00",
+        "titleId": "C2004A00988",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Statute Law Revision Act 2002",
+    "registerId": "C2005C00512",
+    "registeredAt": "2005-07-26T15:22:11",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2002-07-03T00:00:00",
+    "start": "1999-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00988"
+  }
+}

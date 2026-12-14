@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43015,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 7518,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e74ac8b8a17e92eb5b27a79e8d30e9f1e1995613b21a2a4fdaa8dcb3bb520197"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "92460268d3ddfb6d273a4c26cbde5a8a810f69986221251a20b57c054bd6c9ee"
+          },
+          {
+            "bytes": 223004,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c1e0580e460e06c171a93579beb34998e76cde7aa16add07ab84b82bf84c8552"
+          },
+          {
+            "bytes": 18419,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "e5112ee838a7c4edde33ca4ca0800f9d79eee244e0d7de0034d36f8c2bbd5cf2"
+          },
+          {
+            "bytes": 29158,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6de9ae098afc233d8e7832eec228f6790a05ba5d63691b418b223fab648f052c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "876124e85bf92f9e11322f2f76a6c0d7197f8f5e42013eb77aa75303a392bd64",
+        "spine": [
+          {
+            "bytes": 223004,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c1e0580e460e06c171a93579beb34998e76cde7aa16add07ab84b82bf84c8552"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00249',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:43+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T11:13:32.4340597",
+        "registerId": "C2026C00249",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 43015,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2004A04095",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Data-matching Program (Assistance and Tax) Act 1990",
+    "registerId": "C2026C00249",
+    "registeredAt": "2026-07-01T11:13:32.4340597",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04095"
+  }
+}

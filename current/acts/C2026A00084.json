@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 45228,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3905,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ccaca0d1821fd40efa61ad3d263992545bc9e95d54c6a903911de0368abc6144"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c4a54f49e1b355ac76474d7cf6740f4616e9ded5466223d4e1afbb83b2511ac2"
+          },
+          {
+            "bytes": 50815,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "50f5e566bb9e29e55122e6a8a175b0e935922e8368759a97bc8e55c9a4d8e4c8"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 28895,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "42ea8e8469a8614f5a66dc3924f4c427c84c7c290b655acbf2b50449e24b376d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3ed6f78e0eb31ca8d8107d6ce11890e854c675b138b55a1183417499df1e8969",
+        "spine": [
+          {
+            "bytes": 50815,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "50f5e566bb9e29e55122e6a8a175b0e935922e8368759a97bc8e55c9a4d8e4c8"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00084',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:57+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-17T15:35:40.3226032",
+        "registerId": "C2026A00084",
+        "retrospectiveStart": "2026-09-15T00:00:00",
+        "sizeInBytes": 45228,
+        "start": "2026-09-15T00:00:00",
+        "titleId": "C2026A00084",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Biosecurity Amendment (Improving Operational Efficiency) Act 2026",
+    "registerId": "C2026A00084",
+    "registeredAt": "2026-09-17T15:35:40.3226032",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-15T00:00:00",
+    "start": "2026-09-15T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00084"
+  }
+}

@@ -1,0 +1,1018 @@
+{
+  "C2004A04248": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Transport and Communications Legislation Amendment Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Transport and Communications Legislation Amendment Act (No. 2) 1993",
+            "number": 5,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1",
+            "seriesType": "Act",
+            "titleId": "C2004A04681",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 of the [Transport and Communications Legislation Amendment Act (No. 2) 1993](/C2004A04681)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-01-18T00:00:00",
+      "start": "1994-01-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04248"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-01-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Transport and Communications Legislation Amendment Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04248",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1984-02-17T00:00:00",
+      "start": "1984-02-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04248"
+    }
+  },
+  "C2004A04274": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Prime Minister and Cabinet Legislation Amendment Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 45)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 45) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-12-18T00:00:00",
+      "start": "1991-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04274"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Prime Minister and Cabinet Legislation Amendment Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04274",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-12-18T00:00:00",
+      "start": "1991-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04274"
+    }
+  },
+  "C2004A04298": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Industrial Relations Legislation Amendment Act (No. 3) 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Commonwealth Employment (Miscellaneous Amendments) Act 1992",
+            "number": 95,
+            "optionalSeriesNumber": null,
+            "provisions": "s 41-43",
+            "seriesType": "Act",
+            "titleId": "C2004A04386",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 41-43 of the [Commonwealth Employment (Miscellaneous Amendments) Act 1992](/C2004A04386)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-06-22T00:00:00",
+      "start": "1992-06-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04298"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1992-06-22T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Industrial Relations Legislation Amendment Act (No. 3) 1991",
+      "reasons": [],
+      "registerId": "C2004A04298",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-01-15T00:00:00",
+      "start": "1992-01-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04298"
+    }
+  },
+  "C2004A04362": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Transport and Communications Legislation Amendment Act (No. 2) 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Transport Legislation Amendment Act 2000",
+            "number": 74,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": "Act",
+            "titleId": "C2004A00668",
+            "year": 2000
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [Transport Legislation Amendment Act 2000](/C2004A00668)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2000-06-28T00:00:00",
+      "start": "2000-06-28T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04362"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2000-06-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Transport and Communications Legislation Amendment Act (No. 2) 1992",
+      "reasons": [],
+      "registerId": "C2004A04362",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-06-13T00:00:00",
+      "start": "1986-06-13T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04362"
+    }
+  },
+  "C2004A04380": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs Legislation (Tariff Concessions and Anti-Dumping) Amendment Act 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Customs Legislation Amendment Act 1993",
+            "number": 8,
+            "optionalSeriesNumber": null,
+            "provisions": "s 23 (so far as it relates to item 3 of Schedule 2), sch 2 (item 3)",
+            "seriesType": "Act",
+            "titleId": "C2004A04684",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 23 (so far as it relates to item 3 of Schedule 2), sch 2 (item 3) of the [Customs Legislation Amendment Act 1993](/C2004A04684)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-11-01T00:00:00",
+      "start": "1992-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04380"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1992-11-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs Legislation (Tariff Concessions and Anti-Dumping) Amendment Act 1992",
+      "reasons": [],
+      "registerId": "C2004A04380",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-01-01T00:00:00",
+      "start": "1988-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04380"
+    }
+  },
+  "C2004A04475": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration Reform Act 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Laws Amendment Act 1993",
+            "number": 59,
+            "optionalSeriesNumber": null,
+            "provisions": "s 6-8, 11",
+            "seriesType": "Act",
+            "titleId": "C2004A04614",
+            "year": 1993
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 6-8, 11 of the [Migration Laws Amendment Act 1993](/C2004A04614)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-09-01T00:00:00",
+      "start": "1994-09-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04475"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1992-12-07T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration Reform Act 1992",
+      "reasons": [],
+      "registerId": "C2004A04475",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-07T00:00:00",
+      "start": "1992-12-07T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04475"
+    }
+  },
+  "C2004A04483": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Health and Community Services Legislation Amendment Act (No. 2) 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Health and Community Services Legislation Amendment Act 1993",
+            "number": 12,
+            "optionalSeriesNumber": null,
+            "provisions": "s 5, 7",
+            "seriesType": "Act",
+            "titleId": "C2004A04688",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 5, 7 of the [Health and Community Services Legislation Amendment Act 1993](/C2004A04688)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-01-18T00:00:00",
+      "start": "1994-01-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04483"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1993-04-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Health and Community Services Legislation Amendment Act (No. 2) 1992",
+      "reasons": [],
+      "registerId": "C2004A04483",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-11-01T00:00:00",
+      "start": "1992-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04483"
+    }
+  },
+  "C2004A04484": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Banking Legislation Amendment Act 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 7)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 7) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-21T00:00:00",
+      "start": "1992-12-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04484"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1992-12-21T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Banking Legislation Amendment Act 1992",
+      "reasons": [],
+      "registerId": "C2004A04484",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-21T00:00:00",
+      "start": "1992-12-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04484"
+    }
+  },
+  "C2004A04497": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs Tariff (Anti-Dumping) Amendment Act (No. 2) 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 18)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 18) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-21T00:00:00",
+      "start": "1992-12-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04497"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1992-12-21T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs Tariff (Anti-Dumping) Amendment Act (No. 2) 1992",
+      "reasons": [],
+      "registerId": "C2004A04497",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-21T00:00:00",
+      "start": "1992-12-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04497"
+    }
+  },
+  "C2004A04498": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs Legislation (Anti-Dumping Amendments) Act 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Customs Legislation Amendment Act 1993",
+            "number": 8,
+            "optionalSeriesNumber": null,
+            "provisions": "s 23 (so far as it relates to item 3 of Schedule 2), sch 2 (item 3)",
+            "seriesType": "Act",
+            "titleId": "C2004A04684",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 23 (so far as it relates to item 3 of Schedule 2), sch 2 (item 3) of the [Customs Legislation Amendment Act 1993](/C2004A04684)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1993-01-01T00:00:00",
+      "start": "1993-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04498"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1993-01-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs Legislation (Anti-Dumping Amendments) Act 1992",
+      "reasons": [],
+      "registerId": "C2004A04498",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-07-10T00:00:00",
+      "start": "1992-07-10T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04498"
+    }
+  },
+  "C2004A04500": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs Legislation Amendment Act 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Customs Legislation Amendment Act 1993",
+            "number": 8,
+            "optionalSeriesNumber": null,
+            "provisions": "s 23 (so far as it relates to item 1 of Schedule 2), sch 2 (item 1)",
+            "seriesType": "Act",
+            "titleId": "C2004A04684",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 23 (so far as it relates to item 1 of Schedule 2), sch 2 (item 1) of the [Customs Legislation Amendment Act 1993](/C2004A04684)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-22T00:00:00",
+      "start": "1992-08-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04500"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1992-08-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs Legislation Amendment Act 1992",
+      "reasons": [],
+      "registerId": "C2004A04500",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-08-18T00:00:00",
+      "start": "1992-08-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04500"
+    }
+  },
+  "C2004A04501": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Corporate Law Reform Act 1992",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Law and Justice Legislation Amendment Act 1999",
+            "number": 125,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 5",
+            "seriesType": "Act",
+            "titleId": "C2004A00516",
+            "year": 1999
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 5 of the [Law and Justice Legislation Amendment Act 1999](/C2004A00516)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1993-06-23T00:00:00",
+      "start": "1993-06-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04501"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1993-06-23T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Corporate Law Reform Act 1992",
+      "reasons": [],
+      "registerId": "C2004A04501",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-24T00:00:00",
+      "start": "1992-12-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04501"
+    }
+  },
+  "C2004A04631": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Health and Community Services Legislation Amendment Act (No. 2) 1993",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Human Services and Health Legislation Amendment Act (No. 3) 1995",
+            "number": 149,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 2 (item 5)",
+            "seriesType": "Act",
+            "titleId": "C2004A04999",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 2 (item 5) of the [Human Services and Health Legislation Amendment Act (No. 3) 1995](/C2004A04999)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1993-11-25T00:00:00",
+      "start": "1993-11-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04631"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1993-11-25T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Health and Community Services Legislation Amendment Act (No. 2) 1993",
+      "reasons": [],
+      "registerId": "C2004A04631",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1993-11-25T00:00:00",
+      "start": "1993-11-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04631"
+    }
+  },
+  "C2004A04633": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Industry (Supervision) Act 1993",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Financial Reporting System Reform) Act 2026",
+            "number": 61,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 49, 50)",
+            "seriesType": "Act",
+            "titleId": "C2026A00061",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 49, 50) of the [Treasury Laws Amendment (Financial Reporting System Reform) Act 2026](/C2026A00061)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04633"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Industry (Supervision) Act 1993",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Tax Reform No. 1) Act 2026",
+            "number": 49,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 5 (item 1)",
+            "seriesType": "Act",
+            "titleId": "C2026A00049",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 5 (item 1) of the [Treasury Laws Amendment (Tax Reform No. 1) Act 2026](/C2026A00049)"
+        }
+      ],
+      "registerId": "C2026C00361",
+      "registeredAt": "2026-08-14T12:27:02.2322230",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-08-10T00:00:00",
+      "start": "2026-08-10T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04633"
+    }
+  },
+  "C2004A04677": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Aboriginal and Torres Strait Islander Commission Amendment Act (No. 3) 1993",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Aboriginal and Torres Strait Islander Commission Amendment Act 1994",
+            "number": 100,
+            "optionalSeriesNumber": null,
+            "provisions": "s 32",
+            "seriesType": "Act",
+            "titleId": "C2004A04773",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 32 of the [Aboriginal and Torres Strait Islander Commission Amendment Act 1994](/C2004A04773)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-06-30T00:00:00",
+      "start": "1994-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04677"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-06-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Aboriginal and Torres Strait Islander Commission Amendment Act (No. 3) 1993",
+      "reasons": [],
+      "registerId": "C2004A04677",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-01-14T00:00:00",
+      "start": "1994-01-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04677"
+    }
+  },
+  "C2004A04681": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Transport and Communications Legislation Amendment Act (No. 2) 1993",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 123)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 123) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-01-18T00:00:00",
+      "start": "1994-01-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04681"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-01-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Transport and Communications Legislation Amendment Act (No. 2) 1993",
+      "reasons": [],
+      "registerId": "C2004A04681",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-01-18T00:00:00",
+      "start": "1994-01-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04681"
+    }
+  },
+  "C2004A04724": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Insurance Laws Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Financial Laws Amendment Act 1997",
+            "number": 107,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 10",
+            "seriesType": "Act",
+            "titleId": "C2004A05205",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 10 of the [Financial Laws Amendment Act 1997](/C2004A05205)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-10-01T00:00:00",
+      "start": "1994-10-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04724"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-04-07T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Insurance Laws Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04724",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-01-06T00:00:00",
+      "start": "1992-01-06T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04724"
+    }
+  },
+  "C2004A04731": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Social Security (Home Child Care and Partner Allowances) Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Social Security (Parenting Allowance and Other Measures) Legislation Amendment Act 1994",
+            "number": 174,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(2), sch 1 part 4",
+            "seriesType": "Act",
+            "titleId": "C2004A04847",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(2), sch 1 part 4 of the [Social Security (Parenting Allowance and Other Measures) Legislation Amendment Act 1994](/C2004A04847)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-07-01T00:00:00",
+      "start": "1995-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04731"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-04-07T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Social Security (Home Child Care and Partner Allowances) Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04731",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-04-07T00:00:00",
+      "start": "1994-04-07T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04731"
+    }
+  },
+  "C2004A04736": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 41)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 41) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-04-09T00:00:00",
+      "start": "1994-04-09T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04736"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-04-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04736",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-12-07T00:00:00",
+      "start": "1992-12-07T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04736"
+    }
+  },
+  "C2004A04740": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Transport and Communications Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 124)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 124) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-05-30T00:00:00",
+      "start": "1994-05-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04740"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-05-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Transport and Communications Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04740",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-05-30T00:00:00",
+      "start": "1994-05-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04740"
+    }
+  }
+}

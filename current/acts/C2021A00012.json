@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 133695,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 117995,
+            "path": "OEBPS/document.ncx",
+            "sha256": "8ab6beafc71c7e5dbadbf7be8582cf4b57a7222a455285bc27d35643ef8669b2"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "4bd9368137c57b1b05cd293a270eef969b64343fe3a4b7a5ee1bc11db3aa33e2"
+          },
+          {
+            "bytes": 997446,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bfba232dc8118cc41c016d39b9871a4416a4894ad98a4be7c7b165c237d09aa7"
+          },
+          {
+            "bytes": 18377,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "154911fcca780323e2367b03d8d81318f956046ed9bc79062c522edd814248b4"
+          },
+          {
+            "bytes": 29264,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "024f6e074639b5097c5c27bbbe1674cf845708d55da0b64b637b58716d01bb50"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ee6c14ec37ecf7d951112b8236ecc3bb034d03025b50fa6a949a7ad6bab12b40",
+        "spine": [
+          {
+            "bytes": 997446,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bfba232dc8118cc41c016d39b9871a4416a4894ad98a4be7c7b165c237d09aa7"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00376',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-06-10T12:52:26.2187480",
+        "registerId": "C2025C00376",
+        "retrospectiveStart": "2025-06-10T00:00:00",
+        "sizeInBytes": 133695,
+        "start": "2025-06-10T00:00:00",
+        "titleId": "C2021A00012",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Federal Circuit and Family Court of Australia Act 2021",
+    "registerId": "C2025C00376",
+    "registeredAt": "2025-06-10T12:52:26.2187480",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-06-10T00:00:00",
+    "start": "2025-06-10T00:00:00",
+    "status": "InForce",
+    "titleId": "C2021A00012"
+  }
+}

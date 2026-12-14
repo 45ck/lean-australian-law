@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 55735,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 16011,
+            "path": "OEBPS/document.ncx",
+            "sha256": "69599c24ba36a06e5bc8c87c6fed6d7d997aafc87da6bf73147e05eeaaec61bf"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "03267e857ba209ca25ffd0a1eea26d87d55e9047d862b88ac6d12f60b52b3b5f"
+          },
+          {
+            "bytes": 151345,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "594a99dfe182b516163b3fc9714916d8d59eee6d4fdc043e43b1474c73626144"
+          },
+          {
+            "bytes": 17284,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ee920e5bad9b97c9bda85426fb5a7d9eb03b203db1f3af2c29294b6a2bc18f5e"
+          },
+          {
+            "bytes": 17942,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "a4374ebd2a1db0fbabe7b58c3e8894c0b8a39a7eebc0ba64d30131e3ffdff31a"
+          },
+          {
+            "bytes": 28858,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b56aa505aeb8293f313bb2feab27db9131d41565121037307d625e68a7307f71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0b961fc36305d48843796ba58d2bc0adbca291954b45d99fd383ba9bef675df2",
+        "spine": [
+          {
+            "bytes": 151345,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "594a99dfe182b516163b3fc9714916d8d59eee6d4fdc043e43b1474c73626144"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00110',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:09:39+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-12-07T12:12:09.0885244",
+        "registerId": "C2026A00110",
+        "retrospectiveStart": "2026-11-26T00:00:00",
+        "sizeInBytes": 55735,
+        "start": "2026-11-26T00:00:00",
+        "titleId": "C2026A00110",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Administrative and Judicial Review Legislation Amendment Act 2026",
+    "registerId": "C2026A00110",
+    "registeredAt": "2026-11-30T13:08:16.6334234",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-26T00:00:00",
+    "start": "2026-11-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00110"
+  }
+}

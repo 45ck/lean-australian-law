@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 51823,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 14271,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2f3e5f3c70903cd091c3fc334d83f11340559404c418b80854fcefb53e3b2a7a"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "5ccf01e71ecc9e6d2e0d506cc72bb6d7ae5032fdfe9523ff9de16f30ac51a221"
+          },
+          {
+            "bytes": 302228,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c9e7897a1c41c6c74ff4accce291144cdc208c7d8cd4d30efaea76227c35471b"
+          },
+          {
+            "bytes": 18328,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "23f62a8307949bed09a8b7c75259e74ce54a01bba973fbdb989909c433f0f07d"
+          },
+          {
+            "bytes": 29127,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "205f68c6c556e3db9e1d2258310aec1c6e4420c6911d989ea856bf0461fb04be"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "fcd4c2fd6016f554a0e96d18c3b25de1ecaefc6e76f1857cef93c888aef2b223",
+        "spine": [
+          {
+            "bytes": 302228,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c9e7897a1c41c6c74ff4accce291144cdc208c7d8cd4d30efaea76227c35471b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00502',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-01T09:32:18.9194425",
+        "registerId": "C2026C00502",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 51823,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2004A02478",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Environment Protection (Sea Dumping) Act 1981",
+    "registerId": "C2026C00502",
+    "registeredAt": "2026-12-01T09:32:18.9194425",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02478"
+  }
+}

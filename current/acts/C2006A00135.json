@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 48122,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23455,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f5cb53a942b1befc7f8a438b18716bcd35a7c024ac578bab7731c2710613d6d0"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "bd0abf94797fabeee17de798a393f61df2af54f08cfba26bd493cc420e43a271"
+          },
+          {
+            "bytes": 230970,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ef66cc09f09c270852c027f85cfba0a20bab41d3105b4045dcbdd436bd353b1e"
+          },
+          {
+            "bytes": 17723,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "990512a30ac820d39cab9ba0ce88e7cb56116b3778bbb000227d885723d47245"
+          },
+          {
+            "bytes": 28959,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0f441427fc34e59586b042fb9ed414881430432258dd40b344b03749e045d600"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ddd4a11f35354a29ede8b4cf64e6c4de8f21a9e729826c797cc58bf73351d7d6",
+        "spine": [
+          {
+            "bytes": 230970,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ef66cc09f09c270852c027f85cfba0a20bab41d3105b4045dcbdd436bd353b1e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00268',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:02+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-07T09:29:59.2527081",
+        "registerId": "C2026C00268",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 48122,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2006A00135",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Participants in British Nuclear Tests and British Commonwealth Occupation Force (Treatment) Act 2006",
+    "registerId": "C2026C00268",
+    "registeredAt": "2026-07-07T09:29:59.2527081",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2006A00135"
+  }
+}

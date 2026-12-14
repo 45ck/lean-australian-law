@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 60501,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11062,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f5d8ba25027a55b9192008c1a6a9dc17b15e098f9bffa850ac8c88bbcefadd0f"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "a9f16ea11c59ad633c3fb096ef8c63c9171dcb4739ed493f70100e2cf6e093c6"
+          },
+          {
+            "bytes": 268131,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6470524b2b78b0c18c666e8abedfe6db1570a6cfe1c5820346c1ec81a3be54ec"
+          },
+          {
+            "bytes": 17210,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9a2f1a0f19a92027789794cc47db3de6de67ac0f90a324665565ff905c165e0e"
+          },
+          {
+            "bytes": 18141,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "0d58e34c8e2c9149f31f0073f443a6e8495f462c91e0f228acee2da579ed3be6"
+          },
+          {
+            "bytes": 28971,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e0748b626688def33c8ddd35ad2148439ed917ec7345482eeb80735c4a2a9dc1"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "bc8c6b1dceebec42559b4b7536bd1cd92cade9a4aa4553228780cc1102542cac",
+        "spine": [
+          {
+            "bytes": 268131,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6470524b2b78b0c18c666e8abedfe6db1570a6cfe1c5820346c1ec81a3be54ec"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00060',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:05:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2025-11-12T09:56:21.4405521",
+        "registerId": "C2025A00060",
+        "retrospectiveStart": "2025-11-06T00:00:00",
+        "sizeInBytes": 60501,
+        "start": "2025-11-06T00:00:00",
+        "titleId": "C2025A00060",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Criminal Code Amendment (State Sponsors of Terrorism) Act 2025",
+    "registerId": "C2025A00060",
+    "registeredAt": "2025-11-07T15:28:05.5603262",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-06T00:00:00",
+    "start": "2025-11-06T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00060"
+  }
+}

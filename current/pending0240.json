@@ -1,0 +1,1286 @@
+{
+  "F2021L00374": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2031-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "National Health (Highly Specialised Drugs Program) Special Arrangement 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "National Health (Highly Specialised Drugs Program) Special Arrangement Amendment (December Update) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "PB 140 of 2026",
+            "provisions": "sch 1 (items 1-49)",
+            "seriesType": null,
+            "titleId": "F2026L01622",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-49) of the [National Health (Highly Specialised Drugs Program) Special Arrangement Amendment (December Update) Instrument 2026](/F2026L01622)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00374"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "National Health (Highly Specialised Drugs Program) Special Arrangement 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "National Health (Highly Specialised Drugs Program) Special Arrangement Amendment (Nurse Practitioner Prescribing\u2014PBS Nurse Practitioner Prescribing Review) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "PB 125 of 2026",
+            "provisions": "sch 1 (items 1-13)",
+            "seriesType": null,
+            "titleId": "F2026L01430",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-13) of the [National Health (Highly Specialised Drugs Program) Special Arrangement Amendment (Nurse Practitioner Prescribing\u2014PBS Nurse Practitioner Prescribing Review) Instrument 2026](/F2026L01430)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "National Health (Highly Specialised Drugs Program) Special Arrangement Amendment (November Update) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "PB 130 of 2026",
+            "provisions": "sch 1 (items 1-34)",
+            "seriesType": null,
+            "titleId": "F2026L01456",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-34) of the [National Health (Highly Specialised Drugs Program) Special Arrangement Amendment (November Update) Instrument 2026](/F2026L01456)"
+        }
+      ],
+      "registerId": "F2026C01187",
+      "registeredAt": "2026-11-12T17:52:05.3347052",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-01T00:00:00",
+      "start": "2026-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00374"
+    }
+  },
+  "F2021L00406": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Auditing Standard ASA 220 Quality Management for an Audit of a Financial Report and Other Historical Financial Information",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 11",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 11 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 38",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 38 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 11",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 11 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00406"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Auditing Standard ASA 220 Quality Management for an Audit of a Financial Report and Other Historical Financial Information",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2022-1",
+            "provisions": "para 12-19",
+            "seriesType": null,
+            "titleId": "F2022L00712",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "para 12-19 of the [Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards](/F2022L00712)"
+        }
+      ],
+      "registerId": "F2023C01119",
+      "registeredAt": "2023-12-14T09:13:41.7900000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-12-14T00:00:00",
+      "start": "2023-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00406"
+    }
+  },
+  "F2021L00415": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Auditing Standard ASQM 1 Quality Management for Firms that Perform Audits or Reviews of Financial Reports and Other Financial Information, or Other Assurance or Related Services Engagements",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 9-25",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 9-25 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00415"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Auditing Standard ASQM 1 Quality Management for Firms that Perform Audits or Reviews of Financial Reports and Other Financial Information, or Other Assurance or Related Services Engagements",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-2 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-2",
+            "provisions": "s 8-20",
+            "seriesType": null,
+            "titleId": "F2025L00108",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 8-20 of the [Auditing Standard ASA 2025-2 Amendments to Australian Auditing Standards](/F2025L00108)"
+        }
+      ],
+      "registerId": "F2025C00310",
+      "registeredAt": "2025-03-21T13:13:43.1878748",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-02-12T00:00:00",
+      "start": "2025-02-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00415"
+    }
+  },
+  "F2021L00416": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Auditing Standard ASQM 2 Engagement Quality Reviews",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 26-27",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 26-27 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00416"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Auditing Standard ASQM 2 Engagement Quality Reviews",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-2 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-2",
+            "provisions": "s 21-31",
+            "seriesType": null,
+            "titleId": "F2025L00108",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 21-31 of the [Auditing Standard ASA 2025-2 Amendments to Australian Auditing Standards](/F2025L00108)"
+        }
+      ],
+      "registerId": "F2025C00311",
+      "registeredAt": "2025-03-21T13:12:37.9749546",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-02-12T00:00:00",
+      "start": "2025-02-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00416"
+    }
+  },
+  "F2021L00899": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2031-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration (Arrangements for Bridging visa applications) Instrument (LIN 21/045) 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration (Arrangements for Bridging visa applications) Amendment Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "LIN 26/083",
+            "provisions": "sch 1 (items 1-6)",
+            "seriesType": null,
+            "titleId": "F2026L01732",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-6) of the [Migration (Arrangements for Bridging visa applications) Amendment Instrument 2026](/F2026L01732)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-11T00:00:00",
+      "start": "2026-12-11T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00899"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-11T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration (Arrangements for Bridging visa applications) Instrument (LIN 21/045) 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration (Arrangements for Bridging visa applications) Amendment Instrument (LIN 24/045) 2024",
+            "number": null,
+            "optionalSeriesNumber": "LIN 24/045",
+            "provisions": "sch 1 (items 1-5)",
+            "seriesType": null,
+            "titleId": "F2024L00938",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-5) of the [Migration (Arrangements for Bridging visa applications) Amendment Instrument (LIN 24/045) 2024](/F2024L00938)"
+        }
+      ],
+      "registerId": "F2024C00763",
+      "registeredAt": "2024-09-02T11:47:32.0733767",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-07-31T00:00:00",
+      "start": "2024-07-31T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L00899"
+    }
+  },
+  "F2021L01821": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2032-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Norfolk Island Applied Laws and Service Delivery (Queensland) Ordinance 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Norfolk Island Legislation Amendment (Extension of Applied Laws Suspension) Ordinance 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (Item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01585",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (Item 1) of the [Norfolk Island Legislation Amendment (Extension of Applied Laws Suspension) Ordinance 2026](/F2026L01585)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L01821"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Norfolk Island Applied Laws and Service Delivery (Queensland) Ordinance 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Norfolk Island Applied Laws (Queensland) Amendment (Norfolk Island Central School Support Staff Checks) Rules 2025",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2025L00830",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Norfolk Island Applied Laws (Queensland) Amendment (Norfolk Island Central School Support Staff Checks) Rules 2025](/F2025L00830)"
+        }
+      ],
+      "registerId": "F2025C00739",
+      "registeredAt": "2025-07-23T17:31:38.2509538",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-07-08T00:00:00",
+      "start": "2025-07-08T00:00:00",
+      "status": "InForce",
+      "titleId": "F2021L01821"
+    }
+  },
+  "F2022L00709": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Auditing Standard ASA 600 Special Considerations\u2014Audits of a Group Financial Report (Including the Work of Component Auditors)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 68-82",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 68-82 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 72",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 72 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00709"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Auditing Standard ASA 600 Special Considerations\u2014Audits of a Group Financial Report (Including the Work of Component Auditors)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2024-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2024-1",
+            "provisions": "s 9",
+            "seriesType": null,
+            "titleId": "F2024L01716",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 9 of the [Auditing Standard ASA 2024-1 Amendments to Australian Auditing Standards](/F2024L01716)"
+        }
+      ],
+      "registerId": "F2025C00096",
+      "registeredAt": "2025-01-31T11:23:21.5954718",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-12-21T00:00:00",
+      "start": "2024-12-21T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00709"
+    }
+  },
+  "F2022L00756": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-06-08T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Notification of Authorised Representatives) Instrument 2022/301",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 6)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 6) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00756"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Notification of Authorised Representatives) Instrument 2022/301",
+      "reasons": [],
+      "registerId": "F2022L00756",
+      "registeredAt": "2022-06-09T13:53:32.6930000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-06-09T00:00:00",
+      "start": "2022-06-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00756"
+    }
+  },
+  "F2022L00762": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (In-use Notices for Employer-sponsored Superannuation and Superannuation Dashboards) Instrument 2022/496",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 7-12)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 7-12) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00762"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (In-use Notices for Employer-sponsored Superannuation and Superannuation Dashboards) Instrument 2022/496",
+      "reasons": [],
+      "registerId": "F2022L00762",
+      "registeredAt": "2022-06-14T12:43:42.2100000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-06-14T00:00:00",
+      "start": "2022-06-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00762"
+    }
+  },
+  "F2022L00764": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Shorter PDS and Delivery of Accessible Financial Products Disclosure by Platform Operators and Superannuation Trustees) Instrument 2022/497",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 13, 14)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 13, 14) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00764"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Shorter PDS and Delivery of Accessible Financial Products Disclosure by Platform Operators and Superannuation Trustees) Instrument 2022/497",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment and Repeal) Instrument 2026/564",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 15-23)",
+            "seriesType": null,
+            "titleId": "F2026L00920",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 15-23) of the [ASIC Corporations (Amendment and Repeal) Instrument 2026/564](/F2026L00920)"
+        }
+      ],
+      "registerId": "F2026C00748",
+      "registeredAt": "2026-08-24T16:25:23.6080736",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-07-07T00:00:00",
+      "start": "2026-07-07T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L00764"
+    }
+  },
+  "F2022L01181": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Financial Requirements for Issuers of Retail OTC Derivatives) Instrument 2022/705",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 15-19)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 15-19) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01181"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Financial Requirements for Issuers of Retail OTC Derivatives) Instrument 2022/705",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment and Repeal) Instrument 2026/564",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 24)",
+            "seriesType": null,
+            "titleId": "F2026L00920",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 24) of the [ASIC Corporations (Amendment and Repeal) Instrument 2026/564](/F2026L00920)"
+        }
+      ],
+      "registerId": "F2026C00742",
+      "registeredAt": "2026-08-04T08:25:45.9444324",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-07-07T00:00:00",
+      "start": "2026-07-07T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01181"
+    }
+  },
+  "F2022L01245": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2032-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Radiocommunications (Charges) Determination 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Communications and Media Authority (Charges) Amendment Determination 2026 (No.1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-11)",
+            "seriesType": null,
+            "titleId": "F2026L01661",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-11) of the [Australian Communications and Media Authority (Charges) Amendment Determination 2026 (No.1)](/F2026L01661)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-07T00:00:00",
+      "start": "2026-12-07T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01245"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-07T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Radiocommunications (Charges) Determination 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Communications and Media Authority (Charges) Amendment Determination 2025 (No. 1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 1-15)",
+            "seriesType": null,
+            "titleId": "F2025L00911",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 1-15) of the [Australian Communications and Media Authority (Charges) Amendment Determination 2025 (No. 1)](/F2025L00911)"
+        }
+      ],
+      "registerId": "F2025C00857",
+      "registeredAt": "2025-09-10T08:39:25.3155141",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-08-09T00:00:00",
+      "start": "2025-08-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01245"
+    }
+  },
+  "F2022L01249": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-09-20T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Cash Settlement Fact Sheet and Confirming Transactions) Instrument 2022/809",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 20)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 20) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01249"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Cash Settlement Fact Sheet and Confirming Transactions) Instrument 2022/809",
+      "reasons": [],
+      "registerId": "F2022L01249",
+      "registeredAt": "2022-09-26T11:57:12.5700000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-09-26T00:00:00",
+      "start": "2022-09-26T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01249"
+    }
+  },
+  "F2022L01253": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2032-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Telecommunications (Charges) Determination 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Communications and Media Authority (Charges) Amendment Determination 2026 (No.1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01661",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 1, 2) of the [Australian Communications and Media Authority (Charges) Amendment Determination 2026 (No.1)](/F2026L01661)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-07T00:00:00",
+      "start": "2026-12-07T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01253"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-07T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Telecommunications (Charges) Determination 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Communications and Media Authority (Charges) Amendment Determination 2025 (No. 1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 3 (items 1-7)",
+            "seriesType": null,
+            "titleId": "F2025L00911",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 3 (items 1-7) of the [Australian Communications and Media Authority (Charges) Amendment Determination 2025 (No. 1)](/F2025L00911)"
+        }
+      ],
+      "registerId": "F2025C00856",
+      "registeredAt": "2025-09-10T08:19:39.1773616",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-08-09T00:00:00",
+      "start": "2025-08-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01253"
+    }
+  },
+  "F2022L01523": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2033-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Tertiary Education Quality and Standards Agency (Charges) Regulations 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Tertiary Education Quality and Standards Agency (Charges) Amendment Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-7)",
+            "seriesType": null,
+            "titleId": "F2026L01685",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-7) of the [Tertiary Education Quality and Standards Agency (Charges) Amendment Regulations 2026](/F2026L01685)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-09T00:00:00",
+      "start": "2026-12-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01523"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Tertiary Education Quality and Standards Agency (Charges) Regulations 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Tertiary Education Quality and Standards Agency (Charges) Amendment Regulations 2025",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-13)",
+            "seriesType": null,
+            "titleId": "F2025L01586",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-13) of the [Tertiary Education Quality and Standards Agency (Charges) Amendment Regulations 2025](/F2025L01586)"
+        }
+      ],
+      "registerId": "F2026C00007",
+      "registeredAt": "2026-01-08T16:03:04.6795444",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-12-18T00:00:00",
+      "start": "2025-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01523"
+    }
+  },
+  "F2022L01530": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-11-30T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Financial Services Guides) Instrument 2022/910",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 21, 22)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 21, 22) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01530"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Financial Services Guides) Instrument 2022/910",
+      "reasons": [],
+      "registerId": "F2022L01530",
+      "registeredAt": "2022-11-28T11:33:36.5000000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-11-28T00:00:00",
+      "start": "2022-11-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01530"
+    }
+  },
+  "F2022L01686": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-12-19T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Employee Share Schemes) Instrument 2022/1021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 23)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 23) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01686"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Employee Share Schemes) Instrument 2022/1021",
+      "reasons": [],
+      "registerId": "F2022L01686",
+      "registeredAt": "2022-12-19T14:18:28.9330000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-12-19T00:00:00",
+      "start": "2022-12-19T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01686"
+    }
+  },
+  "F2022L01711": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2033-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Therapeutic Goods (Medical Devices\u2014Authorised Supply) Rules 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Therapeutic Goods (Authorised Supply) Amendment Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-4)",
+            "seriesType": null,
+            "titleId": "F2026L01711",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-4) of the [Therapeutic Goods (Authorised Supply) Amendment Rules 2026](/F2026L01711)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-09T00:00:00",
+      "start": "2026-12-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01711"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Therapeutic Goods (Medical Devices\u2014Authorised Supply) Rules 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Therapeutic Goods (Authorised Supply) Amendment Rules 2025",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 25-30)",
+            "seriesType": null,
+            "titleId": "F2025L00947",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 25-30) of the [Therapeutic Goods (Authorised Supply) Amendment Rules 2025](/F2025L00947)"
+        }
+      ],
+      "registerId": "F2025C01167",
+      "registeredAt": "2025-12-08T07:56:54.9697226",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-11-07T00:00:00",
+      "start": "2025-11-07T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01711"
+    }
+  },
+  "F2022L01766": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2033-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Therapeutic Goods (Medicines and OTG\u2014Authorised Supply) Rules 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Therapeutic Goods (Authorised Supply) Amendment Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 5-31)",
+            "seriesType": null,
+            "titleId": "F2026L01711",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 5-31) of the [Therapeutic Goods (Authorised Supply) Amendment Rules 2026](/F2026L01711)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-09T00:00:00",
+      "start": "2026-12-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01766"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Therapeutic Goods (Medicines and OTG\u2014Authorised Supply) Rules 2022",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Therapeutic Goods (Medicines and OTG\u2014Authorised Supply) Amendment Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L00039",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Therapeutic Goods (Medicines and OTG\u2014Authorised Supply) Amendment Rules 2026](/F2026L00039)"
+        }
+      ],
+      "registerId": "F2026C00123",
+      "registeredAt": "2026-02-10T14:42:38.4076326",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-01-23T00:00:00",
+      "start": "2026-01-23T00:00:00",
+      "status": "InForce",
+      "titleId": "F2022L01766"
+    }
+  },
+  "F2023L01470": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Competition and Consumer (Price Monitoring\u2014Domestic Air Passenger Transport) Direction 2023",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Competition and Consumer (Price Monitoring\u2014Domestic Air Passenger Transport) Amendment Direction 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-3)",
+            "seriesType": null,
+            "titleId": "F2026L01727",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-3) of the [Competition and Consumer (Price Monitoring\u2014Domestic Air Passenger Transport) Amendment Direction 2026](/F2026L01727)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-12T00:00:00",
+      "start": "2026-12-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2023L01470"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Competition and Consumer (Price Monitoring\u2014Domestic Air Passenger Transport) Direction 2023",
+      "reasons": [],
+      "registerId": "F2023L01470",
+      "registeredAt": "2023-11-06T15:58:23.3870000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-11-06T00:00:00",
+      "start": "2023-11-06T00:00:00",
+      "status": "InForce",
+      "titleId": "F2023L01470"
+    }
+  }
+}

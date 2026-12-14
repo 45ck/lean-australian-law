@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 56758,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 12779,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c7629d69f00cdb5ca6032570693516ed3678a1b0c847a12b97f036e125eb173e"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "ae92aa60d694cb219ae012d7a86cec57ab404c35d1572c4f483a4ba36849236b"
+          },
+          {
+            "bytes": 201490,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3b70164254424ab1b8efaed93524874aed0d8029462c699f9b9efbdfa83707ae"
+          },
+          {
+            "bytes": 17432,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "6d0438e5b34533437d15caba4e54e48a785cf2ff75d09e0d3aa5d9d7c1707f9c"
+          },
+          {
+            "bytes": 17879,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "d4bf18bc5beb8e2c4c9c47936067b444b32328b1dcd7df44f21d1b2c3103f6ca"
+          },
+          {
+            "bytes": 28897,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8a1cd77b5d599680bc4421409f11d9b60858d5bf989e834d286e4f2fe4aebe6e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "7e9d5c66cbefbbfe53b43b1656ec8f43859b210128ff0cf53dfda22688d57eb0",
+        "spine": [
+          {
+            "bytes": 201490,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3b70164254424ab1b8efaed93524874aed0d8029462c699f9b9efbdfa83707ae"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00105',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:09:34+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-12-10T09:12:56.6218099",
+        "registerId": "C2026A00105",
+        "retrospectiveStart": "2026-11-25T00:00:00",
+        "sizeInBytes": 56758,
+        "start": "2026-11-25T00:00:00",
+        "titleId": "C2026A00105",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Counter-Terrorism Legislation Amendment Act 2026",
+    "registerId": "C2026A00105",
+    "registeredAt": "2026-11-27T12:21:12.1641783",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-25T00:00:00",
+    "start": "2026-11-25T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00105"
+  }
+}

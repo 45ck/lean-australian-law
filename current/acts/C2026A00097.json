@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 50434,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8625,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5178617330b792d0abe2585e09b6cbd14ed25f8d38b55dafce28255d28b8da7d"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "d2abb1c3b97c9cb1369805ef70f5dd2d91c0207fdeb9017594d35b3f37099645"
+          },
+          {
+            "bytes": 303149,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "04a0664d5044ac82bb7e9184ac87d6eb2290f8503f6f6e8fb52f45bb03815dc9"
+          },
+          {
+            "bytes": 17477,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "fe5bd50879d1a9ffd71f5319d150b4cfe8bf0e6ce2975ccf7e1a733093ccdf55"
+          },
+          {
+            "bytes": 1640,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "780bb6668d68666532ce21dd9c1ed8aa71f2310565ca997b94709632c393bfac"
+          },
+          {
+            "bytes": 29126,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "f1e5bc016b1a99901d7c0d25bb12cf519c25c2fb2ecfe5a74cc30a7c5e2f7fbe"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "37e0f311f41c6bbb3a87767911e6e6eaa7fdb31c9b9f9db086ba46c3ac2b8990",
+        "spine": [
+          {
+            "bytes": 303149,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "04a0664d5044ac82bb7e9184ac87d6eb2290f8503f6f6e8fb52f45bb03815dc9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00097',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:19+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-20T14:21:11.1742148",
+        "registerId": "C2026A00097",
+        "retrospectiveStart": "2026-10-16T00:00:00",
+        "sizeInBytes": 50434,
+        "start": "2026-10-16T00:00:00",
+        "titleId": "C2026A00097",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Universities Accord (Opening the Doors of Opportunity) Act 2026",
+    "registerId": "C2026A00097",
+    "registeredAt": "2026-10-20T14:21:11.1742148",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-16T00:00:00",
+    "start": "2026-10-16T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00097"
+  }
+}

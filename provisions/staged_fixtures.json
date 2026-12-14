@@ -1,0 +1,517 @@
+[
+  {
+    "id": "act-1993-068",
+    "fields": {
+      "domain": "body",
+      "section": "9"
+    },
+    "day": "1994-08-16"
+  },
+  {
+    "id": "act-1993-069",
+    "fields": {
+      "domain": "body",
+      "section": "10"
+    },
+    "day": "1994-09-02"
+  },
+  {
+    "id": "act-1996-037",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "2.12"
+    },
+    "day": "1998-07-01"
+  },
+  {
+    "id": "act-1997-020",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "1.6",
+      "item": "1"
+    },
+    "day": "1998-08-14"
+  },
+  {
+    "id": "act-1997-054",
+    "fields": {
+      "domain": "body",
+      "section": "60"
+    },
+    "day": "1997-11-28"
+  },
+  {
+    "id": "act-2000-069",
+    "fields": {
+      "domain": "body",
+      "section": "10"
+    },
+    "day": "2007-07-02"
+  },
+  {
+    "id": "act-2001-058",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3.8"
+    },
+    "day": "2001-07-25"
+  },
+  {
+    "id": "act-2007-069",
+    "fields": {
+      "domain": "body",
+      "section": "6",
+      "subsection": "1"
+    },
+    "day": "2010-03-01"
+  },
+  {
+    "id": "act-2021-038",
+    "fields": {
+      "domain": "body",
+      "section": "19"
+    },
+    "day": "2023-11-01"
+  },
+  {
+    "id": "act-1991-053",
+    "fields": {
+      "domain": "body",
+      "part": "5",
+      "division": "1",
+      "section": "12"
+    },
+    "day": "1991-12-13"
+  },
+  {
+    "id": "act-1994-088",
+    "fields": {
+      "domain": "body",
+      "part": "1",
+      "section": "1"
+    },
+    "day": "1994-12-19"
+  },
+  {
+    "id": "act-2002-064",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3.3"
+    },
+    "day": "2002-10-11"
+  },
+  {
+    "id": "act-2016-042",
+    "fields": {
+      "domain": "body",
+      "part": "1",
+      "section": "1"
+    },
+    "day": "2016-12-16"
+  },
+  {
+    "id": "act-1989-076",
+    "fields": {
+      "domain": "body",
+      "section": "9"
+    },
+    "day": "1990-10-19"
+  },
+  {
+    "id": "act-1989-165",
+    "fields": {
+      "domain": "body",
+      "section": "33"
+    },
+    "day": "1990-08-03"
+  },
+  {
+    "id": "act-1990-013",
+    "fields": {
+      "domain": "body",
+      "section": "8"
+    },
+    "day": "2004-07-01"
+  },
+  {
+    "id": "act-2001-127",
+    "fields": {
+      "domain": "body",
+      "section": "46"
+    },
+    "day": "2002-07-02"
+  },
+  {
+    "id": "act-2008-094",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "2.4"
+    },
+    "day": "2015-06-01"
+  },
+  {
+    "id": "act-2010-127",
+    "fields": {
+      "domain": "body",
+      "section": "25",
+      "subsection": "3"
+    },
+    "day": "2014-09-01"
+  },
+  {
+    "id": "act-1987-257",
+    "fields": {
+      "domain": "body",
+      "part": "9",
+      "section": "97"
+    },
+    "day": null
+  },
+  {
+    "id": "act-2003-043",
+    "fields": {
+      "domain": "body",
+      "section": "102"
+    },
+    "day": null
+  },
+  {
+    "id": "act-2008-100",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "2.4"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1998-011",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "6.5"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1997-076",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "2",
+      "part": "1"
+    },
+    "day": "1999-01-01"
+  },
+  {
+    "id": "act-2003-062",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "1",
+      "item": "1",
+      "extent": "ShopsAndIndustriesAct1962-Part6-Division4"
+    },
+    "day": "2004-04-01"
+  },
+  {
+    "id": "act-1997-140",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "1.3",
+      "item": "4"
+    },
+    "day": "1998-06-01"
+  },
+  {
+    "id": "act-2013-105",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "6.6",
+      "item": "8"
+    },
+    "day": "2018-06-25"
+  },
+  {
+    "id": "act-2012-074",
+    "fields": {
+      "domain": "body",
+      "part": "1",
+      "section": "3",
+      "paragraph": "b"
+    },
+    "day": "2013-07-01"
+  },
+  {
+    "id": "act-1999-080",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3.6",
+      "item": "11"
+    },
+    "day": "2000-01-01"
+  },
+  {
+    "id": "act-2020-044",
+    "fields": {
+      "domain": "body",
+      "part": "4",
+      "section": "20",
+      "paragraph": "b"
+    },
+    "day": "2021-07-01"
+  },
+  {
+    "id": "act-2000-042",
+    "fields": {
+      "domain": "body",
+      "section": "3"
+    },
+    "day": "2001-10-15"
+  },
+  {
+    "id": "act-2012-066",
+    "fields": {
+      "domain": "body",
+      "section": "3"
+    },
+    "day": "2012-10-05"
+  },
+  {
+    "id": "act-2018-011",
+    "fields": {
+      "domain": "body",
+      "section": "3"
+    },
+    "day": "2018-08-27"
+  },
+  {
+    "id": "act-2019-013",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "1",
+      "item": "2"
+    },
+    "day": null
+  },
+  {
+    "id": "act-2018-067",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "1",
+      "part": "3"
+    },
+    "day": "2018-12-01"
+  },
+  {
+    "id": "act-2022-073",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "5.32"
+    },
+    "day": "2023-02-17"
+  },
+  {
+    "id": "act-2018-054",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "1",
+      "item": "20"
+    },
+    "day": "2018-12-03"
+  },
+  {
+    "id": "act-2016-052",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "2.3"
+    },
+    "day": null
+  },
+  {
+    "id": "act-2002-103",
+    "fields": {
+      "domain": "body",
+      "part": "8A"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1989-090",
+    "fields": {
+      "domain": "body",
+      "part": "2",
+      "division": "4"
+    },
+    "day": "2008-01-01"
+  },
+  {
+    "id": "act-1998-150",
+    "fields": {
+      "domain": "body",
+      "part": "3"
+    },
+    "day": "1998-12-11"
+  },
+  {
+    "id": "act-1994-046",
+    "fields": {
+      "domain": "body",
+      "part": "8"
+    },
+    "day": "1994-11-25"
+  },
+  {
+    "id": "act-2000-075",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3",
+      "clause": "3"
+    },
+    "day": "2005-07-01"
+  },
+  {
+    "id": "act-1989-146",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "4"
+    },
+    "day": "1990-01-01"
+  },
+  {
+    "id": "act-2015-024",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "8.26",
+      "item": "10"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1998-086",
+    "fields": {
+      "domain": "body",
+      "chapter": "4",
+      "section": "189"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1993-105",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3",
+      "extent": "CoronersAct1980"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1989-147",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "4",
+      "clause": "7"
+    },
+    "day": "1989-11-24"
+  },
+  {
+    "id": "act-1991-060",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3",
+      "item": "2",
+      "extent": "EnvironmentalRestorationAndRehabilitationTrustAct1990"
+    },
+    "day": "1992-07-01"
+  },
+  {
+    "id": "act-2003-014",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "3.2"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1995-095",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "4.1"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1998-111",
+    "fields": {
+      "domain": "body",
+      "part": "1",
+      "section": "1"
+    },
+    "day": "1999-02-19"
+  },
+  {
+    "id": "act-2015-019",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "5",
+      "item": "28",
+      "extent": "WorkersCompensationAct1987-s172A(8)-RequiredDeposit-definition"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1996-017",
+    "fields": {
+      "domain": "body",
+      "section": "322",
+      "subsection": "3"
+    },
+    "day": "1997-02-14"
+  },
+  {
+    "id": "act-1998-157",
+    "fields": {
+      "domain": "body",
+      "section": "28"
+    },
+    "day": "2024-03-01"
+  },
+  {
+    "id": "act-1994-045",
+    "fields": {
+      "domain": "body",
+      "part": "4"
+    },
+    "day": null
+  },
+  {
+    "id": "act-1995-094",
+    "fields": {
+      "domain": "schedule",
+      "schedule": "5.1",
+      "item": "5",
+      "extent": "ElectricitySafetyAct1945-s15"
+    },
+    "day": null
+  },
+  {
+    "id": "C2024C00627",
+    "fields": {
+      "domain": "body",
+      "section": "11"
+    },
+    "day": "2001-03-23"
+  },
+  {
+    "id": "C2024C00627",
+    "fields": {
+      "domain": "body",
+      "section": "12"
+    },
+    "day": "2002-01-01"
+  },
+  {
+    "id": "C2024C00627",
+    "fields": {
+      "domain": "body",
+      "section": "13"
+    },
+    "day": "2001-03-23"
+  }
+]

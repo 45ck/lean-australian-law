@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41964,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1915,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6ba2201c8d773cb1acb12e5dbef0e3957869b8f94c045bf08efb5a6d329a48d0"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c1935dab3b27e5ec9c9601c5e19448b557c7f1627be8c4ac4369eede39ec74ab"
+          },
+          {
+            "bytes": 25136,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "30a48ba0c9d85889d3b4c50c675cb960608738ee9daf33af24eb21c1629479d7"
+          },
+          {
+            "bytes": 17406,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "22e7626bfe8d3507a3731acacaffcf54be84a46af351365e1f6a3a448ee21ceb"
+          },
+          {
+            "bytes": 17993,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "bb0679c1357ecd3cc46401391db325070722ccad3fee904578e4372a20e0807a"
+          },
+          {
+            "bytes": 28914,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9fff098b4e5b0e93fdf09fc64ccc44a8df39a1499175babde9c06c7be8a33e37"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "48f7acfc90d8f72d9128a0fe4ce1293d65f4c61e4cd4940e1ebb888a6a067382",
+        "spine": [
+          {
+            "bytes": 25136,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "30a48ba0c9d85889d3b4c50c675cb960608738ee9daf33af24eb21c1629479d7"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00089',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:02+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-22T15:55:40.2647071",
+        "registerId": "C2026A00089",
+        "retrospectiveStart": "2026-09-18T00:00:00",
+        "sizeInBytes": 41964,
+        "start": "2026-09-18T00:00:00",
+        "titleId": "C2026A00089",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Major Sporting Events (Indicia and Images) Protection Amendment Act 2026",
+    "registerId": "C2026A00089",
+    "registeredAt": "2026-09-22T15:55:40.2647071",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-18T00:00:00",
+    "start": "2026-09-18T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00089"
+  }
+}

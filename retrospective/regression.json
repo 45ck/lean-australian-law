@@ -1,0 +1,16 @@
+{
+  "test": "retrospective.test_check.Validation.test_validation_reaches_earlier_act_after_assent",
+  "source": "https://www.legislation.gov.au/C2004A00957/asmade/2001-12-31/text/original/pdf#page=7",
+  "provision": "section 6(2), subject to section 6(3)",
+  "event_day": "2002-01-01",
+  "knowledge_and_review_day": "2002-04-04",
+  "past_act_assumption": true,
+  "commonwealth_power_assumption": true,
+  "before_commit": "a47e82db375b452a8e256b3f683fc20ddd5198be",
+  "before_observed": "N",
+  "expected": "Y",
+  "after_observed": "Y",
+  "before_result": "assertion_failed",
+  "after_result": "passed",
+  "boundary": "Conditional reach of the statutory validation route. No determination of the supplied legal predicates or overall validity."
+}

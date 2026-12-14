@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 121066,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 112520,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d733c6b0f130b241529ebf67750f0e4d620d484bdef9315cdfa2ab6251b075e5"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "dddf0e8955a59f0521c1262900f18e9e8de4c74b1313020112ef77b25d18333d"
+          },
+          {
+            "bytes": 889238,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "de332e1d9a7f0c9e898587399afe525d057eadd3cd8ccb5bf49d121f46388ba6"
+          },
+          {
+            "bytes": 18367,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "11a01f399a292f07f9a4d2a57e4c8ab6a961f02a33913bec563dbd00b879e1a8"
+          },
+          {
+            "bytes": 29311,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "fccb50a5a9b58fd32ce354f8206051487018e803c8d697295b7cdee67b4e65ec"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "90128d2162cc09ec98e2553344282c2e0f34c6433837c6859976d2074b6f3a2f",
+        "spine": [
+          {
+            "bytes": 889238,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "de332e1d9a7f0c9e898587399afe525d057eadd3cd8ccb5bf49d121f46388ba6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00500',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:10+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-01T08:34:45.4803528",
+        "registerId": "C2026C00500",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 121066,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2012A00168",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Charities and Not-for-profits Commission Act 2012",
+    "registerId": "C2026C00500",
+    "registeredAt": "2026-12-01T08:34:45.4803528",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00168"
+  }
+}

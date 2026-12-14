@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 50622,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 22814,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2a0dbf08e1e61a9f5bdd7eb82d5da5036bf76a834b9cca85da9ebed93d225e14"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "d882ad4a1ce966c6a98e4b5a74e6f961374f1ccc174cd776717627460ca0eb22"
+          },
+          {
+            "bytes": 245817,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "15ac6557e14892cf9d357fa55d22bf40cc6f52368efdf78434f465a60950cc41"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29310,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "38a8b78df66cc3cf60d5ffbf64bdf62b0c09fc3e395658cde92ffd9cde949d6e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a7d3c4dfb1593723633f19efd8de6cd103e755abf01c9c3f32d6f9cedc529647",
+        "spine": [
+          {
+            "bytes": 245817,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "15ac6557e14892cf9d357fa55d22bf40cc6f52368efdf78434f465a60950cc41"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00229',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:50+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-17T17:15:17.4107075",
+        "registerId": "C2026C00229",
+        "retrospectiveStart": "2026-06-04T00:00:00",
+        "sizeInBytes": 50622,
+        "start": "2026-06-04T00:00:00",
+        "titleId": "C2018A00155",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Office of National Intelligence Act 2018",
+    "registerId": "C2026C00229",
+    "registeredAt": "2026-06-17T17:15:17.4107075",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-04T00:00:00",
+    "start": "2026-06-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2018A00155"
+  }
+}

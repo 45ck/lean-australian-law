@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 61282,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 31075,
+            "path": "OEBPS/document.ncx",
+            "sha256": "27b0e5bf08ac213e1e8db8b39eedecfc215fd59c3672bf56d0b3eb5434fceb98"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "7024122360c222d993ef6369dc0557d8b7f9ae4cea3a1964c8434d44e807b4bf"
+          },
+          {
+            "bytes": 385319,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "50ff730ca0777d480e8f0e1417e3bc39031d6ee1f1e017ade9f83e177daad216"
+          },
+          {
+            "bytes": 18317,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08290d415b3fc18bd5554e34a3b5c941b7dca289b601bd534e43d898c7d59af0"
+          },
+          {
+            "bytes": 29225,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b8ccf4e65983559051cc6eab2aadb42a1dc066cf55ec085613e159f73ba380c8"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8b92995a1bc84c1efb75af2aed2a1c9a9a5d1c1961c72e0f0992b88f60aac90b",
+        "spine": [
+          {
+            "bytes": 385319,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "50ff730ca0777d480e8f0e1417e3bc39031d6ee1f1e017ade9f83e177daad216"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00667',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-16T09:00:21.7329759",
+        "registerId": "C2025C00667",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 61282,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2005A00044",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-01-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Communications and Media Authority Act 2005",
+    "registerId": "C2025C00667",
+    "registeredAt": "2025-12-16T09:00:21.7329759",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2005A00044"
+  }
+}

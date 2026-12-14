@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 313775,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 199936,
+            "path": "OEBPS/document.ncx",
+            "sha256": "17cf70835d543d911ff545d1d707fb4c5f36befbd8f472e8e097c26b40b43f27"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "0f18d96b43ea8c61cbf42f9e6e72edd551f9b946c7c50a42f743dfb864a3c1ab"
+          },
+          {
+            "bytes": 5253605,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b0b113755d064cd55f821003719f717a7a25cdd6d13e8f745fbbac4a1dece0ce"
+          },
+          {
+            "bytes": 18154,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "083ffc719f11d6cc46ff48321cc6f486fb932896874fdb5acdb3e56145aa830b"
+          },
+          {
+            "bytes": 29163,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "444af1576f34173e7faa3b96c7cf72a20f6fc83bdd4f53238f3a51476d90b169"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3f4d745918dc7c59c523f547934e87bfc73d020500751c91277ecd1df5fa0f5b",
+        "spine": [
+          {
+            "bytes": 5253605,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b0b113755d064cd55f821003719f717a7a25cdd6d13e8f745fbbac4a1dece0ce"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00503',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:29+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-01T16:12:29.3255079",
+        "registerId": "C2026C00503",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 313775,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2004A03679",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Fair Work (Registered Organisations) Act 2009",
+    "registerId": "C2026C00503",
+    "registeredAt": "2026-12-01T16:12:29.3255079",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03679"
+  }
+}

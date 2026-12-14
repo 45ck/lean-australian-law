@@ -1,0 +1,46 @@
+{
+  "retrieved": "2026-12-14",
+  "baseline": "298 starts rows with kind portions",
+  "rows": 298,
+  "statuses": {
+    "delegated-retrospective-handler": 1,
+    "complete-original-partition": 161,
+    "source-unresolved": 62,
+    "cross-reference-evidence-only": 58,
+    "captured-history-not-translated": 2,
+    "partial-original-partition": 14
+  },
+  "pages": [
+    {
+      "file": "attempts0.json",
+      "sha256": "59496d6ffe689f14f05295eec5de092d77451c0de0c323a5150839c52c3794c3",
+      "rows": 55
+    },
+    {
+      "file": "attempts1.json",
+      "sha256": "c10bcd39f77ce1304142767b8f69b1f70daa96ad2473b6ca96d49f865dffabc6",
+      "rows": 48
+    },
+    {
+      "file": "attempts2.json",
+      "sha256": "f9a21537751f5e8e52c1980e5307b6360213556d8d2d72c040d134718409bf9d",
+      "rows": 49
+    },
+    {
+      "file": "attempts3.json",
+      "sha256": "e31c3851089816712ad4d267713fa72d2a4fa37ec09bf5e199cd25b35d7d21b1",
+      "rows": 47
+    },
+    {
+      "file": "attempts4.json",
+      "sha256": "e16fe17fba5ba87550f7a5c17fb88adfd3fce3fbade7c82489cb88117a85690f",
+      "rows": 52
+    },
+    {
+      "file": "attempts5.json",
+      "sha256": "748024665cd815d450faf0f945e36c379f013f7dde3b45a13aa484b113804545",
+      "rows": 47
+    }
+  ],
+  "limits": "Failed access is a retrieval result, not a claim that a source does not exist. Search results and cross-reference dates do not by themselves establish complete original-Act commencement."
+}

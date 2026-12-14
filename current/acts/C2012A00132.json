@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 82131,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 54065,
+            "path": "OEBPS/document.ncx",
+            "sha256": "bf7e7474168030e9d896043eb94b734759c33d842a7d346e76811406407e0d3d"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "49a0a494e9c307b9fd3ed606d942204e1cdf57c9044b01e8c52532110b6a7118"
+          },
+          {
+            "bytes": 594203,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b5fcbc74d379c851494c54298fe06205eb04c83bfdbb381339ae78db7a8c2976"
+          },
+          {
+            "bytes": 18191,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "58ac8b6f124a86a98cfda9a28c488df6a0d1c0e21d009368ba41de3817144914"
+          },
+          {
+            "bytes": 29314,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d745447435135f9b826ff54363fe089c6d7fb92a6596a5d7242a5a947923fa38"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "e58cb6b99f8552a7e74fe9dba716197d3c4eb8fed5922e554cf73dfc3536fef7",
+        "spine": [
+          {
+            "bytes": 594203,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b5fcbc74d379c851494c54298fe06205eb04c83bfdbb381339ae78db7a8c2976"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00666',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:05+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-15T15:47:14.7262671",
+        "registerId": "C2025C00666",
+        "retrospectiveStart": "2025-12-05T00:00:00",
+        "sizeInBytes": 82131,
+        "start": "2025-12-05T00:00:00",
+        "titleId": "C2012A00132",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Greenhouse and Energy Minimum Standards Act 2012",
+    "registerId": "C2025C00666",
+    "registeredAt": "2025-12-15T15:47:14.7262671",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-05T00:00:00",
+    "start": "2025-12-05T00:00:00",
+    "status": "InForce",
+    "titleId": "C2012A00132"
+  }
+}

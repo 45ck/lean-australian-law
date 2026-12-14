@@ -1,0 +1,1143 @@
+{
+  "F2024L00111": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-03-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Health Insurance (Section 3C General Medical Services \u2013 Allied Health and other Primary Health Care Services) Determination 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Health Insurance (Section 3C General Medical Services -Allied Health and other Primary Health Care Services) Amendment (Eligible Aboriginal and Torres Strait Islander Health Practitioner and Health Worker) Determination 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01655",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [Health Insurance (Section 3C General Medical Services -Allied Health and other Primary Health Care Services) Amendment (Eligible Aboriginal and Torres Strait Islander Health Practitioner and Health Worker) Determination 2026](/F2026L01655)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-04T00:00:00",
+      "start": "2026-12-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L00111"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Health Insurance (Section 3C General Medical Services \u2013 Allied Health and other Primary Health Care Services) Determination 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Health Insurance Legislation Amendment (Residential Care Home Consequential Amendments) Determination 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01107",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Health Insurance Legislation Amendment (Residential Care Home Consequential Amendments) Determination 2026](/F2026L01107)"
+        }
+      ],
+      "registerId": "F2026C01213",
+      "registeredAt": "2026-11-20T13:07:31.0975787",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-01T00:00:00",
+      "start": "2026-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L00111"
+    }
+  },
+  "F2024L00426": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2034-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "National Health (Listing of Pharmaceutical Benefits) Instrument 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "National Health (Listing of Pharmaceutical Benefits) Amendment (December Update) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "PB 136 of 2026",
+            "provisions": "sch 1 (items 1-12)",
+            "seriesType": null,
+            "titleId": "F2026L01627",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-12) of the [National Health (Listing of Pharmaceutical Benefits) Amendment (December Update) Instrument 2026](/F2026L01627)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L00426"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "National Health (Listing of Pharmaceutical Benefits) Instrument 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "National Health (Listing of Pharmaceutical Benefits) Amendment (November Update) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "PB 126 of 2026",
+            "provisions": "sch 1 (items 1-320)",
+            "seriesType": null,
+            "titleId": "F2026L01455",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-320) of the [National Health (Listing of Pharmaceutical Benefits) Amendment (November Update) Instrument 2026](/F2026L01455)"
+        }
+      ],
+      "registerId": "F2026C01205",
+      "registeredAt": "2026-11-19T12:58:22.8177880",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-01T00:00:00",
+      "start": "2026-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L00426"
+    }
+  },
+  "F2024L01141": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2034-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration (Subclass 462 (Work and Holiday) Visa Pre-application Process) Determination (LIN 24/060) 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration (Subclass 462 (Work and Holiday) Visa Pre-application Process) Amendment Determination 2026",
+            "number": null,
+            "optionalSeriesNumber": "LIN 26/108",
+            "provisions": "sch 1 (items 1-7)",
+            "seriesType": null,
+            "titleId": "F2026L01614",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-7) of the [Migration (Subclass 462 (Work and Holiday) Visa Pre-application Process) Amendment Determination 2026](/F2026L01614)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-28T00:00:00",
+      "start": "2026-11-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L01141"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-11-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration (Subclass 462 (Work and Holiday) Visa Pre-application Process) Determination (LIN 24/060) 2024",
+      "reasons": [],
+      "registerId": "F2024L01141",
+      "registeredAt": "2024-09-12T12:46:02.9003054",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-09-12T00:00:00",
+      "start": "2024-09-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L01141"
+    }
+  },
+  "F2024L01443": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2035-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Digital ID (AGDIS) Data Standards 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Digital ID (AGDIS) Data Standards Amendment (Technical Amendments) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-3)",
+            "seriesType": null,
+            "titleId": "F2026L01492",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-3) of the [Digital ID (AGDIS) Data Standards Amendment (Technical Amendments) Instrument 2026](/F2026L01492)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L01443"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Digital ID (AGDIS) Data Standards 2024",
+      "reasons": [],
+      "registerId": "F2024L01443",
+      "registeredAt": "2024-11-13T09:15:54.6190945",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-11-13T00:00:00",
+      "start": "2024-11-13T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L01443"
+    }
+  },
+  "F2024L01638": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2035-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Family Law Regulations 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Family Law Amendment (2026 Measures No. 1) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 6-11)",
+            "seriesType": null,
+            "titleId": "F2026L01170",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 6-11) of the [Family Law Amendment (2026 Measures No. 1) Regulations 2026](/F2026L01170)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-09T00:00:00",
+      "start": "2026-12-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L01638"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Family Law Regulations 2024",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Family Law Amendment (2026 Measures No. 1) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-3)",
+            "seriesType": null,
+            "titleId": "F2026L01170",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-3) of the [Family Law Amendment (2026 Measures No. 1) Regulations 2026](/F2026L01170)"
+        }
+      ],
+      "registerId": "F2026C00931",
+      "registeredAt": "2026-09-24T13:32:26.7166024",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-09-09T00:00:00",
+      "start": "2026-09-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2024L01638"
+    }
+  },
+  "F2025L00401": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2035-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Telecommunications (Labelling Notice for Customer Equipment and Customer Cabling) Instrument 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Telecommunications (Labelling Notice for Customer Equipment and Customer Cabling) Amendment (2026 Measures No.1) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 1-14)",
+            "seriesType": null,
+            "titleId": "F2026L01635",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 1-14) of the [Telecommunications (Labelling Notice for Customer Equipment and Customer Cabling) Amendment (2026 Measures No.1) Instrument 2026](/F2026L01635)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Telecommunications (Labelling Notice for Customer Equipment and Customer Cabling) Amendment (2026 Measures No.1) Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 3 (items 1-7)",
+            "seriesType": null,
+            "titleId": "F2026L01635",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 3 (items 1-7) of the [Telecommunications (Labelling Notice for Customer Equipment and Customer Cabling) Amendment (2026 Measures No.1) Instrument 2026](/F2026L01635)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-04T00:00:00",
+      "start": "2026-12-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L00401"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-03T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Telecommunications (Labelling Notice for Customer Equipment and Customer Cabling) Instrument 2025",
+      "reasons": [],
+      "registerId": "F2025L00401",
+      "registeredAt": "2025-03-21T13:01:03.0700312",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-03-21T00:00:00",
+      "start": "2025-03-21T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L00401"
+    }
+  },
+  "F2025L00413": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2035-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Telecommunications (Numbering Charges) (Allocation Charge) Determination 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Telecommunications (Numbering Charges) (Allocation Charge) Amendment Determination 2026 (No. 1)",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-5)",
+            "seriesType": null,
+            "titleId": "F2026L01662",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-5) of the [Telecommunications (Numbering Charges) (Allocation Charge) Amendment Determination 2026 (No. 1)](/F2026L01662)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-05T00:00:00",
+      "start": "2026-12-05T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L00413"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Telecommunications (Numbering Charges) (Allocation Charge) Determination 2025",
+      "reasons": [],
+      "registerId": "F2025L00413",
+      "registeredAt": "2025-03-22T10:51:38.2689668",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-03-22T00:00:00",
+      "start": "2025-03-22T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L00413"
+    }
+  },
+  "F2025L00587": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Auditing Standard ASA 570 Going Concern",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 63-65",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 63-65 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-12 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 13-16",
+            "seriesType": null,
+            "titleId": "F2026L00037",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 13-16 of the [AUASB 2025-12 Amendments to AUASB Standards](/F2026L00037)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 52-71",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 52-71 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L00587"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Auditing Standard ASA 570 Going Concern",
+      "reasons": [],
+      "registerId": "F2025L00587",
+      "registeredAt": "2025-05-21T15:27:43.3743803",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-05-21T00:00:00",
+      "start": "2025-05-21T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L00587"
+    }
+  },
+  "F2025L01173": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Aged Care Rules 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Aged Care Amendment (Funding Ongoing Costs for Communication and Information Items and Other Measures) Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-3)",
+            "seriesType": null,
+            "titleId": "F2026L01741",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-3) of the [Aged Care Amendment (Funding Ongoing Costs for Communication and Information Items and Other Measures) Rules 2026](/F2026L01741)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-12T00:00:00",
+      "start": "2026-12-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L01173"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-02T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Aged Care Rules 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Aged Care Amendment (Increased Funding for Aged Care Workers and Other Measures) Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 1-5)",
+            "seriesType": null,
+            "titleId": "F2026L01650",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 1-5) of the [Aged Care Amendment (Increased Funding for Aged Care Workers and Other Measures) Rules 2026](/F2026L01650)"
+        }
+      ],
+      "registerId": "F2026C01276",
+      "registeredAt": "2026-12-08T14:55:54.4104792",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L01173"
+    }
+  },
+  "F2025L01653": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2028-11-30T23:59:59.9990000",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "CASA EX108/25 \u2014 Operation of RPA Near People and BVLOS (Emergency Service Operations) Exemption 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "CASA EX100/26 \u2014 Operation of RPA Near People and BVLOS (Emergency Service Operations) Exemption Amendment Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "CASA EX100/26",
+            "provisions": "sch 1 (items 1-3)",
+            "seriesType": null,
+            "titleId": "F2026L01715",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-3) of the [CASA EX100/26 \u2014 Operation of RPA Near People and BVLOS (Emergency Service Operations) Exemption Amendment Instrument 2026](/F2026L01715)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-10T00:00:00",
+      "start": "2026-12-10T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L01653"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-10T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "CASA EX108/25 \u2014 Operation of RPA Near People and BVLOS (Emergency Service Operations) Exemption 2025",
+      "reasons": [],
+      "registerId": "F2025L01653",
+      "registeredAt": "2025-12-23T14:12:50.5338585",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-12-23T00:00:00",
+      "start": "2025-12-23T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025L01653"
+    }
+  },
+  "F2025N00405": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Ministers of State (Ministers and Departments of the 48th Parliament) Instrument 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Ministers of State (Ministers and Departments of the 48th Parliament) Amendment Instrument (No. 1) 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-4)",
+            "seriesType": null,
+            "titleId": "F2026N00845",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-4) of the [Ministers of State (Ministers and Departments of the 48th Parliament) Amendment Instrument (No. 1) 2026](/F2026N00845)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-19T00:00:00",
+      "start": "2026-11-19T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025N00405"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-11-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Ministers of State (Ministers and Departments of the 48th Parliament) Instrument 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Ministers of State (Ministers and Departments of the 48th Parliament) Amendment Instrument (No. 1) 2025",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-4)",
+            "seriesType": null,
+            "titleId": "F2025N00542",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-4) of the [Ministers of State (Ministers and Departments of the 48th Parliament) Amendment Instrument (No. 1) 2025](/F2025N00542)"
+        }
+      ],
+      "registerId": "F2025C00742",
+      "registeredAt": "2025-07-24T17:03:12.9292326",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-07-08T00:00:00",
+      "start": "2025-07-08T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025N00405"
+    }
+  },
+  "F2025N00421": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2028-05-28T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Declaration of an Approved Wildlife Trade Operation \u2013 Western Australian North Coast Prawn Managed Fisheries, May 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Declaration of an Approved Wildlife Trade Operation \u2013 Western Australian North Coast Prawn Managed Fisheries, December 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": ".whole",
+            "seriesType": null,
+            "titleId": "F2026N00913",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": ".whole of the [Declaration of an Approved Wildlife Trade Operation \u2013 Western Australian North Coast Prawn Managed Fisheries, December 2026](/F2026N00913)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-09T00:00:00",
+      "start": "2026-12-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025N00421"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Declaration of an Approved Wildlife Trade Operation \u2013 Western Australian North Coast Prawn Managed Fisheries, May 2025",
+      "reasons": [],
+      "registerId": "F2025N00421",
+      "registeredAt": "2025-05-29T13:57:03.5412238",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-05-29T00:00:00",
+      "start": "2025-05-29T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025N00421"
+    }
+  },
+  "F2025N01017": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-10-28T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Declaration of an Approved Wildlife Trade Operation \u2013 Queensland Coral Fishery, December 2025",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Declaration of an Approved Wildlife Trade Operation \u2013 Queensland Coral Fishery, October 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "a provision",
+            "seriesType": null,
+            "titleId": "F2026N00798",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "a provision of the [Declaration of an Approved Wildlife Trade Operation \u2013 Queensland Coral Fishery, October 2026](/F2026N00798)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-10-28T00:00:00",
+      "start": "2026-10-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025N01017"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-10-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Declaration of an Approved Wildlife Trade Operation \u2013 Queensland Coral Fishery, December 2025",
+      "reasons": [],
+      "registerId": "F2025N01017",
+      "registeredAt": "2025-12-19T12:29:22.8357689",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-12-19T00:00:00",
+      "start": "2025-12-19T00:00:00",
+      "status": "InForce",
+      "titleId": "F2025N01017"
+    }
+  },
+  "F2026L00883": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2036-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration (Arrangements for Subclass 462 (Work and Holiday) Visa) Instrument 2026",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration (Arrangements for Subclass 462 (Work and Holiday) Visa) Amendment Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": "LIN 26/112",
+            "provisions": "sch 1 (items 1-7)",
+            "seriesType": null,
+            "titleId": "F2026L01612",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-7) of the [Migration (Arrangements for Subclass 462 (Work and Holiday) Visa) Amendment Instrument 2026](/F2026L01612)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-28T00:00:00",
+      "start": "2026-11-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L00883"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-11-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration (Arrangements for Subclass 462 (Work and Holiday) Visa) Instrument 2026",
+      "reasons": [],
+      "registerId": "F2026L00883",
+      "registeredAt": "2026-06-30T22:00:20.2405596",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-06-30T00:00:00",
+      "start": "2026-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L00883"
+    }
+  },
+  "F2026L01050": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2028-02-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Dapsone) Instrument 2026",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Dapsone) Amendment Instrument 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01569",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Dapsone) Amendment Instrument 2026](/F2026L01569)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-28T00:00:00",
+      "start": "2026-11-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01050"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-11-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Dapsone) Instrument 2026",
+      "reasons": [],
+      "registerId": "F2026L01050",
+      "registeredAt": "2026-08-13T13:09:50.1319837",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-08-13T00:00:00",
+      "start": "2026-08-13T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01050"
+    }
+  },
+  "F2026L01229": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2031-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Auditing) Instrument 2026/469",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 24, 25)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 24, 25) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01229"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Auditing) Instrument 2026/469",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/772",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 4-7)",
+            "seriesType": null,
+            "titleId": "F2026L01343",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 4-7) of the [ASIC Corporations (Amendment) Instrument 2026/772](/F2026L01343)"
+        }
+      ],
+      "registerId": "F2026C00988",
+      "registeredAt": "2026-10-13T15:49:55.8260170",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-10-02T00:00:00",
+      "start": "2026-10-02T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01229"
+    }
+  },
+  "F2026L01307": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2031-10-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASIC Corporations (Wholly-owned Companies) Instrument 2026/533",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASIC Corporations (Amendment) Instrument 2026/845",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 26-31)",
+            "seriesType": null,
+            "titleId": "F2026L01604",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 26-31) of the [ASIC Corporations (Amendment) Instrument 2026/845](/F2026L01604)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01307"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASIC Corporations (Wholly-owned Companies) Instrument 2026/533",
+      "reasons": [],
+      "registerId": "F2026L01307",
+      "registeredAt": "2026-09-28T11:24:41.6372867",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-09-28T00:00:00",
+      "start": "2026-09-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01307"
+    }
+  },
+  "F2026L01393": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2037-04-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Private Health Insurance (Medical Devices and Human Tissue Products) Rules (No. 4) 2026",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Private Health Insurance (Medical Devices and Human Tissue Products) Amendment Rules (No. 2) 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01713",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Private Health Insurance (Medical Devices and Human Tissue Products) Amendment Rules (No. 2) 2026](/F2026L01713)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01393"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Private Health Insurance (Medical Devices and Human Tissue Products) Rules (No. 4) 2026",
+      "reasons": [],
+      "registerId": "F2026L01393",
+      "registeredAt": "2026-10-19T12:16:19.9836702",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-10-19T00:00:00",
+      "start": "2026-10-19T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026L01393"
+    }
+  },
+  "F2026N00195": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-03-20T23:59:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Health Insurance (Medicare Benefits Payable in Respect of Professional Services \u2013 Radiation Oncology and Nuclear Medicine) Direction 2026",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Health Insurance (Medicare Benefits Payable in Respect of Professional Services \u2013 Radiation Oncology and Nuclear Medicine) Amendment (Approved Clinic Locations) Direction 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026N00840",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Health Insurance (Medicare Benefits Payable in Respect of Professional Services \u2013 Radiation Oncology and Nuclear Medicine) Amendment (Approved Clinic Locations) Direction 2026](/F2026N00840)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-16T00:00:00",
+      "start": "2026-11-16T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026N00195"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-11-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Health Insurance (Medicare Benefits Payable in Respect of Professional Services \u2013 Radiation Oncology and Nuclear Medicine) Direction 2026",
+      "reasons": [],
+      "registerId": "F2026N00195",
+      "registeredAt": "2026-03-23T10:54:49.1959173",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-03-20T00:00:00",
+      "start": "2026-03-20T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026N00195"
+    }
+  },
+  "F2026N00205": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-09-30T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Declaration of an Approved Wildlife Trade Operation \u2013 New South Wales Ocean Trap and Line Fishery, March, 2026",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Declaration of an Approved Wildlife Trade Operation \u2013 New South Wales Ocean Trap and Line Fishery, November 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": ".whole",
+            "seriesType": null,
+            "titleId": "F2026N00882",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": ".whole of the [Declaration of an Approved Wildlife Trade Operation \u2013 New South Wales Ocean Trap and Line Fishery, November 2026](/F2026N00882)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026N00205"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Declaration of an Approved Wildlife Trade Operation \u2013 New South Wales Ocean Trap and Line Fishery, March, 2026",
+      "reasons": [],
+      "registerId": "F2026N00205",
+      "registeredAt": "2026-03-27T12:16:19.9555918",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-03-27T00:00:00",
+      "start": "2026-03-27T00:00:00",
+      "status": "InForce",
+      "titleId": "F2026N00205"
+    }
+  }
+}

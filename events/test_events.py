@@ -31,6 +31,21 @@ class Dates(unittest.TestCase):
         self.assertEqual(sum(s=="NSW_title_year_only" for items in self.source.values()
                              for t,d,s,u in items),5)
 
+    def test_original_notices_join_but_late_notice_is_held(self):
+        evidence=[o for items in self.source.values()for o in items if o[2]=='NSW_original_proclamation']
+        self.assertEqual(len(evidence),10)
+        i=next(i for i,k in enumerate(self.keys) if k.endswith('/act-1993-109'))
+        self.assertEqual(evaluate(self.rows[i],self.source.get(i,[])),(None,'event_missing'))
+
+    def test_numbered_copies_preserve_original_observation(self):
+        for key,source in [('sl-2016-0499','NSW_PCO_copy_FAO'),
+                           ('sl-2020-0122','NSW_asmade_copy_Law_Society')]:
+            i=next(i for i,k in enumerate(self.keys) if k.endswith('/'+key))
+            records=self.source[i]
+            self.assertTrue(any(o[2]=='NSW_title_year_only'for o in records))
+            self.assertTrue(any(o[2]==source for o in records))
+            self.assertEqual(len({o[1]for o in records if o[0]=='publication'}),1)
+
     def test_different_edition(self):
         with TemporaryDirectory() as tmp:
             root=Path(tmp)

@@ -1,0 +1,60 @@
+{
+  "receipts": [
+    {
+      "archive_clause": "2 Commencement\n    This Regulation commences on the day on which it is published on the NSW legislation website.",
+      "archive_clause_span": [
+        125,
+        237
+      ],
+      "archive_sha256": "2b65e071d04fbe7841a2a74ed93d52997f69fe45aaf12876c06ce4c4ea2a7630",
+      "archive_title": "Petroleum (Offshore) Regulation 2016 (2016-499) (NSW)",
+      "boundary": "Full legislative PDF hosted by a named third party; not a direct NSW legislation server receipt. Exact title, instrument number and publication label are replayed.",
+      "edition": "nsw_legislation:2016-08-12/sl-2016-0499",
+      "id": "sl-2016-0499",
+      "ordinal": 33535,
+      "passage": "Petroleum (Offshore) Regulation 2016 (499). LW 12.8.2016.",
+      "passage_sha256": "5c3f5c8be4eb4d97c654837f6b249ae60c7554852f033e17aa11581777b5b5db",
+      "passage_span": [
+        6598,
+        6655
+      ],
+      "pdf_file": "nsw153408.pdf",
+      "pdf_sha256": "81864a4c32f42d6ff14d93dca4557708c4e01265eba63a80af3fc0c21e92fc7b",
+      "published": "2016-08-12",
+      "source_kind": "NSW_PCO_copy_FAO",
+      "text_file": "nsw153408.txt",
+      "text_sha256": "b5b36d24b44a6e48ba6fe039b6811805f39d1bb1ad1c98175a24d9d1f9409d94",
+      "title": "Petroleum (Offshore) Regulation 2016",
+      "url": "https://faolex.fao.org/docs/pdf/nsw153408.pdf"
+    },
+    {
+      "archive_clause": "2 Commencement\n    This Regulation commences on the day on which it is published on the NSW legislation website.",
+      "archive_clause_span": [
+        171,
+        283
+      ],
+      "archive_sha256": "1a65a23c00606cb57fb5724785a8e07b6235ae5ba12527669bc564019efabdc4",
+      "archive_title": "Children (Interstate Transfer of Offenders) Regulation 2020 (2020-122) (NSW)",
+      "boundary": "Full legislative PDF hosted by a named third party; not a direct NSW legislation server receipt. Exact title, instrument number and publication label are replayed.",
+      "edition": "nsw_legislation:2020-04-03/sl-2020-0122",
+      "id": "sl-2020-0122",
+      "ordinal": 32446,
+      "passage": "Published LW 3 April 2020 (2020 No 122)",
+      "passage_sha256": "b8156ab3170daff536202def383d5cd536aca355792cb122088655742d05d00a",
+      "passage_span": [
+        1532,
+        1571
+      ],
+      "pdf_file": "Children.pdf",
+      "pdf_sha256": "d3c2de93f35ac4e61bb0333c719c452e4429aa0aa583551591abfcc3b2ee4c43",
+      "published": "2020-04-03",
+      "source_kind": "NSW_asmade_copy_Law_Society",
+      "text_file": "Children.txt",
+      "text_sha256": "778384f1170cfa26a6200b480ef6ddac2124bc76b09eb6fa6d9ed95ef10e0b61",
+      "title": "Children (Interstate Transfer of Offenders) Regulation 2020",
+      "url": "https://www.lawsociety.com.au/sites/default/files/2020-04/Children.PDF"
+    }
+  ],
+  "retrieved_on": "2026-12-14",
+  "schema": 1
+}

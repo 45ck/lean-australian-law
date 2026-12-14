@@ -1,0 +1,18 @@
+{
+  "existing_publication_day": "2018-08-31",
+  "existing_publication_url": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/R56188.pdf?serverRelativeUrl=%2Fhp%2Fhousepaper%2F16122%2FR56188.pdf#page=7",
+  "extraction_lines": [
+    104,
+    104
+  ],
+  "id": "sl-2018-0511",
+  "pdf_page": 5,
+  "publication_week_beginning": "2018-08-27",
+  "retrieval": "official_pdf_web_extraction",
+  "scope": "Exact title-year-number crosswalk only. The separate existing Parliament receipt supplies the day. The week heading on page 4 supports the date range; it is not the exact publication date. No PDF bytes obtained.",
+  "text": "Regional Development Act 2004\u2014Regional Development Regulation 2018 (2018-511)",
+  "text_sha256": "0de00c0e4eabf90eaab5051848b08872ca1dd99427c0e1ac771bbf8f69ecf56f",
+  "title": "Regional Development Regulation 2018",
+  "url": "https://files.parliament.nsw.gov.au/fileapi/ParlFiles/GetArtifact/stat97%20tue%2013%20November%202018.pdf?serverRelativeUrl=%2Fhp%2Fhousepaper%2F10605%2Fstat97+tue+13+November+2018.pdf#page=5",
+  "web_reference": "turn219798072view0"
+}

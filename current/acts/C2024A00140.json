@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 32268,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8174,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d0ad3ad4f1c194ea0cd678eb0e204e40d1be1f9fb0cb8aa2637aca14b15b50eb"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "2db3820a1d0a1b59c681031282ea4296a8d162f7bdd479fff950af0368dfe21c"
+          },
+          {
+            "bytes": 69062,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "871549e49344f1a02304e8f9310e9eecc0d46e08c321b052a0a1bd4b165c902d"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 29481,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "459198e1f78f8dc2a1a20bd215352ad0daa5294d2708826ba29c34f6b3aaa4c2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5d922487353256d74af7735ee6eb87cf8ff4faf6538439be2a25a6f2ded9b539",
+        "spine": [
+          {
+            "bytes": 69062,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "871549e49344f1a02304e8f9310e9eecc0d46e08c321b052a0a1bd4b165c902d"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00404',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:25:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-25T11:41:27.1675823",
+        "registerId": "C2026C00404",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 32268,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2024A00140",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2029-12-31T23:59:59.9990000",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Wage Justice for Early Childhood Education and Care Workers (Special Account) Act 2024",
+    "registerId": "C2026C00404",
+    "registeredAt": "2026-09-25T11:41:27.1675823",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2024A00140"
+  }
+}

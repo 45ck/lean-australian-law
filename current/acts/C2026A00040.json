@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43714,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4753,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a76a15850411b6164024798805171747aba4e43e0005edb92f00221e2c804437"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "e2df786f3183fca1a90552175eade4df9280235e9edba74c764711cd559a1b57"
+          },
+          {
+            "bytes": 36976,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "832ded3fc8355358aa18e919bdf014aec38ecffdf6abcbc55a0c306cc86a524c"
+          },
+          {
+            "bytes": 17473,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7dd7ec7caa58a794c647d9b78d55c7c6eb5e1db2fbc924fd674dea41131162bf"
+          },
+          {
+            "bytes": 17901,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "471d59f9e99c91f8944fbd84bc86f2b8aed66600aafb5cf6c3f905322e261213"
+          },
+          {
+            "bytes": 29080,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "93c60b129d47933c3bae6a2c13cdd565d9d93d2219a4c0705363bffafaea66ce"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "0070ec1106e538aade61b056edec3e8cd79df078d1bc7d9351708f989d463106",
+        "spine": [
+          {
+            "bytes": 36976,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "832ded3fc8355358aa18e919bdf014aec38ecffdf6abcbc55a0c306cc86a524c"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00040',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:36+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-09T11:47:41.4430646",
+        "registerId": "C2026A00040",
+        "retrospectiveStart": "2026-04-08T00:00:00",
+        "sizeInBytes": 43714,
+        "start": "2026-04-08T00:00:00",
+        "titleId": "C2026A00040",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Translating and Interpreting Services Act 2026",
+    "registerId": "C2026A00040",
+    "registeredAt": "2026-04-09T11:47:41.4430646",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-08T00:00:00",
+    "start": "2026-04-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00040"
+  }
+}

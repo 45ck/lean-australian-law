@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43257,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4038,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f5b9e7ee5d30f92fab5598fce3130f1ae94e9d2d616b0d01d28bb71aeb6adf2e"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "f618e872c287430ad686c13a5a229a748c0d59f0afd92759d98635d913322607"
+          },
+          {
+            "bytes": 34322,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "11366b40723501e22f9f003b0c93a7bff407d29da41863e52ccb91f4e5f3d6f9"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29139,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6948b4a00dc59c7bdbab399e2e0c4ff4c510eb9df734d88cf705ce75a7c9e86c"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "eb1e6ac333bbcdef04bc869d7c5cb2282d74368b932db2bbf89188b76191b6a0",
+        "spine": [
+          {
+            "bytes": 34322,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "11366b40723501e22f9f003b0c93a7bff407d29da41863e52ccb91f4e5f3d6f9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00073',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:37+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-27T08:31:24.1736345",
+        "registerId": "C2026A00073",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 43257,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00073",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Interactive Gambling (Cost Recovery Levy) Act 2026",
+    "registerId": "C2026A00073",
+    "registeredAt": "2026-08-27T08:31:24.1736345",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00073"
+  }
+}

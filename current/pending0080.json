@@ -1,0 +1,1033 @@
+{
+  "C2004A03539": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Social Security and Veterans' Entitlements Amendment Act (No. 2) 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Social Security Legislation Amendment Act 1988",
+            "number": 133,
+            "optionalSeriesNumber": null,
+            "provisions": "s 61, sch 4",
+            "seriesType": "Act",
+            "titleId": "C2004A03726",
+            "year": 1988
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 61, sch 4 of the [Social Security Legislation Amendment Act 1988](/C2004A03726)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-12-14T00:00:00",
+      "start": "1988-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03539"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1988-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Social Security and Veterans' Entitlements Amendment Act (No. 2) 1987",
+      "reasons": [],
+      "registerId": "C2004A03539",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-22T00:00:00",
+      "start": "1986-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03539"
+    }
+  },
+  "C2004A03550": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Defence Legislation Amendment Act (No. 2) 1988",
+            "number": 104,
+            "optionalSeriesNumber": null,
+            "provisions": "s 53",
+            "seriesType": "Act",
+            "titleId": "C2004A03697",
+            "year": 1988
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 53 of the [Defence Legislation Amendment Act (No. 2) 1988](/C2004A03697)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03550"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1987-12-18T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Statute Law (Miscellaneous Provisions) Act 1987",
+      "reasons": [],
+      "registerId": "C2004A03550",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-18T00:00:00",
+      "start": "1987-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03550"
+    }
+  },
+  "C2004A03590": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Family Law Amendment Act 1987",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Family Court of Australia (Additional Jurisdiction and Exercise of Powers) Act 1988",
+            "number": 8,
+            "optionalSeriesNumber": null,
+            "provisions": "s 43, 44",
+            "seriesType": "Act",
+            "titleId": "C2004A03601",
+            "year": 1988
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 43, 44 of the [Family Court of Australia (Additional Jurisdiction and Exercise of Powers) Act 1988](/C2004A03601)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-07-01T00:00:00",
+      "start": "1988-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03590"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1988-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Family Law Amendment Act 1987",
+      "reasons": [],
+      "registerId": "C2004A03590",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-12-26T00:00:00",
+      "start": "1987-12-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03590"
+    }
+  },
+  "C2004A03594": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Australian National Airlines Amendment Act 1988",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Australian Airlines (Conversion to Public Company) Act 1988",
+            "number": 6,
+            "optionalSeriesNumber": null,
+            "provisions": "s 69(2), sch 2",
+            "seriesType": "Act",
+            "titleId": "C2004A03599",
+            "year": 1988
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 69(2), sch 2 of the [Australian Airlines (Conversion to Public Company) Act 1988](/C2004A03599)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-04-30T00:00:00",
+      "start": "1988-04-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03594"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1988-04-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Australian National Airlines Amendment Act 1988",
+      "reasons": [],
+      "registerId": "C2004A03594",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-07-01T00:00:00",
+      "start": "1987-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03594"
+    }
+  },
+  "C2004A03712": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Privacy Act 1988",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Privacy and Other Legislation Amendment Act 2024",
+            "number": 128,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 87, 88)",
+            "seriesType": "Act",
+            "titleId": "C2024A00128",
+            "year": 2024
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 87, 88) of the [Privacy and Other Legislation Amendment Act 2024](/C2024A00128)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-10T00:00:00",
+      "start": "2026-12-10T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03712"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-10T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Privacy Act 1988",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Strengthening Oversight of the National Intelligence Community Act 2025",
+            "number": 75,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 240, 241)",
+            "seriesType": "Act",
+            "titleId": "C2025A00075",
+            "year": 2025
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 240, 241) of the [Strengthening Oversight of the National Intelligence Community Act 2025](/C2025A00075)"
+        }
+      ],
+      "registerId": "C2026C00227",
+      "registeredAt": "2026-06-17T08:11:06.8261156",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-06-04T00:00:00",
+      "start": "2026-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03712"
+    }
+  },
+  "C2004A03719": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Postal Services Amendment Act 1988",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Telecommunications and Postal Services (Transitional Provisions and Consequential Amendments) Act 1989",
+            "number": 63,
+            "optionalSeriesNumber": null,
+            "provisions": "s 17, 18",
+            "seriesType": "Act",
+            "titleId": "C2004A03811",
+            "year": 1989
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 17, 18 of the [Telecommunications and Postal Services (Transitional Provisions and Consequential Amendments) Act 1989](/C2004A03811)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-06-30T00:00:00",
+      "start": "1989-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03719"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1989-06-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Postal Services Amendment Act 1988",
+      "reasons": [],
+      "registerId": "C2004A03719",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-12-14T00:00:00",
+      "start": "1988-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03719"
+    }
+  },
+  "C2004A03739": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Broadcasting Legislation Amendment Act 1988",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Transport and Communications Legislation Amendment Act (No. 2) 1989",
+            "number": 23,
+            "optionalSeriesNumber": null,
+            "provisions": "s 20, 21",
+            "seriesType": "Act",
+            "titleId": "C2004A03954",
+            "year": 1990
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 20, 21 of the [Transport and Communications Legislation Amendment Act (No. 2) 1989](/C2004A03954)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-01-17T00:00:00",
+      "start": "1990-01-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03739"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1990-01-08T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Broadcasting Legislation Amendment Act 1988",
+      "reasons": [],
+      "registerId": "C2004A03739",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-08-04T00:00:00",
+      "start": "1987-08-04T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03739"
+    }
+  },
+  "C2004A03808": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Arts, Territories and Environment Legislation Amendment Act 1989",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Arts, Environment, Tourism and Territories Legislation Amendment Act 1990",
+            "number": 88,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, 4",
+            "seriesType": "Act",
+            "titleId": "C2004A04019",
+            "year": 1990
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, 4 of the [Arts, Environment, Tourism and Territories Legislation Amendment Act 1990](/C2004A04019)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 3)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 3) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-06-19T00:00:00",
+      "start": "1989-06-19T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03808"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1989-06-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Arts, Territories and Environment Legislation Amendment Act 1989",
+      "reasons": [],
+      "registerId": "C2004A03808",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-12-07T00:00:00",
+      "start": "1988-12-07T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03808"
+    }
+  },
+  "C2004A03839": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Industry, Technology and Commerce Legislation Amendment Act 1989",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Industry, Technology and Commerce Legislation Amendment Act 1991",
+            "number": 66,
+            "optionalSeriesNumber": null,
+            "provisions": "s 26, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A04141",
+            "year": 1991
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 26, the sch of the [Industry, Technology and Commerce Legislation Amendment Act 1991](/C2004A04141)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-06-15T00:00:00",
+      "start": "1991-06-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03839"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-06-15T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Industry, Technology and Commerce Legislation Amendment Act 1989",
+      "reasons": [],
+      "registerId": "C2004A03839",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-12-14T00:00:00",
+      "start": "1988-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03839"
+    }
+  },
+  "C2004A03935": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Crimes Legislation Amendment Act (No. 2) 1989",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Crimes Legislation Enhancement Act 2003",
+            "number": 41,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 5, 6)",
+            "seriesType": "Act",
+            "titleId": "C2004A01126",
+            "year": 2003
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 5, 6) of the [Crimes Legislation Enhancement Act 2003](/C2004A01126)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2003-01-17T00:00:00",
+      "start": "2003-01-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03935"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2003-01-17T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Crimes Legislation Amendment Act (No. 2) 1989",
+      "reasons": [],
+      "registerId": "C2004A03935",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-01-17T00:00:00",
+      "start": "1990-01-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03935"
+    }
+  },
+  "C2004A03957": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Federal Airports Corporation Amendment Act 1990",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Transport and Communications Legislation Amendment Act 1990",
+            "number": 11,
+            "optionalSeriesNumber": null,
+            "provisions": "s 45, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A04086",
+            "year": 1991
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 45, the sch of the [Transport and Communications Legislation Amendment Act 1990](/C2004A04086)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-01-21T00:00:00",
+      "start": "1991-01-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03957"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-01-21T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Federal Airports Corporation Amendment Act 1990",
+      "reasons": [],
+      "registerId": "C2004A03957",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-06-13T00:00:00",
+      "start": "1986-06-13T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03957"
+    }
+  },
+  "C2004A03971": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Legislation Amendment Act 1990",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Legislation Amendment Act 1994",
+            "number": 86,
+            "optionalSeriesNumber": null,
+            "provisions": "s 75",
+            "seriesType": "Act",
+            "titleId": "C2004A04762",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 75 of the [Superannuation Legislation Amendment Act 1994](/C2004A04762)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-06-23T00:00:00",
+      "start": "1994-06-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03971"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1990-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Legislation Amendment Act 1990",
+      "reasons": [],
+      "registerId": "C2004A03971",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1987-05-01T00:00:00",
+      "start": "1987-05-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A03971"
+    }
+  },
+  "C2004A04041": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Corporations Legislation Amendment Act 1990",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Corporations Legislation Amendment Act (No. 2) 1991",
+            "number": 201,
+            "optionalSeriesNumber": null,
+            "provisions": "s 11, 12",
+            "seriesType": "Act",
+            "titleId": "C2004A04276",
+            "year": 1991
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 11, 12 of the [Corporations Legislation Amendment Act (No. 2) 1991](/C2004A04276)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-01-01T00:00:00",
+      "start": "1991-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04041"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-01-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Corporations Legislation Amendment Act 1990",
+      "reasons": [],
+      "registerId": "C2004A04041",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-12-18T00:00:00",
+      "start": "1990-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04041"
+    }
+  },
+  "C2004A04077": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Affairs Legislation Amendment Act 1990",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Entitlements (Rewrite) Transition Act 1991",
+            "number": 73,
+            "optionalSeriesNumber": null,
+            "provisions": "s 21, sch 4",
+            "seriesType": "Act",
+            "titleId": "C2004A04148",
+            "year": 1991
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 21, sch 4 of the [Veterans' Entitlements (Rewrite) Transition Act 1991](/C2004A04148)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-07-01T00:00:00",
+      "start": "1991-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04077"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1986-05-22T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Affairs Legislation Amendment Act 1990",
+      "reasons": [],
+      "registerId": "C2004A04077",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-05-22T00:00:00",
+      "start": "1986-05-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04077"
+    }
+  },
+  "C2004A04086": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Transport and Communications Legislation Amendment Act 1990",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Transport and Communications Legislation Amendment Act (No. 2) 1992",
+            "number": 71,
+            "optionalSeriesNumber": null,
+            "provisions": "s 54, 55",
+            "seriesType": "Act",
+            "titleId": "C2004A04362",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 54, 55 of the [Transport and Communications Legislation Amendment Act (No. 2) 1992](/C2004A04362)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-01-21T00:00:00",
+      "start": "1991-01-21T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04086"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-01-21T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Transport and Communications Legislation Amendment Act 1990",
+      "reasons": [],
+      "registerId": "C2004A04086",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-06-15T00:00:00",
+      "start": "1988-06-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04086"
+    }
+  },
+  "C2004A04145": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Social Security (Rewrite) Transition Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 68)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 68) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-06-25T00:00:00",
+      "start": "1991-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04145"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-06-25T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Social Security (Rewrite) Transition Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04145",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-06-25T00:00:00",
+      "start": "1991-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04145"
+    }
+  },
+  "C2004A04148": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Entitlements (Rewrite) Transition Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997",
+            "number": 157,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 5 (item 8)",
+            "seriesType": "Act",
+            "titleId": "C2004A05246",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 5 (item 8) of the [Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997](/C2004A05246)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-12-01T00:00:00",
+      "start": "1997-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04148"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Entitlements (Rewrite) Transition Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04148",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-06-25T00:00:00",
+      "start": "1991-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04148"
+    }
+  },
+  "C2004A04149": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Affairs Legislation Amendment Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Social Security Legislation Amendment Act 1992",
+            "number": 81,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 part 3",
+            "seriesType": "Act",
+            "titleId": "C2004A04372",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 part 3 of the [Social Security Legislation Amendment Act 1992](/C2004A04372)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-07-01T00:00:00",
+      "start": "1991-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04149"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Affairs Legislation Amendment Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04149",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-01-22T00:00:00",
+      "start": "1991-01-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04149"
+    }
+  },
+  "C2004A04197": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Industrial Relations Legislation Amendment Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Remuneration and Allowances Legislation Amendment Act 1992",
+            "number": 52,
+            "optionalSeriesNumber": null,
+            "provisions": "s 13, 14",
+            "seriesType": "Act",
+            "titleId": "C2004A04343",
+            "year": 1992
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 13, 14 of the [Remuneration and Allowances Legislation Amendment Act 1992](/C2004A04343)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-06-22T00:00:00",
+      "start": "1992-06-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04197"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-06-27T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Industrial Relations Legislation Amendment Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04197",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1988-12-01T00:00:00",
+      "start": "1988-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04197"
+    }
+  },
+  "C2004A04205": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Legislation Amendment Act 1991",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 113)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 113) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1991-09-02T00:00:00",
+      "start": "1991-09-02T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04205"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1991-09-02T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Legislation Amendment Act 1991",
+      "reasons": [],
+      "registerId": "C2004A04205",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1986-12-18T00:00:00",
+      "start": "1986-12-18T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04205"
+    }
+  }
+}

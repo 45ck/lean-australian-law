@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41054,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1915,
+            "path": "OEBPS/document.ncx",
+            "sha256": "fe20dd200e5f945d3b9bc523230d03d79f57bd525a462f51a4fd6616b362c730"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "37f6aca61b18001e3551e51cbb84d26766a7e34e70b0f09d642466551c6877d8"
+          },
+          {
+            "bytes": 15469,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4ecbb6e2d06be6a5c6207c2ba05701f920a98de22ddf0b9d4fdbcec2efa9d1e3"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29018,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "3ccdb0c3ef184f044e95875c2f43f764461b3757b0bbcaafcf9e4f027639ac77"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "341e175cd2072f57105b0b818540ebde1c26b956c491f9b29d2b24b1ae70e06f",
+        "spine": [
+          {
+            "bytes": 15469,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4ecbb6e2d06be6a5c6207c2ba05701f920a98de22ddf0b9d4fdbcec2efa9d1e3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00074',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:37+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-27T17:15:09.9373361",
+        "registerId": "C2026A00074",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 41054,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00074",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Self-exclusion Register (Cost Recovery Levy) Amendment Act 2026",
+    "registerId": "C2026A00074",
+    "registeredAt": "2026-08-27T17:15:09.9373361",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00074"
+  }
+}

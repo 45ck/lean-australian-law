@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 51910,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 23973,
+            "path": "OEBPS/document.ncx",
+            "sha256": "74a2138a5513b4ac2e01e3b5aa3c4ef469f27806a8d1f73afc9329893d78adf7"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "64f26b5a8ff67c531edbc999e70abd5760c3bfb7be0987318ccd5ccd390a081f"
+          },
+          {
+            "bytes": 247696,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d5fe029cb0a6d7b7cda9d229a74bcba64ed181d77d2b74052a7a4bc181455e56"
+          },
+          {
+            "bytes": 17742,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "28b59bd4d24db82e2660de2e1ff33f86e36aee3e06d0222ba47e4dfc750960d0"
+          },
+          {
+            "bytes": 28998,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7bddc5c87e63a13771020bc5a139c24a4e97fa0b8353708a6675385822a69ad4"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "be82194869f36f68cc4574d80d51e72088d8955e44ab7dcb68a29d8761f694ae",
+        "spine": [
+          {
+            "bytes": 247696,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "d5fe029cb0a6d7b7cda9d229a74bcba64ed181d77d2b74052a7a4bc181455e56"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00634',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:09+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-20T10:36:17.4399357",
+        "registerId": "C2025C00634",
+        "retrospectiveStart": "2025-11-08T00:00:00",
+        "sizeInBytes": 51910,
+        "start": "2025-11-08T00:00:00",
+        "titleId": "C2004A04735",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Foreign Evidence Act 1994",
+    "registerId": "C2025C00634",
+    "registeredAt": "2025-11-20T10:36:17.4399357",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-08T00:00:00",
+    "start": "2025-11-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04735"
+  }
+}

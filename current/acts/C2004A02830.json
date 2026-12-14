@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 53009,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 13804,
+            "path": "OEBPS/document.ncx",
+            "sha256": "190975a5de2ea71399d3562f21a4e712ecbc9463bda0278adb2ebb2ad833f8dc"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "65d1120f515eeeaba499dbb341567da8f8caf074dfc31a96919d6bc78f12221b"
+          },
+          {
+            "bytes": 306376,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f5e3137d23634bee517d2c39d7d2e90eeb09e3efb7296ea80f72de45036ab3d8"
+          },
+          {
+            "bytes": 17928,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "cae603d2c5930c4c71264c1f1cae7dcf50f501468bff542c412d00e2681bff34"
+          },
+          {
+            "bytes": 28845,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6332eddf7677a11877005489308f2d93433745745fe500f2b6f27dfe610cca73"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a978a4a94d663a83d27e81870ab6b5f4186d594fa6d512200f402c9c28575f66",
+        "spine": [
+          {
+            "bytes": 306376,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f5e3137d23634bee517d2c39d7d2e90eeb09e3efb7296ea80f72de45036ab3d8"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00395',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-10T13:34:50.4471249",
+        "registerId": "C2026C00395",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 53009,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C2004A02830",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Director of Public Prosecutions Act 1983",
+    "registerId": "C2026C00395",
+    "registeredAt": "2026-09-10T13:34:50.4471249",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02830"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "current_texts_reconstructed": 0,
+    "distinct_amending_titles": 191,
+    "latest_predecessors": 281,
+    "reason_types": {
+      "Amend": 323
+    },
+    "reasons": 323,
+    "unregistered_current": 281
+  },
+  "files": {
+    "pending0000.json": "8ec1d3d93dd780f678a500111c538f4531a3a120e5e45f18e80b522c76802ce8",
+    "pending0020.json": "9717391733dd7b13e75973a2fafb82d63252e8dc1cd5d54052bd20df0979e333",
+    "pending0040.json": "994115b6fc6773af17765c482c5701886acc6971aebd1235112a0d4482df9794",
+    "pending0060.json": "fe480b42aac55a650302b812beb3b83903885d333a56a3240b46bd7a8d18c746",
+    "pending0080.json": "c56b2dc17c00c7c7b22673f5b1391154581b4b85fc24127577d6a659adc53dda",
+    "pending0100.json": "29f43e5598c5c152ef05aca84a86430fabf765af19dba34a1ac700872797f416",
+    "pending0120.json": "ce9bb35d7d8f8fc2bd73ec2d38cd6bf1fa98b6269a1459e22f810364d90fc8e7",
+    "pending0140.json": "82d2b7fd722279e676da3e396086248100c1186cf64b872cc8eb3b7b53292ad5",
+    "pending0160.json": "97cafa2219680a1dc0cea2c3ca2dd8bf18e185264ffdeaa961fa0b31a39f7673",
+    "pending0180.json": "a037d26db476852a7bdff7b9bb155d0e5e90e1388632e7bb8be724e1480bb224",
+    "pending0200.json": "468e8c2a394e55b76b52a3e7f1d378659c3423fc5859f674a3c793d07c4f09d5",
+    "pending0220.json": "bd573476e9d15636efdb2ac029e534c226920fa7a1a0c7a7930bcaf646913d64",
+    "pending0240.json": "a7bf0f9acf71808a4f11ef7c1925f43e74c3f14d5fb4b49fa3c724951b61aa90",
+    "pending0260.json": "ca5daefd8bb0f5a094e77a514f94d53d34c6f2e483f1d46e4873df0429a532b6",
+    "pending0280.json": "e6b86ba0ce6f128d20604152b1e7e60563fdbbd46da13368f3118499634c2ca8"
+  },
+  "sources": {
+    "pending0": {
+      "query": "7e18b74e2a6563098ed58d7baee69de3d47c56952c448561695a4abca7ba3ca9",
+      "response": "e9120a1a342667edd7a3d46a7d80ea97ac6365bb136f402299f2032902bdf6be",
+      "when": "2026-12-14T02:10:49+00:00"
+    },
+    "pending1": {
+      "query": "d6397d2bfd9f21da2040718f5b4b20f76a8f7d4fd5e2f73a3d517f440e7c31f7",
+      "response": "67060db4208e609e87f99ea494ee6c1b373394db03066ef346ff0e50f47ebc06",
+      "when": "2026-12-14T02:10:56+00:00"
+    },
+    "pending2": {
+      "query": "46ebbed37be70f71b163e2feb2054c85e67b7b8fc0575c86d627f321bf3d2a08",
+      "response": "36801ffe0210195a390c7dc60b398c57dd356abca7fe303916b47face1f47479",
+      "when": "2026-12-14T02:11:04+00:00"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41807,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1878,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2a7cde8176ea291a58bace78f90ee65e8424c53357a99ccc301656815bb609ce"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "d8e7f32a387ef2ee4898487ef2d3c51f82eb0207f69cf90de229dbda4103d5d9"
+          },
+          {
+            "bytes": 24129,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4e41cb12eadc93e92d28a12bdb805db3f1ca9579814887f18e31545ff6c93e01"
+          },
+          {
+            "bytes": 17312,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d716352cf02bbe3fd7bf81cf1fc3ab4175340078312c43c9fbe2bc8b8a132abb"
+          },
+          {
+            "bytes": 18178,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "801f2b91552b5ff2dcc08ea0d5e0d3e96cea89c8121e8b7a883046b163c6d417"
+          },
+          {
+            "bytes": 28818,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0d26724d98d29fe04a14da89ff82b92fb47754feb263ecccab9ea12e08b426de"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "3d69b004810ceeed2da9990c4c19942db7a098c6813d53fbd3555bc5706cb956",
+        "spine": [
+          {
+            "bytes": 24129,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4e41cb12eadc93e92d28a12bdb805db3f1ca9579814887f18e31545ff6c93e01"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00113',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:44+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T15:29:50.5623201",
+        "registerId": "C2026A00113",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 41807,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00113",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Income Tax Rates Amendment (Minimum Tax on Discretionary Trusts) Act 2026",
+    "registerId": "C2026A00113",
+    "registeredAt": "2026-12-03T15:29:50.5623201",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00113"
+  }
+}

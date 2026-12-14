@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41025,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1912,
+            "path": "OEBPS/document.ncx",
+            "sha256": "869995b2f095401777ded21c3576cb1a26518f9e5b87450e59d8b58a4c665258"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "5f4442436c186f6605b2018a28116122670e705fb22ca4df54932940851e9962"
+          },
+          {
+            "bytes": 14649,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e000bb92ef816fd5c6a5216b1ce66aef10eb8ac8e1c9c4839914901246c86ce9"
+          },
+          {
+            "bytes": 17346,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bf72f49f1768d9f0fb697159b474af90b618726e142e8035388b83930f4602de"
+          },
+          {
+            "bytes": 18123,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "075a23234a3f5321d8e75ef7ec63696aab8167a9b0e86028b8c546daff6a2c75"
+          },
+          {
+            "bytes": 28858,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "3d87f4f5231a84be148f034ddb69dcad3ad7f834400fe01f4d41f497f1c3ff84"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "29bb303db34c52dbfc66a7d4b5b5a523130b150b28e0614d480bb84373622263",
+        "spine": [
+          {
+            "bytes": 14649,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e000bb92ef816fd5c6a5216b1ce66aef10eb8ac8e1c9c4839914901246c86ce9"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00036',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:31+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-10T11:56:41.6738965",
+        "registerId": "C2026A00036",
+        "retrospectiveStart": "2025-08-01T00:00:00",
+        "sizeInBytes": 41025,
+        "start": "2025-08-01T00:00:00",
+        "titleId": "C2026A00036",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Excise Tariff Amendment (Draught Beer) Act 2026",
+    "registerId": "C2026A00036",
+    "registeredAt": "2026-04-10T11:56:41.6738965",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-01T00:00:00",
+    "start": "2025-08-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00036"
+  }
+}

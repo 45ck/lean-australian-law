@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 141490,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 103314,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7c74de813e217e7b1c34472ca9ad540223c9db5c3e8c3357a7dd28f5b3cfeffd"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "e6d70ff4a020cb05e9b30bf0456991e058cbe2bb6010db6815330d18825b7fb8"
+          },
+          {
+            "bytes": 1143752,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9c52861c006e1f86afe52b3208a43f319ba99eb60f09df3c728c2365a15b53d1"
+          },
+          {
+            "bytes": 18278,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "9648ae987dcb5827ba0313c3880213dd04d65f25a9b354c55980de7e1952fe18"
+          },
+          {
+            "bytes": 29054,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "147b466e4760eceafcb98e7de621c01caea117e83b5a430d29eb3e40e6f43b0d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "25fb6e21f3427bd93f7a7d66c6fbde33c457d7869a5c70d3ca470a7d6ef5286e",
+        "spine": [
+          {
+            "bytes": 1143752,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9c52861c006e1f86afe52b3208a43f319ba99eb60f09df3c728c2365a15b53d1"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00446',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:43+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-10T11:52:06.9064070",
+        "registerId": "C2026C00446",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 141490,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A04014",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Patents Act 1990",
+    "registerId": "C2026C00446",
+    "registeredAt": "2026-10-10T11:52:06.9064070",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04014"
+  }
+}

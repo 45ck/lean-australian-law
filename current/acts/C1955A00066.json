@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 29548,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3737,
+            "path": "OEBPS/document.ncx",
+            "sha256": "1126408866821f81cd8bba762e1f1f6d332a4ddf88bffa0fc806a9fdef28d916"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "50e7965ab0b088448d26f20dd83c461ca6dc5d14f9d0be46e03ccf69df70f7a4"
+          },
+          {
+            "bytes": 59061,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9dbb5b77e5ad7dbe9b47fa1f0e39d4b0019069b1a02025c804785641adc2f7f5"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29041,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6eba9f78a9395f9a025d0cff03e179d43b8b9a586213796abd6001d40c10cd71"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a678e48e56e2d48adf9633e33d899001e16974dbd94e8a7e5a88d48564cb8a85",
+        "spine": [
+          {
+            "bytes": 59061,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9dbb5b77e5ad7dbe9b47fa1f0e39d4b0019069b1a02025c804785641adc2f7f5"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00172',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:38+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-28T15:20:26.2672387",
+        "registerId": "C2026C00172",
+        "retrospectiveStart": "2026-04-09T00:00:00",
+        "sizeInBytes": 29548,
+        "start": "2026-04-09T00:00:00",
+        "titleId": "C1955A00066",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "International Finance Corporation Act 1955",
+    "registerId": "C2026C00172",
+    "registeredAt": "2026-04-28T15:20:26.2672387",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-09T00:00:00",
+    "start": "2026-04-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C1955A00066"
+  }
+}

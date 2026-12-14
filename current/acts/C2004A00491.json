@@ -1,0 +1,126 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 306741,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_2/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 187095,
+            "path": "OEBPS/document.ncx",
+            "sha256": "930a9ac4a8979f3f2dcf2f3837959535c985615eca424305247071f54b3258aa"
+          },
+          {
+            "bytes": 1730,
+            "path": "OEBPS/document.opf",
+            "sha256": "b27b26d79d4d364cdab5055ec0aa0d8cb253f6243ff4c0308fd815e111c8e2de"
+          },
+          {
+            "bytes": 1427549,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c06326d9f00714da19ba61bfd3ccbba38f76a97f0e202957830278d1a732bd58"
+          },
+          {
+            "bytes": 18355,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b302978f2b708e5a8a99e357597bccf586d962764052252fa047ab9db33dc639"
+          },
+          {
+            "bytes": 6149,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "defd326afb9b1b4e8d716a6c973a8983dccd9c89e5b7ca95e177bd3a56b3018d"
+          },
+          {
+            "bytes": 6035,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "6849807ac12479488bb801a54c3e7f55964fe1d37bd68b8ea2e58acc60f57dbb"
+          },
+          {
+            "bytes": 3080,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "c66172e3ab728642e6d7989d6889adfaf2e614f15c5644aaaa61fa95b368a5f6"
+          },
+          {
+            "bytes": 29463,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "f38006a05e0610a61a8e8410bcf02e5cd28ff6cc64edd9447cdcb002f3575f12"
+          },
+          {
+            "bytes": 1644426,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "070f4d07945a5592ef50821f610c78bc0f201d116fa902795dd28c701f687d3a"
+          },
+          {
+            "bytes": 18282,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "c4b8a0ca5a6fc515f4bb4b4938bafe71db1f11aff3b0bef02137ca1e1a040014"
+          },
+          {
+            "bytes": 29411,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "410ecab6eb0a789f857742a1cb2e48f9b32a2a0f5b0b300e89dde9abfb4dca80"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a17d2ed8e3eb15c678baf926ec858f39fb938b290d7a46acb64837688a4d521c",
+        "spine": [
+          {
+            "bytes": 1427549,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c06326d9f00714da19ba61bfd3ccbba38f76a97f0e202957830278d1a732bd58"
+          },
+          {
+            "bytes": 1644426,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "070f4d07945a5592ef50821f610c78bc0f201d116fa902795dd28c701f687d3a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00541',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T22:29:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-09T13:25:46.7204053",
+        "registerId": "C2026C00541",
+        "retrospectiveStart": "2026-11-27T00:00:00",
+        "sizeInBytes": 306741,
+        "start": "2026-11-27T00:00:00",
+        "titleId": "C2004A00491",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "A New Tax System (Family Assistance) (Administration) Act 1999",
+    "registerId": "C2026C00541",
+    "registeredAt": "2026-12-09T13:25:46.7204053",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-11-27T00:00:00",
+    "start": "2026-11-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00491"
+  }
+}

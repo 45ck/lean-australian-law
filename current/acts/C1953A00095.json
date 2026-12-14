@@ -1,0 +1,153 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 268046,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png",
+          "OEBPS/document_1/image.011.png",
+          "OEBPS/document_1/image.012.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 115293,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e65c6930b98cab74b0064d48b53bb3e2918c140404f799368b394f2d5470ce59"
+          },
+          {
+            "bytes": 2164,
+            "path": "OEBPS/document.opf",
+            "sha256": "fc79245ae83fb72733a2172263862e6fdb645d2dc45df25353e9852b264b797f"
+          },
+          {
+            "bytes": 3153311,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9f7d31105f9830d12ccfd56c1440fe89ea8b95e3c596aa5e9237a4bb5c98b04f"
+          },
+          {
+            "bytes": 18764,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c4d7ce64ca29fc54aa5b776556e5b2e3146de3859125907e2a459f397773c87c"
+          },
+          {
+            "bytes": 1257,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "0ea9d4f0ede47606cc55fdc91e5867c69b8292ba782e3385fc80219199593a46"
+          },
+          {
+            "bytes": 1323,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "64726e1465aea5df8bc10b0606df843eb3370ab435ce4427b8d90a7ff439d509"
+          },
+          {
+            "bytes": 3000,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "426fd1248f31e2e0908eedcdecf322893909129572cd6de8dd0653aed6689688"
+          },
+          {
+            "bytes": 1341,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "929f229b81c916fd594cf65dd4426b4e59f53fca7048072232bb893367a8475e"
+          },
+          {
+            "bytes": 1961,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "df3324bd76d919fddc8babd1d1c4ea924932f8c9392cc47aaeeed1812f2174c2"
+          },
+          {
+            "bytes": 1315,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "2a385e989d7c76daaae96dc3123b0ee519d2e911dc2da8e7f4aaeb4ca588cb95"
+          },
+          {
+            "bytes": 2017,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "c3fff75dfbde3124caf54193ac9b83f0cbfe6f5a4c4e904e490be3560808da87"
+          },
+          {
+            "bytes": 862,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "d59281e1ea961491943666120d1ca3057bc8ea95b97ae43cf2c4a677914be301"
+          },
+          {
+            "bytes": 1059,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "870e5043557ed9c7e4a919aac73f95941969777ac78bc45286ebc98251032bd8"
+          },
+          {
+            "bytes": 947,
+            "path": "OEBPS/document_1/image.011.png",
+            "sha256": "c09a1ced0eef8401d3b207f8e91a0fe082c8ef45829e21c0cc730778bc07d81e"
+          },
+          {
+            "bytes": 1354,
+            "path": "OEBPS/document_1/image.012.png",
+            "sha256": "0b801708af38a2bf5fa5a310cb15ccbdbed6a11ed99dca4816956532f2b3f012"
+          },
+          {
+            "bytes": 29184,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "24ea0afa5e0adacad0a5cb820e6499e5e6a5d975a8ac715220b3632c4a2c6fbe"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9912cce972aaa09bc52205d2697da499eb31ced677d1203b2e40344bcd6c1bc4",
+        "spine": [
+          {
+            "bytes": 3153311,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "9f7d31105f9830d12ccfd56c1440fe89ea8b95e3c596aa5e9237a4bb5c98b04f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00540',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:33+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-14T09:08:53.2713031",
+        "registerId": "C2026C00540",
+        "retrospectiveStart": "2026-12-03T00:00:00",
+        "sizeInBytes": 268046,
+        "start": "2026-12-03T00:00:00",
+        "titleId": "C1953A00095",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "National Health Act 1953",
+    "registerId": "C2026C00540",
+    "registeredAt": "2026-12-14T09:08:53.2713031",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-03T00:00:00",
+    "start": "2026-12-03T00:00:00",
+    "status": "InForce",
+    "titleId": "C1953A00095"
+  }
+}

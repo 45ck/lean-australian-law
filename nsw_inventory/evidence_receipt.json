@@ -1,0 +1,20 @@
+{
+  "direct_inputs": {
+    "d2026-31": {
+      "bytes": 72669,
+      "sha256": "c100607e9c1ab73b0dd073b2e42914918c1ead271d5bc1bda757c921852b249d",
+      "url": "https://www.parliament.nsw.gov.au/_design/rest-assets/funnelback/listing-pages-fb-default-f.yearyears?collection=pon1~sp-committees-portal&f.Year%7CyearsFilterKey=2026&profile=instruments-disallowable&userkeys=5&start_rank=31"
+    },
+    "impounding.html": {
+      "bytes": 92359,
+      "sha256": "76df0e2a4b8eb804ed459c790ff37266baba77f43936ea125bfd97eed2ca6710",
+      "url": "https://www.olg.nsw.gov.au/public/laws-and-regulations/public-spaces-unattended-property-laws"
+    },
+    "pid.html": {
+      "bytes": 98479,
+      "sha256": "495ad330f099dc19b8215c6f99042c21bea1708a82e7132e695314f6a37257e2",
+      "url": "https://www.ombo.nsw.gov.au/about-us/news-events/news/nsw-ombudsmans-public-interest-disclosures-act-1994-annual-report-2022-23-tabled-in-parliament"
+    }
+  },
+  "evidence_sha256": "1f41594a507ac30b637329a4f12703399a54b88ca1e1659c9af58671d9299301"
+}

@@ -142,7 +142,18 @@ def lookup(data,rows,keys,edition,events,part):
     report["observations"]=[dict(event=tag,day=day,source=source,link=link)
                             for tag,day,source,link in known]
     if any(source=="NSW_title_year_only" for _,_,source,_ in known):
-        report["caution"]="Publication matched by title and year only. Check instrument identity."
+        corroborating={day for tag,day,source,_ in known if tag=="publication" and
+                       source in ("NSW_PCO_copy_FAO","NSW_asmade_copy_Law_Society")}
+        weak={day for tag,day,source,_ in known if tag=="publication" and source=="NSW_title_year_only"}
+        report["caution"]=("The title/year match is corroborated by a numbered publication copy. "
+            "The copy's mirror host is recorded with the source." if weak and weak<=corroborating else
+            "Publication matched by title and year only. Check instrument identity.")
+        from appointments.publications import identity_checked
+        crosswalk=identity_checked().get(edition.split('/')[-1])
+        if crosswalk:
+            report["identity_crosswalk"]={"source":crosswalk['url'],
+                 "finding":"Parliament links this instrument number to the title and publication week.",
+                 "limit":"The exact day remains from the earlier publication observation."}
     if record and record[1] in ("appointment","portions"):
         report["appointment_input"]="Supply an established operative appointment day. Raw proclamation dates may require adjustment."
     for tag,day,_,_ in known:

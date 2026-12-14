@@ -1,0 +1,1159 @@
+{
+  "C2004A05138": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Income Tax Assessment Act 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Financial Reporting System Reform) Act 2026",
+            "number": 61,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 41-45)",
+            "seriesType": "Act",
+            "titleId": "C2026A00061",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 41-45) of the [Treasury Laws Amendment (Financial Reporting System Reform) Act 2026](/C2026A00061)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05138"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Income Tax Assessment Act 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Strengthening Accountability for Tax Adviser Misconduct and Other Measures) Act 2026",
+            "number": 86,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 1-20), sch 6 (items 1-9), sch 7 (items 2-14)",
+            "seriesType": "Act",
+            "titleId": "C2026A00086",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 1-20), sch 6 (items 1-9), sch 7 (items 2-14) of the [Treasury Laws Amendment (Strengthening Accountability for Tax Adviser Misconduct and Other Measures) Act 2026](/C2026A00086)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Tax Reform No. 2) Act 2026",
+            "number": 71,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 3-9), sch 2 (items 1-14), sch 3 (items 1, 2), sch 4 (items 1-4)",
+            "seriesType": "Act",
+            "titleId": "C2026A00071",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 3-9), sch 2 (items 1-14), sch 3 (items 1, 2), sch 4 (items 1-4) of the [Treasury Laws Amendment (Tax Reform No. 2) Act 2026](/C2026A00071)"
+        }
+      ],
+      "registerId": "C2026C00471",
+      "registeredAt": "2026-10-20T18:34:00.7307995",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-10-01T00:00:00",
+      "start": "2026-10-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05138"
+    }
+  },
+  "C2004A05164": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Education Legislation Amendment Act 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Public Employment (Consequential and Transitional) Amendment Act 1999",
+            "number": 146,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 1 (item 399)",
+            "seriesType": "Act",
+            "titleId": "C2004A00537",
+            "year": 1999
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 1 (item 399) of the [Public Employment (Consequential and Transitional) Amendment Act 1999](/C2004A00537)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1999-12-05T00:00:00",
+      "start": "1999-12-05T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05164"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1999-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Education Legislation Amendment Act 1997",
+      "reasons": [],
+      "registerId": "C2004A05164",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-05-30T00:00:00",
+      "start": "1997-05-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05164"
+    }
+  },
+  "C2004A05169": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Contributions Tax (Consequential Amendments) Act 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Contributions and Termination Payments Taxes Legislation Amendment Act 1997",
+            "number": 191,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 5",
+            "seriesType": "Act",
+            "titleId": "C2004A05285",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 5 of the [Superannuation Contributions and Termination Payments Taxes Legislation Amendment Act 1997](/C2004A05285)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-06-05T00:00:00",
+      "start": "1997-06-05T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05169"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1997-06-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Contributions Tax (Consequential Amendments) Act 1997",
+      "reasons": [],
+      "registerId": "C2004A05169",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-06-05T00:00:00",
+      "start": "1997-06-05T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05169"
+    }
+  },
+  "C2004A05288": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Wheat Marketing Amendment Act 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Wheat Marketing Legislation Amendment Act 1998",
+            "number": 103,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 1 (item 22, 23)",
+            "seriesType": "Act",
+            "titleId": "C2004A00360",
+            "year": 1998
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 1 (item 22, 23) of the [Wheat Marketing Legislation Amendment Act 1998](/C2004A00360)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-08-26T00:00:00",
+      "start": "1998-08-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05288"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1998-08-26T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Wheat Marketing Amendment Act 1997",
+      "reasons": [],
+      "registerId": "C2004A05288",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-12-08T00:00:00",
+      "start": "1997-12-08T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05288"
+    }
+  },
+  "C2008A00092": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "First Home Saver Accounts (Further Provisions) Amendment Act 2008",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 2010",
+            "number": 8,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (item 13)",
+            "seriesType": "Act",
+            "titleId": "C2010A00008",
+            "year": 2010
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (item 13) of the [Statute Law Revision Act 2010](/C2010A00008)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2008-09-30T00:00:00",
+      "start": "2008-09-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2008A00092"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2008-09-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "First Home Saver Accounts (Further Provisions) Amendment Act 2008",
+      "reasons": [],
+      "registerId": "C2008A00092",
+      "registeredAt": "2008-10-13T08:18:23",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2008-09-30T00:00:00",
+      "start": "2008-09-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2008A00092"
+    }
+  },
+  "C2014G00119": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Autonomous Sanctions (Export Sanctioned Goods - Syria) Specification 2012",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Autonomous Sanctions Legislation Amendment and Repeal (2025 Measures No.1) Instrument 2025",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-12)",
+            "seriesType": null,
+            "titleId": "F2025L01370",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-12) of the [Autonomous Sanctions Legislation Amendment and Repeal (2025 Measures No.1) Instrument 2025](/F2025L01370)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-11-12T00:00:00",
+      "start": "2025-11-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2014G00119"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2025-11-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Autonomous Sanctions (Export Sanctioned Goods - Syria) Specification 2012",
+      "reasons": [],
+      "registerId": "C2014G00119",
+      "registeredAt": "2014-01-23T16:32:45.8470000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2014-01-23T00:00:00",
+      "start": "2014-01-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2014G00119"
+    }
+  },
+  "C2021A00076": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Online Safety Act 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Online Safety Amendment (Digital Duty of Care) Act 2026",
+            "number": 117,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-24, 26-91), sch 4 (item 1)",
+            "seriesType": "Act",
+            "titleId": "C2026A00117",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-24, 26-91), sch 4 (item 1) of the [Online Safety Amendment (Digital Duty of Care) Act 2026](/C2026A00117)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-03T00:00:00",
+      "start": "2026-12-03T00:00:00",
+      "status": "InForce",
+      "titleId": "C2021A00076"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-03T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Online Safety Act 2021",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Act 2026",
+            "number": 83,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-5), sch 2 (items 1-3)",
+            "seriesType": "Act",
+            "titleId": "C2026A00083",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-5), sch 2 (items 1-3) of the [Online Safety Amendment (Strengthening Enforcement for the Social Media Minimum Age) Act 2026](/C2026A00083)"
+        }
+      ],
+      "registerId": "C2026C00396",
+      "registeredAt": "2026-09-14T11:12:27.9886377",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-09-12T00:00:00",
+      "start": "2026-09-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2021A00076"
+    }
+  },
+  "F1996B00580": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Industry (Supervision) Regulations 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (The Survivors Law) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 8-17)",
+            "seriesType": null,
+            "titleId": "F2026L01675",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 8-17) of the [Treasury Laws Amendment (The Survivors Law) Regulations 2026](/F2026L01675)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-05T00:00:00",
+      "start": "2026-12-05T00:00:00",
+      "status": "InForce",
+      "titleId": "F1996B00580"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Industry (Supervision) Regulations 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Payday Superannuation) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 38-42)",
+            "seriesType": null,
+            "titleId": "F2026L00133",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 38-42) of the [Treasury Laws Amendment (Payday Superannuation) Regulations 2026](/F2026L00133)"
+        }
+      ],
+      "registerId": "F2026C00541",
+      "registeredAt": "2026-07-01T16:54:01.6276362",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-07-01T00:00:00",
+      "start": "2026-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F1996B00580"
+    }
+  },
+  "F1996B01420": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Competition and Consumer Regulations 2010",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Competition and Consumer Amendment (Service of Documents) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1, 2)",
+            "seriesType": null,
+            "titleId": "F2026L01672",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1, 2) of the [Competition and Consumer Amendment (Service of Documents) Regulations 2026](/F2026L01672)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-05T00:00:00",
+      "start": "2026-12-05T00:00:00",
+      "status": "InForce",
+      "titleId": "F1996B01420"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Competition and Consumer Regulations 2010",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Professional Standards Schemes) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (item 2)",
+            "seriesType": null,
+            "titleId": "F2026L01038",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (item 2) of the [Treasury Laws Amendment (Professional Standards Schemes) Regulations 2026](/F2026L01038)"
+        }
+      ],
+      "registerId": "F2026C00856",
+      "registeredAt": "2026-09-07T17:29:10.9420837",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-09-01T00:00:00",
+      "start": "2026-09-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F1996B01420"
+    }
+  },
+  "F1996B03551": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration Regulations 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Amendment (Bridging Visa Reform) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-4)",
+            "seriesType": null,
+            "titleId": "F2026L01690",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-4) of the [Migration Amendment (Bridging Visa Reform) Regulations 2026](/F2026L01690)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-05T00:00:00",
+      "start": "2026-12-05T00:00:00",
+      "status": "InForce",
+      "titleId": "F1996B03551"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-05T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration Regulations 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Amendment (Ballots for Second and Third Working Holiday Maker Applications and Other Measures) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-32), sch 2 (items 1-6), sch 3 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01609",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-32), sch 2 (items 1-6), sch 3 (item 1) of the [Migration Amendment (Ballots for Second and Third Working Holiday Maker Applications and Other Measures) Regulations 2026](/F2026L01609)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-18)",
+            "seriesType": null,
+            "titleId": "F2026L01607",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-18) of the [Migration Amendment (Onshore Application Charge and Other Measures) Regulations 2026](/F2026L01607)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Amendment (Preventing Further Stay for Visitor Visas) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-6)",
+            "seriesType": null,
+            "titleId": "F2026L01503",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-6) of the [Migration Amendment (Preventing Further Stay for Visitor Visas) Regulations 2026](/F2026L01503)"
+        }
+      ],
+      "registerId": "F2026C01289",
+      "registeredAt": "2026-12-10T14:17:21.8244149",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-28T00:00:00",
+      "start": "2026-11-28T00:00:00",
+      "status": "InForce",
+      "titleId": "F1996B03551"
+    }
+  },
+  "F2001B00274": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Corporations Regulations 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Corporations Amendment (Proprietary Company Thresholds) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-3), sch 2 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01670",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-3), sch 2 (item 1) of the [Corporations Amendment (Proprietary Company Thresholds) Regulations 2026](/F2026L01670)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-08T00:00:00",
+      "start": "2026-12-08T00:00:00",
+      "status": "InForce",
+      "titleId": "F2001B00274"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Corporations Regulations 2001",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Treasury Laws Amendment (Professional Standards Schemes) Regulations 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (item 3)",
+            "seriesType": null,
+            "titleId": "F2026L01038",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (item 3) of the [Treasury Laws Amendment (Professional Standards Schemes) Regulations 2026](/F2026L01038)"
+        }
+      ],
+      "registerId": "F2026C00854",
+      "registeredAt": "2026-09-07T10:09:58.2578735",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-09-01T00:00:00",
+      "start": "2026-09-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2001B00274"
+    }
+  },
+  "F2004B00343": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-03-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "High Court Rules 2004",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "High Court Amendment (Fees and Other Measures) Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 1-17)",
+            "seriesType": null,
+            "titleId": "F2026L01701",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 1-17) of the [High Court Amendment (Fees and Other Measures) Rules 2026](/F2026L01701)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-08T00:00:00",
+      "start": "2026-12-08T00:00:00",
+      "status": "InForce",
+      "titleId": "F2004B00343"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-08T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "High Court Rules 2004",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "High Court Amendment (Fees) Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L00102",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [High Court Amendment (Fees) Rules 2026](/F2026L00102)"
+        }
+      ],
+      "registerId": "F2026C00188",
+      "registeredAt": "2026-03-05T16:11:07.9801359",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-03-01T00:00:00",
+      "start": "2026-03-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2004B00343"
+    }
+  },
+  "F2005B00615": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Inverell (Radio) - June 1998",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Inverell (Radio) - Variation - September 2004",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00688",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Inverell (Radio) - Variation - September 2004](/F2005B00688)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2004-09-09T00:00:00",
+      "start": "2004-09-09T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00615"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2004-09-09T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Inverell (Radio) - June 1998",
+      "reasons": [],
+      "registerId": "F2005B00615",
+      "registeredAt": "2005-03-17T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-06-25T00:00:00",
+      "start": "1998-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00615"
+    }
+  },
+  "F2005B00631": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Community Radio Licence Area Plan - Tenterfield (Radio) - December 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Community Radio Licence Area Plan - Tenterfield (Radio) - Variation - November 1998",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00721",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Community Radio Licence Area Plan - Tenterfield (Radio) - Variation - November 1998](/F2005B00721)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-11-26T00:00:00",
+      "start": "1998-11-26T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00631"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1998-11-26T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Community Radio Licence Area Plan - Tenterfield (Radio) - December 1996",
+      "reasons": [],
+      "registerId": "F2005B00631",
+      "registeredAt": "2005-04-27T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-12-10T00:00:00",
+      "start": "1996-12-10T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00631"
+    }
+  },
+  "F2005B00681": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Community Radio Licence Area Plan - Bordertown (Radio) - August 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Community Radio Licence Area Plan - Bordertown (Radio) - Variation - December 2001",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00684",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Community Radio Licence Area Plan - Bordertown (Radio) - Variation - December 2001](/F2005B00684)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2001-12-06T00:00:00",
+      "start": "2001-12-06T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00681"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2001-12-06T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Community Radio Licence Area Plan - Bordertown (Radio) - August 1996",
+      "reasons": [],
+      "registerId": "F2005B00681",
+      "registeredAt": "2005-04-13T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-08-27T00:00:00",
+      "start": "1996-08-27T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00681"
+    }
+  },
+  "F2005B00691": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Community and Open Narrowcasting Radio Licence Area Plan - Ceduna (Radio) - July 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Community and Open Narrowcasting Radio Licence Area Plan - Ceduna (Radio) - Variation - April 1998",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00692",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Community and Open Narrowcasting Radio Licence Area Plan - Ceduna (Radio) - Variation - April 1998](/F2005B00692)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-04-30T00:00:00",
+      "start": "1998-04-30T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00691"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1998-04-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Community and Open Narrowcasting Radio Licence Area Plan - Ceduna (Radio) - July 1996",
+      "reasons": [],
+      "registerId": "F2005B00691",
+      "registeredAt": "2005-03-14T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-07-19T00:00:00",
+      "start": "1996-07-19T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00691"
+    }
+  },
+  "F2005B00773": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Ballarat (Radio) - August 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Ballarat (Radio) - Variation - September 1997",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00774",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Ballarat (Radio) - Variation - September 1997](/F2005B00774)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-09-12T00:00:00",
+      "start": "1997-09-12T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00773"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1997-09-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Ballarat (Radio) - August 1997",
+      "reasons": [],
+      "registerId": "F2005B00773",
+      "registeredAt": "2005-03-07T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-08-08T00:00:00",
+      "start": "1997-08-08T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00773"
+    }
+  },
+  "F2005B00931": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Nambour Radio - December 2000",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Nambour Radio - Variation - November 2001",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00935",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Nambour Radio - Variation - November 2001](/F2005B00935)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2001-11-22T00:00:00",
+      "start": "2001-11-22T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00931"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2001-11-22T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Nambour Radio - December 2000",
+      "reasons": [],
+      "registerId": "F2005B00931",
+      "registeredAt": "2005-03-11T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2000-12-21T00:00:00",
+      "start": "2000-12-21T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B00931"
+    }
+  },
+  "F2005B01133": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Parkes (Radio) - May 1997",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Parkes (Radio) - Variation - October 2002",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B00732",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Parkes (Radio) - Variation - October 2002](/F2005B00732)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2002-10-24T00:00:00",
+      "start": "2002-10-24T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01133"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2002-10-24T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Parkes (Radio) - May 1997",
+      "reasons": [],
+      "registerId": "F2005B01133",
+      "registeredAt": "2005-04-13T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-05-14T00:00:00",
+      "start": "1997-05-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01133"
+    }
+  },
+  "F2005B01220": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Licence Area Plan - Katanning (Radio) - October 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Licence Area Plan - Katanning (Radio) - Variation - June 1998",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "whole",
+            "seriesType": null,
+            "titleId": "F2005B01221",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "whole of the [Licence Area Plan - Katanning (Radio) - Variation - June 1998](/F2005B01221)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-06-25T00:00:00",
+      "start": "1998-06-25T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01220"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1998-06-25T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Licence Area Plan - Katanning (Radio) - October 1996",
+      "reasons": [],
+      "registerId": "F2005B01220",
+      "registeredAt": "2005-04-20T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-10-04T00:00:00",
+      "start": "1996-10-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2005B01220"
+    }
+  }
+}

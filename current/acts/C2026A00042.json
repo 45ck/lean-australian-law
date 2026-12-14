@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 99763,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 67710,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d9e2640a4899b6af2e7441b51d781b84aa69ffa53450513acab567b8e85922fb"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "77a4002fbe5145f211004e30ae176bc7aee129c43f48f89894848a86050f64a7"
+          },
+          {
+            "bytes": 589064,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6189955737993ee763a9e047e056d3f85121cf2d7005c42da7bc0c25200aa83e"
+          },
+          {
+            "bytes": 17234,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "34fb546a3b933fbec6531a2cfcfdb2388ac0d3d1d1bed42bc55750c9f075d3a3"
+          },
+          {
+            "bytes": 17946,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "59d93e2e2c59bbacf8ee0e733357510e2e65f7a15f50af881bc84c0fc51a7b29"
+          },
+          {
+            "bytes": 29292,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "b702470741aac15b7ba282aa52a98b0fcffba00b2594da78663c24441e920040"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5cf5d6e271c395a029446e24af4e1f07b239e13e94f781c6201741e7c0c61d32",
+        "spine": [
+          {
+            "bytes": 589064,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "6189955737993ee763a9e047e056d3f85121cf2d7005c42da7bc0c25200aa83e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00042',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:07:41+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-10-27T16:12:46.3678372",
+        "registerId": "C2026A00042",
+        "retrospectiveStart": "2026-04-08T00:00:00",
+        "sizeInBytes": 99763,
+        "start": "2026-04-08T00:00:00",
+        "titleId": "C2026A00042",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "High Seas Biodiversity Act 2026",
+    "registerId": "C2026A00042",
+    "registeredAt": "2026-04-09T14:50:51.5600087",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-08T00:00:00",
+    "start": "2026-04-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00042"
+  }
+}

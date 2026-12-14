@@ -1,0 +1,985 @@
+python3 -m unittest discover -s nsw -v
+test_citations (test_references.ReferenceTests.test_citations) ... ok
+test_date_fence (test_references.ReferenceTests.test_date_fence) ... ok
+test_no_local_fallback_for_missing_commonwealth_target (test_references.ReferenceTests.test_no_local_fallback_for_missing_commonwealth_target) ... ok
+test_partial_match_rejected (test_references.ReferenceTests.test_partial_match_rejected) ... ok
+test_replay_synthetic_layout (test_references.ReferenceTests.test_replay_synthetic_layout) ... ok
+test_wrong_act_with_same_section_is_unknown (test_references.ReferenceTests.test_wrong_act_with_same_section_is_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+python3 -m unittest discover -s tests -v
+test_admitted (test_audit.AuditTest.test_admitted) ... ok
+test_allowlist (test_audit.AuditTest.test_allowlist) ... ok
+test_missing (test_audit.AuditTest.test_missing) ... ok
+test_bad_date (test_models.Tests.test_bad_date) ... ok
+test_duplicate_id_rejected (test_models.Tests.test_duplicate_id_rejected) ... ok
+test_history (test_models.Tests.test_history) ... ok
+test_isolate_transitions (test_models.Tests.test_isolate_transitions) ... ok
+test_missing_is_unknown (test_models.Tests.test_missing_is_unknown) ... ok
+test_ordering_and_equality (test_models.Tests.test_ordering_and_equality) ... ok
+test_pair_precision (test_models.Tests.test_pair_precision) ... ok
+test_reused_number_is_distinct (test_models.Tests.test_reused_number_is_distinct) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK
+python3 -m unittest discover -s corpus -v
+test_bad_pointer_or_missing_unit (test_replay.ReferenceReplay.test_bad_pointer_or_missing_unit) ... ok
+test_inactive_unit_and_empty_path (test_replay.ReferenceReplay.test_inactive_unit_and_empty_path) ... ok
+test_inactive_unit_excluded_from_live_summary (test_replay.ReferenceReplay.test_inactive_unit_excluded_from_live_summary) ... ok
+test_malformed_records_do_not_disappear (test_replay.ReferenceReplay.test_malformed_records_do_not_disappear) ... ok
+test_positions_against_enumerated_places (test_replay.ReferenceReplay.test_positions_against_enumerated_places) ... ok
+test_reference_list (test_replay.ReferenceReplay.test_reference_list) ... ok
+test_repealed_target_at_exact_position (test_replay.ReferenceReplay.test_repealed_target_at_exact_position) ... ok
+test_section_escaping_and_unknown_encodings (test_replay.ReferenceReplay.test_section_escaping_and_unknown_encodings) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+python3 mutations.py
+test_history: rejected mutant, passed original
+test_reused_number_is_distinct: rejected mutant, passed original
+test_no_local_fallback_for_missing_commonwealth_target: rejected mutant, passed original
+test_isolate_transitions: rejected mutant, passed original
+test_repealed_target_at_exact_position: rejected mutant, passed original
+python3 compare.py --check
+{
+  "australia-lean": {
+    "distinct_pairs": 140,
+    "excluded": {
+      "other_basis": 17,
+      "outside_act_section_pair": 231
+    },
+    "input_rows": 404,
+    "selected_rows": 156
+  },
+  "classes": {
+    "different_designators": 12,
+    "multiple_rows": 15,
+    "path_unparsed": 19,
+    "same_designators": 59
+  },
+  "lean-aus-law": {
+    "distinct_pairs": 1007,
+    "excluded": {
+      "other_context": 3973,
+      "other_family": 2099,
+      "outside_act_section_pair": 5195
+    },
+    "input_rows": 12654,
+    "selected_rows": 1387
+  },
+  "left_only_pairs": 902,
+  "one_to_one": 90,
+  "revisions": {
+    "australia-lean": "82e5af1d5fd1c55c742222e23c77df9c91d45eeb",
+    "lean-aus-law": "d203d72efe5a38d7e363e1699e230690b8cf1ee3"
+  },
+  "right_only_pairs": 35,
+  "shared_section_pairs": 105
+}
+lake build
+Build completed successfully (39 jobs).
+python3 axiom_check.py
+{
+  "AuLaw.Act.C1901A00002.Refs0.refs_ok": [],
+  "LexAustralis.both_required": [
+    "propext"
+  ],
+  "LexAustralis.commonwealth_count": [],
+  "LexAustralis.commonwealth_references": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "LexAustralis.federal_later": [
+    "propext"
+  ],
+  "LexAustralis.has_started_iff": [
+    "Quot.sound",
+    "propext"
+  ],
+  "LexAustralis.historical_citations": [
+    "propext"
+  ],
+  "LexAustralis.historical_count": [],
+  "LexAustralis.missing_commonwealth": [
+    "propext"
+  ],
+  "LexAustralis.original_history": [
+    "propext"
+  ],
+  "LexAustralis.replacement_excluded": [
+    "propext"
+  ],
+  "LexAustralis.status_examples": []
+}
+python3 crosscheck.py
+Lean and Python agree on 61 rows
+python3 -m unittest discover -s inventory -v
+test_as_made (test_check.Inventory.test_as_made) ... ok
+test_classification (test_check.Inventory.test_classification) ... ok
+test_date_disagreement (test_check.Inventory.test_date_disagreement) ... ok
+test_heading_candidates_exclude_running_prose (test_check.Inventory.test_heading_candidates_exclude_running_prose) ... ok
+test_truncated_page (test_check.Inventory.test_truncated_page) ... ok
+test_version_url_mismatch (test_check.Inventory.test_version_url_mismatch) ... ok
+test_bad_slice (test_full.Metadata.test_bad_slice) ... ok
+test_duplicates_and_disagreement (test_full.Metadata.test_duplicates_and_disagreement) ... ok
+test_locked_counts (test_full.Metadata.test_locked_counts) ... ok
+test_missing_publisher_id (test_full.Metadata.test_missing_publisher_id) ... ok
+test_typing_and_scope (test_full.Metadata.test_typing_and_scope) ... ok
+test_dated_locator_with_missing_pdf_date (test_full.MirrorText.test_dated_locator_with_missing_pdf_date) ... ok
+test_mirror_only_is_not_confirmation (test_full.MirrorText.test_mirror_only_is_not_confirmation) ... ok
+test_missing_text_or_version (test_full.MirrorText.test_missing_text_or_version) ... ok
+test_text_drift (test_full.MirrorText.test_text_drift) ... ok
+test_exact_inventory (test_snapshot.Snapshot.test_exact_inventory) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.007s
+
+OK
+python3 -m unittest discover -s authority -v
+test_all_partial_assignments (test_benchmark.AuthorityTests.test_all_partial_assignments) ... ok
+test_citation_not_automatic_endorsement (test_benchmark.AuthorityTests.test_citation_not_automatic_endorsement) ... ok
+test_cutoff_no_future_facts (test_benchmark.AuthorityTests.test_cutoff_no_future_facts) ... ok
+test_duncan_question_not_answered_is_not_rejection (test_benchmark.AuthorityTests.test_duncan_question_not_answered_is_not_rejection) ... ok
+test_exclude_context_only_authority (test_benchmark.AuthorityTests.test_exclude_context_only_authority) ... ok
+test_field_requires_overlap (test_benchmark.AuthorityTests.test_field_requires_overlap) ... ok
+test_malformed_premise (test_benchmark.AuthorityTests.test_malformed_premise) ... ok
+test_no_inference_about_unpleaded_field (test_benchmark.AuthorityTests.test_no_inference_about_unpleaded_field) ... ok
+test_removal_of_exclusivity_changes_outcome (test_benchmark.AuthorityTests.test_removal_of_exclusivity_changes_outcome) ... ok
+test_replay_all_judgments (test_benchmark.AuthorityTests.test_replay_all_judgments) ... ok
+test_reverse_history_is_rejected (test_benchmark.AuthorityTests.test_reverse_history_is_rejected) ... ok
+test_same_day_companion (test_benchmark.AuthorityTests.test_same_day_companion) ... ok
+test_worthing_direct_route_needs_no_field_finding (test_benchmark.AuthorityTests.test_worthing_direct_route_needs_no_field_finding) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.006s
+
+OK
+python3 -m unittest discover -s research -v
+test_amendment_boundary (test_history.History.test_amendment_boundary) ... ok
+test_invalid_history (test_history.History.test_invalid_history) ... ok
+test_no_hindsight (test_history.History.test_no_hindsight) ... ok
+test_no_resurrection (test_history.History.test_no_resurrection) ... ok
+test_schedule_reuse (test_history.History.test_schedule_reuse) ... ok
+test_scope (test_history.History.test_scope) ... ok
+test_tampering_and_invalidation (test_history.History.test_tampering_and_invalidation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+python3 -m authority.benchmark --check
+{
+  "NSW_issues": 8,
+  "NSW_judgments": 6,
+  "citations": 11,
+  "completion_comparisons": 243,
+  "judgments": 9,
+  "replay": {
+    "inconsistent": 4,
+    "not_established": 2,
+    "not_reached": 2
+  }
+}
+python3 -m authority.control
+test_duncan_question_not_answered_is_not_rejection RED as expected. Actual not_established. Expected not_reached.
+test_duncan_question_not_answered_is_not_rejection GREEN on the original evaluator.
+python3 -m research.control
+test_no_hindsight failed with commencement_recorded and passed with no_visible_event
+test_no_resurrection failed with version_recorded and passed with repealed
+test_amendment_boundary failed with purpose-1984 and passed with purpose-2011
+lake build LexAustralis.Reasoning LexAustralis.Temporal
+Build completed successfully (3 jobs).
+python3 -m research.check
+Checked 15 declarations and 10033 output rows
+python3 -m unittest discover -s register -v
+test_external_source_rejected (test_agency.Agencies.test_external_source_rejected) ... ok
+test_pinned_scope (test_agency.Agencies.test_pinned_scope) ... ok
+test_preserve_versions_with_same_label (test_agency.Agencies.test_preserve_versions_with_same_label) ... ok
+test_two_notices_one_issue (test_agency.Agencies.test_two_notices_one_issue) ... ok
+test_changed_page (test_operations.Operations.test_changed_page) ... ok
+test_date_and_savings_are_separate (test_operations.Operations.test_date_and_savings_are_separate) ... ok
+test_inline_replacement (test_operations.Operations.test_inline_replacement) ... ok
+test_mutation_line_only (test_operations.Operations.test_mutation_line_only) ... ok
+test_snapshot (test_operations.Operations.test_snapshot) ... ok
+test_stable_coordinates (test_operations.Operations.test_stable_coordinates) ... ok
+test_linked_edition_counts (test_recent.PassedBills.test_linked_edition_counts) ... ok
+test_preserve_second_print (test_recent.PassedBills.test_preserve_second_print) ... ok
+test_stage (test_recent.PassedBills.test_stage) ... ok
+test_truncated_pdf (test_recent.PassedBills.test_truncated_pdf) ... ok
+test_wrong_document (test_recent.PassedBills.test_wrong_document) ... ok
+test_assent_is_an_event (test_reconcile.Register.test_assent_is_an_event) ... ok
+test_changed_menu (test_reconcile.Register.test_changed_menu) ... ok
+test_gazette_is_not_an_act (test_reconcile.Register.test_gazette_is_not_an_act) ... ok
+test_pinned_inventory (test_reconcile.Register.test_pinned_inventory) ... ok
+test_truncated_assent_list (test_reconcile.Register.test_truncated_assent_list) ... ok
+test_unrecognised_type (test_reconcile.Register.test_unrecognised_type) ... ok
+test_local_tables (test_reconcile.Tables.test_local_tables) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.019s
+
+OK
+python3 -m unittest dates.test_recover amendments.test_reconstruct whole.test_library whole.test_supplement whole.test_locate amendments.new_south_wales.test_replay -v
+test_ambiguous_missing_invalid (dates.test_recover.EvidenceTests.test_ambiguous_missing_invalid) ... ok
+test_collection_is_not_publication (dates.test_recover.EvidenceTests.test_collection_is_not_publication) ... ok
+test_deeming_requires_specific_parent (dates.test_recover.EvidenceTests.test_deeming_requires_specific_parent) ... ok
+test_repeated_stamp (dates.test_recover.EvidenceTests.test_repeated_stamp) ... ok
+test_snapshot_and_change (dates.test_recover.EvidenceTests.test_snapshot_and_change) ... ok
+test_wrong_location_or_cohort (dates.test_recover.EvidenceTests.test_wrong_location_or_cohort) ... ok
+test_damaged_patch (amendments.test_reconstruct.Reconstruction.test_damaged_patch) ... ok
+test_lifecycle (amendments.test_reconstruct.Reconstruction.test_lifecycle) ... ok
+test_receipt_chain (amendments.test_reconstruct.Reconstruction.test_receipt_chain) ... ok
+test_reject_ambiguous_anchor (amendments.test_reconstruct.Reconstruction.test_reject_ambiguous_anchor) ... ok
+test_wrong_edition (amendments.test_reconstruct.Reconstruction.test_wrong_edition) ... ok
+test_bad_body_cannot_publish_manifest (whole.test_library.LibraryTests.test_bad_body_cannot_publish_manifest) ... ok
+test_changed_body_rejected (whole.test_library.LibraryTests.test_changed_body_rejected) ... ok
+test_changed_index_rejected (whole.test_library.LibraryTests.test_changed_index_rejected) ... ok
+test_identity_and_length (whole.test_library.LibraryTests.test_identity_and_length) ... ok
+test_literal_escaping (whole.test_library.LibraryTests.test_literal_escaping) ... ok
+test_module_budget_members_and_hashes (whole.test_library.LibraryTests.test_module_budget_members_and_hashes) ... ok
+test_reverse_access_and_repeat (whole.test_library.LibraryTests.test_reverse_access_and_repeat) ... ok
+test_zero_exit_requires_receipt_and_exact_bytes (whole.test_library.LibraryTests.test_zero_exit_requires_receipt_and_exact_bytes) ... ok
+test_excluded_inputs (whole.test_library.PackTests.test_excluded_inputs) ... ok
+test_input_digest_and_size (whole.test_library.PackTests.test_input_digest_and_size) ... ok
+test_records_are_typed_and_unique (whole.test_library.PackTests.test_records_are_typed_and_unique) ... ok
+test_extract_and_heading (whole.test_supplement.SourceChecks.test_extract_and_heading) ... ok
+test_stage (whole.test_supplement.SourceChecks.test_stage) ... ok
+test_substituted_pdf (whole.test_supplement.SourceChecks.test_substituted_pdf) ... ok
+test_utf8_offsets (whole.test_locate.Locations.test_utf8_offsets) ... ok
+test_word_boundaries (whole.test_locate.Locations.test_word_boundaries) ... ok
+test_duplicate_price (amendments.new_south_wales.test_replay.BoardTests.test_duplicate_price) ... ok
+test_numbering_is_unresolved (amendments.new_south_wales.test_replay.BoardTests.test_numbering_is_unresolved) ... ok
+test_receipts (amendments.new_south_wales.test_replay.BoardTests.test_receipts) ... ok
+test_stale_or_ambiguous (amendments.new_south_wales.test_replay.BoardTests.test_stale_or_ambiguous) ... ok
+test_wrong_result (amendments.new_south_wales.test_replay.BoardTests.test_wrong_result) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.050s
+
+OK
+python3 -m dates.recover
+{
+  "events": {
+    "assent": 3,
+    "deemed_publication_for_subordinate_legislation_act_s10": 1,
+    "gazette_publication": 7,
+    "legislation_website_publication": 59
+  },
+  "official_comparisons": 70,
+  "unassigned_version_dates": 70
+}
+python3 -m dates.test_recover
+test_collection_is_not_publication rejected the collector date and accepted the labelled publication date
+python3 -m amendments.control
+test_wrong_edition failed on omitted check and passed on original
+test_damaged_patch failed on omitted check and passed on original
+python3 register/reconcile.py
+{
+  "both": {
+    "act": 848,
+    "epi": 193,
+    "sl": 599
+  },
+  "historical": {
+    "act": 1418,
+    "epi": 196,
+    "sl": 602
+  },
+  "historical_only": {
+    "act": 570,
+    "epi": 3,
+    "sl": 3
+  },
+  "parliamentary_assents_by_act_year": {
+    "2024": {
+      "also_in_historical": 11,
+      "also_in_twin": 11,
+      "assented": 96,
+      "twin_only": []
+    },
+    "2025": {
+      "also_in_historical": 2,
+      "also_in_twin": 14,
+      "assented": 86,
+      "twin_only": []
+    },
+    "2026": {
+      "also_in_historical": 0,
+      "also_in_twin": 12,
+      "assented": 76,
+      "twin_only": []
+    }
+  },
+  "twin": {
+    "act": 904,
+    "epi": 195,
+    "sl": 793
+  },
+  "twin_only": {
+    "act": 56,
+    "epi": 2,
+    "sl": 194
+  }
+}
+
+lake build LexAustralis.Transitions LexAustralis.Catalogue LexAustralis.Observations LexAustralis.Admission LexAustralis.Supplement LexAustralis.TextEdit
+Build completed successfully (17 jobs).
+lake env lean Books.lean
+lake env lean NSWSources.lean
+python3 -m transitions.admission
+6 declarations checked, 969 admission rule outputs agreed
+python3 -m amendments.lean_check
+4 declarations checked {'synthetic': 33}
+python3 -m transitions.replay
+14 declarations checked, 1842 outputs agreed
+python3 -m dates.census
+3 declarations checked, 2689 exact NSW records agreed
+lake build LexAustralis.Catalogue LexAustralis.Start
+Build completed successfully (13 jobs).
+lake env lean ObjectCheck.lean
+python3 -m unittest starts.test_start whole.test_objects chronology.test_replay editions.test_check -v
+test_archive (starts.test_start.Recognition.test_archive) ... ok
+test_contents_and_offsets (starts.test_start.Recognition.test_contents_and_offsets) ... ok
+test_correct_source_kind (starts.test_start.Recognition.test_correct_source_kind) ... ok
+test_invalid_date (starts.test_start.Recognition.test_invalid_date) ... ok
+test_missing_evidence (starts.test_start.Recognition.test_missing_evidence) ... ok
+test_publication_duty_survives (starts.test_start.Recognition.test_publication_duty_survives) ... ok
+test_qualified_clause_is_not_absolute (starts.test_start.Recognition.test_qualified_clause_is_not_absolute) ... ok
+test_reject_duplicate (starts.test_start.Recognition.test_reject_duplicate) ... ok
+test_table_column_integrity (starts.test_start.Recognition.test_table_column_integrity) ... ok
+test_missing_object (whole.test_objects.ObjectPlan.test_missing_object) ... ok
+test_source_mismatch (whole.test_objects.ObjectPlan.test_source_mismatch) ... ok
+test_untrusted_manifest (whole.test_objects.ObjectPlan.test_untrusted_manifest) ... ok
+test_wrong_name (whole.test_objects.ObjectPlan.test_wrong_name) ... ok
+test_partial_bytes_discarded (whole.test_objects.Retry.test_partial_bytes_discarded) ... Retrying killed batch in smaller groups 3 1
+Retrying killed batch in smaller groups 2 1
+ok
+test_completion_count (chronology.test_replay.Chronology.test_completion_count) ... ok
+test_disjoint_notice (chronology.test_replay.Chronology.test_disjoint_notice) ... ok
+test_duplicate_rule (chronology.test_replay.Chronology.test_duplicate_rule) ... ok
+test_duplicated_label (chronology.test_replay.Chronology.test_duplicated_label) ... ok
+test_ledger_agrees (chronology.test_replay.Chronology.test_ledger_agrees) ... ok
+test_only_label_removed (chronology.test_replay.Chronology.test_only_label_removed) ... ok
+test_publication_conflict (chronology.test_replay.Chronology.test_publication_conflict) ... ok
+test_repeated_amount (chronology.test_replay.Chronology.test_repeated_amount) ... ok
+test_spaces_are_visible (chronology.test_replay.Chronology.test_spaces_are_visible) ... ok
+test_stale_target (chronology.test_replay.Chronology.test_stale_target) ... ok
+test_different_plan_day (editions.test_check.Editions.test_different_plan_day) ... ok
+test_no_compilation_substitution (editions.test_check.Editions.test_no_compilation_substitution) ... ok
+test_no_uncorroborated_ocr (editions.test_check.Editions.test_no_uncorroborated_ocr) ... ok
+test_proclamation_open (editions.test_check.Editions.test_proclamation_open) ... ok
+test_repeated_heading (editions.test_check.Editions.test_repeated_heading) ... ok
+test_wrong_publication_basis (editions.test_check.Editions.test_wrong_publication_basis) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.089s
+
+OK
+python3 -m unittest discover -s statewide -v
+test_duplicate_uid (test_statewide.Index.test_duplicate_uid) ... ok
+test_malformed_target (test_statewide.Index.test_malformed_target) ... ok
+test_omitted_page (test_statewide.Index.test_omitted_page) ... ok
+test_status (test_statewide.Index.test_status) ... ok
+test_valid_target (test_statewide.Index.test_valid_target) ... ok
+test_ambiguous_headings (test_statewide.Reports.test_ambiguous_headings) ... ok
+test_missing_report (test_statewide.Reports.test_missing_report) ... ok
+test_page_changes (test_statewide.Reports.test_page_changes) ... ok
+test_report_dates (test_statewide.Reports.test_report_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK
+python3 -m editions.check
+{'originals': 49, 'anchors': 147, 'with_clause': 64, 'clauses': 75, 'external': 71, 'corrected_records': 35, 'with_external': 50, 'inputs': 70}
+python3 statewide/parliament.py
+{"added": 563, "as_made_ids": 733, "chamber_disallowed_labels": 6, "cohorts": {"-": 78, "2023": 185, "2024": 227, "2025": 316, "2026": 241}, "dated_with_pending": ["gazette-2025-524"], "disallowed_rows": ["sl-2023-0603", "sl-2025-0474", "gazette-2025-291", "sl-2026-0302", "sl-2026-0018"], "discovery_union": 3252, "duplicate_targets": {"sl-2023-0400": 2}, "overlap_archive": 76, "overlap_menu": 170, "rows": 1047, "target_groups": {"external": 3, "gazette": 302, "sl": 734, "unresolved": 8}, "undated_notices": 49}
+python3 statewide/unproclaimed.py
+{"adjacent_status_changes": 2, "assent_candidates": 10, "counts": {"P": 73, "W": 7}, "distinct_titles": 100, "latest": "2026-11-10", "observations": 834}
+python3 statewide/prove.py
+4 declarations checked, 2247 parliamentary outputs agreed
+python3 -m chronology.interim
+2187 interim arrangements agreed in all six fields
+python3 -m starts.run
+13 proofs checked {'rows': 66703, 'sha256': '0543184c4e66bd2826ba63d45269876cc49346129398b1c64c82972e0109725a'} {'rows': 756, 'sha256': '8ccb3788d72f54f1533d5edcf8a1291166b4d99bf0905a24a42f6182b7700e5d'}
+python3 -m unittest federal.test_federal starts.test_regression events.test_events -v
+test_duplicates (federal.test_federal.Dates.test_duplicates) ... ok
+test_missing (federal.test_federal.Dates.test_missing) ... ok
+test_original (federal.test_federal.Dates.test_original) ... ok
+test_unregistered (federal.test_federal.Dates.test_unregistered) ... ok
+test_wrong_title (federal.test_federal.Dates.test_wrong_title) ... ok
+test_conflict (starts.test_regression.Regression.test_conflict) ... ok
+test_late_proclamation (starts.test_regression.Regression.test_late_proclamation) ... ok
+test_title_event (starts.test_regression.Regression.test_title_event) ... ok
+test_compilation (events.test_events.Dates.test_compilation) ... ok
+test_different_edition (events.test_events.Dates.test_different_edition) ... ok
+test_numbered_copies_preserve_original_observation (events.test_events.Dates.test_numbered_copies_preserve_original_observation) ... ok
+test_original_notices_join_but_late_notice_is_held (events.test_events.Dates.test_original_notices_join_but_late_notice_is_held) ... ok
+test_reconcile_denominators (events.test_events.Dates.test_reconcile_denominators) ... ok
+test_required_event_only (events.test_events.Dates.test_required_event_only) ... ok
+test_short_page (events.test_events.Dates.test_short_page) ... ok
+test_weak_identity_flagged (events.test_events.Dates.test_weak_identity_flagged) ... ok
+test_wrong_name (events.test_events.Dates.test_wrong_name) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 2.423s
+
+OK
+python3 -m unittest nsw_current.test_assents publication.test_days savings.test_check provenance.test_check repeals.test_check retrospective.test_check -v
+test_duplicate_bills (nsw_current.test_assents.TestAssents.test_duplicate_bills) ... ok
+test_duplicate_even_without_date (nsw_current.test_assents.TestAssents.test_duplicate_even_without_date) ... ok
+test_every_assent_trigger (nsw_current.test_assents.TestAssents.test_every_assent_trigger) ... ok
+test_ledger_fingerprint (nsw_current.test_assents.TestAssents.test_ledger_fingerprint) ... ok
+test_missing_number (nsw_current.test_assents.TestAssents.test_missing_number) ... ok
+test_printed_sources (nsw_current.test_assents.TestAssents.test_printed_sources) ... ok
+test_source_alignment (nsw_current.test_assents.TestAssents.test_source_alignment) ... ok
+test_truncated_results (nsw_current.test_assents.TestAssents.test_truncated_results) ... ok
+test_unverified_replacement (nsw_current.test_assents.TestAssents.test_unverified_replacement) ... ok
+test_wrong_weekday (nsw_current.test_assents.TestAssents.test_wrong_weekday) ... ok
+test_year_disagreement (nsw_current.test_assents.TestAssents.test_year_disagreement) ... ok
+test_blank_day (publication.test_days.PublicationTests.test_blank_day) ... ok
+test_different_amendment (publication.test_days.PublicationTests.test_different_amendment) ... ok
+test_distinct_labels (publication.test_days.PublicationTests.test_distinct_labels) ... ok
+test_earlier_instrument (publication.test_days.PublicationTests.test_earlier_instrument) ... ok
+test_full_ledger (publication.test_days.PublicationTests.test_full_ledger) ... ok
+test_gazette_publication_is_distinct (publication.test_days.PublicationTests.test_gazette_publication_is_distinct) ... ok
+test_other_number (publication.test_days.PublicationTests.test_other_number) ... ok
+test_valid_marker (publication.test_days.PublicationTests.test_valid_marker) ... ok
+test_commencement_partition (savings.test_check.TenancyTests.test_commencement_partition) ... ok
+test_fixed_term_boundaries (savings.test_check.TenancyTests.test_fixed_term_boundaries) ... ok
+test_no_retrojection (savings.test_check.TenancyTests.test_no_retrojection) ... ok
+test_notice_scopes (savings.test_check.TenancyTests.test_notice_scopes) ... ok
+test_passage_change (savings.test_check.TenancyTests.test_passage_change) ... ok
+test_query_parsing (savings.test_check.TenancyTests.test_query_parsing) ... ok
+test_saved_fixed_term_requires_amount_or_method (savings.test_check.TenancyTests.test_saved_fixed_term_requires_amount_or_method) ... ok
+test_silent_change_or_truncation (savings.test_check.TenancyTests.test_silent_change_or_truncation) ... ok
+test_cap (provenance.test_check.Scope.test_cap) ... ok
+test_counting_dispute (provenance.test_check.Scope.test_counting_dispute) ... ok
+test_disjoint (provenance.test_check.Scope.test_disjoint) ... ok
+test_missing_revocation (provenance.test_check.Scope.test_missing_revocation) ... ok
+test_no_date_substitution (provenance.test_check.Scope.test_no_date_substitution) ... ok
+test_observed_edits_only (provenance.test_check.Scope.test_observed_edits_only) ... ok
+test_order_footer (provenance.test_check.Scope.test_order_footer) ... ok
+test_bare_day_remains_unresolved (repeals.test_check.RepealTests.test_bare_day_remains_unresolved) ... ok
+test_guarded_or_invalid_date (repeals.test_check.RepealTests.test_guarded_or_invalid_date) ... ok
+test_last_day_survives (repeals.test_check.RepealTests.test_last_day_survives) ... ok
+test_lowercase_regulation_cannot_repeal_whole_title (repeals.test_check.RepealTests.test_lowercase_regulation_cannot_repeal_whole_title) ... ok
+test_reordered_edition (repeals.test_check.RepealTests.test_reordered_edition) ... ok
+test_future_law_cannot_leak (retrospective.test_check.Validation.test_future_law_cannot_leak) ... ok
+test_unknown_power (retrospective.test_check.Validation.test_unknown_power) ... ok
+test_validation_reaches_earlier_act_after_assent (retrospective.test_check.Validation.test_validation_reaches_earlier_act_after_assent) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 3.990s
+
+OK
+python3 federal/verify.py
+Dated 1977 title records and 43 linked compilations {'Act': {'server_time': '2026-12-13T23:30:18+00:00', 'titles': 4799}, 'LegislativeInstrument': {'server_time': '2026-12-13T23:30:31+00:00', 'titles': 24175}, 'NotifiableInstrument': {'server_time': '2026-12-13T23:30:46+00:00', 'titles': 3605}}
+python3 -m nsw_current.assents
+{"bill_types": {"G": 11658, "P": 617}, "dated_archive": 666, "dated_discovery_union": 9130, "dated_menu": 721, "discovery_union": 12821, "distinct_number_pairs": 10762, "new_dated_ids": 5878, "new_unique_pairs": 9569, "no_day": 4445, "no_number": 1421, "prior_union": 3252, "recent_agreements": 258, "records": 12275, "repeated_pairs": 92, "sourced_assents": 6821, "unique_pairs": 10670, "year_differences": 79}
+python3 -m publication.days
+{"earlier_than_version": 76, "events": 159, "ledger_sha256": "07b062e22410c769bf894b2b11b85458e4c39a3abddf6404c40480f5a39fdde8", "other_ledger_agreements": 10, "sources": {"copy": 1, "footer": 136, "gazette": 1, "header": 2, "history": 2, "legacy": 1, "record": 6, "table": 2, "title": 5, "water": 3}}
+python3 -m events.titles
+{'additional': 3129, 'archive': 32143, 'by_collection': {'Act': {'additional': 190, 'gap': 0, 'listed': 4799, 'matched': 4609, 'reported': 4799}, 'LegislativeInstrument': {'additional': 1534, 'gap': 8, 'listed': 24167, 'matched': 22633, 'reported': 24175}, 'NotifiableInstrument': {'additional': 1405, 'gap': 0, 'listed': 3605, 'matched': 2200, 'reported': 3605}}, 'listed': 32571, 'matched': 29442, 'rejected': ['LegislativeInstrument F2026L00773'], 'titles': 32138, 'unlinked': ['C2010C00218', 'C2012C00753', 'C2012C00839', 'C2015C00338', 'C2019C00093'], 'unmatched': 2696}
+python3 -m events.reconcile
+{'direct': 29442, 'supplemental': 5, 'after_join': 29447, 'additional': 3124}
+python3 -m events.bindings
+{'outcomes': {'no_expression': 29018, 'fixed': 1786, 'relative': 3255, 'portion_required': 298, 'conflict': 1, 'event_missing': 1}, 'editions': 34359, 'expressions': 5341, 'with_day': 5041, 'sources': {'legislative_history': 19, 'NSW_original_proclamation': 10, 'NSW_PCO_copy_FAO': 1, 'NSW_title_year_only': 5, 'NSW_asmade_copy_Law_Society': 1, 'archive': 869, 'Federal_Register_made': 970, 'printed_or_indexed_NSW': 78, 'NSW_publication': 154, 'Federal_Register_registered': 2020}, 'appointments_sha256': 'c97377e6544004bb55310e8d9dbb4cb6330be8bada32a935f26dd8e797136a0b', 'queries': '1a7e50b4c179270b89bfa712bff490bb49e0e7aa695320ba662f1334e98776aa', 'results': '2e0848eb19f5892355cabbd0287ce05ca415d20bf92bf14a1f440dce879ceecb'}
+python3 -m savings.check
+10160 tenancy outputs agreed, 10 proofs audited
+python3 -m provenance.check
+5 declarations checked, 10080 duration queries agreed
+python3 -m repeals.check
+{'start': 131, 'on': 29, 'end': 21} 102 paired, 3054 comparisons
+python3 -m retrospective.check
+13292 validation outputs and 10 declarations checked
+python3 -m unittest nsw_inventory.test_catalogue appointments.test_check appointments.test_publications current.test_census current.test_acquire current.test_pending current_assets.test_assets provisions.test_check -v
+test_committed_catalogue (nsw_inventory.test_catalogue.ParserTests.test_committed_catalogue) ... ok
+test_complete (nsw_inventory.test_catalogue.ParserTests.test_complete) ... ok
+test_duplicate_same_department (nsw_inventory.test_catalogue.ParserTests.test_duplicate_same_department) ... ok
+test_foreign_link (nsw_inventory.test_catalogue.ParserTests.test_foreign_link) ... ok
+test_membership_partition (nsw_inventory.test_catalogue.ParserTests.test_membership_partition) ... ok
+test_missing_title (nsw_inventory.test_catalogue.ParserTests.test_missing_title) ... ok
+test_mixed_timestamp (nsw_inventory.test_catalogue.ParserTests.test_mixed_timestamp) ... ok
+test_opaque_epilogue_id_is_preserved (nsw_inventory.test_catalogue.ParserTests.test_opaque_epilogue_id_is_preserved) ... ok
+test_truncated_department (nsw_inventory.test_catalogue.ParserTests.test_truncated_department) ... ok
+test_wrong_family (nsw_inventory.test_catalogue.ParserTests.test_wrong_family) ... ok
+test_historical_current_heading_not_current_force (nsw_inventory.test_catalogue.QueryTests.test_historical_current_heading_not_current_force) ... ok
+test_related_view_preserves_both_ids (nsw_inventory.test_catalogue.QueryTests.test_related_view_preserves_both_ids) ... ok
+test_repeal_finding_is_visible (nsw_inventory.test_catalogue.QueryTests.test_repeal_finding_is_visible) ... ok
+test_unknown_id_has_no_invented_evidence (nsw_inventory.test_catalogue.QueryTests.test_unknown_id_has_no_invented_evidence) ... ok
+test_authority (appointments.test_check.Appointments.test_authority) ... ok
+test_authority_credentials (appointments.test_check.Appointments.test_authority_credentials) ... ok
+test_changed_extraction (appointments.test_check.Appointments.test_changed_extraction) ... ok
+test_crosswalk_authority (appointments.test_check.Appointments.test_crosswalk_authority) ... ok
+test_crosswalk_is_bound_to_exact_act (appointments.test_check.Appointments.test_crosswalk_is_bound_to_exact_act) ... ok
+test_date_conflict_is_not_silently_selected (appointments.test_check.Appointments.test_date_conflict_is_not_silently_selected) ... ok
+test_duplicate_appoint_is_ambiguous (appointments.test_check.Appointments.test_duplicate_appoint_is_ambiguous) ... ok
+test_exact_act_number (appointments.test_check.Appointments.test_exact_act_number) ... ok
+test_exact_edition_binding (appointments.test_check.Appointments.test_exact_edition_binding) ... ok
+test_image_observation_required (appointments.test_check.Appointments.test_image_observation_required) ... ok
+test_missing_act_number_needs_crosswalk (appointments.test_check.Appointments.test_missing_act_number_needs_crosswalk) ... ok
+test_ocr_edit_span_pinned (appointments.test_check.Appointments.test_ocr_edit_span_pinned) ... ok
+test_ocr_edits_are_not_silent (appointments.test_check.Appointments.test_ocr_edits_are_not_silent) ... ok
+test_portion_is_not_whole_act (appointments.test_check.Appointments.test_portion_is_not_whole_act) ... ok
+test_primary_receipts (appointments.test_check.Appointments.test_primary_receipts) ... ok
+test_publication_later_requires_review (appointments.test_check.Appointments.test_publication_later_requires_review) ... ok
+test_section_six_is_not_commencement (appointments.test_check.Appointments.test_section_six_is_not_commencement) ... ok
+test_span_is_pinned (appointments.test_check.Appointments.test_span_is_pinned) ... ok
+test_trove_article_identity (appointments.test_check.Appointments.test_trove_article_identity) ... ok
+test_trove_authority (appointments.test_check.Appointments.test_trove_authority) ... ok
+test_trove_publication_is_not_appointment (appointments.test_check.Appointments.test_trove_publication_is_not_appointment) ... ok
+test_wagga_is_held_even_without_label (appointments.test_check.Appointments.test_wagga_is_held_even_without_label) ... ok
+test_wrong_gazette_identity (appointments.test_check.Appointments.test_wrong_gazette_identity) ... ok
+test_changed_day (appointments.test_publications.PublicationCopies.test_changed_day) ... ok
+test_children_footer_conflict (appointments.test_publications.PublicationCopies.test_children_footer_conflict) ... ok
+test_exact_number_and_day (appointments.test_publications.PublicationCopies.test_exact_number_and_day) ... ok
+test_name_required (appointments.test_publications.PublicationCopies.test_name_required) ... ok
+test_number_required (appointments.test_publications.PublicationCopies.test_number_required) ... ok
+test_regional_primary_number_crosswalk (appointments.test_publications.PublicationCopies.test_regional_primary_number_crosswalk) ... ok
+test_source_authority (appointments.test_publications.PublicationCopies.test_source_authority) ... ok
+test_two_editions_only (appointments.test_publications.PublicationCopies.test_two_editions_only) ... ok
+test_continuation_cannot_be_ignored (current.test_census.CensusTests.test_continuation_cannot_be_ignored) ... ok
+test_duplicate_and_count_drift_stop_capture (current.test_census.CensusTests.test_duplicate_and_count_drift_stop_capture) ... ok
+test_existing_title_does_not_cover_new_compilation (current.test_census.CensusTests.test_existing_title_does_not_cover_new_compilation) ... ok
+test_filter_does_not_override_returned_status (current.test_census.CensusTests.test_filter_does_not_override_returned_status) ... ok
+test_latest_registered_is_not_necessarily_current (current.test_census.CensusTests.test_latest_registered_is_not_necessarily_current) ... ok
+test_ledger_round_trip_and_bad_flag (current.test_census.CensusTests.test_ledger_round_trip_and_bad_flag) ... ok
+test_pending_amendments_block_complete_text_claim (current.test_census.CensusTests.test_pending_amendments_block_complete_text_claim) ... ok
+test_schema_changes_are_visible (current.test_census.CensusTests.test_schema_changes_are_visible) ... ok
+test_short_pages_keep_server_offsets (current.test_census.CensusTests.test_short_pages_keep_server_offsets) ... ok
+test_unregistered_current_has_no_fallback (current.test_census.CensusTests.test_unregistered_current_has_no_fallback) ... ok
+test_changed_current_version_is_not_mixed_into_capture (current.test_acquire.EpubTests.test_changed_current_version_is_not_mixed_into_capture) ... ok
+test_every_raw_spine_survives_generation (current.test_acquire.EpubTests.test_every_raw_spine_survives_generation) ... ok
+test_image_asset_is_recorded_and_required (current.test_acquire.EpubTests.test_image_asset_is_recorded_and_required) ... ok
+test_orphan_html_cannot_disappear (current.test_acquire.EpubTests.test_orphan_html_cannot_disappear) ... ok
+test_package_paths_cannot_escape (current.test_acquire.EpubTests.test_package_paths_cannot_escape) ... ok
+test_second_schedule_is_not_lost (current.test_acquire.EpubTests.test_second_schedule_is_not_lost) ... ok
+test_unlisted_content_and_duplicate_spines_fail (current.test_acquire.EpubTests.test_unlisted_content_and_duplicate_spines_fail) ... ok
+test_cannot_promote_predecessor (current.test_pending.PendingTests.test_cannot_promote_predecessor) ... ok
+test_changed_current_edition_requires_new_capture (current.test_pending.PendingTests.test_changed_current_edition_requires_new_capture) ... ok
+test_missing_predecessor_and_duplicate_rejected (current.test_pending.PendingTests.test_missing_predecessor_and_duplicate_rejected) ... ok
+test_previous_text_remains_previous (current.test_pending.PendingTests.test_previous_text_remains_previous) ... ok
+test_all_image_bytes_and_selectors (current_assets.test_assets.AssetTests.test_all_image_bytes_and_selectors) ... ok
+test_bounded_generation_retains_every_image (current_assets.test_assets.AssetTests.test_bounded_generation_retains_every_image) ... ok
+test_changed_image_rejected (current_assets.test_assets.AssetTests.test_changed_image_rejected) ... ok
+test_dropped_last_image_rejected (current_assets.test_assets.AssetTests.test_dropped_last_image_rejected) ... ok
+test_dropped_receipt_member_rejected (current_assets.test_assets.AssetTests.test_dropped_receipt_member_rejected) ... ok
+test_duplicate_image_rejected (current_assets.test_assets.AssetTests.test_duplicate_image_rejected) ... ok
+test_encoding_is_explicit_and_canonical (current_assets.test_assets.AssetTests.test_encoding_is_explicit_and_canonical) ... ok
+test_extra_image_rejected (current_assets.test_assets.AssetTests.test_extra_image_rejected) ... ok
+test_output_schema_rejects_duplicate_keys (current_assets.test_assets.AssetTests.test_output_schema_rejects_duplicate_keys) ... ok
+test_wrong_document_identity_rejected (current_assets.test_assets.AssetTests.test_wrong_document_identity_rejected) ... ok
+test_wrong_source_id_rejected (current_assets.test_assets.AssetTests.test_wrong_source_id_rejected) ... ok
+test_wrong_zip_source_rejected (current_assets.test_assets.AssetTests.test_wrong_zip_source_rejected) ... ok
+test_bad_field_name_rejected (provisions.test_check.ProvisionTests.test_bad_field_name_rejected) ... ok
+test_boundary_fixtures (provisions.test_check.ProvisionTests.test_boundary_fixtures) ... ok
+test_conflicting_evidence_withheld (provisions.test_check.ProvisionTests.test_conflicting_evidence_withheld) ... ok
+test_data_join_and_reject_changed_ordinal (provisions.test_check.ProvisionTests.test_data_join_and_reject_changed_ordinal) ... ok
+test_day_boundary (provisions.test_check.ProvisionTests.test_day_boundary) ... ok
+test_heading_does_not_fall_into_remainder (provisions.test_check.ProvisionTests.test_heading_does_not_fall_into_remainder) ... ok
+test_literal_divisions (provisions.test_check.ProvisionTests.test_literal_divisions) ... ok
+test_never_commenced_original_subsection (provisions.test_check.ProvisionTests.test_never_commenced_original_subsection) ... ok
+test_original_provenance_required (provisions.test_check.ProvisionTests.test_original_provenance_required) ... ok
+test_repeal_extent_required (provisions.test_check.ProvisionTests.test_repeal_extent_required) ... ok
+test_schedule4_clause2_exclusion (provisions.test_check.ProvisionTests.test_schedule4_clause2_exclusion)
+A user must receive 1 December, not 8 September, for this excluded clause. ... ok
+test_truncated_original_block_withheld (provisions.test_check.ProvisionTests.test_truncated_original_block_withheld) ... ok
+test_unknown_clause_withheld (provisions.test_check.ProvisionTests.test_unknown_clause_withheld) ... ok
+
+----------------------------------------------------------------------
+Ran 91 tests in 7.251s
+
+OK
+python3 -m nsw_inventory.catalogue
+{
+  "both": 1600,
+  "by_family": {
+    "act": {
+      "both": 861,
+      "outside": 882,
+      "outside_only": 21,
+      "twin": 904,
+      "twin_only": 43
+    },
+    "epi": {
+      "both": 189,
+      "outside": 191,
+      "outside_only": 2,
+      "twin": 195,
+      "twin_only": 6
+    },
+    "sl": {
+      "both": 550,
+      "outside": 562,
+      "outside_only": 12,
+      "twin": 793,
+      "twin_only": 243
+    }
+  },
+  "outside": 1635,
+  "outside_only": 35,
+  "twin": 1892,
+  "twin_only": 292,
+  "union": 1927
+}
+13 new candidates beyond the prior all-years union
+No complete authoritative current inventory has been verified.
+python3 -m nsw_inventory.evidence
+act-1854-sgs archive_locator
+act-1881-rsn archive_locator
+act-1888-tca archive_locator
+act-1893-ksc archive_locator
+act-1902-aca archive_locator
+act-1906-ymc archive_locator
+act-1908-sbu archive_locator
+act-1910-wci archive_locator
+act-1912-ctc archive_locator
+act-1918-sea archive_locator
+act-1919-bui archive_locator
+act-1922-ncc archive_locator
+act-1927-smm archive_locator
+act-1927-uc archive_locator
+act-1929-san archive_locator
+act-1931-cwa archive_locator
+act-1931-gss archive_locator
+act-1936-ctc archive_locator
+act-1936-pcn archive_locator
+act-1938-mam archive_locator
+act-1992-tti archive_locator
+act-1993-031 agency_repeal
+act-1994-092 agency_repeal
+epi-2006-0155 source_identified
+epi-2006-155a related_view
+sl-2008-0010 source_identified
+sl-2013-0350 spent_note
+sl-2020-0063 expiry_note
+sl-2020-0260 conditional_effect
+sl-2020-0454 scheduled_repeal
+sl-2020-0471 scheduled_repeal
+sl-2020-0504 split_commencement
+sl-2020-0537 source_identified
+sl-2020-0623 distinct_version_commencement
+sl-2022-0147 limited_dates
+sl-2024-0661 source_identified
+sl-2026-0450 parliamentary_listing
+python3 -m nsw_inventory.red_green
+RED test_mixed_timestamp failed for the expected reason
+RED test_truncated_department failed for the expected reason
+GREEN all 14 final tests passed
+python3 -m appointments.mutations
+RED test_exact_act_number: defect allowed invalid evidence; expected assertion failed
+GREEN test_exact_act_number: fixed parser rejected invalid evidence
+RED test_authority: defect allowed invalid evidence; expected assertion failed
+GREEN test_authority: fixed parser rejected invalid evidence
+python3 -m appointments.check --lean
+{
+  "checked_appointments": 10,
+  "compilation_dates_assigned": 0,
+  "events": {
+    "act-1989-190": "1990-10-05",
+    "act-1992-080": "1993-02-01",
+    "act-1992-104": "1993-01-11",
+    "act-1993-094": "1993-12-03",
+    "act-1995-068": "1996-03-15",
+    "act-1996-074": "1999-07-02",
+    "act-1996-102": "1996-12-04",
+    "act-1997-056": "1997-08-11",
+    "act-2001-078": "2001-12-01",
+    "act-2005-087": "2005-12-16"
+  },
+  "held_appointments": {
+    "act-1993-109": "1994-04-22"
+  },
+  "lean_queries": 40,
+  "observed_appointments": 11,
+  "queries_sha256": "f31214746644e7348a21996f3a0877a5afec11b4ef7bf8bd4ed5d96552880a98",
+  "results_sha256": "76b091b244f36a6fa6d58c988af6b4fb9e49bf5f13cd0c18e77cd9f207e0377c"
+}
+python3 -m appointments.publications --lean
+{
+  "additional_primary_identity_crosswalks": 1,
+  "compilation_dates_assigned": 0,
+  "events": {
+    "sl-2016-0499": [
+      "2016-08-12",
+      "https://faolex.fao.org/docs/pdf/nsw153408.pdf",
+      "NSW_PCO_copy_FAO"
+    ],
+    "sl-2020-0122": [
+      "2020-04-03",
+      "https://www.lawsociety.com.au/sites/default/files/2020-04/Children.PDF",
+      "NSW_asmade_copy_Law_Society"
+    ]
+  },
+  "lean_queries": 8,
+  "publication_copies": 2,
+  "queries_sha256": "893d69c18cc84804500b43d4401a2a84f2fa6239b9cf9697aec5d42b2f54ada2",
+  "results_sha256": "87f98dc0a849cd3b6a991c91335801697e79fdda251d2432a6e59b2b6c12031a"
+}
+python3 -m current.census
+{
+  "assessments": {
+    "Act": {
+      "register_id_absent": 447,
+      "register_id_present": 4206,
+      "unregistered_current": 146
+    },
+    "LegislativeInstrument": {
+      "register_id_absent": 2291,
+      "register_id_present": 21748,
+      "unregistered_current": 128
+    },
+    "NotifiableInstrument": {
+      "register_id_absent": 1440,
+      "register_id_present": 2159,
+      "unregistered_current": 6
+    },
+    "outside_three_lists": {
+      "register_id_absent": 18998,
+      "register_id_present": 142,
+      "unregistered_current": 1
+    }
+  },
+  "current_outside_three_lists": 19141,
+  "listed_title_ids": 32571,
+  "listed_without_positive_current": 0,
+  "outside_ids_sha256": "b0b6562d920a236719d664602897409daa03cf70d1f10bf14b40a25fcf4d1929",
+  "positive": 51712,
+  "reported": 51712,
+  "reported_gap": 0,
+  "returned": 51712
+}
+python3 -m current.additions
+{'census_sha256': '12de7bcd11be4ce13f376d1f451ad063379570e118759553d1cb1122fb147608', 'rows': [{'asMadeRegisteredAt': '2013-01-23T20:00:47.7970000', 'collection': 'Act', 'hasCommencedUnincorporatedAmendments': False, 'id': 'C1953A00095', 'isInForce': True, 'makingDate': '1953-12-18T00:00:00', 'name': 'National Health Act 1953', 'status': 'InForce'}, {'asMadeRegisteredAt': '2005-03-24T09:56:11', 'collection': 'Act', 'hasCommencedUnincorporatedAmendments': False, 'id': 'C2005A00021', 'isInForce': True, 'makingDate': '2005-03-21T00:00:00', 'name': 'New International Tax Arrangements (Managed Funds and Other Measures) Act 2005', 'status': 'InForce'}, {'asMadeRegisteredAt': '2015-10-15T12:11:25.3600000', 'collection': 'Act', 'hasCommencedUnincorporatedAmendments': False, 'id': 'C2015A00132', 'isInForce': True, 'makingDate': '2015-10-13T00:00:00', 'name': 'Civil Law and Justice (Omnibus Amendments) Act 2015', 'status': 'InForce'}, {'asMadeRegisteredAt': '2026-12-14T11:09:31.3044371', 'collection': 'LegislativeInstrument', 'hasCommencedUnincorporatedAmendments': False, 'id': 'F2026L01725', 'isInForce': True, 'makingDate': '2026-12-04T00:00:00', 'name': 'Public Governance, Performance and Accountability (Financial Reporting) Amendment (2027 Measures No. 1) Rules 2027', 'status': 'InForce'}, {'asMadeRegisteredAt': '2026-12-14T11:02:56.9570706', 'collection': 'LegislativeInstrument', 'hasCommencedUnincorporatedAmendments': False, 'id': 'F2026L01735', 'isInForce': True, 'makingDate': '2026-12-10T00:00:00', 'name': 'Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Nicorandil) Instrument 2026', 'status': 'InForce'}, {'asMadeRegisteredAt': '2026-12-14T11:05:38.2648887', 'collection': 'LegislativeInstrument', 'hasCommencedUnincorporatedAmendments': False, 'id': 'F2026L01738', 'isInForce': True, 'makingDate': '2026-12-10T00:00:00', 'name': 'National Health (Pharmaceutical Benefits) (Pharmacist Substitution of Medicines without Prescription during Shortages) Amendment (No.3) Determination 2026', 'status': 'InForce'}, {'asMadeRegisteredAt': '2026-12-14T12:29:22.9361658', 'collection': 'LegislativeInstrument', 'hasCommencedUnincorporatedAmendments': False, 'id': 'F2026L01740', 'isInForce': True, 'makingDate': '2026-12-09T00:00:00', 'name': 'Major Sporting Events (Indicia and Images) Protection Rules 2026', 'status': 'InForce'}, {'asMadeRegisteredAt': '2026-12-14T12:47:27.1120756', 'collection': 'LegislativeInstrument', 'hasCommencedUnincorporatedAmendments': False, 'id': 'F2026L01744', 'isInForce': True, 'makingDate': '2026-12-10T00:00:00', 'name': 'Migration (Migration Agents Code of Conduct) Amendment Regulations 2026', 'status': 'InForce'}], 'sources': {'outside_candidate_titles': {'query': 'aafe90585caf61d550ddc87cbb9a09bf0dcbb12492b79e6a4a4742ae5a8ec36b', 'response': '7421fceb00fa5c9744da41d9bf701880b9dc16d39844c84a9b89be6529237570', 'when': '2026-12-14T02:10:40+00:00'}}}
+python3 -m current.pending
+{
+  "current_texts_reconstructed": 0,
+  "distinct_amending_titles": 191,
+  "latest_predecessors": 281,
+  "reason_types": {
+    "Amend": 323
+  },
+  "reasons": 323,
+  "unregistered_current": 281
+}
+python3 -m current.acquire
+{'Acts': 448, 'EPUBs': 448, 'spine_files': 504, 'image_assets': 1788}
+python3 -m current.check
+{
+  "lean": "91457dddbb8260af4ad379a9d651577755e8be41b9833d98f8537a6790d5af62",
+  "axioms": {
+    "CurrentEdition.id_match_requires_all": [
+      "propext"
+    ],
+    "CurrentEdition.pending_blocks": [],
+    "CurrentEdition.latest_alone_insufficient": [],
+    "CurrentEdition.unrelated_edition": [],
+    "CurrentEdition.exact_identifier_observation": []
+  },
+  "finite_cases": 64,
+  "observed_rows": 51712,
+  "answers": "b555160f559ed06370324e24740ca45cfd6a955a83728eefe2dc4250b00498c2",
+  "corpus": "12de7bcd11be4ce13f376d1f451ad063379570e118759553d1cb1122fb147608",
+  "assessments": {
+    "register_id_absent": 23176,
+    "register_id_present": 28255,
+    "unregistered_current": 281
+  },
+  "regressions": [
+    {
+      "test": "test_existing_title_does_not_cover_new_compilation",
+      "defect": "assertion_failed",
+      "fixed": "passed"
+    },
+    {
+      "test": "test_pending_amendments_block_complete_text_claim",
+      "defect": "assertion_failed",
+      "fixed": "passed"
+    },
+    {
+      "test": "test_latest_registered_is_not_necessarily_current",
+      "defect": "assertion_failed",
+      "fixed": "passed"
+    },
+    {
+      "test": "test_second_schedule_is_not_lost",
+      "defect": "assertion_failed",
+      "fixed": "passed"
+    }
+  ]
+}
+python3 -m current_assets.red_green
+RED test_dropped_last_image_rejected failed as expected
+RED test_changed_image_rejected failed as expected
+RED test_wrong_source_id_rejected failed as expected
+GREEN all 12 final tests passed
+python3 -m provisions.check
+{
+  "attempts_sha256": "8dca62b8710496ac9a94a0cc62d6d0de8af34c6fd95b661fdbc4418143753419",
+  "axioms": {
+    "LexAustralis.Provisions.agreement": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.before_commencement": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.collected_member": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.commencement_boundary": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.conflict": [
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.exclusion_unknown": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.exclusion_wins": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.heading_withheld": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.later_origin": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.missing_domain": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.never_commenced": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.no_origin": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.original_required": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.result_supported": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.returned_rule": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LexAustralis.Provisions.unknown_field": [
+      "propext"
+    ],
+    "LexAustralis.Provisions.unknown_withholds": [
+      "propext"
+    ]
+  },
+  "comparisons": 103031,
+  "coverage": {
+    "all_original_partitions": 161,
+    "baseline_portions": 298,
+    "delegated_existing_handler": 1,
+    "profiles": 175,
+    "rules": 266,
+    "selected_original_partitions": 14,
+    "sources": 176,
+    "without_handler": 122,
+    "without_profile": 123
+  },
+  "data_sha256": "6fb98a31bccc83a485542ee0aede1f8d884545d1447102a33fe9f3c27d774694",
+  "program_sha256": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79",
+  "result_sha256": "ff885553209cbba5bf29e12239537847582640c58929e9a7cc61b83c801f4eff",
+  "retrospective_route": {
+    "adapter_checks": 6,
+    "handler": "retrospective.Coal.validate",
+    "id": "C2004A00800",
+    "ordinal": 765,
+    "receipt_sha256": "c22bf7fe663d90b56f60c79304e8210cc1d9b5aae30ca78fa3a53519cf715a1a",
+    "replay": "13292 validation outputs and 10 declarations checked",
+    "source_sha256": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6"
+  },
+  "source_boundary_fixtures": 96
+}
+python3 -m provisions.defect
+{
+  "cases": [
+    {
+      "expected": "2017-12-01",
+      "green_exit": 0,
+      "mutation": "drop-exclusion",
+      "red_exit": 1,
+      "red_result": "2017-09-08",
+      "test": "test_schedule4_clause2_exclusion"
+    },
+    {
+      "expected": "unknown",
+      "green_exit": 0,
+      "mutation": "allow-heading",
+      "red_exit": 1,
+      "red_result": "heading treated as remainder",
+      "test": "test_heading_does_not_fall_into_remainder"
+    },
+    {
+      "expected": "source-specific early dates",
+      "green_exit": 0,
+      "mutation": "composite-division",
+      "red_exit": 1,
+      "red_result": "literal Division 1 missed by invented composite alias",
+      "test": "test_literal_divisions"
+    },
+    {
+      "expected": "unknown",
+      "green_exit": 0,
+      "mutation": "ignore-boundary",
+      "red_exit": 1,
+      "red_result": "date returned from a truncated source block",
+      "test": "test_truncated_original_block_withheld"
+    }
+  ],
+  "data_sha256": "6fb98a31bccc83a485542ee0aede1f8d884545d1447102a33fe9f3c27d774694",
+  "model_sha256": "ccc9b1f1c9596b11db673db444850a4eaa05ff2172783dc84e3808b74d5edfa4",
+  "mutation_location": "isolated generated Lean or parser source; checked source unchanged",
+  "program_sha256": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79"
+}
+python3 corpus/replay.py upstream/australia-lean
+{
+  "all_units": 200154,
+  "discrepancies": {
+    "failed_references": 0,
+    "invalid_destinations": 0,
+    "invalid_sources": 0
+  },
+  "in_force_units": 170985,
+  "input_sha256": "2947c0f9331df666166fd07571255e08a5645eead9338386593fd867509c5a27",
+  "matches_pinned_input": true,
+  "measurements": {
+    "act_provisions": 897475,
+    "act_titles": 1230,
+    "act_units": 96275,
+    "act_units_not_in_force": 19849,
+    "constitution_provisions": 242,
+    "constitution_titles": 1,
+    "constitution_units": 137,
+    "constitution_units_not_in_force": 1,
+    "instrument_provisions": 498036,
+    "instrument_titles": 4071,
+    "instrument_units": 74573,
+    "instrument_units_not_in_force": 9319,
+    "references": 204407
+  },
+  "subdivisions": 1224768,
+  "summary_mismatches": []
+}

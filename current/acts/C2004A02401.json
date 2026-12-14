@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 35985,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8731,
+            "path": "OEBPS/document.ncx",
+            "sha256": "813e1bcfb9270f8a456bc5bc77bf50ce52c16b09bfde69447aaa765a4d5467f1"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "cf72173d3c6cabc516377c79bbf0c4cbc05ac00680edd2a6b49214d28b52c019"
+          },
+          {
+            "bytes": 114827,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e62d173ef02e0f5243ec2b3729c4a329a98d0fa4ed9d9d0497bb3fb4c70f4216"
+          },
+          {
+            "bytes": 18376,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "4eee39ddf3b5e82437ccbcf580f71286836e4d517c1eaa4f984f30e4edadbb6f"
+          },
+          {
+            "bytes": 28862,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "1cdc8127f8cb2078e297e5cd21b6f9482388bfc4b6e6fa70c039907de2bdbc7a"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "7e982e8c73e748c73e0a19bb845b20e646c8f8193cdb4ef4110877c485268160",
+        "spine": [
+          {
+            "bytes": 114827,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e62d173ef02e0f5243ec2b3729c4a329a98d0fa4ed9d9d0497bb3fb4c70f4216"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00377',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:36+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-06-10T16:58:24.3653514",
+        "registerId": "C2025C00377",
+        "retrospectiveStart": "2025-06-10T00:00:00",
+        "sizeInBytes": 35985,
+        "start": "2025-06-10T00:00:00",
+        "titleId": "C2004A02401",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Federal Proceedings (Costs) Act 1981",
+    "registerId": "C2025C00377",
+    "registeredAt": "2025-06-10T16:58:24.3653514",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-06-10T00:00:00",
+    "start": "2025-06-10T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02401"
+  }
+}

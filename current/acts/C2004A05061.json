@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 154098,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 116250,
+            "path": "OEBPS/document.ncx",
+            "sha256": "6355ae2393f52c9aac3330e94854b7565a509a298f7496794ca868c0321ed80a"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "768d536f96f8410e72e63b9336a4d4904e4138e4f00a0f57400ac173d5d7ebcd"
+          },
+          {
+            "bytes": 1383800,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4c114930d9e4f8dce4d81b0604109c89f1a06f2dd0fb9f3420f3650cb60e3e3b"
+          },
+          {
+            "bytes": 18117,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7eb48ebe214d9187bb10a851d1e48b81e32e141fffea3a74cb93029ff13e79bc"
+          },
+          {
+            "bytes": 2682,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "60deab6615695a60eaee46fd972258d88447b999d87b57a8d77db2f3f2526909"
+          },
+          {
+            "bytes": 28933,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "8ba786d5cd69f44443d720cdd51fff509891012ecb8f9d2fd263ce61b4f24843"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1f43b657bd833f0a9c339893eada2ab76730a5cd13c09d94fdcb5535b01c9930",
+        "spine": [
+          {
+            "bytes": 1383800,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4c114930d9e4f8dce4d81b0604109c89f1a06f2dd0fb9f3420f3650cb60e3e3b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00498',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:28+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-01T08:18:42.4722127",
+        "registerId": "C2026C00498",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 154098,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2004A05061",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Airports Act 1996",
+    "registerId": "C2026C00498",
+    "registeredAt": "2026-12-01T08:18:42.4722127",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A05061"
+  }
+}

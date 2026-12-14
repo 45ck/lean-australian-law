@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 102845,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 39039,
+            "path": "OEBPS/document.ncx",
+            "sha256": "023abcdbae4ff32d1261e20c286779705b2295b765ff1278e19f8a8dc66ad300"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "11de49a13460950c24ce78e2e640b0e32c0019d94de66615bd2e8444ea73032a"
+          },
+          {
+            "bytes": 595944,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8148f226b2236344d352020db40ea6f37b296f08a94d496a76b20b98f07dd93f"
+          },
+          {
+            "bytes": 17336,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "08ef9680587dae8f45b8bd0bd150325286a75e514f96c0fbdccef4ad278e7724"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 4732,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "feddb862638a60995c10abbb994525af841c1d662b93714d169d7f0d7cadef33"
+          },
+          {
+            "bytes": 29190,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6ae6ff3cfbc933d5ab73312b660773d0dade0bd074caf5962bce48e05d9f5f1b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "d433486881272e638f8f3b3157ef31ad5618d3b609406cc6b4e2aa3663c82686",
+        "spine": [
+          {
+            "bytes": 595944,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8148f226b2236344d352020db40ea6f37b296f08a94d496a76b20b98f07dd93f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00073',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:14+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-12-05T08:34:27.1093592",
+        "registerId": "C2025A00073",
+        "retrospectiveStart": "2025-12-04T00:00:00",
+        "sizeInBytes": 102845,
+        "start": "2025-12-04T00:00:00",
+        "titleId": "C2025A00073",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Regulatory Reform Omnibus Act 2025",
+    "registerId": "C2025A00073",
+    "registeredAt": "2025-12-05T08:34:27.1093592",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-12-04T00:00:00",
+    "start": "2025-12-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00073"
+  }
+}

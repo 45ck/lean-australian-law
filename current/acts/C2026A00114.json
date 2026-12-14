@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 56082,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4044,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2a2d0e09c92ba44755b8047d73ebcf2492dd769efbf835a7b6da04b1ebddc60a"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "c2748e66333855d547f8dd93b8f2d5e6b6a40025bb979face70c3881fbcdff68"
+          },
+          {
+            "bytes": 179051,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "16e9eb0d2aac2cf429a1d66561fd215c36ea0b9b5e60a2751b2429fbed9cd3c2"
+          },
+          {
+            "bytes": 17297,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "00f5cf947cb77ae8db1b75d1ccbbf883b85b4af08f1209fa65b8967ec492a7e5"
+          },
+          {
+            "bytes": 18061,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "6ff68096e888f4b6300bad1915336844480d7e7a84f65a9002e086769a7d2072"
+          },
+          {
+            "bytes": 28892,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9091b579761fcb127478f4d4441b4c33f171e2b4c516d89efdce1f9dff761084"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b172bd26f544b82a96e0f692ef31ad996e00b405f07a762a462ffda60531d6d5",
+        "spine": [
+          {
+            "bytes": 179051,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "16e9eb0d2aac2cf429a1d66561fd215c36ea0b9b5e60a2751b2429fbed9cd3c2"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00114',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:49+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-04T10:48:30.5680169",
+        "registerId": "C2026A00114",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 56082,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00114",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Child Support and Family Assistance Legislation Amendment (Ending Financial Abuse in the Child Support Scheme No. 1) Act 2026",
+    "registerId": "C2026A00114",
+    "registeredAt": "2026-12-04T10:48:30.5680169",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00114"
+  }
+}

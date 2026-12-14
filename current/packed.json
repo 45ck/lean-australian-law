@@ -1,0 +1,10 @@
+{
+  "bytes": 372300302,
+  "definitions": 504,
+  "framed_sha256": "c53ff75f727fbb4c5348f38fb30062ec1d15e312713d64394e4c4751273cdd95",
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "modules": 200,
+  "namespace": "CurrentLaw_c53ff75f727f",
+  "source_manifest": "ab63677c106e827600800c03024ee0f388e1dac7feeafaa8be6ae1bec861c9c6",
+  "wrong_namespace": "rejected"
+}

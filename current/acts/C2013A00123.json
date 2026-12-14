@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 75354,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 62568,
+            "path": "OEBPS/document.ncx",
+            "sha256": "bc23aa0669c5e370165bfa3111f1a989fff94f74e8347c454667cdf1da049ed1"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "46ff4c2080edfa136b139f5418da05e14deb41cedf3afe8849b7b7d487ae4cc6"
+          },
+          {
+            "bytes": 473755,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b59b0db3d1eb5a575dfdd219fef85b46f1717dc3758e1308c024999e336e95ab"
+          },
+          {
+            "bytes": 18277,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "92fbabd9430f1f00532b28d2f3ba3a69000a4c3637a23e11cd1c7f5c1530b8f1"
+          },
+          {
+            "bytes": 28915,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "896e75ff88a3ebd286b3ac27e5e27bd9bd82ead855d99a6980e6ec947141a5ee"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8a305f2c72f7ae4389c5102fcd4980e53a553de76c2bf7109839d70f088de7fe",
+        "spine": [
+          {
+            "bytes": 473755,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "b59b0db3d1eb5a575dfdd219fef85b46f1717dc3758e1308c024999e336e95ab"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00499',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:19+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-01T09:38:35.3026168",
+        "registerId": "C2026C00499",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 75354,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2013A00123",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Public Governance, Performance and Accountability Act 2013",
+    "registerId": "C2026C00499",
+    "registeredAt": "2026-12-01T09:38:35.3026168",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2013A00123"
+  }
+}

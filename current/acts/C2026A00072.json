@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 95331,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11173,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f3773f06fc2c61026d6ed893d283dc66b2623f2062f4743b6600f60d39637848"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "7ec91338a2076625987854dab8bae4cd172ea4a21e0ec564b8146baf531f66fd"
+          },
+          {
+            "bytes": 644227,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1639dec1df02a356001d352e80fc7fbf6d2e57c16a7ebf55a6c2689b458d947b"
+          },
+          {
+            "bytes": 17239,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "7bfe9877096cee3537b453769132e4be5ddaae15b4b480abcb35eba12dbbe3d7"
+          },
+          {
+            "bytes": 18194,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "1bf7d79eb94b4a6ed7fa989f34d4d0d278ae2679b3adf53c0842070f0eca8527"
+          },
+          {
+            "bytes": 29371,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "d1970913ba7f8d71f0c29ad322db20cf5562a7af60eeec2f48f5558f1d9bf4f2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "86cdde6cf4255e3b4e9fd12057d9b77f53557309c12f391ecbef13f5a494e052",
+        "spine": [
+          {
+            "bytes": 644227,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1639dec1df02a356001d352e80fc7fbf6d2e57c16a7ebf55a6c2689b458d947b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00072',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:37+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-08-28T11:29:35.2234027",
+        "registerId": "C2026A00072",
+        "retrospectiveStart": "2026-08-26T00:00:00",
+        "sizeInBytes": 95331,
+        "start": "2026-08-26T00:00:00",
+        "titleId": "C2026A00072",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Interactive Gambling Amendment (Gambling Reform) Act 2026",
+    "registerId": "C2026A00072",
+    "registeredAt": "2026-08-28T11:29:35.2234027",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-26T00:00:00",
+    "start": "2026-08-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00072"
+  }
+}

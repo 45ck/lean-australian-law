@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44966,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 2448,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ce39c4969f0266954a8bcba936cd4acc4c3b1c86217564587cebae72af4fadcb"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "21d0fd88f2af8a3f6677320f60ca100de652fa54031d3db53ae7c11cbba6f4b2"
+          },
+          {
+            "bytes": 46472,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ee06453f41c4fe5becb4eca7fa55924d274b626db2863f2a01f3389d7c256ba6"
+          },
+          {
+            "bytes": 17389,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "adc032167479d9dbbb7bbdb1ab8080d1189da5cb5a52eb6728d824f95b57ec7d"
+          },
+          {
+            "bytes": 17933,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "8dfa906830e2929e869e538bb67c97fe709ec50fbd8b830a3c2a38eab3fe8ef0"
+          },
+          {
+            "bytes": 28895,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "42ea8e8469a8614f5a66dc3924f4c427c84c7c290b655acbf2b50449e24b376d"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "dcfb8a64b9d0583af07d117401ac9e7c572cc7c26b860823435f5a582fb2c205",
+        "spine": [
+          {
+            "bytes": 46472,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ee06453f41c4fe5becb4eca7fa55924d274b626db2863f2a01f3389d7c256ba6"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00010',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:06:41+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-13T16:51:35.0239626",
+        "registerId": "C2026A00010",
+        "retrospectiveStart": "2026-03-13T00:00:00",
+        "sizeInBytes": 44966,
+        "start": "2026-03-13T00:00:00",
+        "titleId": "C2026A00010",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Migration Amendment (2026 Measures No. 1) Act 2026",
+    "registerId": "C2026A00010",
+    "registeredAt": "2026-03-13T16:51:35.0239626",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-13T00:00:00",
+    "start": "2026-03-13T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00010"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 41520,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 1909,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2d80e9e220d51264677b8ba4ca8333cf646f4c33efc90ea0667627ca408e4165"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "ca29c3e48bafe096e324d45eb958ea567181a499a7b3a9d99f034f326d1fd9ae"
+          },
+          {
+            "bytes": 20660,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8bfd7605032a83a5885a3f3581d8d2964960779ac56f7477246eef84e3bf48b5"
+          },
+          {
+            "bytes": 17184,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c94ba3491be83f234c09b02912b647b890e0907b311b1e91f1edf2ca48e659b1"
+          },
+          {
+            "bytes": 18069,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "7d0b6d0815a834a8bc03ad1ee81c09b5fd0b837a7eca794da30c4df5c878caff"
+          },
+          {
+            "bytes": 29041,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5bde717161df29a8c213ef8d2cd995adbda8cb7406f4bfdb2c1348fbad229043"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b60ddc6df571eae0f2336040721a450d50e0b65b0e8b2be7adaa4b08619d306a",
+        "spine": [
+          {
+            "bytes": 20660,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "8bfd7605032a83a5885a3f3581d8d2964960779ac56f7477246eef84e3bf48b5"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00103',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:29+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-28T11:10:55.2062063",
+        "registerId": "C2026A00103",
+        "retrospectiveStart": "2026-10-26T00:00:00",
+        "sizeInBytes": 41520,
+        "start": "2026-10-26T00:00:00",
+        "titleId": "C2026A00103",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Tertiary Education Quality and Standards Agency Amendment (National Student Ombudsman Levy) Act 2026",
+    "registerId": "C2026A00103",
+    "registeredAt": "2026-10-28T11:10:55.2062063",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-26T00:00:00",
+    "start": "2026-10-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00103"
+  }
+}

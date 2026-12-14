@@ -1,0 +1,141 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 97582,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png",
+          "OEBPS/document_1/image.006.png",
+          "OEBPS/document_1/image.007.png",
+          "OEBPS/document_1/image.008.png",
+          "OEBPS/document_1/image.009.png",
+          "OEBPS/document_1/image.010.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 27779,
+            "path": "OEBPS/document.ncx",
+            "sha256": "ba89973af25ad292b814e6acd6797c63085e8bc4683464b58036677de1e97cb3"
+          },
+          {
+            "bytes": 1966,
+            "path": "OEBPS/document.opf",
+            "sha256": "235e886a21a0532138a97d4a37874848ae613e481e84c2edc7da7c5ca6e61c2a"
+          },
+          {
+            "bytes": 488817,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "88f6c6a1a40da18e10c9e908db0dcfa8e2eadd4e15ca9fbca7d5211ef4a77901"
+          },
+          {
+            "bytes": 18980,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "0a5c6fc370eb4c4de0bba9eef63e67b3f43a411f7d954ea021e4935b9a6cae38"
+          },
+          {
+            "bytes": 1673,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "7d14671133d0259dd16ddc4a05e8eb34f4112277b7acc02b473bc85120fc0c06"
+          },
+          {
+            "bytes": 2515,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "8442913f6cf143781d096a57baad45cef98c3dca42dce9cbfdd2541fecfdbc2a"
+          },
+          {
+            "bytes": 2754,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "e61aef0f1ddd68e7528965bb8b46e3121e110991b1c29a3aca81a45a1c1693df"
+          },
+          {
+            "bytes": 2384,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "ad87a59ba82943e6db4b01f400ad76fc06387632beefc90ae62535dff2e6ae11"
+          },
+          {
+            "bytes": 4595,
+            "path": "OEBPS/document_1/image.006.png",
+            "sha256": "2706abe7c3289ab23f98f062b064e671114525c353d980435a800c0709e211b7"
+          },
+          {
+            "bytes": 2329,
+            "path": "OEBPS/document_1/image.007.png",
+            "sha256": "7dc13028336d271416300d3459b91410b6fb14463ee189e03f7e6accdd33cb5e"
+          },
+          {
+            "bytes": 2439,
+            "path": "OEBPS/document_1/image.008.png",
+            "sha256": "98620dce60f521b0e19ed3cf5c5c9c169d014fe4de5271951f0c2882d6f9dcdc"
+          },
+          {
+            "bytes": 4380,
+            "path": "OEBPS/document_1/image.009.png",
+            "sha256": "33a2b04a41ff1f287076f43f628b312d0b42148c1c57109ef8b75b534b098b82"
+          },
+          {
+            "bytes": 4049,
+            "path": "OEBPS/document_1/image.010.png",
+            "sha256": "2224eb55d57849c644b9b79a2af862149fadbebc98925849be058cdbada0410e"
+          },
+          {
+            "bytes": 17262,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "058213ed2eef863dd95be4ee17dbcdf1a3be0fea77142dfa1fa6361a781fe818"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ee6c672efce669c5045dccbfa313cc92c6c27a02046ca2149852ea9c77b01d3a",
+        "spine": [
+          {
+            "bytes": 488817,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "88f6c6a1a40da18e10c9e908db0dcfa8e2eadd4e15ca9fbca7d5211ef4a77901"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2006C00016',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:44+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2006-01-09T16:25:15",
+        "registerId": "C2006C00016",
+        "retrospectiveStart": "2001-10-01T00:00:00",
+        "sizeInBytes": 97582,
+        "start": "2001-07-01T00:00:00",
+        "titleId": "C2004A00898",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "New Business Tax System (Debt and Equity) Act 2001",
+    "registerId": "C2006C00016",
+    "registeredAt": "2006-01-09T16:25:15",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2001-10-01T00:00:00",
+    "start": "2001-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00898"
+  }
+}

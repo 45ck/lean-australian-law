@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 120135,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 49020,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5f5c3448d89f039e33319e05ddd1fc88efe904eb3b27957c29698deaf5248931"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "802c3a5a6f7eafaccd817b94e1fdf009771842fd82f09c80089e35d60c80d05f"
+          },
+          {
+            "bytes": 1107734,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e5444d17eb17e51aa84697eb7de0ce49fa10d40b87360b959562a7cf961818aa"
+          },
+          {
+            "bytes": 18232,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d40155f90628f73a119cda4918c922a02c1cd05a3219a5fff5bb34d84f4f75c3"
+          },
+          {
+            "bytes": 29183,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "67cef81f6827ada7c0126ead6f34f56ae6c987440974ba7058cf2f56944df116"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c758fc15e40eca8fbe2a4e9902e1727a6c88d4a3b21a50853223f72a002f91e8",
+        "spine": [
+          {
+            "bytes": 1107734,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e5444d17eb17e51aa84697eb7de0ce49fa10d40b87360b959562a7cf961818aa"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00222',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:50+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-11T18:25:41.6618936",
+        "registerId": "C2026C00222",
+        "retrospectiveStart": "2026-06-04T00:00:00",
+        "sizeInBytes": 120135,
+        "start": "2026-06-04T00:00:00",
+        "titleId": "C2004A02905",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Crime Commission Act 2002",
+    "registerId": "C2026C00222",
+    "registeredAt": "2026-06-11T18:25:41.6618936",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-04T00:00:00",
+    "start": "2026-06-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02905"
+  }
+}

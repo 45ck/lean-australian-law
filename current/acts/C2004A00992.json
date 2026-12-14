@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 157763,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 76706,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a3f93f5fddbebc26526453a29dbb1091f45c60845f6264fd0a010aa38099f39d"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "ef743a623c42b9edf43d1e17de63e723b7ebd12f330c45c599c728f762292d58"
+          },
+          {
+            "bytes": 1034071,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "604476a990ed1e14331ba601797116b2c452b662e06b5521123a9aaf06bd004f"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29144,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "516b816d4e7fda86c4558f1fa4bbb4bed26a868651b671358c8eb4be3ab8dff2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "dae1fb03e4c74d5deb03daa127429d7a6776862de659d9b8c8401e90d2537b50",
+        "spine": [
+          {
+            "bytes": 1034071,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "604476a990ed1e14331ba601797116b2c452b662e06b5521123a9aaf06bd004f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00376',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:18:55+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-09-05T09:05:14.8476934",
+        "registerId": "C2026C00376",
+        "retrospectiveStart": "2026-08-27T00:00:00",
+        "sizeInBytes": 157763,
+        "start": "2026-08-27T00:00:00",
+        "titleId": "C2004A00992",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "International Criminal Court Act 2002",
+    "registerId": "C2026C00376",
+    "registeredAt": "2026-09-05T09:05:14.8476934",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-08-27T00:00:00",
+    "start": "2026-08-27T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A00992"
+  }
+}

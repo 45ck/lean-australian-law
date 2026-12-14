@@ -1,0 +1,1501 @@
+{
+  "F2009L04068": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 265 - Communicating Deficiencies in Internal Control to Those Charged with Governance and Management - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 15, 16",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 15, 16 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 46-48",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 46-48 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04068"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 265 - Communicating Deficiencies in Internal Control to Those Charged with Governance and Management - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 61-64",
+            "seriesType": null,
+            "titleId": "F2020L00252",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 61-64 of the [Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards](/F2020L00252)"
+        }
+      ],
+      "registerId": "F2021C01264",
+      "registeredAt": "2021-12-14T10:02:25.8170000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2021-12-14T00:00:00",
+      "start": "2021-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04068"
+    }
+  },
+  "F2009L04074": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 230 - Audit Documentation - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 12",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 12 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 12, 13",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 12, 13 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04074"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 230 - Audit Documentation - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2022-1",
+            "provisions": "para 20",
+            "seriesType": null,
+            "titleId": "F2022L00712",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "para 20 of the [Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards](/F2022L00712)"
+        }
+      ],
+      "registerId": "F2023C01120",
+      "registeredAt": "2023-12-14T09:21:15.0370000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-12-14T00:00:00",
+      "start": "2023-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04074"
+    }
+  },
+  "F2009L04077": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 300 - Planning an Audit of a Financial Report - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 17",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 17 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04077"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 300 - Planning an Audit of a Financial Report - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2022-1",
+            "provisions": "para 25-27",
+            "seriesType": null,
+            "titleId": "F2022L00712",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "para 25-27 of the [Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards](/F2022L00712)"
+        }
+      ],
+      "registerId": "F2023C01129",
+      "registeredAt": "2023-12-14T13:37:02.6370000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-12-14T00:00:00",
+      "start": "2023-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04077"
+    }
+  },
+  "F2009L04078": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 210 - Agreeing the Terms of Audit Engagements - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 9, 10",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 9, 10 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 37",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 37 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04078"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 210 - Agreeing the Terms of Audit Engagements - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-8 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 15, 16",
+            "seriesType": null,
+            "titleId": "F2025L01471",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 15, 16 of the [AUASB 2025-8 Amendments to AUASB Standards](/F2025L01471)"
+        }
+      ],
+      "registerId": "F2025C01249",
+      "registeredAt": "2025-12-23T13:49:33.4527721",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-12-02T00:00:00",
+      "start": "2025-12-02T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04078"
+    }
+  },
+  "F2009L04081": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 330 - The Auditor\u2019s Responses to Assessed Risks - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 36, 37",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 36, 37 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04081"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 330 - The Auditor\u2019s Responses to Assessed Risks - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 69-108",
+            "seriesType": null,
+            "titleId": "F2020L00252",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 69-108 of the [Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards](/F2020L00252)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2021-5 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 19",
+            "seriesType": null,
+            "titleId": "F2021L01525",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 19 of the [Auditing Standard ASA 2021-5 Amendments to Australian Auditing Standards](/F2021L01525)"
+        }
+      ],
+      "registerId": "F2021C01250",
+      "registeredAt": "2021-12-14T09:04:59.2500000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2021-12-14T00:00:00",
+      "start": "2021-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04081"
+    }
+  },
+  "F2009L04083": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 450 - Evaluation of Misstatements Identified during the Audit - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 23",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 23 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 38-41",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 38-41 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-12 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 12",
+            "seriesType": null,
+            "titleId": "F2026L00037",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 12 of the [AUASB 2025-12 Amendments to AUASB Standards](/F2026L00037)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04083"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 450 - Evaluation of Misstatements Identified during the Audit - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2017-2 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 44-53",
+            "seriesType": null,
+            "titleId": "F2017L01179",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 44-53 of the [Auditing Standard ASA 2017-2 Amendments to Australian Auditing Standards](/F2017L01179)"
+        }
+      ],
+      "registerId": "F2017C00907",
+      "registeredAt": "2017-09-21T11:32:39.2170000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2017-09-14T00:00:00",
+      "start": "2017-09-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04083"
+    }
+  },
+  "F2009L04084": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 500 - Audit Evidence - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 42",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 42 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04084"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 500 - Audit Evidence - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2021-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 87, 88",
+            "seriesType": null,
+            "titleId": "F2021L00403",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 87, 88 of the [Auditing Standard ASA 2021-1 Amendments to Australian Auditing Standards](/F2021L00403)"
+        }
+      ],
+      "registerId": "F2022C01189",
+      "registeredAt": "2022-12-14T11:14:18.9300000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-12-14T00:00:00",
+      "start": "2022-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04084"
+    }
+  },
+  "F2009L04088": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 505 - External Confirmations - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 43-51",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 43-51 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04088"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 505 - External Confirmations - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 130-132",
+            "seriesType": null,
+            "titleId": "F2020L00252",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 130-132 of the [Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards](/F2020L00252)"
+        }
+      ],
+      "registerId": "F2021C01273",
+      "registeredAt": "2021-12-14T11:12:37.9970000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2021-12-14T00:00:00",
+      "start": "2021-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04088"
+    }
+  },
+  "F2009L04089": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 510 - Initial Audit Engagements - Opening Balances - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 24-27",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 24-27 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 50-51",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 50-51 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04089"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 510 - Initial Audit Engagements - Opening Balances - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2023-1",
+            "provisions": "s 18, 19",
+            "seriesType": null,
+            "titleId": "F2023L00295",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 18, 19 of the [Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards](/F2023L00295)"
+        }
+      ],
+      "registerId": "F2023C00370",
+      "registeredAt": "2023-04-19T12:42:53.0300000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-03-22T00:00:00",
+      "start": "2023-03-22T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04089"
+    }
+  },
+  "F2009L04091": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 530 - Audit Sampling - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 52",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 52 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04091"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 530 - Audit Sampling - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 135, 136",
+            "seriesType": null,
+            "titleId": "F2020L00252",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 135, 136 of the [Auditing Standard ASA 2020-1 Amendments to Australian Auditing Standards](/F2020L00252)"
+        }
+      ],
+      "registerId": "F2021C01255",
+      "registeredAt": "2021-12-14T09:07:40.4370000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2021-12-14T00:00:00",
+      "start": "2021-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04091"
+    }
+  },
+  "F2009L04093": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 550 - Related Parties - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 56-62",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 56-62 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04093"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 550 - Related Parties - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2022-1",
+            "provisions": "para 34, 35",
+            "seriesType": null,
+            "titleId": "F2022L00712",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "para 34, 35 of the [Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards](/F2022L00712)"
+        }
+      ],
+      "registerId": "F2023C01132",
+      "registeredAt": "2023-12-14T15:35:13.8370000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-12-14T00:00:00",
+      "start": "2023-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04093"
+    }
+  },
+  "F2009L04094": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 560 - Subsequent Events - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 30",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 30 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04094"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 560 - Subsequent Events - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2021-5 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 24",
+            "seriesType": null,
+            "titleId": "F2021L01525",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 24 of the [Auditing Standard ASA 2021-5 Amendments to Australian Auditing Standards](/F2021L01525)"
+        }
+      ],
+      "registerId": "F2021C01242",
+      "registeredAt": "2021-12-14T08:39:13.0300000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2021-12-14T00:00:00",
+      "start": "2021-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04094"
+    }
+  },
+  "F2009L04096": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 580 - Written Representations - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 31",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 31 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 66, 67",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 66, 67 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04096"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 580 - Written Representations - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2023-1",
+            "provisions": "s 24",
+            "seriesType": null,
+            "titleId": "F2023L00295",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 24 of the [Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards](/F2023L00295)"
+        }
+      ],
+      "registerId": "F2023C00330",
+      "registeredAt": "2023-04-11T12:57:17.1030000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-03-22T00:00:00",
+      "start": "2023-03-22T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04096"
+    }
+  },
+  "F2009L04097": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 600 - Special Considerations \u2013 Audits of a Group Financial Report (Including the Work of Component Auditors) - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 32, 33",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 32, 33 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04097"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 600 - Special Considerations \u2013 Audits of a Group Financial Report (Including the Work of Component Auditors) - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2023-1",
+            "provisions": "s 25, 26",
+            "seriesType": null,
+            "titleId": "F2023L00295",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 25, 26 of the [Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards](/F2023L00295)"
+        }
+      ],
+      "registerId": "F2023C00341",
+      "registeredAt": "2023-04-12T13:19:46.6930000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-03-22T00:00:00",
+      "start": "2023-03-22T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04097"
+    }
+  },
+  "F2009L04099": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 620 - Using the Work of an Auditor\u2019s Expert - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "ASA 2026-1 Amendments to ASA 620 Using the Work of an Auditor's Expert",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 9-18",
+            "seriesType": null,
+            "titleId": "F2026L00446",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 9-18 of the [ASA 2026-1 Amendments to ASA 620 Using the Work of an Auditor's Expert](/F2026L00446)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04099"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 620 - Using the Work of an Auditor\u2019s Expert - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2021-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 95-108",
+            "seriesType": null,
+            "titleId": "F2021L00403",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 95-108 of the [Auditing Standard ASA 2021-1 Amendments to Australian Auditing Standards](/F2021L00403)"
+        }
+      ],
+      "registerId": "F2022C01191",
+      "registeredAt": "2022-12-14T11:47:07.7970000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2022-12-14T00:00:00",
+      "start": "2022-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04099"
+    }
+  },
+  "F2009L04103": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 710 - Comparative Information - Corresponding Figures and Comparative Financial Reports - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 65-71",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 65-71 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 95-100",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 95-100 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04103"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 710 - Comparative Information - Corresponding Figures and Comparative Financial Reports - October 2009",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2023-1",
+            "provisions": "s 38-43",
+            "seriesType": null,
+            "titleId": "F2023L00295",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 38-43 of the [Auditing Standard ASA 2023-1 Amendments to Australian Auditing Standards](/F2023L00295)"
+        }
+      ],
+      "registerId": "F2023C00329",
+      "registeredAt": "2023-04-11T10:19:29.6400000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-03-22T00:00:00",
+      "start": "2023-03-22T00:00:00",
+      "status": "InForce",
+      "titleId": "F2009L04103"
+    }
+  },
+  "F2011L00621": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Instrument Adopting and Revoking Recovery Plans (NSW, Qld, SA, VIC and WA) (05/04/2011)",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1",
+            "seriesType": null,
+            "titleId": "F2024L00602",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 of the [Environment Protection and Biodiversity Conservation (Recovery Plans) Revocation Instrument 2024](/F2024L00602)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2024-06-04T00:00:00",
+      "start": "2024-06-04T00:00:00",
+      "status": "InForce",
+      "titleId": "F2011L00621"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2024-06-04T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Environment Protection and Biodiversity Conservation Act 1999 - section 269A - Instrument Adopting and Revoking Recovery Plans (NSW, Qld, SA, VIC and WA) (05/04/2011)",
+      "reasons": [],
+      "registerId": "F2011L00621",
+      "registeredAt": "2011-04-20T13:44:32.0230000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2011-04-20T00:00:00",
+      "start": "2011-04-20T00:00:00",
+      "status": "InForce",
+      "titleId": "F2011L00621"
+    }
+  },
+  "F2013L01938": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 610 - Using the Work of Internal Auditors - November 2013",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 34",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 34 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 83",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 83 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2013L01938"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 610 - Using the Work of Internal Auditors - November 2013",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2022-1",
+            "provisions": "para 36",
+            "seriesType": null,
+            "titleId": "F2022L00712",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "para 36 of the [Auditing Standard ASA 2022-1 Amendments to Australian Auditing Standards](/F2022L00712)"
+        }
+      ],
+      "registerId": "F2023C01133",
+      "registeredAt": "2023-12-14T15:57:54.9330000",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2023-12-14T00:00:00",
+      "start": "2023-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2013L01938"
+    }
+  },
+  "F2014L00911": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-01-01T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Public Governance, Performance and Accountability Rule 2014",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Public Governance, Performance and Accountability Amendment (2026 Measures No. 2) Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L01592",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Public Governance, Performance and Accountability Amendment (2026 Measures No. 2) Rules 2026](/F2026L01592)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-01T00:00:00",
+      "start": "2026-12-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2014L00911"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Public Governance, Performance and Accountability Rule 2014",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Public Governance, Performance and Accountability Amendment (2026 Measures No. 1) Rules 2026",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (item 1)",
+            "seriesType": null,
+            "titleId": "F2026L00608",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (item 1) of the [Public Governance, Performance and Accountability Amendment (2026 Measures No. 1) Rules 2026](/F2026L00608)"
+        }
+      ],
+      "registerId": "F2026C00700",
+      "registeredAt": "2026-07-24T16:10:27.8836313",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-07-01T00:00:00",
+      "start": "2026-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "F2014L00911"
+    }
+  },
+  "F2015L02013": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "ASA 700 - Forming an Opinion and Reporting on a Financial Report - December 2015",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "ASA 2025-4",
+            "provisions": "s 35-42",
+            "seriesType": null,
+            "titleId": "F2025L00589",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 35-42 of the [Auditing Standard ASA 2025-4 Amendments to Australian Auditing Standards](/F2025L00589)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-12 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 17",
+            "seriesType": null,
+            "titleId": "F2026L00037",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 17 of the [AUASB 2025-12 Amendments to AUASB Standards](/F2026L00037)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-6 Amendments to Australian Auditing Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-6",
+            "provisions": "s 84-88",
+            "seriesType": null,
+            "titleId": "F2025L01261",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 84-88 of the [AUASB 2025-6 Amendments to Australian Auditing Standards](/F2025L01261)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-9 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": "AUASB 2025-9",
+            "provisions": "s 73-84",
+            "seriesType": null,
+            "titleId": "F2025L01473",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 73-84 of the [AUASB 2025-9 Amendments to AUASB Standards](/F2025L01473)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-14T00:00:00",
+      "start": "2026-12-14T00:00:00",
+      "status": "InForce",
+      "titleId": "F2015L02013"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "ASA 700 - Forming an Opinion and Reporting on a Financial Report - December 2015",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "AUASB 2025-8 Amendments to AUASB Standards",
+            "number": null,
+            "optionalSeriesNumber": null,
+            "provisions": "s 17-21",
+            "seriesType": null,
+            "titleId": "F2025L01471",
+            "year": null
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 17-21 of the [AUASB 2025-8 Amendments to AUASB Standards](/F2025L01471)"
+        }
+      ],
+      "registerId": "F2025C01247",
+      "registeredAt": "2025-12-24T10:35:59.6167017",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2025-12-02T00:00:00",
+      "start": "2025-12-02T00:00:00",
+      "status": "InForce",
+      "titleId": "F2015L02013"
+    }
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 45964,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3695,
+            "path": "OEBPS/document.ncx",
+            "sha256": "d3e576920a8d931e25bf459d509aa75b6bd9f3edb6892d701bb4a0a0ee1fc55b"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "d0c16ec8678145be72ce1febb47bcb45be811aff509d1f4b32dc50eb1c811197"
+          },
+          {
+            "bytes": 64670,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a39e1e4056877b0946b34ab2fe3a6cc7391ec3b23b6654cbadba9b0591e30b08"
+          },
+          {
+            "bytes": 17389,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "adc032167479d9dbbb7bbdb1ab8080d1189da5cb5a52eb6728d824f95b57ec7d"
+          },
+          {
+            "bytes": 18141,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "0d58e34c8e2c9149f31f0073f443a6e8495f462c91e0f228acee2da579ed3be6"
+          },
+          {
+            "bytes": 28891,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ce1f20f9abb4301e6bfbb6839157a5a8b0bc236b83a4ef8bc616ec72c8696a5b"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4e115988e3bbbd31d7ffab643be61ce9697e399927c33a38f173e124b6f6473b",
+        "spine": [
+          {
+            "bytes": 64670,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "a39e1e4056877b0946b34ab2fe3a6cc7391ec3b23b6654cbadba9b0591e30b08"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00048',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:07:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-05-26T18:51:56.9626409",
+        "registerId": "C2026A00048",
+        "retrospectiveStart": "2026-05-26T00:00:00",
+        "sizeInBytes": 45964,
+        "start": "2026-05-26T00:00:00",
+        "titleId": "C2026A00048",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Competition and Consumer Amendment (Responding to Exceptional Circumstances) Act 2026",
+    "registerId": "C2026A00048",
+    "registeredAt": "2026-05-26T18:51:56.9626409",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-05-26T00:00:00",
+    "start": "2026-05-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00048"
+  }
+}

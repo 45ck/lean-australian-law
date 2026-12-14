@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 85849,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 34255,
+            "path": "OEBPS/document.ncx",
+            "sha256": "91aa0709d049eb6b27d232724dfb357e3d6e47f5ed1cc5a038162e837ed4ae6b"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "02111f71cda57492434dea7550d3cade43b705edc22b203234907ff96eb24d57"
+          },
+          {
+            "bytes": 645879,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4d101d1847564b2edde606b643a26631d9da18218ec950f94df6b165e4b96167"
+          },
+          {
+            "bytes": 18417,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d8ed01acc5d1d6e548bb762cc25aede0f154643fd1d2eb28b7ceab8b04c1f401"
+          },
+          {
+            "bytes": 29076,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a68d7abd866a00397e21b810968a1f401d19724804842698ea1c4a2aaef48b28"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "022b78213c52de9b5e9990bd29bdf7565473476832a2abd9a679d4b7a1158697",
+        "spine": [
+          {
+            "bytes": 645879,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "4d101d1847564b2edde606b643a26631d9da18218ec950f94df6b165e4b96167"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00597',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:51+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-01T08:43:45.9206396",
+        "registerId": "C2025C00597",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 85849,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2004A02868",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Sex Discrimination Act 1984",
+    "registerId": "C2025C00597",
+    "registeredAt": "2025-11-01T08:43:45.9206396",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02868"
+  }
+}

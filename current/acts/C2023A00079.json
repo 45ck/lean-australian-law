@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57918,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 28033,
+            "path": "OEBPS/document.ncx",
+            "sha256": "35cfd6a21c16cc57e970ec028d10bfbb4bb1e9c153b2ebcb8579947d7f6b1988"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "a071eb9f13be0271d3cc83efa002a07878ea4b3d332fc6ad2051d6882d0fb165"
+          },
+          {
+            "bytes": 272833,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "01099298818fc8717cdd353955fd16d0765507379a7888927fbfaebc1411aa43"
+          },
+          {
+            "bytes": 17469,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "b6a019f211420683327976cba8d576d3eeeb2177ba5ba4b2fcd1a1890f48d8e2"
+          },
+          {
+            "bytes": 3319,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "adf6699387c20152f2093c0763d3cb33093e16f31052fd7af2665b2487f00adf"
+          },
+          {
+            "bytes": 2623,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "36e987b1340db247285e8920936bdb70e8731e5c0f28db551050ad21f58e8c14"
+          },
+          {
+            "bytes": 29155,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e8e181e5def9abc3ca29972fed17c0e1f711642564885846d1bd59cf913ec528"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "1c9a9d83bf56d82d8df5502745b33172a27a0a7fc21bc8b40359e43dc1f52350",
+        "spine": [
+          {
+            "bytes": 272833,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "01099298818fc8717cdd353955fd16d0765507379a7888927fbfaebc1411aa43"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00240',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:40+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T16:15:51.6935680",
+        "registerId": "C2026C00240",
+        "retrospectiveStart": "2026-07-01T00:00:00",
+        "sizeInBytes": 57918,
+        "start": "2026-07-01T00:00:00",
+        "titleId": "C2023A00079",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Housing Australia Future Fund Act 2023",
+    "registerId": "C2026C00240",
+    "registeredAt": "2026-07-01T16:15:51.6935680",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-01T00:00:00",
+    "start": "2026-07-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2023A00079"
+  }
+}

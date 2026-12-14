@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 60577,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 16387,
+            "path": "OEBPS/document.ncx",
+            "sha256": "b394d6c78afd49e47d24e72b4cc01f8a4a7f117ac07748db89e1009934ab22fc"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "fdbc6e02f8b0c98a0538cbb4dfc1b3011c14025e8c503ca49b04fa4aaa0c7960"
+          },
+          {
+            "bytes": 391603,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f058f624fc7e892cf5bb76826dc7562674871f2f4fd5ff8a26443eb7b1abfe0e"
+          },
+          {
+            "bytes": 17641,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "2b6d525825af02d29737d7e256064df5765ec4c897cd0f93d87483cfe9c12ea6"
+          },
+          {
+            "bytes": 28975,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "fdf9e7486291c619d6dc775ae4416cd05b656f17c7843cf1378048341a2122a5"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "ea056fb0ff5aaaea1641415b12739bb7b2977609d253025f33ad8300fd64731e",
+        "spine": [
+          {
+            "bytes": 391603,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f058f624fc7e892cf5bb76826dc7562674871f2f4fd5ff8a26443eb7b1abfe0e"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00593',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:58+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-01T09:13:48.1802462",
+        "registerId": "C2025C00593",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 60577,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2024A00109",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Aged Care (Consequential and Transitional Provisions) Act 2024",
+    "registerId": "C2025C00593",
+    "registeredAt": "2025-11-01T09:13:48.1802462",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2024A00109"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 85398,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 39074,
+            "path": "OEBPS/document.ncx",
+            "sha256": "3625a650c648e5037af9f8356a024b0b5052a609052432749839a6bb8992f1cf"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "104140aec8aa07f0d44b1d3a6918cad113cdce20d073be98b47f7eaadee947fd"
+          },
+          {
+            "bytes": 622399,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "64268cc9175ed6860d3f582e30b51b57fcaedcf9bf2fb11e037a6261719d0b5c"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bd2f5d141c7c8db54b734260d9efa7d975081d2fa27204ed185c6190ec27e935"
+          },
+          {
+            "bytes": 29234,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "f8c0db97781d1b5e5f46461a32aeccfbd3edc5142e312642efaf7fb97edf81e2"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "4b2996c0c74bb93aa227c12dbcc8e7a95bdc0ec9bb7c5ab14be3344dcf59913c",
+        "spine": [
+          {
+            "bytes": 622399,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "64268cc9175ed6860d3f582e30b51b57fcaedcf9bf2fb11e037a6261719d0b5c"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00225',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:19+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-06-16T10:55:36.9715169",
+        "registerId": "C2026C00225",
+        "retrospectiveStart": "2026-06-04T00:00:00",
+        "sizeInBytes": 85398,
+        "start": "2026-06-04T00:00:00",
+        "titleId": "C2013A00133",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Public Interest Disclosure Act 2013",
+    "registerId": "C2026C00225",
+    "registeredAt": "2026-06-16T10:55:36.9715169",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-04T00:00:00",
+    "start": "2026-06-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2013A00133"
+  }
+}

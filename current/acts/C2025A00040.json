@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 42664,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 3386,
+            "path": "OEBPS/document.ncx",
+            "sha256": "60e8372634bcad554ff997b33c3fbe474484d4999a3e9794233be17084bec43d"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "4e29abaca179200ee9b38ac8efaedaf21aba4fe9fd6053e458987a26c6d99162"
+          },
+          {
+            "bytes": 26925,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3b88183ef0aca3b313c15528caf66fcfd43225c7b97c3ab688c0050ada18c695"
+          },
+          {
+            "bytes": 17600,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "d23b3abb654a58f3b18458feb56e4f4534fdf73c8c80d47d65f42bc1e9216ca8"
+          },
+          {
+            "bytes": 18109,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "ca77f6f26661e2163efa71b86ddf8ef1b42e5da50b9207f6233d9703ede25b9b"
+          },
+          {
+            "bytes": 28891,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0868bf57bebb0991ba940d58acc3ff4146db4986f9007e341f26ab42bec41b90"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "eda52e0093ce38798abe223b8fe0ec007f060539433de31e69933a09ea9ce9e7",
+        "spine": [
+          {
+            "bytes": 26925,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "3b88183ef0aca3b313c15528caf66fcfd43225c7b97c3ab688c0050ada18c695"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00040',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:04:57+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-09-04T16:11:20.1658745",
+        "registerId": "C2025A00040",
+        "retrospectiveStart": "2025-09-04T00:00:00",
+        "sizeInBytes": 42664,
+        "start": "2025-09-04T00:00:00",
+        "titleId": "C2025A00040",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Health Insurance (Pathology) (Fees) (Repeal) Act 2025",
+    "registerId": "C2025A00040",
+    "registeredAt": "2025-09-04T16:11:20.1658745",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-09-04T00:00:00",
+    "start": "2025-09-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00040"
+  }
+}

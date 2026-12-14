@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 110781,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 77630,
+            "path": "OEBPS/document.ncx",
+            "sha256": "0980d28385913a5d18c32e3d36f1665fa71c2822e2ce3a6232bb7ddf24c29fc1"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "0360b342b40f340b75b8b52563f70ad4a153096809fce2d3102ac48ec6f2665c"
+          },
+          {
+            "bytes": 905768,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c4b741603df13ad6b136ef8169306ffbc5afdd8815648bd81b61bd58890578e3"
+          },
+          {
+            "bytes": 18286,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "5001559df9948151bed11236207886671e727ec9d38d63353dfb909bfc54b308"
+          },
+          {
+            "bytes": 29012,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "2f3bf709212c33ec69f6902f9bcb185220bbaed0781c6bfbfefa052765b1efb0"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "b37427a7bcd59ab8d41b4e5292433287f79a530ed7a463eff06498cfcf498f21",
+        "spine": [
+          {
+            "bytes": 905768,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c4b741603df13ad6b136ef8169306ffbc5afdd8815648bd81b61bd58890578e3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00505',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:07+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-01T18:10:48.4080013",
+        "registerId": "C2026C00505",
+        "retrospectiveStart": "2026-12-01T00:00:00",
+        "sizeInBytes": 110781,
+        "start": "2026-12-01T00:00:00",
+        "titleId": "C2020A00119",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Recycling and Waste Reduction Act 2020",
+    "registerId": "C2026C00505",
+    "registeredAt": "2026-12-01T18:10:48.4080013",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-01T00:00:00",
+    "start": "2026-12-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2020A00119"
+  }
+}

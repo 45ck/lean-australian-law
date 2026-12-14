@@ -1,0 +1,111 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 82125,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png",
+          "OEBPS/document_1/image.004.png",
+          "OEBPS/document_1/image.005.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 46140,
+            "path": "OEBPS/document.ncx",
+            "sha256": "75d9356fe8864535e9418f7855674795bbbbcbb3fd206afe42a23b69601c85ad"
+          },
+          {
+            "bytes": 1471,
+            "path": "OEBPS/document.opf",
+            "sha256": "492eb792db15c7ecc4da5d63222a6e1fc2945c7c74297312dd99e1ff3bf30bcf"
+          },
+          {
+            "bytes": 389867,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ad80ca1b1c77f0b98b7c4b81c88ec67c4cfd2f9d81dedc6ec460d0ba9ed31042"
+          },
+          {
+            "bytes": 17886,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "c4a105c3bed689a23b9aae2ba8a27849b2acc153fa9c168d7840adf5c6e8fa7e"
+          },
+          {
+            "bytes": 3947,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "25b5c753ae30e2b0bd590064751372b01b0bbb9403b5105fb6387ad725025bf3"
+          },
+          {
+            "bytes": 4736,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "658c1119cdb4ae511615b677bc203ce88f4d735e39424995a25c15f5613df86e"
+          },
+          {
+            "bytes": 2591,
+            "path": "OEBPS/document_1/image.004.png",
+            "sha256": "65c88fc9f598defcbe25b07f975b7ac6e56f03543f4ad2e0f2fb1144023c8720"
+          },
+          {
+            "bytes": 4441,
+            "path": "OEBPS/document_1/image.005.png",
+            "sha256": "62afcdd8a99139c5882bad57912b52f6a311d2401df419b01d42a8c6242e0a4c"
+          },
+          {
+            "bytes": 29271,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "489384a3976db8a09e48f6c7d0eb9ae38d2fd6124d6421c4a67a950295383c0e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "bd6020c68d1935e6ae597896a5c6b5831b29674a8a9915f7921240b87a00a439",
+        "spine": [
+          {
+            "bytes": 389867,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "ad80ca1b1c77f0b98b7c4b81c88ec67c4cfd2f9d81dedc6ec460d0ba9ed31042"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00477',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:23:23+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-08-11T15:06:43.9615112",
+        "registerId": "C2025C00477",
+        "retrospectiveStart": "2025-08-03T00:00:00",
+        "sizeInBytes": 82125,
+        "start": "2025-08-03T00:00:00",
+        "titleId": "C2014A00081",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Australian Apprenticeship Support Loans Act 2014",
+    "registerId": "C2025C00477",
+    "registeredAt": "2025-08-11T15:06:43.9615112",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-08-03T00:00:00",
+    "start": "2025-08-03T00:00:00",
+    "status": "InForce",
+    "titleId": "C2014A00081"
+  }
+}

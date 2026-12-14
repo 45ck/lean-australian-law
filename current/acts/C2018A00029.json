@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 127648,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 86180,
+            "path": "OEBPS/document.ncx",
+            "sha256": "77d15baeb6d977dab861778abb5040daaebab51c86648c8915564cecc01db288"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "8b533f6d8156e8a0027f70a45fcbec135294d565ee349969d3c281de99baf4e3"
+          },
+          {
+            "bytes": 1263512,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f6a8dd06cbdeb355bf79b3ee800f26607ebdf213a18f1ba82184f79748cc6f18"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29407,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "ffdb9181f16a83f3392ff5a975055423d2d3601872ac649ca26adb1e1490bb84"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "a667e9a64f4afb2db471c4b391fcdb5bfeaaabb64d6c39fdaafb1b5d4e80a90a",
+        "spine": [
+          {
+            "bytes": 1263512,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "f6a8dd06cbdeb355bf79b3ee800f26607ebdf213a18f1ba82184f79748cc6f18"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00213',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=1)",
+        "when": "2026-12-14T02:23:46+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 1,
+        "rectified": "2026-06-26T17:30:22.9116874",
+        "registerId": "C2026C00213",
+        "retrospectiveStart": "2026-06-04T00:00:00",
+        "sizeInBytes": 127648,
+        "start": "2026-06-04T00:00:00",
+        "titleId": "C2018A00029",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Security of Critical Infrastructure Act 2018",
+    "registerId": "C2026C00213",
+    "registeredAt": "2026-06-05T14:30:05.4937501",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-04T00:00:00",
+    "start": "2026-06-04T00:00:00",
+    "status": "InForce",
+    "titleId": "C2018A00029"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 172485,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 94280,
+            "path": "OEBPS/document.ncx",
+            "sha256": "a7a6f5b199f02431789b82611038cd9244a03dcd1420cd1ba2f367b05d3173a1"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "7d699a4898bdd447d09220e0e7977b3e2373fefd2e650bc2177d5ddfc7e26003"
+          },
+          {
+            "bytes": 1608939,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "32f3f8b8828d8d6fbe7061ccccd38bc5c9d0a49202a71202d7c284d4cff07d0a"
+          },
+          {
+            "bytes": 18379,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "ca304523ec1a65ffdf482c017915ad9b5fd6e441785fc2dcc78c7e1c8be0ecc1"
+          },
+          {
+            "bytes": 29284,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "e630c1f218960d41ea6f063b408230238dc0cfbdb281aac87d06607d15246517"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "fdf145ed2eaba8b555db1088740595d63f814cd077ab28103166c0f73a24338b",
+        "spine": [
+          {
+            "bytes": 1608939,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "32f3f8b8828d8d6fbe7061ccccd38bc5c9d0a49202a71202d7c284d4cff07d0a"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00104',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:17:42+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-03-31T10:22:43.0584407",
+        "registerId": "C2026C00104",
+        "retrospectiveStart": "2026-03-31T00:00:00",
+        "sizeInBytes": 172485,
+        "start": "2026-03-31T00:00:00",
+        "titleId": "C1959A00006",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Banking Act 1959",
+    "registerId": "C2026C00104",
+    "registeredAt": "2026-03-31T10:22:43.0584407",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-31T00:00:00",
+    "start": "2026-03-31T00:00:00",
+    "status": "InForce",
+    "titleId": "C1959A00006"
+  }
+}

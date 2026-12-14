@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 45015,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 16752,
+            "path": "OEBPS/document.ncx",
+            "sha256": "c8324d31f777833d07b0e45edf12f203100824ce200ea80c574f23f7be05313b"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "59c12efa30e2be486f0f6e9be7e7869a2c67badef43c0d1291175280b327e799"
+          },
+          {
+            "bytes": 197951,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "71b394c67437dd4396c9efcd43be62219eeb869f08c015b2dedca04c08e807d3"
+          },
+          {
+            "bytes": 17820,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "efc07a4beff28b3e66a2c24e72ad681223bac5a56f69254e1e8927d79e93cbbb"
+          },
+          {
+            "bytes": 28959,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0f441427fc34e59586b042fb9ed414881430432258dd40b344b03749e045d600"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8281ab278219a4dbd84c178a754379a87cf2df04738bbf32ac568feb73b08747",
+        "spine": [
+          {
+            "bytes": 197951,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "71b394c67437dd4396c9efcd43be62219eeb869f08c015b2dedca04c08e807d3"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00636',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:20:04+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-20T09:03:58.3182930",
+        "registerId": "C2025C00636",
+        "retrospectiveStart": "2025-11-08T00:00:00",
+        "sizeInBytes": 45015,
+        "start": "2025-11-08T00:00:00",
+        "titleId": "C2004A03235",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Foreign States Immunities Act 1985",
+    "registerId": "C2025C00636",
+    "registeredAt": "2025-11-20T09:03:58.3182930",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-08T00:00:00",
+    "start": "2025-11-08T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A03235"
+  }
+}

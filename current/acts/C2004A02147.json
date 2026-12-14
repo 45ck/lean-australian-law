@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43981,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 17606,
+            "path": "OEBPS/document.ncx",
+            "sha256": "878cdc17275835cd9603187f2f3c7a2f0d66a6a577753e671d755cc600b7091a"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "91e27da25d463e8a6a30b6df555b968a044dbf5b9368ec1957b1a4a0d877eecc"
+          },
+          {
+            "bytes": 168237,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5b968560e57c7fdab033a79abbd820cf9518f1fee61df9a4ffadeef0cb19b8c5"
+          },
+          {
+            "bytes": 18604,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "345b5f6b8b10d83f2490caab66508bb813db258e59c1783387891507d543e782"
+          },
+          {
+            "bytes": 28827,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "a756bafb85f890e42a51e64a72cbf9c35a561ec3cfc32bc4822c1580a9afae41"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "2e2f0a4844f7d83cf79869f94229c321408a38dddec88295c781f3cbd9e9db37",
+        "spine": [
+          {
+            "bytes": 168237,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "5b968560e57c7fdab033a79abbd820cf9518f1fee61df9a4ffadeef0cb19b8c5"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00135',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:36+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-11T16:19:31.8959164",
+        "registerId": "C2026C00135",
+        "retrospectiveStart": "2026-03-28T00:00:00",
+        "sizeInBytes": 43981,
+        "start": "2026-03-28T00:00:00",
+        "titleId": "C2004A02147",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "High Court of Australia Act 1979",
+    "registerId": "C2026C00135",
+    "registeredAt": "2026-04-11T16:19:31.8959164",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-03-28T00:00:00",
+    "start": "2026-03-28T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A02147"
+  }
+}

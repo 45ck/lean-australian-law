@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 37558,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 8536,
+            "path": "OEBPS/document.ncx",
+            "sha256": "5f00753f112d9fe9c893419c6af3a203020a815f4a73d18c3e48656f6d74302a"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "c67f0577d2d52829b9830b253d9390f26d7c81490a0e72ac459511aec9abee38"
+          },
+          {
+            "bytes": 147438,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c7166b64158d28c1fcbfccd4ae06f8dd929af8adec3b00401d15ad6cafca1dbe"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 29128,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0293de49b7d77001525117bde8a35a00a00c2e36c2ab9b606409a3bec3c13ce6"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "598aa2ec7dd18a02aa992946e5e9bda83eea8e5d2631a72c360d7135d6ab1e16",
+        "spine": [
+          {
+            "bytes": 147438,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "c7166b64158d28c1fcbfccd4ae06f8dd929af8adec3b00401d15ad6cafca1dbe"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00173',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:16:11+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-04-29T18:34:11.9943995",
+        "registerId": "C2026C00173",
+        "retrospectiveStart": "2026-04-09T00:00:00",
+        "sizeInBytes": 37558,
+        "start": "2026-04-09T00:00:00",
+        "titleId": "C1947A00005",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "International Monetary Agreements Act 1947",
+    "registerId": "C2026C00173",
+    "registeredAt": "2026-04-29T18:34:11.9943995",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-04-09T00:00:00",
+    "start": "2026-04-09T00:00:00",
+    "status": "InForce",
+    "titleId": "C1947A00005"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 808371,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_2/image.001.png",
+          "OEBPS/document_3/image.001.png",
+          "OEBPS/document_4/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 736090,
+            "path": "OEBPS/document.ncx",
+            "sha256": "961b1535d5d1b3785b50d2390da843a624f663c39ad16c355a915313491704bf"
+          },
+          {
+            "bytes": 2149,
+            "path": "OEBPS/document.opf",
+            "sha256": "2b905759affb4cb310f42e4c8cf64f9f97cc370bfff5ac2852117a5a00cf0b8a"
+          },
+          {
+            "bytes": 2092638,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1439791db86fce8eb142913c63d06869eb398a436a2c60143aed331394b6a0b0"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27042ca29b37fba89632320a02cfa4829ea7c5581c5d8a1271c7e12117a76963"
+          },
+          {
+            "bytes": 29411,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "c2309711329b1324642ba7b659bc56f9eeb7ee10214b1e71d11bdc1634d13431"
+          },
+          {
+            "bytes": 1871929,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "76d7e8318f13ec357b1aef6526a0fbc7be613af97a77016b7ad3e94b150dbed5"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_2/image.001.png",
+            "sha256": "27042ca29b37fba89632320a02cfa4829ea7c5581c5d8a1271c7e12117a76963"
+          },
+          {
+            "bytes": 29377,
+            "path": "OEBPS/document_2/styles.css",
+            "sha256": "795c36687395684833810844b01af80e2ccfcf708d01023917e51e7bd8ca0894"
+          },
+          {
+            "bytes": 1873016,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "a2e995e74ae516a5944ac3fb13970bf24bc46130e866672a8205f46181158960"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_3/image.001.png",
+            "sha256": "27042ca29b37fba89632320a02cfa4829ea7c5581c5d8a1271c7e12117a76963"
+          },
+          {
+            "bytes": 29532,
+            "path": "OEBPS/document_3/styles.css",
+            "sha256": "03490e966b2b0f4d8959b2b4f520d3e702e8cc10cf90c56d836d190c5a879a56"
+          },
+          {
+            "bytes": 1567571,
+            "path": "OEBPS/document_4/document_4.html",
+            "sha256": "fa72efe58f4c1496cba427915a44fc1819e06b301a42548664105b016c65172b"
+          },
+          {
+            "bytes": 18395,
+            "path": "OEBPS/document_4/image.001.png",
+            "sha256": "27042ca29b37fba89632320a02cfa4829ea7c5581c5d8a1271c7e12117a76963"
+          },
+          {
+            "bytes": 29286,
+            "path": "OEBPS/document_4/styles.css",
+            "sha256": "6307b4ee12cad9e1639ebb144a58df48228fbc6081570b39bd6c677f3803f52f"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "dfbea101a1e86ef7a70fe192219f9302da1301fce21f075cf1e7e774c6d02976",
+        "spine": [
+          {
+            "bytes": 2092638,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1439791db86fce8eb142913c63d06869eb398a436a2c60143aed331394b6a0b0"
+          },
+          {
+            "bytes": 1871929,
+            "path": "OEBPS/document_2/document_2.html",
+            "sha256": "76d7e8318f13ec357b1aef6526a0fbc7be613af97a77016b7ad3e94b150dbed5"
+          },
+          {
+            "bytes": 1873016,
+            "path": "OEBPS/document_3/document_3.html",
+            "sha256": "a2e995e74ae516a5944ac3fb13970bf24bc46130e866672a8205f46181158960"
+          },
+          {
+            "bytes": 1567571,
+            "path": "OEBPS/document_4/document_4.html",
+            "sha256": "fa72efe58f4c1496cba427915a44fc1819e06b301a42548664105b016c65172b"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00355',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:22:30+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-31T12:26:41.1198840",
+        "registerId": "C2026C00355",
+        "retrospectiveStart": "2026-07-07T00:00:00",
+        "sizeInBytes": 808371,
+        "start": "2026-07-07T00:00:00",
+        "titleId": "C2009A00028",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2027-01-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Fair Work Act 2009",
+    "registerId": "C2026C00355",
+    "registeredAt": "2026-07-31T12:26:41.1198840",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-07-07T00:00:00",
+    "start": "2026-07-07T00:00:00",
+    "status": "InForce",
+    "titleId": "C2009A00028"
+  }
+}

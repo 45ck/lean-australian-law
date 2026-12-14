@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 61946,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 24130,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7c4e52af39beafab5efaef6900b6ed4fba3dd186086bea9639ba8ff429d8d206"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "e16908f0af82261c7e428ba885206ce23967eb196f55562c33bd9aee7a0bd073"
+          },
+          {
+            "bytes": 200397,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1e5bd42b1b8e7c415abb2d533bb0daa6f1a917f3f7e4c0984ba1c79cb3d97989"
+          },
+          {
+            "bytes": 17380,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "e670dde942671eabd667cef06e028851510706631157fffb0c0cf06a417c05e0"
+          },
+          {
+            "bytes": 17950,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "752363964c25d5ec30ea41a19fbfb64c0684928893739bc91f948a02e6471304"
+          },
+          {
+            "bytes": 29324,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5a2c6c1fd790f2bc638f98a697d5e1f00bd98ad23470e43d2a2b5cc71aeef10e"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "696478c749495fa03cc2e6c98dc2ff19ff9d6cb676a9db8a681d48c4b1d697bc",
+        "spine": [
+          {
+            "bytes": 200397,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1e5bd42b1b8e7c415abb2d533bb0daa6f1a917f3f7e4c0984ba1c79cb3d97989"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00057',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:08:10+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-07-01T13:41:10.8802381",
+        "registerId": "C2026A00057",
+        "retrospectiveStart": "2026-06-30T00:00:00",
+        "sizeInBytes": 61946,
+        "start": "2026-06-30T00:00:00",
+        "titleId": "C2026A00057",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Treasury Laws Amendment (Business Registries Stabilisation and Uplift) Act 2026",
+    "registerId": "C2026A00057",
+    "registeredAt": "2026-07-01T13:41:10.8802381",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-06-30T00:00:00",
+    "start": "2026-06-30T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00057"
+  }
+}

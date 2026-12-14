@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 39320,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 15036,
+            "path": "OEBPS/document.ncx",
+            "sha256": "7e0206e03ef42482f166e566cc06477d88a960e7ba91b6c55433935966bf12d9"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "cd5d5887d4ee90cb2d1a176f59e0e718a34e02b49c52e39059a1874227ff3d53"
+          },
+          {
+            "bytes": 143368,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1ccdf3a93a8d85dc07dc34a39b09469226843a2450a06562038e87d86cfa4a16"
+          },
+          {
+            "bytes": 18101,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "27897be9cf2fc2c02b2abd4e56033a03d04ba5971a56f004596d97e074559f82"
+          },
+          {
+            "bytes": 28787,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6df4c4e8b22ab992886606345304a982c23cb430beda4bf31fca7d48425b5b86"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "5969317e4c1db6c2cd7e2debc0059511b3d26fc98c04c67b8c6b027407c0a48a",
+        "spine": [
+          {
+            "bytes": 143368,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "1ccdf3a93a8d85dc07dc34a39b09469226843a2450a06562038e87d86cfa4a16"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00445',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:03+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-10T18:45:58.1129876",
+        "registerId": "C2026C00445",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 39320,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A04609",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Snowy Mountains Engineering Corporation Limited Sale Act 1993",
+    "registerId": "C2026C00445",
+    "registeredAt": "2026-10-10T18:45:58.1129876",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04609"
+  }
+}

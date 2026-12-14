@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 65266,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 11453,
+            "path": "OEBPS/document.ncx",
+            "sha256": "bd30409b4e6a35f06db40733f8316f93ea0ce5ac07d4162bb9b02dfec527cefc"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "c06cbf02a948dc34122c011b3e40a79cc81606c2271a82b4ccdced7a4f3629c6"
+          },
+          {
+            "bytes": 531486,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "af4c2961194fe7321ae573472016ead100d19e1092306b388202e04f615f1410"
+          },
+          {
+            "bytes": 18604,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "345b5f6b8b10d83f2490caab66508bb813db258e59c1783387891507d543e782"
+          },
+          {
+            "bytes": 28891,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "7b307a2d5bcc52e23dc9f0875a8a032233bfed64ae22e192d62815b62750cd39"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "9011e6afbe86f5d27d02473ec0f408a925185d40dac50aa08b7ac3f4a3ce3328",
+        "spine": [
+          {
+            "bytes": 531486,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "af4c2961194fe7321ae573472016ead100d19e1092306b388202e04f615f1410"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00448',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:19:31+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-10T14:06:44.1501202",
+        "registerId": "C2026C00448",
+        "retrospectiveStart": "2026-09-29T00:00:00",
+        "sizeInBytes": 65266,
+        "start": "2026-09-29T00:00:00",
+        "titleId": "C2004A01697",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Administrative Decisions (Judicial Review) Act 1977",
+    "registerId": "C2026C00448",
+    "registeredAt": "2026-10-10T14:06:44.1501202",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-29T00:00:00",
+    "start": "2026-09-29T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A01697"
+  }
+}

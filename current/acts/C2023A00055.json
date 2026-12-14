@@ -1,0 +1,87 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 57015,
+        "images": [
+          "OEBPS/document_1/image.001.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 30559,
+            "path": "OEBPS/document.ncx",
+            "sha256": "f00debfc3293c94813ce9c8fb65054c98de4ef8d3eef73b4195122938cc5acbc"
+          },
+          {
+            "bytes": 1075,
+            "path": "OEBPS/document.opf",
+            "sha256": "b5e8de4d5cbac9e153134e1bf6a7758d727b7221adac9cf900d596944d2cb439"
+          },
+          {
+            "bytes": 298005,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e869cc0454c46e51994709d093313155fbae8ab79f281b89140e40f499de00e0"
+          },
+          {
+            "bytes": 17387,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "60979572698645257d789d4b089ef8d087dfb5ce8e7dee7e9db58a07269ac3e0"
+          },
+          {
+            "bytes": 29038,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "eff05cbf0d2ab6724788a496a5ee33da47e5ee18cff0f2d1ffaf1877745a3749"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "8d41292645e102786124e847b37d7ca859be391e56ce8e42f9c7056285e2efc0",
+        "spine": [
+          {
+            "bytes": 298005,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "e869cc0454c46e51994709d093313155fbae8ab79f281b89140e40f499de00e0"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025C00582',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:24:34+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-11-01T09:44:58.2869558",
+        "registerId": "C2025C00582",
+        "retrospectiveStart": "2025-11-01T00:00:00",
+        "sizeInBytes": 57015,
+        "start": "2025-11-01T00:00:00",
+        "titleId": "C2023A00055",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Inspector-General of Aged Care Act 2023",
+    "registerId": "C2025C00582",
+    "registeredAt": "2025-11-01T09:44:58.2869558",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-11-01T00:00:00",
+    "start": "2025-11-01T00:00:00",
+    "status": "InForce",
+    "titleId": "C2023A00055"
+  }
+}

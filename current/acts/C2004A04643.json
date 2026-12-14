@@ -1,0 +1,99 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 43744,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png",
+          "OEBPS/document_1/image.003.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 16931,
+            "path": "OEBPS/document.ncx",
+            "sha256": "e0642a7a8ba0d8be0317a421984c20777dde9ce918234a9531d5deb03ab3370a"
+          },
+          {
+            "bytes": 1273,
+            "path": "OEBPS/document.opf",
+            "sha256": "87f0a808d591c325da8b29ae136cc0b41d31ed9a92b387deb795573a9d3448f0"
+          },
+          {
+            "bytes": 147258,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "354ee470c9c666676e08c6e9181517f2ca318c03403938beca093d8a20045675"
+          },
+          {
+            "bytes": 17993,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "bb0679c1357ecd3cc46401391db325070722ccad3fee904578e4372a20e0807a"
+          },
+          {
+            "bytes": 1697,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "d9a94cdcf87816848c785d6092e42be6dc77a8fe3f1cf715ae46f37db000c69c"
+          },
+          {
+            "bytes": 1708,
+            "path": "OEBPS/document_1/image.003.png",
+            "sha256": "3e500548660d578441f1ded43ace76487812a5ee02ac88170c442f308bf08eb2"
+          },
+          {
+            "bytes": 28787,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "6df4c4e8b22ab992886606345304a982c23cb430beda4bf31fca7d48425b5b86"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "23c4a066c5264622ab9109e660d3a645d38ea38c91d978e05f2d97aef0cacd75",
+        "spine": [
+          {
+            "bytes": 147258,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "354ee470c9c666676e08c6e9181517f2ca318c03403938beca093d8a20045675"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026C00435',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:21:09+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-02T13:18:59.6284338",
+        "registerId": "C2026C00435",
+        "retrospectiveStart": "2026-09-19T00:00:00",
+        "sizeInBytes": 43744,
+        "start": "2026-09-19T00:00:00",
+        "titleId": "C2004A04643",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "CSL Sale Act 1993",
+    "registerId": "C2026C00435",
+    "registeredAt": "2026-10-02T13:18:59.6284338",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-09-19T00:00:00",
+    "start": "2026-09-19T00:00:00",
+    "status": "InForce",
+    "titleId": "C2004A04643"
+  }
+}

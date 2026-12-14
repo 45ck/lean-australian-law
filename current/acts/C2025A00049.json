@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 46770,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 5734,
+            "path": "OEBPS/document.ncx",
+            "sha256": "31d2e86bc5a325b587887c10a697df2934f3c676be55b54bb16fd520cc9d3d88"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "00567f89d0896307618ce1aff45eea3c261e3f817e0064544ac6f22d3e25e3b5"
+          },
+          {
+            "bytes": 135545,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "521903610d18ea05c685c653254afbc9addf5c1366731e19aeb7064d969d9440"
+          },
+          {
+            "bytes": 17206,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "90917bb921c3c96b655d2993641933198b55d9df8e4e69ecba154056a60e608e"
+          },
+          {
+            "bytes": 17943,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "433090f2ce6d12356beac29eb0fbfc85108600c25ad9c5b5c91ae54060bb4abe"
+          },
+          {
+            "bytes": 29038,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "9b80a71116cc475d7be9a4465f214398259d3db46fc8262cb766630ee1a6b714"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "f9223e8e195fabc2ce8c868f8e3bf51788bafe1b69577bda7bfa026bcff4fe5a",
+        "spine": [
+          {
+            "bytes": 135545,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "521903610d18ea05c685c653254afbc9addf5c1366731e19aeb7064d969d9440"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2025A00049',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:05:15+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2025-10-30T11:04:37.8483274",
+        "registerId": "C2025A00049",
+        "retrospectiveStart": "2025-10-29T00:00:00",
+        "sizeInBytes": 46770,
+        "start": "2025-10-29T00:00:00",
+        "titleId": "C2025A00049",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": "2028-07-01T00:00:00",
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Appropriation (Parliamentary Departments) Act (No. 1) 2025-2026",
+    "registerId": "C2025A00049",
+    "registeredAt": "2025-10-30T11:04:37.8483274",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2025-10-29T00:00:00",
+    "start": "2025-10-29T00:00:00",
+    "status": "InForce",
+    "titleId": "C2025A00049"
+  }
+}

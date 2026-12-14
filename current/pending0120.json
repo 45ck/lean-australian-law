@@ -1,0 +1,1063 @@
+{
+  "C2004A04741": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Crimes (Search Warrants and Powers of Arrest) Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Crimes Legislation Enhancement Act 2003",
+            "number": 41,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 3 (item 5)",
+            "seriesType": "Act",
+            "titleId": "C2004A01126",
+            "year": 2003
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 3 (item 5) of the [Crimes Legislation Enhancement Act 2003](/C2004A01126)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-05-30T00:00:00",
+      "start": "1994-05-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04741"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-05-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Crimes (Search Warrants and Powers of Arrest) Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04741",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-05-30T00:00:00",
+      "start": "1994-05-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04741"
+    }
+  },
+  "C2004A04760": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Law and Justice Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Primary Industries and Energy Legislation Amendment Act 1994",
+            "number": 94,
+            "optionalSeriesNumber": null,
+            "provisions": "s 11, the sch",
+            "seriesType": "Act",
+            "titleId": "C2004A04767",
+            "year": 1994
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 11, the sch of the [Primary Industries and Energy Legislation Amendment Act 1994](/C2004A04767)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-06-29T00:00:00",
+      "start": "1994-06-29T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04760"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-06-29T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Law and Justice Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04760",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-06-23T00:00:00",
+      "start": "1994-06-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04760"
+    }
+  },
+  "C2004A04762": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Legislation Amendment Act (No. 1) 1995",
+            "number": 54,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(5), sch 6",
+            "seriesType": "Act",
+            "titleId": "C2004A04907",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(5), sch 6 of the [Superannuation Legislation Amendment Act (No. 1) 1995](/C2004A04907)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-06-23T00:00:00",
+      "start": "1995-06-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04762"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-06-23T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04762",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-07-01T00:00:00",
+      "start": "1990-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04762"
+    }
+  },
+  "C2004A04769": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Laws Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Parliamentary Contributory Superannuation Legislation Amendment Act 1995",
+            "number": 23,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch part 2",
+            "seriesType": "Act",
+            "titleId": "C2004A04879",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch part 2 of the [Parliamentary Contributory Superannuation Legislation Amendment Act 1995](/C2004A04879)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-07-01T00:00:00",
+      "start": "1994-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04769"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Laws Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04769",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1990-07-01T00:00:00",
+      "start": "1990-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04769"
+    }
+  },
+  "C2004A04771": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Affairs (1994-95 Budget Measures) Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Affairs Legislation Amendment and Repeal Act 1995",
+            "number": 118,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(5), sch 5 (item 2)",
+            "seriesType": "Act",
+            "titleId": "C2004A04968",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(5), sch 5 (item 2) of the [Veterans' Affairs Legislation Amendment and Repeal Act 1995](/C2004A04968)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-10-17T00:00:00",
+      "start": "1995-10-17T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04771"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-06-30T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Affairs (1994-95 Budget Measures) Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04771",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-06-01T00:00:00",
+      "start": "1994-06-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04771"
+    }
+  },
+  "C2004A04837": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Affairs (1994-95 Budget Measures) Legislation Amendment Act (No. 2) 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 138-141)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 138-141) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997",
+            "number": 157,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 8 (item 2)",
+            "seriesType": "Act",
+            "titleId": "C2004A05246",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 8 (item 2) of the [Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997](/C2004A05246)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-12-16T00:00:00",
+      "start": "1994-12-16T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04837"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-12-16T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Affairs (1994-95 Budget Measures) Legislation Amendment Act (No. 2) 1994",
+      "reasons": [],
+      "registerId": "C2004A04837",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-07-01T00:00:00",
+      "start": "1994-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04837"
+    }
+  },
+  "C2004A04855": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Crimes and Other Legislation Amendment Act 1994",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 10)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 10) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-12-19T00:00:00",
+      "start": "1994-12-19T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04855"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1994-12-19T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Crimes and Other Legislation Amendment Act 1994",
+      "reasons": [],
+      "registerId": "C2004A04855",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-03-16T00:00:00",
+      "start": "1992-03-16T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04855"
+    }
+  },
+  "C2004A04861": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Life Insurance (Consequential Amendments and Repeals) Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 39)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 39) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-02-23T00:00:00",
+      "start": "1995-02-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04861"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-02-23T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Life Insurance (Consequential Amendments and Repeals) Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04861",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-02-23T00:00:00",
+      "start": "1995-02-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04861"
+    }
+  },
+  "C2004A04868": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": "2027-02-26T00:00:00",
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Criminal Code Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Counter-Terrorism Legislation Amendment Act 2026",
+            "number": 105,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 1 (items 2-5)",
+            "seriesType": "Act",
+            "titleId": "C2026A00105",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 1 (items 2-5) of the [Counter-Terrorism Legislation Amendment Act 2026](/C2026A00105)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Counter-Terrorism Legislation Amendment Act 2026",
+            "number": 105,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 2 (items 1-42), sch 3 (items 1-14), sch 5 (items 3-5), sch 6 (items 1-7), sch 7 (item 1)",
+            "seriesType": "Act",
+            "titleId": "C2026A00105",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 2 (items 1-42), sch 3 (items 1-14), sch 5 (items 3-5), sch 6 (items 1-7), sch 7 (item 1) of the [Counter-Terrorism Legislation Amendment Act 2026](/C2026A00105)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-12-06T00:00:00",
+      "start": "2026-12-06T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04868"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "2026-12-06T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Criminal Code Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Counter-Terrorism Legislation Amendment Act 2026",
+            "number": 105,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 8 (items 1-3)",
+            "seriesType": "Act",
+            "titleId": "C2026A00105",
+            "year": 2026
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 8 (items 1-3) of the [Counter-Terrorism Legislation Amendment Act 2026](/C2026A00105)"
+        }
+      ],
+      "registerId": "C2026C00538",
+      "registeredAt": "2026-12-09T11:06:34.7985008",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "2026-11-26T00:00:00",
+      "start": "2026-11-26T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04868"
+    }
+  },
+  "C2004A04907": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Superannuation Legislation Amendment Act (No. 1) 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 116, 117)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 116, 117) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        },
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Superannuation Legislation (Commonwealth Employment) Repeal and Amendment Act (No. 1) 2003",
+            "number": 64,
+            "optionalSeriesNumber": null,
+            "provisions": "sch 5 (items 3-6)",
+            "seriesType": "Act",
+            "titleId": "C2004A01146",
+            "year": 2003
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "sch 5 (items 3-6) of the [Superannuation Legislation (Commonwealth Employment) Repeal and Amendment Act (No. 1) 2003](/C2004A01146)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-06-23T00:00:00",
+      "start": "1995-06-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04907"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-06-23T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Superannuation Legislation Amendment Act (No. 1) 1995",
+      "reasons": [],
+      "registerId": "C2004A04907",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-06-23T00:00:00",
+      "start": "1995-06-23T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04907"
+    }
+  },
+  "C2004A04932": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Civil Aviation Legislation Amendment Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Tax Law Improvement Act (No. 1) 1998",
+            "number": 46,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 2 (item 528, 529)",
+            "seriesType": "Act",
+            "titleId": "C2004A00308",
+            "year": 1998
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 2 (item 528, 529) of the [Tax Law Improvement Act (No. 1) 1998](/C2004A00308)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1998-06-22T00:00:00",
+      "start": "1998-06-22T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04932"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-07-06T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Civil Aviation Legislation Amendment Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04932",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-06-30T00:00:00",
+      "start": "1995-06-30T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04932"
+    }
+  },
+  "C2004A04935": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Customs, Excise and Bounty Legislation Amendment Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Statute Law Revision Act 1996",
+            "number": 43,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(1), sch 3 (item 14)",
+            "seriesType": "Act",
+            "titleId": "C2004A05059",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(1), sch 3 (item 14) of the [Statute Law Revision Act 1996](/C2004A05059)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-07-01T00:00:00",
+      "start": "1995-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04935"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Customs, Excise and Bounty Legislation Amendment Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04935",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-04-01T00:00:00",
+      "start": "1994-04-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04935"
+    }
+  },
+  "C2004A04938": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Competition Policy Reform Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Civil Aviation Legislation Amendment Act 1998",
+            "number": 1,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 4",
+            "seriesType": "Act",
+            "titleId": "C2004A05317",
+            "year": 1998
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 4 of the [Civil Aviation Legislation Amendment Act 1998](/C2004A05317)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-11-06T00:00:00",
+      "start": "1995-11-06T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04938"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-11-06T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Competition Policy Reform Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04938",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-07-20T00:00:00",
+      "start": "1995-07-20T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04938"
+    }
+  },
+  "C2004A04945": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Transport Legislation Amendment Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Audit (Transitional and Miscellaneous) Amendment Act 1997",
+            "number": 152,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 3 (item 29-32)",
+            "seriesType": "Act",
+            "titleId": "C2004A05249",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 3 (item 29-32) of the [Audit (Transitional and Miscellaneous) Amendment Act 1997](/C2004A05249)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1997-10-24T00:00:00",
+      "start": "1997-10-24T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04945"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-07-27T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Transport Legislation Amendment Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04945",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-07-27T00:00:00",
+      "start": "1995-07-27T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04945"
+    }
+  },
+  "C2004A04952": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Migration Legislation Amendment Act (No. 6) 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Migration Legislation Amendment Act (No. 5) 1995",
+            "number": 100,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch (item 20)",
+            "seriesType": "Act",
+            "titleId": "C2004A04950",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch (item 20) of the [Migration Legislation Amendment Act (No. 5) 1995](/C2004A04950)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-09-18T00:00:00",
+      "start": "1995-09-15T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04952"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-09-15T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Migration Legislation Amendment Act (No. 6) 1995",
+      "reasons": [],
+      "registerId": "C2004A04952",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-11-01T00:00:00",
+      "start": "1989-11-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04952"
+    }
+  },
+  "C2004A04955": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Social Security (Non-Budget Measures) Legislation Amendment Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Social Security Legislation Amendment (Family Measures) Act 1995",
+            "number": 106,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3(7), sch 10",
+            "seriesType": "Act",
+            "titleId": "C2004A04956",
+            "year": 1995
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3(7), sch 10 of the [Social Security Legislation Amendment (Family Measures) Act 1995](/C2004A04956)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-01-01T00:00:00",
+      "start": "1996-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04955"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1996-01-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Social Security (Non-Budget Measures) Legislation Amendment Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04955",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-03-12T00:00:00",
+      "start": "1992-03-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04955"
+    }
+  },
+  "C2004A04978": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Affairs (1995-96 Budget Measures) Legislation Amendment Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997",
+            "number": 157,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 8 (item 5)",
+            "seriesType": "Act",
+            "titleId": "C2004A05246",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 8 (item 5) of the [Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997](/C2004A05246)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-11-14T00:00:00",
+      "start": "1995-11-14T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04978"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-11-14T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Affairs (1995-96 Budget Measures) Legislation Amendment Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04978",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-07-01T00:00:00",
+      "start": "1995-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04978"
+    }
+  },
+  "C2004A04993": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Social Security Legislation Amendment (Carer Pension and Other Measures) Act 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Social Security Legislation Amendment (Budget and Other Measures) Act 1996",
+            "number": 84,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 20",
+            "seriesType": "Act",
+            "titleId": "C2004A05100",
+            "year": 1996
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 20 of the [Social Security Legislation Amendment (Budget and Other Measures) Act 1996](/C2004A05100)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-07-01T00:00:00",
+      "start": "1996-07-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04993"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1996-07-01T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Social Security Legislation Amendment (Carer Pension and Other Measures) Act 1995",
+      "reasons": [],
+      "registerId": "C2004A04993",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1992-01-01T00:00:00",
+      "start": "1992-01-01T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04993"
+    }
+  },
+  "C2004A04996": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Veterans' Affairs Legislation Amendment (1995-96 Budget Measures) Act (No. 2) 1995",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997",
+            "number": 157,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 8 (item 6, 7)",
+            "seriesType": "Act",
+            "titleId": "C2004A05246",
+            "year": 1997
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 8 (item 6, 7) of the [Veterans' Affairs Legislation Amendment (Budget and Compensation Measures) Act 1997](/C2004A05246)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1995-12-12T00:00:00",
+      "start": "1995-12-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04996"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1995-12-12T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Veterans' Affairs Legislation Amendment (1995-96 Budget Measures) Act (No. 2) 1995",
+      "reasons": [],
+      "registerId": "C2004A04996",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1989-06-12T00:00:00",
+      "start": "1989-06-12T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A04996"
+    }
+  },
+  "C2004A05038": {
+    "amendment_application": "not_reconstructed",
+    "current": {
+      "end": null,
+      "hasUnincorporatedAmendments": true,
+      "isCurrent": true,
+      "isLatest": false,
+      "name": "Primary Industries and Energy Legislation Amendment Act (No. 1) 1996",
+      "reasons": [
+        {
+          "affect": "Amend",
+          "affectedByTitle": {
+            "name": "Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 2) 1999",
+            "number": 170,
+            "optionalSeriesNumber": null,
+            "provisions": "s 3, sch 3 (item 2, 3)",
+            "seriesType": "Act",
+            "titleId": "C2004A00561",
+            "year": 1999
+          },
+          "amendedByTitle": null,
+          "dateChanged": null,
+          "markdown": "s 3, sch 3 (item 2, 3) of the [Agriculture, Fisheries and Forestry Legislation Amendment Act (No. 2) 1999](/C2004A00561)"
+        }
+      ],
+      "registerId": null,
+      "registeredAt": null,
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1996-06-28T00:00:00",
+      "start": "1996-06-28T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05038"
+    },
+    "current_text_available": false,
+    "latest_registered": {
+      "end": "1996-06-28T00:00:00",
+      "hasUnincorporatedAmendments": false,
+      "isCurrent": false,
+      "isLatest": true,
+      "name": "Primary Industries and Energy Legislation Amendment Act (No. 1) 1996",
+      "reasons": [],
+      "registerId": "C2004A05038",
+      "registeredAt": "2005-01-01T00:00:00",
+      "retrospectiveEnd": null,
+      "retrospectiveStart": "1994-02-25T00:00:00",
+      "start": "1994-02-25T00:00:00",
+      "status": "InForce",
+      "titleId": "C2004A05038"
+    }
+  }
+}

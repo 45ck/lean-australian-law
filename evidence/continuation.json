@@ -1,0 +1,66 @@
+{
+  "base_commit": "a47e82db375b452a8e256b3f683fc20ddd5198be",
+  "commands": [
+    {
+      "bytes": 54799,
+      "command": "make verify",
+      "exit_code": 0,
+      "output": "verify-2026-12-14.txt",
+      "sha256": "26c3a003d45c42f428c4e127297a990bc08c10cbfcb7d03d0bcca02de20003db"
+    },
+    {
+      "bytes": 5821,
+      "command": "make archive-rules BOOKS=../books",
+      "exit_code": 0,
+      "output": "archive-rules-2026-12-14.txt",
+      "sha256": "a326a6451e9b4c8005576ff66ad2d7f514b4997a1e16c5829a9c21004bf754ae"
+    }
+  ],
+  "date": "2026-12-14",
+  "date_timezone": "Australia/Sydney",
+  "environment": "Linux x86_64 local workspace",
+  "file_sha256": {
+    "LexAustralis/Provisions.lean": "ccc9b1f1c9596b11db673db444850a4eaa05ff2172783dc84e3808b74d5edfa4",
+    "LexAustralis/ProvisionsData.lean": "28247b970dba4af4cf72db0695d04038807b068eea2a3751cf156541b1430e79",
+    "Makefile": "f64300db559c745375913fb478ca4539cde68082007ea5209808db2c3f5ead9f",
+    "ObjectCheck.lean": "1aa9370f2d2e3f3173cbde52bd0043f2cbdb6ec0950b6770da6352ff8b39818e",
+    "appointments/evidence.json": "b2eca034a506e7afb87128af6de26f4e751dcb4de2750c3ada3b8c8210deaa00",
+    "current/Edition.lean": "91457dddbb8260af4ad379a9d651577755e8be41b9833d98f8537a6790d5af62",
+    "current/acquire.py": "0f09a7667a2d4f33c4b45416127ed50be860312510e40f9e48f2e8871db706fe",
+    "current/capture.json": "1cf2fa2fef693e35a7e66b3d4cb8c19b4517a534c16fa2b7718ca82141d759ea",
+    "current/census.py": "b8d6ce811064df3a2b6687806897146b5756492821544d1b45357cfc335d5f7b",
+    "current/checks.json": "ce229c95f7657ab88bdf25c7e88d2b0f9d31fa7d2642c819733823db92b0e00a",
+    "current/pack.py": "4ec0079de37552eb25cf252ed94c3af4dd92db75e576c20e6fc511aada28a5aa",
+    "current/packed.json": "1f2bac5a7c9ad8678ecce721bbd479b86dfffe45945c7a071c8b194ad2de0ac2",
+    "current_assets/CapturedAsset.lean": "406be8c81ab6e34bbb6e560852ccda9a91cfc1548db6eb7ee26fc24445bdf7a1",
+    "current_assets/ImportAssets.lean": "7720208e82649e401c010c7e150fd742fd2bc882135ea4a307eb2c3376efa06e",
+    "current_assets/pack.py": "76bebe1b1001c114d42e4e030447dfe0895e9efc000e77204bcfdcd9b82af3d0",
+    "current_assets/proof.json": "06260778b8d791e7459018e5b368b44df56c79419146d7a40c90ee25c32e0074",
+    "events/bindings.py": "f9346c0fe4c6824bae9b89575b3e71bce2ece9d196e13c0f98cb0403fc7dd7f5",
+    "events/outcomes.json": "71b4ec290f2f6864043f3c3eb861a1274a7e5aed8888176026be1460cc09daca",
+    "nsw_inventory/receipt.json": "cf4555d9fdf201a52531db1368b539e7ec1d733c65a697f53c9097128fa64c94",
+    "provisions/check.py": "0fd6d8ecf72431025f62e3f35abb9f83f99ca9bb59fc80223e364e1fa220ae04",
+    "provisions/evidence.json": "7dd4034e4f8c25404ca8e2fd37c6f993e72548fa2e50eeb06d0ec24869eeab51",
+    "provisions/regression.json": "38aa0db298b8f817d12e8f1db2bcb5104da2cf130b3802e16fde4e2f59624753",
+    "retrospective/Coal.lean": "9b094120f989e93914ca9b9c3ae1754f71de64840405bae483c1e6b16ac42ed6",
+    "retrospective/check.py": "534e0758be53cbac449626c5bf4d8c6453729b321fbaccc1553018e85cef8426",
+    "retrospective/regression.json": "34d15afd60b3b473ef120a477386a91d79c66534ef3c587927409f8f794a253f",
+    "retrospective/results.json": "c22bf7fe663d90b56f60c79304e8210cc1d9b5aae30ca78fa3a53519cf715a1a",
+    "starts/run.py": "5a55089b70cdb3fbda65cef2d97097cc019e862ba69babb0af92d0767177dd46"
+  },
+  "independent_professional_reviews": 0,
+  "lean": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "python": "3.12.16",
+  "scope": "Software, source preservation and selected conditional rule checks. No comprehensive legal correctness claim.",
+  "source_imports": {
+    "current_images": "../current_assets/proof.json",
+    "current_text": "../current/packed.json",
+    "historical": "../whole/objects.json"
+  },
+  "unit_tests": {
+    "distinct_verbose_test_ids": 304,
+    "executions": 304,
+    "scope": "Top-level unittest suites; isolated defect and repeated green controls are separate.",
+    "suite_invocations": 13
+  }
+}

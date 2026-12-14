@@ -1,0 +1,1383 @@
+[
+  {
+    "ordinal": 34088,
+    "edition": "nsw_legislation:2024-11-21/act-2020-044",
+    "id": "act-2020-044",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Electricity Infrastructure Investment Act 2020\" \"Date of commencement\"",
+        "response_sha256": "3a5525e1697693e593b6b4f736db4d2fb851c61bc19e6b003fa5a510c896896d",
+        "response_characters": 10788,
+        "references": [
+          "\u3010turn350812835search0\u3011",
+          "\u3010turn350812835search1\u3011",
+          "\u3010turn350812835search2\u3011",
+          "\u3010turn350812835search3\u3011",
+          "\u3010turn350812835search4\u3011",
+          "\u3010turn350812835search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2020-044/lh#page=1",
+        "captured_sha256": "d650967542fa04854175f6b9f7af7ea1656c00cd6c8160dadef559c62564f847",
+        "boundary": "explicit manually translated source scope"
+      }
+    ],
+    "cross_reference_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/2022-09-24/act-1987-103/lh#page=3"
+    ]
+  },
+  {
+    "ordinal": 34090,
+    "edition": "nsw_legislation:2024-09-30/act-1989-069",
+    "id": "act-1989-069",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"University of Technology Sydney Act 1989\" \"Date of commencement\"",
+        "response_sha256": "3a5525e1697693e593b6b4f736db4d2fb851c61bc19e6b003fa5a510c896896d",
+        "response_characters": 10788,
+        "references": [
+          "\u3010turn350812835search0\u3011",
+          "\u3010turn350812835search1\u3011",
+          "\u3010turn350812835search2\u3011",
+          "\u3010turn350812835search3\u3011",
+          "\u3010turn350812835search4\u3011",
+          "\u3010turn350812835search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"University of Technology Sydney Act 1989\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-069/lh",
+        "outcome": "access-error",
+        "response_sha256": "d985b0f1e0ea2e8cbe5cd8770d658408c8b134d884f131e35cc7d7fc11846bc1",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34093,
+    "edition": "nsw_legislation:2025-02-03/act-2012-051",
+    "id": "act-2012-051",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Child Protection (Working with Children) Act 2012\" \"Date of commencement\"",
+        "response_sha256": "3a5525e1697693e593b6b4f736db4d2fb851c61bc19e6b003fa5a510c896896d",
+        "response_characters": 10788,
+        "references": [
+          "\u3010turn350812835search0\u3011",
+          "\u3010turn350812835search1\u3011",
+          "\u3010turn350812835search2\u3011",
+          "\u3010turn350812835search3\u3011",
+          "\u3010turn350812835search4\u3011",
+          "\u3010turn350812835search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/inforce/act-2012-051/lh#page=2",
+        "captured_sha256": "0f7e60ba474dd98b508573b2b00e39384ac7223236ab0125cc220bb598329e0d",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34100,
+    "edition": "nsw_legislation:2025-03-02/act-1990-047",
+    "id": "act-1990-047",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Police Act 1990\" \"Date of commencement\"",
+        "response_sha256": "3a5525e1697693e593b6b4f736db4d2fb851c61bc19e6b003fa5a510c896896d",
+        "response_characters": 10788,
+        "references": [
+          "\u3010turn350812835search0\u3011",
+          "\u3010turn350812835search1\u3011",
+          "\u3010turn350812835search2\u3011",
+          "\u3010turn350812835search3\u3011",
+          "\u3010turn350812835search4\u3011",
+          "\u3010turn350812835search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1990-047/lh#page=4",
+        "captured_sha256": "5aad0f7228faf83607f52ac16cd1886fb08a659cc9fbc58fb5692552d2f07b16",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34106,
+    "edition": "nsw_legislation:2024-09-30/act-1989-076",
+    "id": "act-1989-076",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Charles Sturt University Act 1989\" \"Date of commencement\"",
+        "response_sha256": "2b119d51c6a848354717938703dae24ef827ec25fa36d0a81d2191eada29df5b",
+        "response_characters": 10234,
+        "references": [
+          "\u3010turn864071657search0\u3011",
+          "\u3010turn864071657search1\u3011",
+          "\u3010turn864071657search2\u3011",
+          "\u3010turn864071657search3\u3011",
+          "\u3010turn864071657search4\u3011",
+          "\u3010turn864071657search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-076/lh#page=1",
+        "captured_sha256": "b319bfef304c4f933225e45710acdec9a04ed4cb1a94dfa88feb636f97c4c51c",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34112,
+    "edition": "nsw_legislation:2024-12-02/act-2022-073",
+    "id": "act-2022-073",
+    "status": "partial-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Medicines, Poisons and Therapeutic Goods Act 2022\" \"Date of commencement\"",
+        "response_sha256": "2b119d51c6a848354717938703dae24ef827ec25fa36d0a81d2191eada29df5b",
+        "response_characters": 10234,
+        "references": [
+          "\u3010turn864071657search0\u3011",
+          "\u3010turn864071657search1\u3011",
+          "\u3010turn864071657search2\u3011",
+          "\u3010turn864071657search3\u3011",
+          "\u3010turn864071657search4\u3011",
+          "\u3010turn864071657search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2022-073/lh#page=1",
+        "captured_sha256": "5a384ad18f50f33fd258ee23bfde358ce96f95a421abcdec17f4f28cdf41c688",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34113,
+    "edition": "nsw_legislation:2024-11-21/act-1994-088",
+    "id": "act-1994-088",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Sydney Water Act 1994\" \"Date of commencement\"",
+        "response_sha256": "2b119d51c6a848354717938703dae24ef827ec25fa36d0a81d2191eada29df5b",
+        "response_characters": 10234,
+        "references": [
+          "\u3010turn864071657search0\u3011",
+          "\u3010turn864071657search1\u3011",
+          "\u3010turn864071657search2\u3011",
+          "\u3010turn864071657search3\u3011",
+          "\u3010turn864071657search4\u3011",
+          "\u3010turn864071657search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2024-03-01/act-1994-088/lh#page=2",
+        "captured_sha256": "634334f1a22f85493634d6dce82c7f8ce27399a6234f7e2f66cd32c64ffd988e",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34114,
+    "edition": "nsw_legislation:2024-11-21/act-2015-024",
+    "id": "act-2015-024",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Biosecurity Act 2015\" \"Date of commencement\"",
+        "response_sha256": "2b119d51c6a848354717938703dae24ef827ec25fa36d0a81d2191eada29df5b",
+        "response_characters": 10234,
+        "references": [
+          "\u3010turn864071657search0\u3011",
+          "\u3010turn864071657search1\u3011",
+          "\u3010turn864071657search2\u3011",
+          "\u3010turn864071657search3\u3011",
+          "\u3010turn864071657search4\u3011",
+          "\u3010turn864071657search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Biosecurity Act 2015\" \"Original legislation\"",
+        "response_sha256": "b94bcc28953497e64e0ee70718b9f81471b16de82e2c2ea65f9ba15e7d9a57ad",
+        "response_characters": 6148,
+        "references": [
+          "\u3010turn450946852search0\u3011",
+          "\u3010turn450946852search1\u3011",
+          "\u3010turn450946852search2\u3011",
+          "\u3010turn450946852search3\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2015-024/lh#page=1",
+        "captured_sha256": "27e66048c6530d85ec169c3f48a6ff4c36c9b693e4311f4c323b4787f15d875d",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34115,
+    "edition": "nsw_legislation:2024-10-11/act-1998-105",
+    "id": "act-1998-105",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Evidence (Audio and Audio Visual Links) Act 1998\" \"Date of commencement\"",
+        "response_sha256": "d6858081a93e616732db021f9e8ae18dcafb99ee30d1b3b00c39786fe70562fb",
+        "response_characters": 10928,
+        "references": [
+          "\u3010turn388414838search0\u3011",
+          "\u3010turn388414838search1\u3011",
+          "\u3010turn388414838search2\u3011",
+          "\u3010turn388414838search3\u3011",
+          "\u3010turn388414838search4\u3011",
+          "\u3010turn388414838search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Evidence (Audio and Audio Visual Links) Act 1998\" \"Original legislation\"",
+        "response_sha256": "800f6b783d69c66a70705aa161b661033b0bd9043326e63d9629e0c6396938cb",
+        "response_characters": 1553,
+        "references": [
+          "\u3010turn690039310search0\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1998-105/lh#page=1",
+        "captured_sha256": "178595351274f281b8f6688c391c2efe20395680a6d86793028d1801c6460636",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34116,
+    "edition": "nsw_legislation:2024-12-11/act-2013-097",
+    "id": "act-2013-097",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Residential (Land Lease) Communities Act 2013\" \"Date of commencement\"",
+        "response_sha256": "d6858081a93e616732db021f9e8ae18dcafb99ee30d1b3b00c39786fe70562fb",
+        "response_characters": 10928,
+        "references": [
+          "\u3010turn388414838search0\u3011",
+          "\u3010turn388414838search1\u3011",
+          "\u3010turn388414838search2\u3011",
+          "\u3010turn388414838search3\u3011",
+          "\u3010turn388414838search4\u3011",
+          "\u3010turn388414838search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2013-097/lh#page=1",
+        "captured_sha256": "fb55eddee164554ea5ea8cb893e5b4492763f5302f2d5149744cd89cdc5bc40b",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34127,
+    "edition": "nsw_legislation:2025-03-02/act-1997-154",
+    "id": "act-1997-154",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2021-03-24/act-1997-154/lh#page=4",
+        "captured_sha256": "23f6a65b2fe561da7d0e1d3d1f3c7a10dd4bd37ac8a0b263990c46bef768632d",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34129,
+    "edition": "nsw_legislation:2025-03-02/act-1995-013",
+    "id": "act-1995-013",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Ports and Maritime Administration Act 1995\" \"Date of commencement\"",
+        "response_sha256": "d6858081a93e616732db021f9e8ae18dcafb99ee30d1b3b00c39786fe70562fb",
+        "response_characters": 10928,
+        "references": [
+          "\u3010turn388414838search0\u3011",
+          "\u3010turn388414838search1\u3011",
+          "\u3010turn388414838search2\u3011",
+          "\u3010turn388414838search3\u3011",
+          "\u3010turn388414838search4\u3011",
+          "\u3010turn388414838search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/inforce/act-1995-013/lh#page=2",
+        "captured_sha256": "361495ecdbcc9bef079dc17295554ee147ad5a01860eca0c89b73d3420058e55",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34135,
+    "edition": "nsw_legislation:2024-11-21/act-2012-096",
+    "id": "act-2012-096",
+    "status": "cross-reference-evidence-only",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Forestry Act 2012\" \"Date of commencement\"",
+        "response_sha256": "d6858081a93e616732db021f9e8ae18dcafb99ee30d1b3b00c39786fe70562fb",
+        "response_characters": 10928,
+        "references": [
+          "\u3010turn388414838search0\u3011",
+          "\u3010turn388414838search1\u3011",
+          "\u3010turn388414838search2\u3011",
+          "\u3010turn388414838search3\u3011",
+          "\u3010turn388414838search4\u3011",
+          "\u3010turn388414838search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Forestry Act 2012\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2012-096/lh",
+        "outcome": "access-error",
+        "response_sha256": "da1a9f834d745cfd39ccc71b3071a8cc3c989528ddd8f40f407b51fb2a3e347c",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ],
+    "scoped_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/2022-01-04/act-1979-204/lh#page=10",
+      "https://legislation.nsw.gov.au/view/pdf/inforce/2022-07-04/act-1979-204/lh#page=10"
+    ]
+  },
+  {
+    "ordinal": 34146,
+    "edition": "nsw_legislation:2024-09-30/act-1993-069",
+    "id": "act-1993-069",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Southern Cross University Act 1993\" \"Date of commencement\"",
+        "response_sha256": "15546b45e478ff97ec0ce029208409dc77a8df2417bfba043344916593b96ec9",
+        "response_characters": 10798,
+        "references": [
+          "\u3010turn282136016search0\u3011",
+          "\u3010turn282136016search1\u3011",
+          "\u3010turn282136016search2\u3011",
+          "\u3010turn282136016search3\u3011",
+          "\u3010turn282136016search4\u3011",
+          "\u3010turn282136016search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1993-069/lh#page=1",
+        "captured_sha256": "38402648869fbbef393bd148e34d740720ee3e72614ae23585bbf0a1f67b07a7",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34153,
+    "edition": "nsw_legislation:2024-10-31/act-2007-091",
+    "id": "act-2007-091",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Gaming and Liquor Administration Act 2007\" \"Date of commencement\"",
+        "response_sha256": "15546b45e478ff97ec0ce029208409dc77a8df2417bfba043344916593b96ec9",
+        "response_characters": 10798,
+        "references": [
+          "\u3010turn282136016search0\u3011",
+          "\u3010turn282136016search1\u3011",
+          "\u3010turn282136016search2\u3011",
+          "\u3010turn282136016search3\u3011",
+          "\u3010turn282136016search4\u3011",
+          "\u3010turn282136016search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2007-091/lh#page=2",
+        "captured_sha256": "a21bcd0e55e90bfb9eecd813865f99e61c4973cf690f13cdd5c829f3a211b5c1",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34155,
+    "edition": "nsw_legislation:2024-10-31/act-2007-090",
+    "id": "act-2007-090",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Liquor Act 2007\" \"Date of commencement\"",
+        "response_sha256": "15546b45e478ff97ec0ce029208409dc77a8df2417bfba043344916593b96ec9",
+        "response_characters": 10798,
+        "references": [
+          "\u3010turn282136016search0\u3011",
+          "\u3010turn282136016search1\u3011",
+          "\u3010turn282136016search2\u3011",
+          "\u3010turn282136016search3\u3011",
+          "\u3010turn282136016search4\u3011",
+          "\u3010turn282136016search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2007-090/lh#page=4",
+        "captured_sha256": "c93e78d823892653b3be5f835a53d59f3e61c8e45af6d55e68144a222222af2f",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34157,
+    "edition": "nsw_legislation:2025-02-03/act-2002-066",
+    "id": "act-2002-066",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Property and Stock Agents Act 2002\" \"Date of commencement\"",
+        "response_sha256": "15546b45e478ff97ec0ce029208409dc77a8df2417bfba043344916593b96ec9",
+        "response_characters": 10798,
+        "references": [
+          "\u3010turn282136016search0\u3011",
+          "\u3010turn282136016search1\u3011",
+          "\u3010turn282136016search2\u3011",
+          "\u3010turn282136016search3\u3011",
+          "\u3010turn282136016search4\u3011",
+          "\u3010turn282136016search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2022-11-02/act-2002-066/lh#page=3",
+        "captured_sha256": "af6e2c84dbec3bab6520faa986f06a9624017ad8d81d9920ceda63e4888b8430",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34158,
+    "edition": "nsw_legislation:2025-03-02/act-2006-126",
+    "id": "act-2006-126",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Trees (Disputes Between Neighbours) Act 2006\" \"Date of commencement\"",
+        "response_sha256": "26969ba60db1b0787186562c1fc793a76ad6afe37bcdeec8cebc03b9bbf49390",
+        "response_characters": 12153,
+        "references": [
+          "\u3010turn673372480search0\u3011",
+          "\u3010turn673372480search1\u3011",
+          "\u3010turn673372480search2\u3011",
+          "\u3010turn673372480search3\u3011",
+          "\u3010turn673372480search4\u3011",
+          "\u3010turn673372480search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Trees (Disputes Between Neighbours) Act 2006\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2006-126/lh",
+        "outcome": "access-error",
+        "response_sha256": "73fe04b0fa3a19f369e1a6f5afff4541ee4ebf26e540fca2957f37172e148794",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34160,
+    "edition": "nsw_legislation:2025-03-02/act-2012-005",
+    "id": "act-2012-005",
+    "status": "cross-reference-evidence-only",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Marine Pollution Act 2012\" \"Date of commencement\"",
+        "response_sha256": "26969ba60db1b0787186562c1fc793a76ad6afe37bcdeec8cebc03b9bbf49390",
+        "response_characters": 12153,
+        "references": [
+          "\u3010turn673372480search0\u3011",
+          "\u3010turn673372480search1\u3011",
+          "\u3010turn673372480search2\u3011",
+          "\u3010turn673372480search3\u3011",
+          "\u3010turn673372480search4\u3011",
+          "\u3010turn673372480search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Marine Pollution Act 2012\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2012-005/lh",
+        "outcome": "access-error",
+        "response_sha256": "d7b325c5bb316ba1a78ac95af19281d89e3f5b566f037b119a34dbc830a36656",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ],
+    "scoped_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/2022-01-04/act-1979-204/lh#page=10",
+      "https://legislation.nsw.gov.au/view/pdf/inforce/2022-07-04/act-1979-204/lh#page=10"
+    ]
+  },
+  {
+    "ordinal": 34161,
+    "edition": "nsw_legislation:2024-11-15/act-1989-063",
+    "id": "act-1989-063",
+    "status": "cross-reference-evidence-only",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Dust Diseases Tribunal Act 1989\" \"Date of commencement\"",
+        "response_sha256": "26969ba60db1b0787186562c1fc793a76ad6afe37bcdeec8cebc03b9bbf49390",
+        "response_characters": 12153,
+        "references": [
+          "\u3010turn673372480search0\u3011",
+          "\u3010turn673372480search1\u3011",
+          "\u3010turn673372480search2\u3011",
+          "\u3010turn673372480search3\u3011",
+          "\u3010turn673372480search4\u3011",
+          "\u3010turn673372480search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Dust Diseases Tribunal Act 1989\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-063/lh",
+        "outcome": "access-error",
+        "response_sha256": "c542b6c67804be55a6c068d9a9ec4b5948745f72ed9e3eb4a4be8fb4d42bab6d",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ],
+    "scoped_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1970-052/lh#page=15"
+    ]
+  },
+  {
+    "ordinal": 34165,
+    "edition": "nsw_legislation:2024-09-30/act-1989-192",
+    "id": "act-1989-192",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Fire and Rescue NSW Act 1989\" \"Date of commencement\"",
+        "response_sha256": "26969ba60db1b0787186562c1fc793a76ad6afe37bcdeec8cebc03b9bbf49390",
+        "response_characters": 12153,
+        "references": [
+          "\u3010turn673372480search0\u3011",
+          "\u3010turn673372480search1\u3011",
+          "\u3010turn673372480search2\u3011",
+          "\u3010turn673372480search3\u3011",
+          "\u3010turn673372480search4\u3011",
+          "\u3010turn673372480search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-192/lh#page=2",
+        "captured_sha256": "74ee509e4ee12653fe07eb056acf7dba73ea0d6304cde6cce9a4328c13167710",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34168,
+    "edition": "nsw_legislation:2025-01-01/act-2015-019",
+    "id": "act-2015-019",
+    "status": "partial-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"State Insurance and Care Governance Act 2015\" \"Date of commencement\"",
+        "response_sha256": "b7cb0e856dec5b58c43e7780a5190f82dcfbb901067e145479036d31f2d898a9",
+        "response_characters": 11713,
+        "references": [
+          "\u3010turn625939474search0\u3011",
+          "\u3010turn625939474search1\u3011",
+          "\u3010turn625939474search2\u3011",
+          "\u3010turn625939474search3\u3011",
+          "\u3010turn625939474search4\u3011",
+          "\u3010turn625939474search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2015-019/lh#page=1",
+        "captured_sha256": "c42d472f93288774850f254c89a456cc038832bc372b973b5911865502f48c20",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34172,
+    "edition": "nsw_legislation:2024-09-30/act-2004-058",
+    "id": "act-2004-058",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Regional Development Act 2004\" \"Date of commencement\"",
+        "response_sha256": "b7cb0e856dec5b58c43e7780a5190f82dcfbb901067e145479036d31f2d898a9",
+        "response_characters": 11713,
+        "references": [
+          "\u3010turn625939474search0\u3011",
+          "\u3010turn625939474search1\u3011",
+          "\u3010turn625939474search2\u3011",
+          "\u3010turn625939474search3\u3011",
+          "\u3010turn625939474search4\u3011",
+          "\u3010turn625939474search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Regional Development Act 2004\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2004-058/lh",
+        "outcome": "access-error",
+        "response_sha256": "436981b22f22126a9d757c1f0fd46087e9550dd11012d92f3d2022d414a1058b",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34174,
+    "edition": "nsw_legislation:2024-12-13/act-2010-042",
+    "id": "act-2010-042",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2024-05-31/act-2010-042/lh#page=2",
+        "captured_sha256": "36d970153265f2eac0705618cdae3b64f6fd3d23fbb45bff561333e504595e56",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34177,
+    "edition": "nsw_legislation:2024-12-02/act-1996-097",
+    "id": "act-1996-097",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Taxation Administration Act 1996\" \"Date of commencement\"",
+        "response_sha256": "b7cb0e856dec5b58c43e7780a5190f82dcfbb901067e145479036d31f2d898a9",
+        "response_characters": 11713,
+        "references": [
+          "\u3010turn625939474search0\u3011",
+          "\u3010turn625939474search1\u3011",
+          "\u3010turn625939474search2\u3011",
+          "\u3010turn625939474search3\u3011",
+          "\u3010turn625939474search4\u3011",
+          "\u3010turn625939474search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Taxation Administration Act 1996\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1996-097/lh",
+        "outcome": "access-error",
+        "response_sha256": "b06e6f7b3ea4e661cff48574b58e5557d1b450eef411b3b0c8fdff3cb3d29bab",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34188,
+    "edition": "nsw_legislation:2024-12-02/act-1995-087",
+    "id": "act-1995-087",
+    "status": "cross-reference-evidence-only",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Witness Protection Act 1995\" \"Date of commencement\"",
+        "response_sha256": "b7cb0e856dec5b58c43e7780a5190f82dcfbb901067e145479036d31f2d898a9",
+        "response_characters": 11713,
+        "references": [
+          "\u3010turn625939474search0\u3011",
+          "\u3010turn625939474search1\u3011",
+          "\u3010turn625939474search2\u3011",
+          "\u3010turn625939474search3\u3011",
+          "\u3010turn625939474search4\u3011",
+          "\u3010turn625939474search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Witness Protection Act 1995\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1995-087/lh",
+        "outcome": "access-error",
+        "response_sha256": "338f3e24c8f517626b7bb9451ed64aa7f6b5a57d2d20d29775437b5fd03136f9",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ],
+    "cross_reference_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/2025-04-09/act-1986-209/lh#page=40",
+      "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1986-209/lh#page=41"
+    ]
+  },
+  {
+    "ordinal": 34189,
+    "edition": "nsw_legislation:2025-03-02/act-2008-100",
+    "id": "act-2008-100",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Graffiti Control Act 2008\" \"Date of commencement\"",
+        "response_sha256": "496296d872954529a5ce3b2c6ad097cf3197c9585319e46784011c9468b9d337",
+        "response_characters": 10899,
+        "references": [
+          "\u3010turn512452749search0\u3011",
+          "\u3010turn512452749search1\u3011",
+          "\u3010turn512452749search2\u3011",
+          "\u3010turn512452749search3\u3011",
+          "\u3010turn512452749search4\u3011",
+          "\u3010turn512452749search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2008-100/lh#page=1",
+        "captured_sha256": "a854750c750c76c692f493d07be7b1fbd3a6307d4cc481b48177395b1ad6b580",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34195,
+    "edition": "nsw_legislation:2025-03-02/act-2003-053",
+    "id": "act-2003-053",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2003-053/lh#page=1",
+        "captured_sha256": "daf714378be4584c4d95bc22fc497429fb7f648fea9d8f2c1f4a74a3d77fd089",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34208,
+    "edition": "nsw_legislation:2025-03-02/act-2013-018",
+    "id": "act-2013-018",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2022-07-07/act-2013-018/lh#page=3",
+        "captured_sha256": "9926289f17132913899e88c1f14108e9835ff3bc02fe50141d0313781ca7bb16",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34211,
+    "edition": "nsw_legislation:2024-09-30/act-1998-082",
+    "id": "act-1998-082",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Environmental Trust Act 1998\" \"Date of commencement\"",
+        "response_sha256": "496296d872954529a5ce3b2c6ad097cf3197c9585319e46784011c9468b9d337",
+        "response_characters": 10899,
+        "references": [
+          "\u3010turn512452749search0\u3011",
+          "\u3010turn512452749search1\u3011",
+          "\u3010turn512452749search2\u3011",
+          "\u3010turn512452749search3\u3011",
+          "\u3010turn512452749search4\u3011",
+          "\u3010turn512452749search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1998-082/lh#page=1",
+        "captured_sha256": "80d6fa89c01934237c3e5e725c7c4d2868378c7174b65f9043478ea434857047",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34215,
+    "edition": "nsw_legislation:2024-11-21/act-1998-011",
+    "id": "act-1998-011",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Co-operative Housing and Starr-Bowkett Societies Act 1998\" \"Date of commencement\"",
+        "response_sha256": "496296d872954529a5ce3b2c6ad097cf3197c9585319e46784011c9468b9d337",
+        "response_characters": 10899,
+        "references": [
+          "\u3010turn512452749search0\u3011",
+          "\u3010turn512452749search1\u3011",
+          "\u3010turn512452749search2\u3011",
+          "\u3010turn512452749search3\u3011",
+          "\u3010turn512452749search4\u3011",
+          "\u3010turn512452749search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1998-011/lh#page=2",
+        "captured_sha256": "f6d37aca8c530e932381ff7b514a4d48633f5fcb2ae2ff0833ecaf99947c9634",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34217,
+    "edition": "nsw_legislation:2024-12-09/act-2002-103",
+    "id": "act-2002-103",
+    "status": "partial-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Law Enforcement (Powers and Responsibilities) Act 2002\" \"Date of commencement\"",
+        "response_sha256": "496296d872954529a5ce3b2c6ad097cf3197c9585319e46784011c9468b9d337",
+        "response_characters": 10899,
+        "references": [
+          "\u3010turn512452749search0\u3011",
+          "\u3010turn512452749search1\u3011",
+          "\u3010turn512452749search2\u3011",
+          "\u3010turn512452749search3\u3011",
+          "\u3010turn512452749search4\u3011",
+          "\u3010turn512452749search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2022-07-17/act-2002-103/lh#page=7",
+        "captured_sha256": "dc745f46c996c51079796d931d9dc8d74728c06a67b48347d496a89e78f54090",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34218,
+    "edition": "nsw_legislation:2024-11-21/act-2005-020",
+    "id": "act-2005-020",
+    "status": "cross-reference-evidence-only",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Photo Card Act 2005\" \"Date of commencement\"",
+        "response_sha256": "686cccfbba07eb83b457c74f6fca4d1d3bf092db8a678dc7829d5fc41c43a944",
+        "response_characters": 11609,
+        "references": [
+          "\u3010turn729661936search0\u3011",
+          "\u3010turn729661936search1\u3011",
+          "\u3010turn729661936search2\u3011",
+          "\u3010turn729661936search3\u3011",
+          "\u3010turn729661936search4\u3011",
+          "\u3010turn729661936search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Photo Card Act 2005\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2005-020/lh",
+        "outcome": "access-error",
+        "response_sha256": "bfc3dfbd50bff2669174cfad015de1bde339f3351b10e3f1d4d42c9ac94a6800",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ],
+    "scoped_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1996-099/lh#page=19"
+    ]
+  },
+  {
+    "ordinal": 34219,
+    "edition": "nsw_legislation:2025-01-01/act-1989-165",
+    "id": "act-1989-165",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"State Emergency and Rescue Management Act 1989\" \"Date of commencement\"",
+        "response_sha256": "686cccfbba07eb83b457c74f6fca4d1d3bf092db8a678dc7829d5fc41c43a944",
+        "response_characters": 11609,
+        "references": [
+          "\u3010turn729661936search0\u3011",
+          "\u3010turn729661936search1\u3011",
+          "\u3010turn729661936search2\u3011",
+          "\u3010turn729661936search3\u3011",
+          "\u3010turn729661936search4\u3011",
+          "\u3010turn729661936search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-165/lh#page=2",
+        "captured_sha256": "fea19a351d21ee5dfdef3cb213ad9cf59e32c7fe710cc2e8ac8c112d1ceea21a",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34232,
+    "edition": "nsw_legislation:2025-02-28/act-2016-063",
+    "id": "act-2016-063",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2016-063/lh#page=6",
+        "captured_sha256": "0cfd63ba8af18f86c227f751aa8748dd299addaf3b919f74ec63339a2bd43ee5",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34237,
+    "edition": "nsw_legislation:2024-11-21/act-2007-023",
+    "id": "act-2007-023",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Biofuels Act 2007\" \"Date of commencement\"",
+        "response_sha256": "686cccfbba07eb83b457c74f6fca4d1d3bf092db8a678dc7829d5fc41c43a944",
+        "response_characters": 11609,
+        "references": [
+          "\u3010turn729661936search0\u3011",
+          "\u3010turn729661936search1\u3011",
+          "\u3010turn729661936search2\u3011",
+          "\u3010turn729661936search3\u3011",
+          "\u3010turn729661936search4\u3011",
+          "\u3010turn729661936search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Biofuels Act 2007\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2007-023/lh",
+        "outcome": "access-error",
+        "response_sha256": "099c98e333616451fba301f2b15762e83ec90c29d74c72543d0b43127a5e3abe",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34241,
+    "edition": "nsw_legislation:2024-09-30/act-1989-068",
+    "id": "act-1989-068",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"University of Newcastle Act 1989\" \"Date of commencement\"",
+        "response_sha256": "686cccfbba07eb83b457c74f6fca4d1d3bf092db8a678dc7829d5fc41c43a944",
+        "response_characters": 11609,
+        "references": [
+          "\u3010turn729661936search0\u3011",
+          "\u3010turn729661936search1\u3011",
+          "\u3010turn729661936search2\u3011",
+          "\u3010turn729661936search3\u3011",
+          "\u3010turn729661936search4\u3011",
+          "\u3010turn729661936search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"University of Newcastle Act 1989\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-068/lh",
+        "outcome": "access-error",
+        "response_sha256": "eacf57759ee30158384ac73c0a5968ecab7146ca20ac0c7b58635e03239cb8e9",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34254,
+    "edition": "nsw_legislation:2024-12-09/act-1988-025",
+    "id": "act-1988-025",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Summary Offences Act 1988\" \"Date of commencement\"",
+        "response_sha256": "21121bd41353b4c7c9f4fd6e4e7e6fc34aaf344b198e085cc71e68a6066c4c29",
+        "response_characters": 10572,
+        "references": [
+          "\u3010turn344565493search0\u3011",
+          "\u3010turn344565493search1\u3011",
+          "\u3010turn344565493search2\u3011",
+          "\u3010turn344565493search3\u3011",
+          "\u3010turn344565493search4\u3011",
+          "\u3010turn344565493search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1988-025/lh#page=2",
+        "captured_sha256": "7e3b3158720886b36b1b2ff0c0dc07009392fe99a324a77c5da726486e80f8a9",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34256,
+    "edition": "nsw_legislation:2025-01-01/act-1993-033",
+    "id": "act-1993-033",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Roads Act 1993\" \"Date of commencement\"",
+        "response_sha256": "21121bd41353b4c7c9f4fd6e4e7e6fc34aaf344b198e085cc71e68a6066c4c29",
+        "response_characters": 10572,
+        "references": [
+          "\u3010turn344565493search0\u3011",
+          "\u3010turn344565493search1\u3011",
+          "\u3010turn344565493search2\u3011",
+          "\u3010turn344565493search3\u3011",
+          "\u3010turn344565493search4\u3011",
+          "\u3010turn344565493search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Roads Act 1993\" \"Original legislation\"",
+        "response_sha256": "281b7614261a853aab267e22f557b2bf19596b9ca7781b8333b0b736cd04804a",
+        "response_characters": 4705,
+        "references": [
+          "\u3010turn293255332search0\u3011",
+          "\u3010turn293255332search1\u3011",
+          "\u3010turn293255332search2\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2024-11-18/act-1993-033/lh#page=2",
+        "captured_sha256": "dcc9a084d73854d1d3a7df50543dd5aa5c3b23e2b815623f010d35edb3b938d3",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34259,
+    "edition": "nsw_legislation:2025-02-28/act-1988-109",
+    "id": "act-1988-109",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Transport Administration Act 1988\" \"Date of commencement\"",
+        "response_sha256": "21121bd41353b4c7c9f4fd6e4e7e6fc34aaf344b198e085cc71e68a6066c4c29",
+        "response_characters": 10572,
+        "references": [
+          "\u3010turn344565493search0\u3011",
+          "\u3010turn344565493search1\u3011",
+          "\u3010turn344565493search2\u3011",
+          "\u3010turn344565493search3\u3011",
+          "\u3010turn344565493search4\u3011",
+          "\u3010turn344565493search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Transport Administration Act 1988\" \"Original legislation\"",
+        "response_sha256": "ae78c1f0dbf68c32b4e237f44651f9ee6b760e596e3badb1f2010722eff5e30f",
+        "response_characters": 4019,
+        "references": [
+          "\u3010turn460754090search0\u3011",
+          "\u3010turn460754090search1\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1988-109/lh#page=4",
+        "captured_sha256": "dbd489ca36827bc83aa5073c28cd8eac9f661d8d3b6e3f091ed95c163082c94b",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ],
+    "cross_reference_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1989-134/lh#page=12"
+    ]
+  },
+  {
+    "ordinal": 34266,
+    "edition": "nsw_legislation:2024-12-02/act-2018-011",
+    "id": "act-2018-011",
+    "status": "partial-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"State Debt Recovery Act 2018\" \"Date of commencement\"",
+        "response_sha256": "21121bd41353b4c7c9f4fd6e4e7e6fc34aaf344b198e085cc71e68a6066c4c29",
+        "response_characters": 10572,
+        "references": [
+          "\u3010turn344565493search0\u3011",
+          "\u3010turn344565493search1\u3011",
+          "\u3010turn344565493search2\u3011",
+          "\u3010turn344565493search3\u3011",
+          "\u3010turn344565493search4\u3011",
+          "\u3010turn344565493search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2018-011/lh#page=1",
+        "captured_sha256": "799eab5fd16900fed7d789dec95905bc76a1654a55a4426f57e9cdc6eed96d8f",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34273,
+    "edition": "nsw_legislation:2024-10-23/act-2024-070",
+    "id": "act-2024-070",
+    "status": "captured-history-not-translated",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Regional Communities (Consultation Standards) Act 2024\" \"Date of commencement\"",
+        "response_sha256": "5424656e4fa5c2f134e107a29fb1103093dc8d103402da8cb7bd6a63adc36012",
+        "response_characters": 11835,
+        "references": [
+          "\u3010turn170405781search0\u3011",
+          "\u3010turn170405781search1\u3011",
+          "\u3010turn170405781search2\u3011",
+          "\u3010turn170405781search3\u3011",
+          "\u3010turn170405781search4\u3011",
+          "\u3010turn170405781search5\u3011"
+        ]
+      }
+    ],
+    "history_candidates": [
+      "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-2024-070/lh#page=1"
+    ]
+  },
+  {
+    "ordinal": 34274,
+    "edition": "nsw_legislation:2025-03-02/act-1990-067",
+    "id": "act-1990-067",
+    "status": "source-unresolved",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Coptic Orthodox Church (NSW) Property Trust Act 1990\" \"Date of commencement\"",
+        "response_sha256": "5424656e4fa5c2f134e107a29fb1103093dc8d103402da8cb7bd6a63adc36012",
+        "response_characters": 11835,
+        "references": [
+          "\u3010turn170405781search0\u3011",
+          "\u3010turn170405781search1\u3011",
+          "\u3010turn170405781search2\u3011",
+          "\u3010turn170405781search3\u3011",
+          "\u3010turn170405781search4\u3011",
+          "\u3010turn170405781search5\u3011"
+        ]
+      },
+      {
+        "kind": "primary-site-search",
+        "query": "\"Coptic Orthodox Church (NSW) Property Trust Act 1990\" \"Original legislation\"",
+        "response_sha256": "380f08f41268ee6f82d2e9cc69d9cb73c1898efeb87ea3aefb8c850090a035a9",
+        "response_characters": 68,
+        "references": [],
+        "response_note": "Empty search results\nNo results were found for the provided queries"
+      },
+      {
+        "kind": "direct-primary-history",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1990-067/lh",
+        "outcome": "access-error",
+        "response_sha256": "7a0482bf0ab8cbf07a91e30b06e2829533594ef10d9880e20413d45a968ce45e",
+        "response_note": "The requested URL was not accessible through the retrieval tool."
+      }
+    ]
+  },
+  {
+    "ordinal": 34276,
+    "edition": "nsw_legislation:2024-09-30/act-1998-121",
+    "id": "act-1998-121",
+    "status": "partial-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1998-121/lh#page=10",
+        "captured_sha256": "cc814a7224db9e06c04104821f94829d17c3ea1f82ffada494c53041b9b1ca2c",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34294,
+    "edition": "nsw_legislation:2024-11-21/act-1997-140",
+    "id": "act-1997-140",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "primary-site-search",
+        "query": "site:legislation.nsw.gov.au \"Contaminated Land Management Act 1997\" \"Date of commencement\"",
+        "response_sha256": "5424656e4fa5c2f134e107a29fb1103093dc8d103402da8cb7bd6a63adc36012",
+        "response_characters": 11835,
+        "references": [
+          "\u3010turn170405781search0\u3011",
+          "\u3010turn170405781search1\u3011",
+          "\u3010turn170405781search2\u3011",
+          "\u3010turn170405781search3\u3011",
+          "\u3010turn170405781search4\u3011",
+          "\u3010turn170405781search5\u3011"
+        ]
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/current/act-1997-140/lh#page=2",
+        "captured_sha256": "dd370e842b73c60a2e37556a390b6d945eb9e035eb73caaba24be146a393eb5e",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  },
+  {
+    "ordinal": 34297,
+    "edition": "nsw_legislation:2024-12-02/act-2007-064",
+    "id": "act-2007-064",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/2008-12-10/act-2007-064/lh#page=2",
+        "captured_sha256": "3648ef967e4c1b2e1f8e3e290ac2ee1c246b05b708063da2a7b3c44c19b1da94",
+        "boundary": "Original legislation to Amending legislation, contiguous numbered source lines"
+      }
+    ]
+  },
+  {
+    "ordinal": 34298,
+    "edition": "nsw_legislation:2024-11-21/act-1998-133",
+    "id": "act-1998-133",
+    "status": "complete-original-partition",
+    "attempts": [
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/pdf/act-1998-133/lh#page=2",
+        "captured_sha256": "5a27f9ac8ba7a1f6b505abf245443beb255c60bffc57758d0232da71784eb72e",
+        "boundary": "explicit manually translated source scope"
+      },
+      {
+        "kind": "accepted-primary-source",
+        "url": "https://legislation.nsw.gov.au/view/pdf/inforce/pdf/act-1998-133/lh#page=3",
+        "captured_sha256": "b9e3277bae57581c74ba2f29ed2fe3b628a0f784aedb2f8e71d217ae6ce083eb",
+        "boundary": "explicit manually translated source scope"
+      }
+    ]
+  }
+]

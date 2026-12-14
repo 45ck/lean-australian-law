@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 44528,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 4298,
+            "path": "OEBPS/document.ncx",
+            "sha256": "2020ea4458e979dba05d6f0c37c8cc348422fbbf33be6c5431166ef1d337cdcd"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "7802b83500378ec22ce1262741298b8d2154ca788d61f91775ef9579e2190c0d"
+          },
+          {
+            "bytes": 46116,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "dd5c891ae7f30c68501dc41af9399f4b03e1a670f321d08b3bb7affefc17201f"
+          },
+          {
+            "bytes": 17317,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "823ff22c89c0130e7590958c9064b7b8ed381bb8f9d8b21fb349b19b8a4bfad1"
+          },
+          {
+            "bytes": 17946,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "59d93e2e2c59bbacf8ee0e733357510e2e65f7a15f50af881bc84c0fc51a7b29"
+          },
+          {
+            "bytes": 28818,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "0d26724d98d29fe04a14da89ff82b92fb47754feb263ecccab9ea12e08b426de"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "199b9418b3229a73f7caba3de914c569313b775db08ddde12c075c4b5108586a",
+        "spine": [
+          {
+            "bytes": 46116,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "dd5c891ae7f30c68501dc41af9399f4b03e1a670f321d08b3bb7affefc17201f"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00104',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-14T02:09:29+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-10-27T16:50:57.5943670",
+        "registerId": "C2026A00104",
+        "retrospectiveStart": "2026-10-26T00:00:00",
+        "sizeInBytes": 44528,
+        "start": "2026-10-26T00:00:00",
+        "titleId": "C2026A00104",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Sport Legislation Amendment (World Anti-Doping Code Implementation) Act 2026",
+    "registerId": "C2026A00104",
+    "registeredAt": "2026-10-27T16:50:57.5943670",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-10-26T00:00:00",
+    "start": "2026-10-26T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00104"
+  }
+}

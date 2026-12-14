@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "content": {
+        "bytes": 56178,
+        "images": [
+          "OEBPS/document_1/image.001.png",
+          "OEBPS/document_1/image.002.png"
+        ],
+        "members": [
+          {
+            "bytes": 261,
+            "path": "META-INF/container.xml",
+            "sha256": "9bd0e6016b3589a5b989890e7713c84f38b8f35ea804e210fd13723896c51617"
+          },
+          {
+            "bytes": 18901,
+            "path": "OEBPS/document.ncx",
+            "sha256": "db6a044b2502a22842615049180ca1822f639034f34c5aa1197f241831fb4dc7"
+          },
+          {
+            "bytes": 1174,
+            "path": "OEBPS/document.opf",
+            "sha256": "51631cc4f6c895ab06c218d2c977a0d7cf26f916a4d7297f1e21e0b5f2bf0eff"
+          },
+          {
+            "bytes": 135674,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bb3c99386d9978bb966932a91be89aba49cc620e706a90339f28a7b1ff4e7084"
+          },
+          {
+            "bytes": 17274,
+            "path": "OEBPS/document_1/image.001.png",
+            "sha256": "868fcf9d2f2fad26c288adf2727841cdb222e0bd8d0add4c2efee36aff50cf7f"
+          },
+          {
+            "bytes": 18022,
+            "path": "OEBPS/document_1/image.002.png",
+            "sha256": "63103ee782144ac4c765452ac181945545ec1aa3fa1ed21e40df9182d3358ab7"
+          },
+          {
+            "bytes": 29239,
+            "path": "OEBPS/document_1/styles.css",
+            "sha256": "5f68b17a2d351356e75ed76ab4d5f45b2b77326393675ba9ae9e9760a2da13d4"
+          },
+          {
+            "bytes": 20,
+            "path": "mimetype",
+            "sha256": "e468e350d1143eb648f60c7b0bd6031101ec0544a361ca74ecef256ac901f48b"
+          }
+        ],
+        "package": "OEBPS/document.opf",
+        "sha256": "c6524c0cca69ed6dcaee58b7243bdae97a10325fc327a7064db9994e7de44b6b",
+        "spine": [
+          {
+            "bytes": 135674,
+            "path": "OEBPS/document_1/document_1.html",
+            "sha256": "bb3c99386d9978bb966932a91be89aba49cc620e706a90339f28a7b1ff4e7084"
+          }
+        ],
+        "url": "https://api.prod.legislation.gov.au/v1/documents/find(registerId='C2026A00122',type='Primary',format='Epub',uniqueTypeNumber=0,volumeNumber=0,rectificationVersionNumber=0)",
+        "when": "2026-12-13T22:28:55+00:00"
+      },
+      "metadata": {
+        "extension": ".epub",
+        "format": "Epub",
+        "rectificationVersionNumber": 0,
+        "rectified": "2026-12-03T15:17:21.1875623",
+        "registerId": "C2026A00122",
+        "retrospectiveStart": "2026-12-02T00:00:00",
+        "sizeInBytes": 56178,
+        "start": "2026-12-02T00:00:00",
+        "titleId": "C2026A00122",
+        "uniqueTypeNumber": 0,
+        "volumeNumber": 0
+      }
+    }
+  ],
+  "version": {
+    "end": null,
+    "hasUnincorporatedAmendments": false,
+    "isCurrent": true,
+    "isLatest": true,
+    "name": "Trade and Investment Agreements (Consultation) Act 2026",
+    "registerId": "C2026A00122",
+    "registeredAt": "2026-12-03T15:17:21.1875623",
+    "retrospectiveEnd": null,
+    "retrospectiveStart": "2026-12-02T00:00:00",
+    "start": "2026-12-02T00:00:00",
+    "status": "InForce",
+    "titleId": "C2026A00122"
+  }
+}
