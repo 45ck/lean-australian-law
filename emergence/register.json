@@ -1,0 +1,17 @@
+[
+  {
+    "id": "DISC-001",
+    "issue": 2,
+    "question": "Can individually correct amendments produce an incorrect consolidated rule?",
+    "test": "Permute commencement and cross-reference order in small fixtures. Compare the composed text with independently checked dated editions.",
+    "decision": "Reconstruct the dated reference text",
+    "unit": "held-out provision family",
+    "base": "current parser",
+    "metric": "edition or reference mismatch count",
+    "stop": "A proof succeeds for an encoding that disagrees with its dated source.",
+    "use": "Use a detected conflict to prioritise source review. Preserve unknowns and require legal review before reliance.",
+    "grade": 0,
+    "status": "proposed",
+    "evidence": {}
+  }
+]
