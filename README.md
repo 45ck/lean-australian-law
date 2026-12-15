@@ -103,3 +103,17 @@ The core checks use Python's standard library and the pinned Lean toolchain. `ma
 ## Author
 
 Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=lean-australian-law), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
+## Research purpose
+
+This project separates two questions. **What explains the behaviour, and where does that explanation fail?** A reproducible finding, including a null result, has scientific value even without an immediate application.
+
+**Who benefits, and who can retain that value?** Follow the evidence across industries. Treat software as one possible tool. Demand for it can grow, shift to a service or disappear. The evidence can justify changing the business model or pursuing no opportunity.
+
+A proof can expose ambiguity in a rule while leaving the historical source unresolved. Record both outcomes and compare automated reconstruction with expert review.
+
+## Emergent properties
+
+**Can individually correct amendments produce an incorrect consolidated rule?** [DISC-001 · #2](https://github.com/45ck/lean-australian-law/issues/2) is an open research question. Permute commencement and cross-reference order in small fixtures. Compare the composed text with independently checked dated editions.
+
+Use a detected conflict to prioritise source review. Preserve unknowns and require legal review before reliance. See the [discovery protocol](emergence/README.md) and [evidence register](emergence/register.json).
